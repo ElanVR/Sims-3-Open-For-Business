@@ -1,0 +1,70 @@
+{
+  "label": "SalonPowderPuff",
+  "folder": "modules/services/objects/powder_puff",
+  "business": "services",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.SalonProp",
+  "scripts": [
+    "modules/services/logic/SalonAnimation.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:059B2562D5C1AF18",
+      "category": "models/rig",
+      "sha256": "e026c8af8dd9f2ac0ea633c4ae5083ac20f709448ddef2b5d25abcc579a450e0",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.rig"
+    },
+    {
+      "tgi": "00B2D882:00000000:28E3AC64B25AAD9E",
+      "category": "textures/diffuse",
+      "sha256": "38a875edfcc6828afff2cdbd5b9909187c9f5445d715d02b4f4c7057b8a2b134",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.dds"
+    },
+    {
+      "tgi": "01661233:18000001:059B2562D5C1AF18",
+      "category": "models/render",
+      "sha256": "11c7e172b6330bfb065adfed54bcc36625c709efa1ef7e7ffff8df56b0dd4f04",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:059B2562D5C1AF18",
+      "category": "models/render",
+      "sha256": "89d33619e5b3d016ecadcae2826640e14e48756d377f8837ec964efc130f201c",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.mlod"
+    },
+    {
+      "tgi": "D382BF57:00000000:96E07CC1B7646FF6",
+      "category": "models/placement",
+      "sha256": "ca1b058482242a9ec8143ac2ae9db54b36df8b36072a1e3e706ef61731f09d0d",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.ftpt"
+    },
+    {
+      "tgi": "D3044521:00000000:98037BF761299AE4",
+      "category": "models/placement",
+      "sha256": "43e798f6843584a138302a40cf8a1f11a697e956d16ff3899da2490617e802b4",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.rslt"
+    },
+    {
+      "tgi": "736884F1:18000001:059B2562D5C1AF18",
+      "category": "models/references",
+      "sha256": "6213d188a0724acd2a16c398c121e036b23e8479eae6488a852a0aaebffd2694",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.vpxy"
+    },
+    {
+      "tgi": "319E4F1D:00000000:BAB9DA614A029584",
+      "category": "catalog/definitions",
+      "sha256": "0ae97c219db8b85f8f7ec4a93cc15fc555cc48d59cb74ef99503f47ccdab2164",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:BAB9DA614A02958B",
+      "category": "catalog/bindings",
+      "sha256": "e05342afd9e0ba6727fabc8e056dc5f71a969378147689c05783d10c65f80796",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonPowderPuff.objk"
+    }
+  ],
+  "visible_in_catalog": false,
+  "price": 0,
+  "source_manifest": "resources/generated/overlays/salon_0_28_0/objects/manifest.json",
+  "swatches": null,
+  "version": "0.28.0"
+}

@@ -1,0 +1,1256 @@
+Function args=0 stack=9 constants=482
+K0 = 'PersonData'
+K1 = 'Sitting?'
+K2 = 0.0
+K3 = 'Money Amount over Head'
+K4 = 1.0
+K5 = 'Personality Nice'
+K6 = 2.0
+K7 = 'Personality Active'
+K8 = 3.0
+K9 = 'kEP1 - Current Grade'
+K10 = 4.0
+K11 = 'Personality Playful'
+K12 = 5.0
+K13 = 'Personality Outgoing'
+K14 = 6.0
+K15 = 'Personality Neat'
+K16 = 7.0
+K17 = 'Current Outfit'
+K18 = 8.0
+K19 = 'Cleaning Skill'
+K20 = 9.0
+K21 = 'Cooking Skill'
+K22 = 10.0
+K23 = 'Charisma Skill'
+K24 = 11.0
+K25 = 'Mechanical Skill'
+K26 = 12.0
+K27 = 'xxxi: Exercise ( Hot Date )'
+K28 = 13.0
+K29 = 'xxxi: Food ( Hot Date )'
+K30 = 14.0
+K31 = 'Creativity Skill'
+K32 = 15.0
+K33 = 'xxxi: Parties  ( Hot Date )'
+K34 = 16.0
+K35 = 'Body Skill'
+K36 = 17.0
+K37 = 'Logic Skill'
+K38 = 18.0
+K39 = 'Group Talk State Flags'
+K40 = 19.0
+K41 = 'xxxi: Style ( Hot Date )'
+K42 = 20.0
+K43 = 'ci: Current Interaction Index'
+K44 = 21.0
+K45 = 'Gender Pref - Male'
+K46 = 22.0
+K47 = 'Gender Pref - Female'
+K48 = 23.0
+K49 = 'Job Data'
+K50 = 24.0
+K51 = 'Interaction Data Field #1'
+K52 = 25.0
+K53 = 'ci: Sub Queue Interaction Count'
+K54 = 26.0
+K55 = 'tick counter'
+K56 = 27.0
+K57 = 'Interaction Data Field #2'
+K58 = 28.0
+K59 = 'Motives Static?'
+K60 = 29.0
+K61 = 'Censorship Flags'
+K62 = 30.0
+K63 = 'neighbor id'
+K64 = 31.0
+K65 = 'Person Type'
+K66 = 32.0
+K67 = 'Priority'
+K68 = 33.0
+K69 = 'Greet Status'
+K70 = 34.0
+K71 = 'visitor schedule'
+K72 = 35.0
+K73 = 'autonomy level'
+K74 = 36.0
+K75 = 'route slot'
+K76 = 37.0
+K77 = 'route multi slot index'
+K78 = 38.0
+K79 = 'route status'
+K80 = 39.0
+K81 = 'route goal'
+K82 = 40.0
+K83 = 'Look At Object ID'
+K84 = 41.0
+K85 = 'Look At Slot ID'
+K86 = 42.0
+K87 = 'Look At State'
+K88 = 43.0
+K89 = 'Look At Time Remaining'
+K90 = 44.0
+K91 = 'cn: Next Queued Interaction Index'
+K92 = 45.0
+K93 = 'Aspiration'
+K94 = 46.0
+K95 = 'Original Neat Personality Type'
+K96 = 47.0
+K97 = 'Original Nice Personality'
+K98 = 48.0
+K99 = 'Original Active Personality'
+K100 = 49.0
+K101 = 'Original Outgoing Personality'
+K102 = 50.0
+K103 = 'Original Playful Personality'
+K104 = 51.0
+K105 = 'Sim UI Icon Flags'
+K106 = 52.0
+K107 = 'FindBestAction result Interaction Object ID'
+K108 = 53.0
+K109 = 'Memory Score'
+K110 = 54.0
+K111 = 'route start slot'
+K112 = 55.0
+K113 = 'School Grade'
+K114 = 56.0
+K115 = 'Job Promotion Level'
+K116 = 57.0
+K117 = 'Person Age'
+K118 = 58.0
+K119 = 'Social Menu Obj ID'
+K120 = 59.0
+K121 = 'skin color'
+K122 = 60.0
+K123 = 'family number'
+K124 = 61.0
+K125 = 'route result'
+K126 = 62.0
+K127 = 'job performance'
+K128 = 63.0
+K129 = 'Is Swimming?'
+K130 = 64.0
+K131 = 'Gender(0=male/1=female)'
+K132 = 65.0
+K133 = 'private'
+K134 = 66.0
+K135 = 'lingering house number'
+K136 = 67.0
+K137 = 'Ghost Flags (Routing Behavior)'
+K138 = 68.0
+K139 = 'PTO'
+K140 = 69.0
+K141 = 'zodiac'
+K142 = 70.0
+K143 = 'non-interruptible'
+K144 = 71.0
+K145 = 'cn: Next Queued Interaction Continuation?'
+K146 = 72.0
+K147 = 'footprint extension'
+K148 = 73.0
+K149 = 'Render Display Flags'
+K150 = 74.0
+K151 = 'ci: Sub Queue Master Interaction Object ID'
+K152 = 75.0
+K153 = 'ci: Sub Queue Master Interaction Index'
+K154 = 76.0
+K155 = 'cn: Next Sub Queue Interaction Index'
+K156 = 77.0
+K157 = 'cn: Next Sub Queue Interaction Object ID'
+K158 = 78.0
+K159 = 'cn: Next Queued Interaction Object ID'
+K160 = 79.0
+K161 = 'ci: Current Interaction Object ID'
+K162 = 80.0
+K163 = 'Body Flags'
+K164 = 81.0
+K165 = 'Fatness [0-1000]'
+K166 = 82.0
+K167 = 'kEP1 - Current GPA'
+K168 = 83.0
+K169 = 'PersonData Flags 1'
+K170 = 84.0
+K171 = 'PersonDataFlags1'
+K172 = 'Is Zombie'
+K173 = 'Permanent Platinum'
+K174 = 'Vampire'
+K175 = 'Vampire Smoke On'
+K176 = 'Townie Has Want History'
+K177 = 'Lycanthropy - Carrier'
+K178 = 'Lycanthropy - Active'
+K179 = 'Pet - Is Runaway'
+K180 = 'Is Plantman'
+K181 = 'Is Bigfoot'
+K182 = 'Is Witch'
+K183 = 'On Date controllable'
+K184 = 'On Date Reserved'
+K185 = 'xxxi:Teen Life Score(unused)'
+K186 = 85.0
+K187 = 'xxxi:Adult Life Score(unused)'
+K188 = 86.0
+K189 = 'xxxi:Elder Life Score(unused)'
+K190 = 87.0
+K191 = 'Voice Type'
+K192 = 88.0
+K193 = 'Job Object GUID1'
+K194 = 89.0
+K195 = 'Job Object GUID2'
+K196 = 90.0
+K197 = 'Age Days Left'
+K198 = 91.0
+K199 = 'Days in Previous Age'
+K200 = 92.0
+K201 = 'Decay Hunger per Day'
+K202 = 93.0
+K203 = 'Decay Comfort per Day'
+K204 = 94.0
+K205 = 'Decay Bladder per Day'
+K206 = 95.0
+K207 = 'Decay Energy per Day'
+K208 = 96.0
+K209 = 'Decay Hygiene per Day'
+K210 = 97.0
+K211 = 'unused( was Social Family Decay)'
+K212 = 98.0
+K213 = 'Decay Social per Day'
+K214 = 99.0
+K215 = 'Decay Shopping per Day'
+K216 = 100.0
+K217 = 'Decay Fun per Day'
+K218 = 101.0
+K219 = 'ci: Current Running Interaction Index'
+K220 = 102.0
+K221 = 'ci: Current Running Object ID'
+K222 = 103.0
+K223 = 'Motive - Power'
+K224 = 104.0
+K225 = 'Work Outfit Index'
+K226 = 105.0
+K227 = 'Decay Scratch-Chew per Day'
+K228 = 106.0
+K229 = 'School Object GUID 1'
+K230 = 107.0
+K231 = 'School Object GUID 2'
+K232 = 108.0
+K233 = 'ci: Current Interaction GUID'
+K234 = 109.0
+K235 = 'Interactions Linked Deleted'
+K236 = 110.0
+K237 = 'Romance Skill'
+K238 = 111.0
+K239 = 'LocoWeight 0'
+K240 = 112.0
+K241 = 'LocoWeight 1'
+K242 = 113.0
+K243 = 'LocoPersonalityIndex'
+K244 = 114.0
+K245 = 'LocoPersonalityWeight'
+K246 = 115.0
+K247 = 'LocoMoodIndex'
+K248 = 116.0
+K249 = 'LocoMoodWeight'
+K250 = 117.0
+K251 = 'Motives Not Included in Mood'
+K252 = 118.0
+K253 = 'Outfit Source GUID1'
+K254 = 119.0
+K255 = 'Outfit Source GUID2'
+K256 = 120.0
+K257 = 'Environment Score Override'
+K258 = 121.0
+K259 = 'Fitness Preference'
+K260 = 122.0
+K261 = 'Pension'
+K262 = 123.0
+K263 = 'i: Politics'
+K264 = 124.0
+K265 = 'i: Money'
+K266 = 125.0
+K267 = 'i: Environment'
+K268 = 126.0
+K269 = 'i: Crime'
+K270 = 127.0
+K271 = 'i: Entertainment'
+K272 = 128.0
+K273 = 'i: Culture'
+K274 = 129.0
+K275 = 'i: Food'
+K276 = 130.0
+K277 = 'i: Health'
+K278 = 131.0
+K279 = 'i: Fashion'
+K280 = 132.0
+K281 = 'i: Sports'
+K282 = 133.0
+K283 = 'i: Paranormal'
+K284 = 134.0
+K285 = 'i: Travel'
+K286 = 135.0
+K287 = 'i: Work'
+K288 = 136.0
+K289 = 'i: Weather'
+K290 = 137.0
+K291 = 'i: Animals'
+K292 = 138.0
+K293 = 'i: School'
+K294 = 139.0
+K295 = 'i: Toys'
+K296 = 140.0
+K297 = 'i: Sci-Fi'
+K298 = 141.0
+K299 = 'i: Unused'
+K300 = 142.0
+K301 = 143.0
+K302 = 144.0
+K303 = 145.0
+K304 = 146.0
+K305 = 147.0
+K306 = 148.0
+K307 = 149.0
+K308 = 150.0
+K309 = 151.0
+K310 = 152.0
+K311 = 153.0
+K312 = 'Unselectable Sim'
+K313 = 154.0
+K314 = 'NPC Type'
+K315 = 155.0
+K316 = 'Age Duration'
+K317 = 156.0
+K318 = 'ci: Sub Queue Interaction Object ID'
+K319 = 157.0
+K320 = 'Selection Flags'
+K321 = 158.0
+K322 = 'PersonData Flags 2'
+K323 = 159.0
+K324 = 'Aspiration Score'
+K325 = 160.0
+K326 = 'Aspiration Reward Points Spent (/10)'
+K327 = 161.0
+K328 = 'Aspiration Score Raw (/10)'
+K329 = 162.0
+K330 = 'Mood Booster'
+K331 = 163.0
+K332 = 'Current Interaction Joinable'
+K333 = 164.0
+K334 = 'Unlinked?'
+K335 = 165.0
+K336 = 'Interaction Autonomous'
+K337 = 166.0
+K338 = 'Retired Job GUID1'
+K339 = 167.0
+K340 = 'Retired Job GUID2'
+K341 = 168.0
+K342 = 'Retired Job Level'
+K343 = 169.0
+K344 = 'kEP1 - College Major GUID#1'
+K345 = 170.0
+K346 = 'kEP1 - College Major GUID#2'
+K347 = 171.0
+K348 = 'kEP1 - Time Left In Grading Period'
+K349 = 172.0
+K350 = 'kEP1 - Semester Info Flags'
+K351 = 173.0
+K352 = 'kEP1 - College Semester'
+K353 = 174.0
+K354 = 'kEP1 - Young Adult( 0=no, 1=yes )'
+K355 = 175.0
+K356 = 'kEP1 - Influence Bar Level'
+K357 = 176.0
+K358 = 'kEP1 - Influence Minimum'
+K359 = 177.0
+K360 = 'kEP1 - Influence Score'
+K361 = 178.0
+K362 = 'route start slot owner ID'
+K363 = 179.0
+K364 = 'Attraction Traits 1'
+K365 = 180.0
+K366 = 'Attraction Traits 2'
+K367 = 181.0
+K368 = 'Attraction Turn Ons 1'
+K369 = 182.0
+K370 = 'Attraction Turn Ons 2'
+K371 = 183.0
+K372 = 'Attraction Turn Offs 1'
+K373 = 184.0
+K374 = 'Attraction Turn Offs 2'
+K375 = 185.0
+K376 = 'Species'
+K377 = 186.0
+K378 = 'Human'
+K379 = 'Large Dog'
+K380 = 'Small Dog'
+K381 = 'Cat'
+K382 = 'Countdown Timer ID'
+K383 = 187.0
+K384 = 'Perfume Duration'
+K385 = 188.0
+K386 = 'Date Timer'
+K387 = 189.0
+K388 = 'Date Score'
+K389 = 190.0
+K390 = 'Date Unlock Count'
+K391 = 191.0
+K392 = 'Love Potion Duration'
+K393 = 192.0
+K394 = 'Aspiration Score Lock'
+K395 = 193.0
+K396 = 'Date Neighbor ID'
+K397 = 194.0
+K398 = 'Ownable Lot Job - Lot Id'
+K399 = 195.0
+K400 = 'Ownable Lot Job - Salary'
+K401 = 196.0
+K402 = 'Ownable Lot Job - Flags'
+K403 = 197.0
+K404 = 'Ownable Lot Job - Assignment Id'
+K405 = 198.0
+K406 = 'Pet Traits'
+K407 = 199.0
+K408 = 'PetTraits'
+K409 = 'Gifted'
+K410 = 'Doofus'
+K411 = 'Hyper'
+K412 = 'Lazy'
+K413 = 'Independant'
+K414 = 'Friendly'
+K415 = 'Aggressive'
+K416 = 'Cowardly'
+K417 = 'Pigpen'
+K418 = 'Finicky'
+K419 = 'Time Left In Vacation'
+K420 = 200.0
+K421 = 'Attraction Turn Ons 3'
+K422 = 201.0
+K423 = 'Attraction Turn Offs 3'
+K424 = 202.0
+K425 = 'Attraction Traits 3'
+K426 = 203.0
+K427 = 'Hobby Enthusiasm: Cuisine'
+K428 = 204.0
+K429 = 'Hobby Enthusiasm: Arts and Crafts'
+K430 = 205.0
+K431 = 'Hobby Enthusiasm: Films and Literature'
+K432 = 206.0
+K433 = 'Hobby Enthusiasm: Sports'
+K434 = 207.0
+K435 = 'Hobby Enthusiasm: Games'
+K436 = 208.0
+K437 = 'Hobby Enthusiasm: Nature'
+K438 = 209.0
+K439 = 'Hobby Enthusiasm: Tinkering'
+K440 = 210.0
+K441 = 'Hobby Enthusiasm: Fitness'
+K442 = 211.0
+K443 = 'Hobby Enthusiasm: Science'
+K444 = 212.0
+K445 = 'Hobby Enthusiasm: Music and Dance'
+K446 = 213.0
+K447 = 'Hobby Enthusiasm: Reserved'
+K448 = 214.0
+K449 = 'Predestined Hobby'
+K450 = 215.0
+K451 = 'Long Term Aspiration'
+K452 = 216.0
+K453 = 'LTA Unlock Points'
+K454 = 217.0
+K455 = 'LTA Unlocks Spent'
+K456 = 218.0
+K457 = 'Hunger Decay Modifier'
+K458 = 219.0
+K459 = 'Comfort Decay Modifier'
+K460 = 220.0
+K461 = 'Bladder Decay Modifier'
+K462 = 221.0
+K463 = 'Energy Decay Modifier'
+K464 = 222.0
+K465 = 'Hygiene Decay Modifier'
+K466 = 223.0
+K467 = 'Fun Decay Modifier'
+K468 = 224.0
+K469 = 'Social Decay Modifier'
+K470 = 225.0
+K471 = 'Bug Collection'
+K472 = 226.0
+K473 = 'Bug Collection 2'
+K474 = 227.0
+K475 = 'Reputation'
+K476 = 228.0
+K477 = 'Probability To Appear'
+K478 = 229.0
+K479 = 'Title - Post Name'
+K480 = 230.0
+K481 = 'PetDecayIndices'
+0000 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0001 SETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0002 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0003 SETTABLE     A=0 B=251 C=252 Bx=128764 
+0004 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0005 SETTABLE     A=0 B=253 C=254 Bx=129790 
+0006 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0007 SETTABLE     A=0 B=255 C=256 Bx=130816 
+0008 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0009 SETTABLE     A=0 B=257 C=258 Bx=131842 
+0010 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0011 SETTABLE     A=0 B=259 C=260 Bx=132868 
+0012 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0013 SETTABLE     A=0 B=261 C=262 Bx=133894 
+0014 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0015 SETTABLE     A=0 B=263 C=264 Bx=134920 
+0016 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0017 SETTABLE     A=0 B=265 C=266 Bx=135946 
+0018 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0019 SETTABLE     A=0 B=267 C=268 Bx=136972 
+0020 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0021 SETTABLE     A=0 B=269 C=270 Bx=137998 
+0022 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0023 SETTABLE     A=0 B=271 C=272 Bx=139024 
+0024 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0025 SETTABLE     A=0 B=273 C=274 Bx=140050 
+0026 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0027 SETTABLE     A=0 B=275 C=276 Bx=141076 
+0028 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0029 SETTABLE     A=0 B=277 C=278 Bx=142102 
+0030 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0031 SETTABLE     A=0 B=279 C=280 Bx=143128 
+0032 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0033 SETTABLE     A=0 B=281 C=282 Bx=144154 
+0034 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0035 SETTABLE     A=0 B=283 C=284 Bx=145180 
+0036 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0037 SETTABLE     A=0 B=285 C=286 Bx=146206 
+0038 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0039 SETTABLE     A=0 B=287 C=288 Bx=147232 
+0040 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0041 SETTABLE     A=0 B=289 C=290 Bx=148258 
+0042 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0043 SETTABLE     A=0 B=291 C=292 Bx=149284 
+0044 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0045 SETTABLE     A=0 B=293 C=294 Bx=150310 
+0046 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0047 SETTABLE     A=0 B=295 C=296 Bx=151336 
+0048 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0049 SETTABLE     A=0 B=297 C=298 Bx=152362 
+0050 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0051 SETTABLE     A=0 B=299 C=300 Bx=153388 
+0052 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0053 SETTABLE     A=0 B=301 C=302 Bx=154414 
+0054 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0055 SETTABLE     A=0 B=303 C=304 Bx=155440 
+0056 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0057 SETTABLE     A=0 B=305 C=306 Bx=156466 
+0058 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0059 SETTABLE     A=0 B=307 C=308 Bx=157492 
+0060 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0061 SETTABLE     A=0 B=309 C=310 Bx=158518 
+0062 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0063 SETTABLE     A=0 B=311 C=312 Bx=159544 
+0064 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0065 SETTABLE     A=0 B=313 C=314 Bx=160570 
+0066 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0067 SETTABLE     A=0 B=315 C=316 Bx=161596 
+0068 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0069 SETTABLE     A=0 B=317 C=318 Bx=162622 
+0070 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0071 SETTABLE     A=0 B=319 C=320 Bx=163648 
+0072 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0073 SETTABLE     A=0 B=321 C=322 Bx=164674 
+0074 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0075 SETTABLE     A=0 B=323 C=324 Bx=165700 
+0076 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0077 SETTABLE     A=0 B=325 C=326 Bx=166726 
+0078 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0079 SETTABLE     A=0 B=327 C=328 Bx=167752 
+0080 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0081 SETTABLE     A=0 B=329 C=330 Bx=168778 
+0082 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0083 SETTABLE     A=0 B=331 C=332 Bx=169804 
+0084 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0085 SETTABLE     A=0 B=333 C=334 Bx=170830 
+0086 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0087 SETTABLE     A=0 B=335 C=336 Bx=171856 
+0088 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0089 SETTABLE     A=0 B=337 C=338 Bx=172882 
+0090 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0091 SETTABLE     A=0 B=339 C=340 Bx=173908 
+0092 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0093 SETTABLE     A=0 B=341 C=342 Bx=174934 
+0094 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0095 SETTABLE     A=0 B=343 C=344 Bx=175960 
+0096 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0097 SETTABLE     A=0 B=345 C=346 Bx=176986 
+0098 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0099 SETTABLE     A=0 B=347 C=348 Bx=178012 
+0100 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0101 SETTABLE     A=0 B=349 C=350 Bx=179038 
+0102 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0103 SETTABLE     A=0 B=351 C=352 Bx=180064 
+0104 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0105 SETTABLE     A=0 B=353 C=354 Bx=181090 
+0106 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0107 SETTABLE     A=0 B=355 C=356 Bx=182116 
+0108 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0109 SETTABLE     A=0 B=357 C=358 Bx=183142 
+0110 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0111 SETTABLE     A=0 B=359 C=360 Bx=184168 
+0112 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0113 SETTABLE     A=0 B=361 C=362 Bx=185194 
+0114 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0115 SETTABLE     A=0 B=363 C=364 Bx=186220 
+0116 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0117 SETTABLE     A=0 B=365 C=366 Bx=187246 
+0118 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0119 SETTABLE     A=0 B=367 C=368 Bx=188272 
+0120 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0121 SETTABLE     A=0 B=369 C=370 Bx=189298 
+0122 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0123 SETTABLE     A=0 B=371 C=372 Bx=190324 
+0124 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0125 SETTABLE     A=0 B=373 C=374 Bx=191350 
+0126 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0127 SETTABLE     A=0 B=375 C=376 Bx=192376 
+0128 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0129 SETTABLE     A=0 B=377 C=378 Bx=193402 
+0130 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0131 SETTABLE     A=0 B=379 C=380 Bx=194428 
+0132 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0133 SETTABLE     A=0 B=381 C=382 Bx=195454 
+0134 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0135 SETTABLE     A=0 B=383 C=384 Bx=196480 
+0136 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0137 SETTABLE     A=0 B=385 C=386 Bx=197506 
+0138 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0139 SETTABLE     A=0 B=387 C=388 Bx=198532 
+0140 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0141 SETTABLE     A=0 B=389 C=390 Bx=199558 
+0142 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0143 SETTABLE     A=0 B=391 C=392 Bx=200584 
+0144 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0145 SETTABLE     A=0 B=393 C=394 Bx=201610 
+0146 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0147 SETTABLE     A=0 B=395 C=396 Bx=202636 
+0148 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0149 SETTABLE     A=0 B=397 C=398 Bx=203662 
+0150 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0151 SETTABLE     A=0 B=399 C=400 Bx=204688 
+0152 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0153 SETTABLE     A=0 B=401 C=402 Bx=205714 
+0154 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0155 SETTABLE     A=0 B=403 C=404 Bx=206740 
+0156 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0157 SETTABLE     A=0 B=405 C=406 Bx=207766 
+0158 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0159 SETTABLE     A=0 B=407 C=408 Bx=208792 
+0160 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0161 SETTABLE     A=0 B=409 C=410 Bx=209818 
+0162 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0163 SETTABLE     A=0 B=411 C=412 Bx=210844 
+0164 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0165 SETTABLE     A=0 B=413 C=414 Bx=211870 
+0166 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0167 SETTABLE     A=0 B=415 C=416 Bx=212896 
+0168 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0169 SETTABLE     A=0 B=417 C=418 Bx=213922 
+0170 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0171 SETTABLE     A=0 B=419 C=420 Bx=214948 
+0172 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0173 SETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0174 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0175 SETTABLE     A=0 B=422 C=254 Bx=216318 
+0176 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0177 SETTABLE     A=0 B=423 C=256 Bx=216832 
+0178 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0179 SETTABLE     A=0 B=424 C=258 Bx=217346 
+0180 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0181 SETTABLE     A=0 B=425 C=260 Bx=217860 
+0182 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0183 SETTABLE     A=0 B=426 C=262 Bx=218374 
+0184 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0185 SETTABLE     A=0 B=427 C=264 Bx=218888 
+0186 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0187 SETTABLE     A=0 B=428 C=266 Bx=219402 
+0188 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0189 SETTABLE     A=0 B=429 C=268 Bx=219916 
+0190 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0191 SETTABLE     A=0 B=430 C=270 Bx=220430 
+0192 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0193 SETTABLE     A=0 B=431 C=272 Bx=220944 
+0194 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0195 SETTABLE     A=0 B=432 C=274 Bx=221458 
+0196 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0197 SETTABLE     A=0 B=433 C=282 Bx=221978 
+0198 GETGLOBAL    A=0 B=0 C=171 Bx=171 'PersonDataFlags1'
+0199 SETTABLE     A=0 B=434 C=284 Bx=222492 
+0200 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0201 SETTABLE     A=0 B=435 C=436 Bx=223156 
+0202 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0203 SETTABLE     A=0 B=437 C=438 Bx=224182 
+0204 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0205 SETTABLE     A=0 B=439 C=440 Bx=225208 
+0206 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0207 SETTABLE     A=0 B=441 C=442 Bx=226234 
+0208 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0209 SETTABLE     A=0 B=443 C=444 Bx=227260 
+0210 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0211 SETTABLE     A=0 B=445 C=446 Bx=228286 
+0212 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0213 SETTABLE     A=0 B=447 C=448 Bx=229312 
+0214 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0215 SETTABLE     A=0 B=449 C=450 Bx=230338 
+0216 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0217 SETTABLE     A=0 B=451 C=452 Bx=231364 
+0218 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0219 SETTABLE     A=0 B=453 C=454 Bx=232390 
+0220 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0221 SETTABLE     A=0 B=455 C=456 Bx=233416 
+0222 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0223 SETTABLE     A=0 B=457 C=458 Bx=234442 
+0224 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0225 SETTABLE     A=0 B=459 C=460 Bx=235468 
+0226 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0227 SETTABLE     A=0 B=461 C=462 Bx=236494 
+0228 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0229 SETTABLE     A=0 B=463 C=464 Bx=237520 
+0230 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0231 SETTABLE     A=0 B=465 C=466 Bx=238546 
+0232 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0233 SETTABLE     A=0 B=467 C=468 Bx=239572 
+0234 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0235 SETTABLE     A=0 B=469 C=470 Bx=240598 
+0236 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0237 SETTABLE     A=0 B=471 C=472 Bx=241624 
+0238 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0239 SETTABLE     A=0 B=473 C=474 Bx=242650 
+0240 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0241 SETTABLE     A=0 B=475 C=476 Bx=243676 
+0242 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0243 SETTABLE     A=0 B=477 C=478 Bx=244702 
+0244 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0245 SETTABLE     A=0 B=479 C=480 Bx=245728 
+0246 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0247 SETTABLE     A=0 B=481 C=482 Bx=246754 
+0248 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0249 SETTABLE     A=0 B=483 C=484 Bx=247780 
+0250 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0251 SETTABLE     A=0 B=485 C=486 Bx=248806 
+0252 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0253 SETTABLE     A=0 B=487 C=488 Bx=249832 
+0254 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0255 SETTABLE     A=0 B=489 C=490 Bx=250858 
+0256 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0257 SETTABLE     A=0 B=491 C=492 Bx=251884 
+0258 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0259 SETTABLE     A=0 B=493 C=494 Bx=252910 
+0260 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0261 SETTABLE     A=0 B=495 C=496 Bx=253936 
+0262 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0263 SETTABLE     A=0 B=497 C=498 Bx=254962 
+0264 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0265 SETTABLE     A=0 B=499 C=500 Bx=255988 
+0266 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0267 SETTABLE     A=0 B=501 C=502 Bx=257014 
+0268 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0269 SETTABLE     A=0 B=503 C=504 Bx=258040 
+0270 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0271 SETTABLE     A=0 B=505 C=506 Bx=259066 
+0272 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0273 SETTABLE     A=0 B=507 C=508 Bx=260092 
+0274 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0275 SETTABLE     A=0 B=509 C=510 Bx=261118 
+0276 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0277 LOADK        A=1 B=0 C=262 Bx=262 123.0
+0278 SETTABLE     A=0 B=511 C=1 Bx=261633 
+0279 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0280 LOADK        A=1 B=0 C=263 Bx=263 'i: Politics'
+0281 LOADK        A=2 B=0 C=264 Bx=264 124.0
+0282 SETTABLE     A=0 B=1 C=2 Bx=514 
+0283 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0284 LOADK        A=1 B=0 C=265 Bx=265 'i: Money'
+0285 LOADK        A=2 B=0 C=266 Bx=266 125.0
+0286 SETTABLE     A=0 B=1 C=2 Bx=514 
+0287 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0288 LOADK        A=1 B=0 C=267 Bx=267 'i: Environment'
+0289 LOADK        A=2 B=0 C=268 Bx=268 126.0
+0290 SETTABLE     A=0 B=1 C=2 Bx=514 
+0291 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0292 LOADK        A=1 B=0 C=269 Bx=269 'i: Crime'
+0293 LOADK        A=2 B=0 C=270 Bx=270 127.0
+0294 SETTABLE     A=0 B=1 C=2 Bx=514 
+0295 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0296 LOADK        A=1 B=0 C=271 Bx=271 'i: Entertainment'
+0297 LOADK        A=2 B=0 C=272 Bx=272 128.0
+0298 SETTABLE     A=0 B=1 C=2 Bx=514 
+0299 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0300 LOADK        A=1 B=0 C=273 Bx=273 'i: Culture'
+0301 LOADK        A=2 B=0 C=274 Bx=274 129.0
+0302 SETTABLE     A=0 B=1 C=2 Bx=514 
+0303 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0304 LOADK        A=1 B=0 C=275 Bx=275 'i: Food'
+0305 LOADK        A=2 B=0 C=276 Bx=276 130.0
+0306 SETTABLE     A=0 B=1 C=2 Bx=514 
+0307 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0308 LOADK        A=1 B=0 C=277 Bx=277 'i: Health'
+0309 LOADK        A=2 B=0 C=278 Bx=278 131.0
+0310 SETTABLE     A=0 B=1 C=2 Bx=514 
+0311 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0312 LOADK        A=1 B=0 C=279 Bx=279 'i: Fashion'
+0313 LOADK        A=2 B=0 C=280 Bx=280 132.0
+0314 SETTABLE     A=0 B=1 C=2 Bx=514 
+0315 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0316 LOADK        A=1 B=0 C=281 Bx=281 'i: Sports'
+0317 LOADK        A=2 B=0 C=282 Bx=282 133.0
+0318 SETTABLE     A=0 B=1 C=2 Bx=514 
+0319 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0320 LOADK        A=1 B=0 C=283 Bx=283 'i: Paranormal'
+0321 LOADK        A=2 B=0 C=284 Bx=284 134.0
+0322 SETTABLE     A=0 B=1 C=2 Bx=514 
+0323 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0324 LOADK        A=1 B=0 C=285 Bx=285 'i: Travel'
+0325 LOADK        A=2 B=0 C=286 Bx=286 135.0
+0326 SETTABLE     A=0 B=1 C=2 Bx=514 
+0327 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0328 LOADK        A=1 B=0 C=287 Bx=287 'i: Work'
+0329 LOADK        A=2 B=0 C=288 Bx=288 136.0
+0330 SETTABLE     A=0 B=1 C=2 Bx=514 
+0331 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0332 LOADK        A=1 B=0 C=289 Bx=289 'i: Weather'
+0333 LOADK        A=2 B=0 C=290 Bx=290 137.0
+0334 SETTABLE     A=0 B=1 C=2 Bx=514 
+0335 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0336 LOADK        A=1 B=0 C=291 Bx=291 'i: Animals'
+0337 LOADK        A=2 B=0 C=292 Bx=292 138.0
+0338 SETTABLE     A=0 B=1 C=2 Bx=514 
+0339 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0340 LOADK        A=1 B=0 C=293 Bx=293 'i: School'
+0341 LOADK        A=2 B=0 C=294 Bx=294 139.0
+0342 SETTABLE     A=0 B=1 C=2 Bx=514 
+0343 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0344 LOADK        A=1 B=0 C=295 Bx=295 'i: Toys'
+0345 LOADK        A=2 B=0 C=296 Bx=296 140.0
+0346 SETTABLE     A=0 B=1 C=2 Bx=514 
+0347 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0348 LOADK        A=1 B=0 C=297 Bx=297 'i: Sci-Fi'
+0349 LOADK        A=2 B=0 C=298 Bx=298 141.0
+0350 SETTABLE     A=0 B=1 C=2 Bx=514 
+0351 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0352 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0353 LOADK        A=2 B=0 C=300 Bx=300 142.0
+0354 SETTABLE     A=0 B=1 C=2 Bx=514 
+0355 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0356 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0357 LOADK        A=2 B=0 C=301 Bx=301 143.0
+0358 SETTABLE     A=0 B=1 C=2 Bx=514 
+0359 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0360 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0361 LOADK        A=2 B=0 C=302 Bx=302 144.0
+0362 SETTABLE     A=0 B=1 C=2 Bx=514 
+0363 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0364 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0365 LOADK        A=2 B=0 C=303 Bx=303 145.0
+0366 SETTABLE     A=0 B=1 C=2 Bx=514 
+0367 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0368 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0369 LOADK        A=2 B=0 C=304 Bx=304 146.0
+0370 SETTABLE     A=0 B=1 C=2 Bx=514 
+0371 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0372 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0373 LOADK        A=2 B=0 C=305 Bx=305 147.0
+0374 SETTABLE     A=0 B=1 C=2 Bx=514 
+0375 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0376 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0377 LOADK        A=2 B=0 C=306 Bx=306 148.0
+0378 SETTABLE     A=0 B=1 C=2 Bx=514 
+0379 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0380 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0381 LOADK        A=2 B=0 C=307 Bx=307 149.0
+0382 SETTABLE     A=0 B=1 C=2 Bx=514 
+0383 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0384 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0385 LOADK        A=2 B=0 C=308 Bx=308 150.0
+0386 SETTABLE     A=0 B=1 C=2 Bx=514 
+0387 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0388 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0389 LOADK        A=2 B=0 C=309 Bx=309 151.0
+0390 SETTABLE     A=0 B=1 C=2 Bx=514 
+0391 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0392 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0393 LOADK        A=2 B=0 C=310 Bx=310 152.0
+0394 SETTABLE     A=0 B=1 C=2 Bx=514 
+0395 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0396 LOADK        A=1 B=0 C=299 Bx=299 'i: Unused'
+0397 LOADK        A=2 B=0 C=311 Bx=311 153.0
+0398 SETTABLE     A=0 B=1 C=2 Bx=514 
+0399 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0400 LOADK        A=1 B=0 C=312 Bx=312 'Unselectable Sim'
+0401 LOADK        A=2 B=0 C=313 Bx=313 154.0
+0402 SETTABLE     A=0 B=1 C=2 Bx=514 
+0403 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0404 LOADK        A=1 B=0 C=314 Bx=314 'NPC Type'
+0405 LOADK        A=2 B=0 C=315 Bx=315 155.0
+0406 SETTABLE     A=0 B=1 C=2 Bx=514 
+0407 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0408 LOADK        A=1 B=0 C=316 Bx=316 'Age Duration'
+0409 LOADK        A=2 B=0 C=317 Bx=317 156.0
+0410 SETTABLE     A=0 B=1 C=2 Bx=514 
+0411 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0412 LOADK        A=1 B=0 C=318 Bx=318 'ci: Sub Queue Interaction Object ID'
+0413 LOADK        A=2 B=0 C=319 Bx=319 157.0
+0414 SETTABLE     A=0 B=1 C=2 Bx=514 
+0415 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0416 LOADK        A=1 B=0 C=320 Bx=320 'Selection Flags'
+0417 LOADK        A=2 B=0 C=321 Bx=321 158.0
+0418 SETTABLE     A=0 B=1 C=2 Bx=514 
+0419 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0420 LOADK        A=1 B=0 C=322 Bx=322 'PersonData Flags 2'
+0421 LOADK        A=2 B=0 C=323 Bx=323 159.0
+0422 SETTABLE     A=0 B=1 C=2 Bx=514 
+0423 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0424 LOADK        A=1 B=0 C=324 Bx=324 'Aspiration Score'
+0425 LOADK        A=2 B=0 C=325 Bx=325 160.0
+0426 SETTABLE     A=0 B=1 C=2 Bx=514 
+0427 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0428 LOADK        A=1 B=0 C=326 Bx=326 'Aspiration Reward Points Spent (/10)'
+0429 LOADK        A=2 B=0 C=327 Bx=327 161.0
+0430 SETTABLE     A=0 B=1 C=2 Bx=514 
+0431 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0432 LOADK        A=1 B=0 C=328 Bx=328 'Aspiration Score Raw (/10)'
+0433 LOADK        A=2 B=0 C=329 Bx=329 162.0
+0434 SETTABLE     A=0 B=1 C=2 Bx=514 
+0435 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0436 LOADK        A=1 B=0 C=330 Bx=330 'Mood Booster'
+0437 LOADK        A=2 B=0 C=331 Bx=331 163.0
+0438 SETTABLE     A=0 B=1 C=2 Bx=514 
+0439 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0440 LOADK        A=1 B=0 C=332 Bx=332 'Current Interaction Joinable'
+0441 LOADK        A=2 B=0 C=333 Bx=333 164.0
+0442 SETTABLE     A=0 B=1 C=2 Bx=514 
+0443 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0444 LOADK        A=1 B=0 C=334 Bx=334 'Unlinked?'
+0445 LOADK        A=2 B=0 C=335 Bx=335 165.0
+0446 SETTABLE     A=0 B=1 C=2 Bx=514 
+0447 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0448 LOADK        A=1 B=0 C=336 Bx=336 'Interaction Autonomous'
+0449 LOADK        A=2 B=0 C=337 Bx=337 166.0
+0450 SETTABLE     A=0 B=1 C=2 Bx=514 
+0451 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0452 LOADK        A=1 B=0 C=338 Bx=338 'Retired Job GUID1'
+0453 LOADK        A=2 B=0 C=339 Bx=339 167.0
+0454 SETTABLE     A=0 B=1 C=2 Bx=514 
+0455 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0456 LOADK        A=1 B=0 C=340 Bx=340 'Retired Job GUID2'
+0457 LOADK        A=2 B=0 C=341 Bx=341 168.0
+0458 SETTABLE     A=0 B=1 C=2 Bx=514 
+0459 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0460 LOADK        A=1 B=0 C=342 Bx=342 'Retired Job Level'
+0461 LOADK        A=2 B=0 C=343 Bx=343 169.0
+0462 SETTABLE     A=0 B=1 C=2 Bx=514 
+0463 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0464 LOADK        A=1 B=0 C=344 Bx=344 'kEP1 - College Major GUID#1'
+0465 LOADK        A=2 B=0 C=345 Bx=345 170.0
+0466 SETTABLE     A=0 B=1 C=2 Bx=514 
+0467 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0468 LOADK        A=1 B=0 C=346 Bx=346 'kEP1 - College Major GUID#2'
+0469 LOADK        A=2 B=0 C=347 Bx=347 171.0
+0470 SETTABLE     A=0 B=1 C=2 Bx=514 
+0471 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0472 LOADK        A=1 B=0 C=348 Bx=348 'kEP1 - Time Left In Grading Period'
+0473 LOADK        A=2 B=0 C=349 Bx=349 172.0
+0474 SETTABLE     A=0 B=1 C=2 Bx=514 
+0475 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0476 LOADK        A=1 B=0 C=350 Bx=350 'kEP1 - Semester Info Flags'
+0477 LOADK        A=2 B=0 C=351 Bx=351 173.0
+0478 SETTABLE     A=0 B=1 C=2 Bx=514 
+0479 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0480 LOADK        A=1 B=0 C=352 Bx=352 'kEP1 - College Semester'
+0481 LOADK        A=2 B=0 C=353 Bx=353 174.0
+0482 SETTABLE     A=0 B=1 C=2 Bx=514 
+0483 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0484 LOADK        A=1 B=0 C=354 Bx=354 'kEP1 - Young Adult( 0=no, 1=yes )'
+0485 LOADK        A=2 B=0 C=355 Bx=355 175.0
+0486 SETTABLE     A=0 B=1 C=2 Bx=514 
+0487 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0488 LOADK        A=1 B=0 C=356 Bx=356 'kEP1 - Influence Bar Level'
+0489 LOADK        A=2 B=0 C=357 Bx=357 176.0
+0490 SETTABLE     A=0 B=1 C=2 Bx=514 
+0491 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0492 LOADK        A=1 B=0 C=358 Bx=358 'kEP1 - Influence Minimum'
+0493 LOADK        A=2 B=0 C=359 Bx=359 177.0
+0494 SETTABLE     A=0 B=1 C=2 Bx=514 
+0495 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0496 LOADK        A=1 B=0 C=360 Bx=360 'kEP1 - Influence Score'
+0497 LOADK        A=2 B=0 C=361 Bx=361 178.0
+0498 SETTABLE     A=0 B=1 C=2 Bx=514 
+0499 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0500 LOADK        A=1 B=0 C=362 Bx=362 'route start slot owner ID'
+0501 LOADK        A=2 B=0 C=363 Bx=363 179.0
+0502 SETTABLE     A=0 B=1 C=2 Bx=514 
+0503 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0504 LOADK        A=1 B=0 C=364 Bx=364 'Attraction Traits 1'
+0505 LOADK        A=2 B=0 C=365 Bx=365 180.0
+0506 SETTABLE     A=0 B=1 C=2 Bx=514 
+0507 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0508 LOADK        A=1 B=0 C=366 Bx=366 'Attraction Traits 2'
+0509 LOADK        A=2 B=0 C=367 Bx=367 181.0
+0510 SETTABLE     A=0 B=1 C=2 Bx=514 
+0511 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0512 LOADK        A=1 B=0 C=368 Bx=368 'Attraction Turn Ons 1'
+0513 LOADK        A=2 B=0 C=369 Bx=369 182.0
+0514 SETTABLE     A=0 B=1 C=2 Bx=514 
+0515 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0516 LOADK        A=1 B=0 C=370 Bx=370 'Attraction Turn Ons 2'
+0517 LOADK        A=2 B=0 C=371 Bx=371 183.0
+0518 SETTABLE     A=0 B=1 C=2 Bx=514 
+0519 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0520 LOADK        A=1 B=0 C=372 Bx=372 'Attraction Turn Offs 1'
+0521 LOADK        A=2 B=0 C=373 Bx=373 184.0
+0522 SETTABLE     A=0 B=1 C=2 Bx=514 
+0523 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0524 LOADK        A=1 B=0 C=374 Bx=374 'Attraction Turn Offs 2'
+0525 LOADK        A=2 B=0 C=375 Bx=375 185.0
+0526 SETTABLE     A=0 B=1 C=2 Bx=514 
+0527 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0528 LOADK        A=1 B=0 C=376 Bx=376 'Species'
+0529 LOADK        A=2 B=0 C=377 Bx=377 186.0
+0530 SETTABLE     A=0 B=1 C=2 Bx=514 
+0531 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0532 SETGLOBAL    A=0 B=0 C=376 Bx=376 'Species'
+0533 GETGLOBAL    A=0 B=0 C=376 Bx=376 'Species'
+0534 LOADK        A=1 B=0 C=378 Bx=378 'Human'
+0535 SETTABLE     A=0 B=1 C=252 Bx=764 
+0536 GETGLOBAL    A=0 B=0 C=376 Bx=376 'Species'
+0537 LOADK        A=1 B=0 C=379 Bx=379 'Large Dog'
+0538 SETTABLE     A=0 B=1 C=254 Bx=766 
+0539 GETGLOBAL    A=0 B=0 C=376 Bx=376 'Species'
+0540 LOADK        A=1 B=0 C=380 Bx=380 'Small Dog'
+0541 SETTABLE     A=0 B=1 C=256 Bx=768 
+0542 GETGLOBAL    A=0 B=0 C=376 Bx=376 'Species'
+0543 LOADK        A=1 B=0 C=381 Bx=381 'Cat'
+0544 SETTABLE     A=0 B=1 C=258 Bx=770 
+0545 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0546 LOADK        A=1 B=0 C=382 Bx=382 'Countdown Timer ID'
+0547 LOADK        A=2 B=0 C=383 Bx=383 187.0
+0548 SETTABLE     A=0 B=1 C=2 Bx=514 
+0549 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0550 LOADK        A=1 B=0 C=384 Bx=384 'Perfume Duration'
+0551 LOADK        A=2 B=0 C=385 Bx=385 188.0
+0552 SETTABLE     A=0 B=1 C=2 Bx=514 
+0553 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0554 LOADK        A=1 B=0 C=386 Bx=386 'Date Timer'
+0555 LOADK        A=2 B=0 C=387 Bx=387 189.0
+0556 SETTABLE     A=0 B=1 C=2 Bx=514 
+0557 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0558 LOADK        A=1 B=0 C=388 Bx=388 'Date Score'
+0559 LOADK        A=2 B=0 C=389 Bx=389 190.0
+0560 SETTABLE     A=0 B=1 C=2 Bx=514 
+0561 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0562 LOADK        A=1 B=0 C=390 Bx=390 'Date Unlock Count'
+0563 LOADK        A=2 B=0 C=391 Bx=391 191.0
+0564 SETTABLE     A=0 B=1 C=2 Bx=514 
+0565 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0566 LOADK        A=1 B=0 C=392 Bx=392 'Love Potion Duration'
+0567 LOADK        A=2 B=0 C=393 Bx=393 192.0
+0568 SETTABLE     A=0 B=1 C=2 Bx=514 
+0569 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0570 LOADK        A=1 B=0 C=394 Bx=394 'Aspiration Score Lock'
+0571 LOADK        A=2 B=0 C=395 Bx=395 193.0
+0572 SETTABLE     A=0 B=1 C=2 Bx=514 
+0573 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0574 LOADK        A=1 B=0 C=396 Bx=396 'Date Neighbor ID'
+0575 LOADK        A=2 B=0 C=397 Bx=397 194.0
+0576 SETTABLE     A=0 B=1 C=2 Bx=514 
+0577 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0578 LOADK        A=1 B=0 C=398 Bx=398 'Ownable Lot Job - Lot Id'
+0579 LOADK        A=2 B=0 C=399 Bx=399 195.0
+0580 SETTABLE     A=0 B=1 C=2 Bx=514 
+0581 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0582 LOADK        A=1 B=0 C=400 Bx=400 'Ownable Lot Job - Salary'
+0583 LOADK        A=2 B=0 C=401 Bx=401 196.0
+0584 SETTABLE     A=0 B=1 C=2 Bx=514 
+0585 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0586 LOADK        A=1 B=0 C=402 Bx=402 'Ownable Lot Job - Flags'
+0587 LOADK        A=2 B=0 C=403 Bx=403 197.0
+0588 SETTABLE     A=0 B=1 C=2 Bx=514 
+0589 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0590 LOADK        A=1 B=0 C=404 Bx=404 'Ownable Lot Job - Assignment Id'
+0591 LOADK        A=2 B=0 C=405 Bx=405 198.0
+0592 SETTABLE     A=0 B=1 C=2 Bx=514 
+0593 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0594 LOADK        A=1 B=0 C=406 Bx=406 'Pet Traits'
+0595 LOADK        A=2 B=0 C=407 Bx=407 199.0
+0596 SETTABLE     A=0 B=1 C=2 Bx=514 
+0597 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0598 SETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0599 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0600 LOADK        A=1 B=0 C=409 Bx=409 'Gifted'
+0601 SETTABLE     A=0 B=1 C=254 Bx=766 
+0602 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0603 LOADK        A=1 B=0 C=410 Bx=410 'Doofus'
+0604 SETTABLE     A=0 B=1 C=256 Bx=768 
+0605 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0606 LOADK        A=1 B=0 C=411 Bx=411 'Hyper'
+0607 SETTABLE     A=0 B=1 C=258 Bx=770 
+0608 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0609 LOADK        A=1 B=0 C=412 Bx=412 'Lazy'
+0610 SETTABLE     A=0 B=1 C=260 Bx=772 
+0611 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0612 LOADK        A=1 B=0 C=413 Bx=413 'Independant'
+0613 SETTABLE     A=0 B=1 C=262 Bx=774 
+0614 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0615 LOADK        A=1 B=0 C=414 Bx=414 'Friendly'
+0616 SETTABLE     A=0 B=1 C=264 Bx=776 
+0617 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0618 LOADK        A=1 B=0 C=415 Bx=415 'Aggressive'
+0619 SETTABLE     A=0 B=1 C=266 Bx=778 
+0620 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0621 LOADK        A=1 B=0 C=416 Bx=416 'Cowardly'
+0622 SETTABLE     A=0 B=1 C=268 Bx=780 
+0623 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0624 LOADK        A=1 B=0 C=417 Bx=417 'Pigpen'
+0625 SETTABLE     A=0 B=1 C=270 Bx=782 
+0626 GETGLOBAL    A=0 B=0 C=408 Bx=408 'PetTraits'
+0627 LOADK        A=1 B=0 C=418 Bx=418 'Finicky'
+0628 SETTABLE     A=0 B=1 C=272 Bx=784 
+0629 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0630 LOADK        A=1 B=0 C=419 Bx=419 'Time Left In Vacation'
+0631 LOADK        A=2 B=0 C=420 Bx=420 200.0
+0632 SETTABLE     A=0 B=1 C=2 Bx=514 
+0633 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0634 LOADK        A=1 B=0 C=421 Bx=421 'Attraction Turn Ons 3'
+0635 LOADK        A=2 B=0 C=422 Bx=422 201.0
+0636 SETTABLE     A=0 B=1 C=2 Bx=514 
+0637 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0638 LOADK        A=1 B=0 C=423 Bx=423 'Attraction Turn Offs 3'
+0639 LOADK        A=2 B=0 C=424 Bx=424 202.0
+0640 SETTABLE     A=0 B=1 C=2 Bx=514 
+0641 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0642 LOADK        A=1 B=0 C=425 Bx=425 'Attraction Traits 3'
+0643 LOADK        A=2 B=0 C=426 Bx=426 203.0
+0644 SETTABLE     A=0 B=1 C=2 Bx=514 
+0645 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0646 LOADK        A=1 B=0 C=427 Bx=427 'Hobby Enthusiasm: Cuisine'
+0647 LOADK        A=2 B=0 C=428 Bx=428 204.0
+0648 SETTABLE     A=0 B=1 C=2 Bx=514 
+0649 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0650 LOADK        A=1 B=0 C=429 Bx=429 'Hobby Enthusiasm: Arts and Crafts'
+0651 LOADK        A=2 B=0 C=430 Bx=430 205.0
+0652 SETTABLE     A=0 B=1 C=2 Bx=514 
+0653 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0654 LOADK        A=1 B=0 C=431 Bx=431 'Hobby Enthusiasm: Films and Literature'
+0655 LOADK        A=2 B=0 C=432 Bx=432 206.0
+0656 SETTABLE     A=0 B=1 C=2 Bx=514 
+0657 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0658 LOADK        A=1 B=0 C=433 Bx=433 'Hobby Enthusiasm: Sports'
+0659 LOADK        A=2 B=0 C=434 Bx=434 207.0
+0660 SETTABLE     A=0 B=1 C=2 Bx=514 
+0661 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0662 LOADK        A=1 B=0 C=435 Bx=435 'Hobby Enthusiasm: Games'
+0663 LOADK        A=2 B=0 C=436 Bx=436 208.0
+0664 SETTABLE     A=0 B=1 C=2 Bx=514 
+0665 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0666 LOADK        A=1 B=0 C=437 Bx=437 'Hobby Enthusiasm: Nature'
+0667 LOADK        A=2 B=0 C=438 Bx=438 209.0
+0668 SETTABLE     A=0 B=1 C=2 Bx=514 
+0669 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0670 LOADK        A=1 B=0 C=439 Bx=439 'Hobby Enthusiasm: Tinkering'
+0671 LOADK        A=2 B=0 C=440 Bx=440 210.0
+0672 SETTABLE     A=0 B=1 C=2 Bx=514 
+0673 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0674 LOADK        A=1 B=0 C=441 Bx=441 'Hobby Enthusiasm: Fitness'
+0675 LOADK        A=2 B=0 C=442 Bx=442 211.0
+0676 SETTABLE     A=0 B=1 C=2 Bx=514 
+0677 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0678 LOADK        A=1 B=0 C=443 Bx=443 'Hobby Enthusiasm: Science'
+0679 LOADK        A=2 B=0 C=444 Bx=444 212.0
+0680 SETTABLE     A=0 B=1 C=2 Bx=514 
+0681 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0682 LOADK        A=1 B=0 C=445 Bx=445 'Hobby Enthusiasm: Music and Dance'
+0683 LOADK        A=2 B=0 C=446 Bx=446 213.0
+0684 SETTABLE     A=0 B=1 C=2 Bx=514 
+0685 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0686 LOADK        A=1 B=0 C=447 Bx=447 'Hobby Enthusiasm: Reserved'
+0687 LOADK        A=2 B=0 C=448 Bx=448 214.0
+0688 SETTABLE     A=0 B=1 C=2 Bx=514 
+0689 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0690 LOADK        A=1 B=0 C=449 Bx=449 'Predestined Hobby'
+0691 LOADK        A=2 B=0 C=450 Bx=450 215.0
+0692 SETTABLE     A=0 B=1 C=2 Bx=514 
+0693 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0694 LOADK        A=1 B=0 C=451 Bx=451 'Long Term Aspiration'
+0695 LOADK        A=2 B=0 C=452 Bx=452 216.0
+0696 SETTABLE     A=0 B=1 C=2 Bx=514 
+0697 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0698 LOADK        A=1 B=0 C=453 Bx=453 'LTA Unlock Points'
+0699 LOADK        A=2 B=0 C=454 Bx=454 217.0
+0700 SETTABLE     A=0 B=1 C=2 Bx=514 
+0701 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0702 LOADK        A=1 B=0 C=455 Bx=455 'LTA Unlocks Spent'
+0703 LOADK        A=2 B=0 C=456 Bx=456 218.0
+0704 SETTABLE     A=0 B=1 C=2 Bx=514 
+0705 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0706 LOADK        A=1 B=0 C=457 Bx=457 'Hunger Decay Modifier'
+0707 LOADK        A=2 B=0 C=458 Bx=458 219.0
+0708 SETTABLE     A=0 B=1 C=2 Bx=514 
+0709 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0710 LOADK        A=1 B=0 C=459 Bx=459 'Comfort Decay Modifier'
+0711 LOADK        A=2 B=0 C=460 Bx=460 220.0
+0712 SETTABLE     A=0 B=1 C=2 Bx=514 
+0713 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0714 LOADK        A=1 B=0 C=461 Bx=461 'Bladder Decay Modifier'
+0715 LOADK        A=2 B=0 C=462 Bx=462 221.0
+0716 SETTABLE     A=0 B=1 C=2 Bx=514 
+0717 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0718 LOADK        A=1 B=0 C=463 Bx=463 'Energy Decay Modifier'
+0719 LOADK        A=2 B=0 C=464 Bx=464 222.0
+0720 SETTABLE     A=0 B=1 C=2 Bx=514 
+0721 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0722 LOADK        A=1 B=0 C=465 Bx=465 'Hygiene Decay Modifier'
+0723 LOADK        A=2 B=0 C=466 Bx=466 223.0
+0724 SETTABLE     A=0 B=1 C=2 Bx=514 
+0725 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0726 LOADK        A=1 B=0 C=467 Bx=467 'Fun Decay Modifier'
+0727 LOADK        A=2 B=0 C=468 Bx=468 224.0
+0728 SETTABLE     A=0 B=1 C=2 Bx=514 
+0729 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0730 LOADK        A=1 B=0 C=469 Bx=469 'Social Decay Modifier'
+0731 LOADK        A=2 B=0 C=470 Bx=470 225.0
+0732 SETTABLE     A=0 B=1 C=2 Bx=514 
+0733 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0734 LOADK        A=1 B=0 C=471 Bx=471 'Bug Collection'
+0735 LOADK        A=2 B=0 C=472 Bx=472 226.0
+0736 SETTABLE     A=0 B=1 C=2 Bx=514 
+0737 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0738 LOADK        A=1 B=0 C=473 Bx=473 'Bug Collection 2'
+0739 LOADK        A=2 B=0 C=474 Bx=474 227.0
+0740 SETTABLE     A=0 B=1 C=2 Bx=514 
+0741 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0742 LOADK        A=1 B=0 C=475 Bx=475 'Reputation'
+0743 LOADK        A=2 B=0 C=476 Bx=476 228.0
+0744 SETTABLE     A=0 B=1 C=2 Bx=514 
+0745 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0746 LOADK        A=1 B=0 C=477 Bx=477 'Probability To Appear'
+0747 LOADK        A=2 B=0 C=478 Bx=478 229.0
+0748 SETTABLE     A=0 B=1 C=2 Bx=514 
+0749 GETGLOBAL    A=0 B=0 C=0 Bx=0 'PersonData'
+0750 LOADK        A=1 B=0 C=479 Bx=479 'Title - Post Name'
+0751 LOADK        A=2 B=0 C=480 Bx=480 230.0
+0752 SETTABLE     A=0 B=1 C=2 Bx=514 
+0753 NEWTABLE     A=0 B=12 C=0 Bx=6144 
+0754 GETGLOBAL    A=1 B=0 C=0 Bx=0 'PersonData'
+0755 GETTABLE     A=1 B=1 C=451 Bx=963 
+0756 GETGLOBAL    A=2 B=0 C=0 Bx=0 'PersonData'
+0757 GETTABLE     A=2 B=2 C=453 Bx=1477 
+0758 GETGLOBAL    A=3 B=0 C=0 Bx=0 'PersonData'
+0759 GETTABLE     A=3 B=3 C=455 Bx=1991 
+0760 GETGLOBAL    A=4 B=0 C=0 Bx=0 'PersonData'
+0761 GETTABLE     A=4 B=4 C=457 Bx=2505 
+0762 GETGLOBAL    A=5 B=0 C=0 Bx=0 'PersonData'
+0763 GETTABLE     A=5 B=5 C=459 Bx=3019 
+0764 GETGLOBAL    A=6 B=0 C=0 Bx=0 'PersonData'
+0765 GETTABLE     A=6 B=6 C=463 Bx=3535 
+0766 GETGLOBAL    A=7 B=0 C=0 Bx=0 'PersonData'
+0767 GETTABLE     A=7 B=7 C=467 Bx=4051 
+0768 GETGLOBAL    A=8 B=0 C=0 Bx=0 'PersonData'
+0769 GETTABLE     A=8 B=8 C=477 Bx=4573 
+0770 SETLIST      A=0 B=0 C=7 Bx=7 
+0771 SETGLOBAL    A=0 B=0 C=481 Bx=481 'PetDecayIndices'
+0772 RETURN       A=0 B=1 C=0 Bx=512 

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-10__6BBE742C.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Loop1; request:x:Loop1"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-14__3E125E38.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Loop1; native-return:Loop1; ready=True; buyerExit=None; cashierExit=None"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-14__6411E079.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Money; request:x:Money"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-14__9D8CFA42.xml",
+    "content": "CHECKOUT_STAGE; buyer=198; cashier=3743618240429787984; register=0x33f400f4837d7950; stage=Money"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__19E15F25.xml",
+    "content": "CHECKOUT_STAGE; buyer=198; cashier=3743618240429787984; register=0x33f400f4837d7950; stage=Commit"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__41AD6A00.xml",
+    "content": "Checkout cycle ended: customer=Tamara Donner (198); cashier= ; stage=Commit; result=None: OK; paid=True; failures=0; graph=ElanvrOFBCheckoutLow; phase=Exit; cash=201,202,301,302; missing=; visualCashComplete=True; propFailure=False; moneyFinished=True; failure=; buyerExit=None; cashierExit=None; timeline=hands check@0.188|create customer cash begin@0.188|create customer cash complete@0.188|create cashier cash begin@0.188|create cashier cash complete@0.188|cash-preparent:customerCash; parented=True@0.188|cash-preparent:cashierCash; parented=True@0.188|adopt interaction graph=ElanvrOFBCheckoutLow; key=02d5df13:00000000:1c922a3881521888; resourceExists=True@0.188|adopt interaction driver complete@0.188|bind x@0.188|bind y@0.188|bind register@0.188|bind customerCash@0.188|bind cashierCash@0.188|register original cash handlers@0.188|enter x@0.188|enter y@0.188|initialized@0.188|request:x:Start@0.188|native-event:3:2368844905:@0.613|native-event:5:84696422:@0.613|native-event:11:84696422:@0.613|native-event:11:2368844905:@0.613|native-event:3:2368844905:@0.613|native-event:5:84696423:@0.613|native-event:11:84696422:@0.613|native-event:11:2368844905:@0.613|native-event:3:1281810935:@0.613|native-event:5:84696423:@0.747|native-event:11:84696423:@0.747|native-event:11:1281810935:@0.747|native-return:Start; ready=True; buyerExit=None; cashierExit=None@0.747|request:x:Loop1@0.747|native-event:3:225293476:@1.147|native-event:5:84696423:@4.427|native-event:11:84696423:@4.427|native-event:11:225293476:@4.427|native-return:Loop1; ready=True; buyerExit=None; cashierExit=None@4.427|request:x:Money@4.427|native-event:3:758863303:@4.667|cash:201@5.601|cash:202@6.32|cash:301@6.347|cash:302@11.494|native-event:5:84696423:@12.107|native-return:Money; ready=True; buyerExit=None; cashierExit=None@12.107|Money native request complete; ready=True; visualCashComplete=True; missing=; propFailure=False@12.107|stop@12.107|native-event:3:26822469:@12.24|native-event:5:84696423:@12.24|native-event:11:84696423:@12.24|native-event:11:26822469:@12.24|native-event:11:84696423:@12.24|native-event:11:26822469:@12.24|native-event:11:84696423:@12.24|native-event:11:26822469:@12.24|native-event:11:84696423:@12.24|native-event:11:26822469:@12.24"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__41BDAA44.xml",
+    "content": "CHECKOUT_STAGE; buyer=198; cashier=3743618240429787984; register=0x33f400f4837d7950; stage=ExitAnimation"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__6A51234F.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Exit; stop"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__803D1786.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Money; native-return:Money; ready=True; buyerExit=None; cashierExit=None"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-55-22__E428042F.xml",
+    "content": "CHECKOUT_SCENE; buyer=198; graph=ElanvrOFBCheckoutLow; phase=Money; Money native request complete; ready=True; visualCashComplete=True; missing=; propFailure=False"
+  },
+  {
+    "file": "20261019_125836_155/ScriptError_DESKTOP-IS2B3T7__10-19-2026__12-56-53__2F61A373.xml",
+    "content": "CLOTHING_STAGE; action=outfit; stage=UI accepted; kind=Style; category=Everyday; selected=7:132C1C36DEF539CE:0:5445E792,5:113326A037C20275:0:42707C8C,6:DB96EDF045B620DD:0:6A93438E; built=6130D62D8BFA0A24; actor=29207; target=0x0000000000000000; exit=None"
+  }
+]

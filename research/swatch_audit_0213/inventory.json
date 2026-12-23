@@ -1,0 +1,1575 @@
+{
+  "alpha_multiplied_defaults": [
+    {
+      "label": "FoodShrine",
+      "subset": 1,
+      "name": "fooddisplayfreezercaseempty_glass",
+      "material": "fooddisplayfreezercaseempty_glass",
+      "category": "blend",
+      "multiplier": "0.500000"
+    },
+    {
+      "label": "FoodTemple",
+      "subset": 1,
+      "name": "fooddisplayfreezercasealternateempty_glass",
+      "material": "fooddisplayfreezercasealternateempty_glass",
+      "category": "blend",
+      "multiplier": "0.500000"
+    },
+    {
+      "label": "CarDisplay",
+      "subset": 1,
+      "name": "glow",
+      "material": "displaycarrotating_glow_on",
+      "category": "blend",
+      "multiplier": "0.200000"
+    }
+  ],
+  "variant_differences": [
+    {
+      "label": "JustShelves",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_black",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelves",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryblue",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelves",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryyellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.7,0.7,0.7"
+        ]
+      }
+    },
+    {
+      "label": "JustShelves",
+      "variant": 4,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.75,0.75,0.75"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesInside",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_black",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesInside",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryblue",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesInside",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryyellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.7,0.7,0.7"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesInside",
+      "variant": 4,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.75,0.75,0.75"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesOutside",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_black",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesOutside",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryblue",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesOutside",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_primaryyellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.7,0.7,0.7"
+        ]
+      }
+    },
+    {
+      "label": "JustShelvesOutside",
+      "variant": 4,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displayshelfintl_surface_redgloss",
+      "variant_material": "displayshelfintl_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.73,0.73,0.73",
+          "0.75,0.75,0.75"
+        ]
+      }
+    },
+    {
+      "label": "Roedisplay",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "Roedisplay",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "Roedisplay",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "variant_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "SquatPedestal",
+      "variant": 1,
+      "subset": 0,
+      "name": "pedestal",
+      "base_material": "displaypedestalintl_pedestal_redgloss",
+      "variant_material": "displaypedestalintl_pedestal_black",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.72,0.72,0.72",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "SquatPedestal",
+      "variant": 2,
+      "subset": 0,
+      "name": "pedestal",
+      "base_material": "displaypedestalintl_pedestal_redgloss",
+      "variant_material": "displaypedestalintl_pedestal_primaryblue",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.72,0.72,0.72",
+          "0.75,0.75,0.8"
+        ]
+      }
+    },
+    {
+      "label": "SquatPedestal",
+      "variant": 3,
+      "subset": 0,
+      "name": "pedestal",
+      "base_material": "displaypedestalintl_pedestal_redgloss",
+      "variant_material": "displaypedestalintl_pedestal_primaryyellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatDiffCoef": [
+          "0.72,0.72,0.72",
+          "0.68,0.68,0.68"
+        ],
+        "stdMatSpecCoef": [
+          "0.5,0.5,0.5",
+          "0.41,0.39,0.31"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "variant": 1,
+      "subset": 0,
+      "name": "colors",
+      "base_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "variant_material": "displaypedestalshorteuro_colors_ep2darkgreen",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.24,0.24,0.24"
+        ],
+        "stdMatSpecPower": [
+          "1e+002",
+          "23"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.066,0.066,0.066",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "variant": 2,
+      "subset": 0,
+      "name": "colors",
+      "base_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "variant_material": "displaypedestalshorteuro_colors_ultramarine",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.27,0.27,0.27"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.066,0.066,0.066",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "variant": 3,
+      "subset": 0,
+      "name": "colors",
+      "base_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "variant_material": "displaypedestalshorteuro_colors_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.21,0.21,0.21"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 1,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycasecubestackable_surface_yellow",
+      "variant_material": "displaycasecubestackable_surface_black",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.091,0.091,0.091"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ],
+        "stdMatEmissiveCoef": [
+          "0,0,0",
+          "0.16,0.16,0.16"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 2,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycasecubestackable_surface_yellow",
+      "variant_material": "displaycasecubestackable_surface_blue",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.01,0.019,0.05"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ],
+        "stdMatEmissiveCoef": [
+          "0,0,0",
+          "0.099,0.099,0.099"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 3,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycasecubestackable_surface_yellow",
+      "variant_material": "displaycasecubestackable_surface_red",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.066,0.004,0.004"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 4,
+      "subset": 0,
+      "name": "surface",
+      "base_material": "displaycasecubestackable_surface_yellow",
+      "variant_material": "displaycasecubestackable_surface_white",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.027,0.027,0.027"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "variant": 1,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_green",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "variant": 2,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_greenad",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "variant": 3,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_materials",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "variant": 4,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_materialsad",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "variant": 5,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_yellow",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0.45,0.45,0.45"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "variant": 1,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_green",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "variant": 2,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_greenad",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "variant": 3,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_materials",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "variant": 4,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_materialsad",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "variant": 5,
+      "subset": 0,
+      "name": "wood",
+      "base_material": "fooddisplayproduce_wood_yellowad",
+      "variant_material": "fooddisplayproduce_wood_yellow",
+      "base_category": "cutout",
+      "variant_category": "cutout",
+      "diff": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0.45,0.45,0.45"
+        ]
+      }
+    },
+    {
+      "label": "FoodShrine",
+      "variant": 1,
+      "subset": 0,
+      "name": "frame",
+      "base_material": "fooddisplayfreezercase_frame_orange",
+      "variant_material": "fooddisplayfreezercase_frame_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.64"
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.64,0.64,0.64"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    },
+    {
+      "label": "FoodShrine",
+      "variant": 3,
+      "subset": 2,
+      "name": "body",
+      "base_material": "fooddisplayfreezercase_body_orange",
+      "variant_material": "fooddisplayfreezercase_body_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.64"
+        ]
+      }
+    },
+    {
+      "label": "FoodTemple",
+      "variant": 1,
+      "subset": 0,
+      "name": "frame",
+      "base_material": "fooddisplayfreezercase_frame_orange",
+      "variant_material": "fooddisplayfreezercase_frame_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.64"
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.64,0.64,0.64"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    },
+    {
+      "label": "FoodTemple",
+      "variant": 3,
+      "subset": 2,
+      "name": "body",
+      "base_material": "fooddisplayfreezercase_body_orange",
+      "variant_material": "fooddisplayfreezercase_body_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.64"
+        ]
+      }
+    },
+    {
+      "label": "PoleAir",
+      "variant": 1,
+      "subset": 2,
+      "name": "frame",
+      "base_material": "fooddisplayfreezerbin_frame_orange",
+      "variant_material": "fooddisplayfreezerbin_frame_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.57",
+          "0.2"
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.2,0.2,0.2"
+        ],
+        "stdMatSpecCoef": [
+          "0.45,0.45,0.45",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "25",
+          "20"
+        ]
+      }
+    },
+    {
+      "label": "PoleAir",
+      "variant": 2,
+      "subset": 2,
+      "name": "frame",
+      "base_material": "fooddisplayfreezerbin_frame_orange",
+      "variant_material": "fooddisplayfreezerbin_frame_tan",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.57",
+          "0.5"
+        ],
+        "stdMatSpecCoef": [
+          "0.45,0.45,0.45",
+          "0.49,0.49,0.49"
+        ],
+        "stdMatSpecPower": [
+          "25",
+          "19"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 10,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_black_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 11,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_blue_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 12,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_green_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 13,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_greenspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 14,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_redspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "variant": 15,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_wood_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 10,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_black_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 11,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_blue_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 12,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_green_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 13,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_greenspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 14,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_redspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "variant": 15,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_wood_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 10,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_black_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 11,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_blue_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 12,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_green_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 13,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_greenspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 14,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_redspeckle_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "variant": 15,
+      "subset": 1,
+      "name": "countertop",
+      "base_material": "counterclub_countertop_concrete_clean",
+      "variant_material": "counterclub_countertop_wood_clean",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounter",
+      "variant": 1,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_green",
+      "variant_material": "countercommercialloft_counterfinish_yellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.2",
+          "0.5"
+        ],
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounter",
+      "variant": 3,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_green",
+      "variant_material": "countercommercialloft_counterfinish_yellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.2",
+          "0.5"
+        ],
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterTop",
+      "variant": 1,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_green",
+      "variant_material": "countercommercialloft_counterfinish_yellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.2",
+          "0.5"
+        ],
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterTop",
+      "variant": 3,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_green",
+      "variant_material": "countercommercialloft_counterfinish_yellow",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.2",
+          "0.5"
+        ],
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterCorner",
+      "variant": 1,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_yellow",
+      "variant_material": "countercommercialloft_counterfinish_green",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.2"
+        ],
+        "stdMatSpecCoef": [
+          "0.14,0.14,0.14",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterCorner",
+      "variant": 3,
+      "subset": 0,
+      "name": "counterfinish",
+      "base_material": "countercommercialloft_counterfinish_yellow",
+      "variant_material": "countercommercialloft_counterfinish_green",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.5",
+          "0.2"
+        ],
+        "stdMatSpecCoef": [
+          "0.14,0.14,0.14",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "TicketMachine",
+      "variant": 1,
+      "subset": 1,
+      "name": "surfacemetal",
+      "base_material": "bandatron_surfacemetal_charcoal",
+      "variant_material": "bandatron_surfacemetal_brass",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "reflectivity": [
+          "0.2",
+          "0.12"
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.12,0.12,0.12"
+        ],
+        "stdMatDiffCoef": [
+          "0.8,0.8,0.8",
+          "0.67,0.5,0.22"
+        ],
+        "stdMatSpecCoef": [
+          "0.5,0.5,0.5",
+          "0.89,0.81,0.48"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "12"
+        ]
+      }
+    },
+    {
+      "label": "TicketMachine",
+      "variant": 2,
+      "subset": 1,
+      "name": "surfacemetal",
+      "base_material": "bandatron_surfacemetal_charcoal",
+      "variant_material": "bandatron_surfacemetal_chrome",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.2,0.2,0.2"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate1",
+      "variant": 1,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state1",
+      "variant_material": "bandatron_screen_off",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate1",
+      "variant": 3,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state1",
+      "variant_material": "bandatron_screen_state3",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "reflection",
+          "none"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate2",
+      "variant": 1,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state2",
+      "variant_material": "bandatron_screen_off",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate2",
+      "variant": 3,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state2",
+      "variant_material": "bandatron_screen_state3",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "reflection",
+          "none"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "variant": 1,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state3",
+      "variant_material": "bandatron_screen_off",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "variant": 2,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state3",
+      "variant_material": "bandatron_screen_state1",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "variant": 3,
+      "subset": 0,
+      "name": "screen",
+      "base_material": "bandatron_screen_state3",
+      "variant_material": "bandatron_screen_state2",
+      "base_category": "opaque",
+      "variant_category": "opaque",
+      "diff": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    }
+  ],
+  "shader_category_changes": []
+}

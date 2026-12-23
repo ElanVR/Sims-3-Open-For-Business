@@ -1,0 +1,545 @@
+{
+  "views": [
+    {
+      "label": "FoodShrine",
+      "variant": 1,
+      "model_sha256": "c55db36624bf378f6ad64b55e7a919798784a41ee007cd415bb4b50931672488",
+      "texture": 7691785236600731771,
+      "texture_sha256": "6dab1434a6b0e76335cf7ebd8113fdbcdf7ec776e1cad01865ff43357607b1ae",
+      "file": "FoodShrine.style1.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "FoodShrine",
+      "variant": 2,
+      "model_sha256": "c55db36624bf378f6ad64b55e7a919798784a41ee007cd415bb4b50931672488",
+      "texture": 5217725262198946528,
+      "texture_sha256": "64b2c8d523bb0ab065713cd2a62041c267dcf0ad95d37b0d9bab7a862effae5b",
+      "file": "FoodShrine.style2.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "FoodShrine",
+      "variant": 3,
+      "model_sha256": "c55db36624bf378f6ad64b55e7a919798784a41ee007cd415bb4b50931672488",
+      "texture": 16419777160694076621,
+      "texture_sha256": "f03be947207d725dd79450cb3656cc6a144e013f7a4f43056a4ed56191f5ef3f",
+      "file": "FoodShrine.style3.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "FoodTemple",
+      "variant": 1,
+      "model_sha256": "35e45c61a9d5e8f46397d67a8e1df5ad067aa4d6b755c9c4167434704e0d51a5",
+      "texture": 12929821166468715957,
+      "texture_sha256": "6dab1434a6b0e76335cf7ebd8113fdbcdf7ec776e1cad01865ff43357607b1ae",
+      "file": "FoodTemple.style1.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "FoodTemple",
+      "variant": 2,
+      "model_sha256": "35e45c61a9d5e8f46397d67a8e1df5ad067aa4d6b755c9c4167434704e0d51a5",
+      "texture": 5217725262198946528,
+      "texture_sha256": "64b2c8d523bb0ab065713cd2a62041c267dcf0ad95d37b0d9bab7a862effae5b",
+      "file": "FoodTemple.style2.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "FoodTemple",
+      "variant": 3,
+      "model_sha256": "35e45c61a9d5e8f46397d67a8e1df5ad067aa4d6b755c9c4167434704e0d51a5",
+      "texture": 16419777160694076621,
+      "texture_sha256": "f03be947207d725dd79450cb3656cc6a144e013f7a4f43056a4ed56191f5ef3f",
+      "file": "FoodTemple.style3.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "DecraChill",
+      "variant": 1,
+      "model_sha256": "f927ef10802aa975741f327426d910919ed2481fd7785e5f075e568d0c61c231",
+      "texture": 2741715728795317753,
+      "texture_sha256": "cd552d2037861ffdc3c1af565afb4aa1655e131eb19bc68170783185617e1864",
+      "file": "DecraChill.style1.png",
+      "materials": [
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "DecraChill",
+      "variant": 2,
+      "model_sha256": "f927ef10802aa975741f327426d910919ed2481fd7785e5f075e568d0c61c231",
+      "texture": 5353005040168562801,
+      "texture_sha256": "aff986fd587e8f5a18ed063da10fd47e44fb7080ca1b0391f8c757f146b451b5",
+      "file": "DecraChill.style2.png",
+      "materials": [
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "DecraChill",
+      "variant": 3,
+      "model_sha256": "f927ef10802aa975741f327426d910919ed2481fd7785e5f075e568d0c61c231",
+      "texture": 7668547674406353609,
+      "texture_sha256": "4c003da32f5f2196f33b7ab9e300df4aef4c27eb3d7905bb5777e1fe01a37d46",
+      "file": "DecraChill.style3.png",
+      "materials": [
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "PhongAlpha",
+          "cutoff": 127,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": true
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        },
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "JustShelves",
+      "variant": 1,
+      "model_sha256": "65e462a490e997339a8450f827998507c823bcba125b2788d6075fb3c91e51cc",
+      "texture": 14631067831531749002,
+      "texture_sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4",
+      "file": "JustShelves.style1.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "JustShelves",
+      "variant": 2,
+      "model_sha256": "65e462a490e997339a8450f827998507c823bcba125b2788d6075fb3c91e51cc",
+      "texture": 4052812966373302918,
+      "texture_sha256": "dceff8f53a53374d9733f8c524744b1a979e1d704b62c1fbc1909e63104543da",
+      "file": "JustShelves.style2.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "JustShelves",
+      "variant": 3,
+      "model_sha256": "65e462a490e997339a8450f827998507c823bcba125b2788d6075fb3c91e51cc",
+      "texture": 2667736551498030249,
+      "texture_sha256": "f175287192444b554aa52a4b0f6f135794263a58141ea19ca759941f5a39ec46",
+      "file": "JustShelves.style3.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 1,
+      "model_sha256": "e5af889503e44fe7be55fef00f8970ab808e508ab4f7ee26d811ed6d433bb9f9",
+      "texture": 18229227281073298243,
+      "texture_sha256": "47630ae64ebe644845262a75ec9eaa6986f1d56cff21ec23fa884bbf77d7d889",
+      "file": "StockStackCube.style1.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 2,
+      "model_sha256": "e5af889503e44fe7be55fef00f8970ab808e508ab4f7ee26d811ed6d433bb9f9",
+      "texture": 16709321521450621859,
+      "texture_sha256": "613057cca3fc16c54d74c22884adaf5bb56199f8cdcaaad351aa94f783213bca",
+      "file": "StockStackCube.style2.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "StockStackCube",
+      "variant": 3,
+      "model_sha256": "e5af889503e44fe7be55fef00f8970ab808e508ab4f7ee26d811ed6d433bb9f9",
+      "texture": 1883027444939581628,
+      "texture_sha256": "c4ff7d562fd2246a4763dfe637abf3489d030ed9dc93980cbb6e3cfce158be83",
+      "file": "StockStackCube.style3.png",
+      "materials": [
+        {
+          "shader": "Phong",
+          "cutoff": 0,
+          "diffuse_selector": [
+            3.051851e-05,
+            0,
+            0
+          ],
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    },
+    {
+      "label": "Magisplay",
+      "variant": 1,
+      "model_sha256": "6bf43f116fe1e65ffd5769bc20ea23d28771c1c9bfc62f6a89d1ad047d28ddda",
+      "texture": 9737433431019669575,
+      "texture_sha256": "043447fd9f640029fed4c4a295ebd7732a7bde845fdcb9c30dee17b106387fe9",
+      "file": "Magisplay.style1.png",
+      "materials": [
+        {
+          "shader": "GlassForObjects",
+          "cutoff": 0,
+          "diffuse_selector": null,
+          "uv_scale": 3.051851e-05,
+          "has_alpha_sampler": false
+        }
+      ]
+    }
+  ],
+  "native_game_executed": false,
+  "lighting": "external CPU approximation"
+}

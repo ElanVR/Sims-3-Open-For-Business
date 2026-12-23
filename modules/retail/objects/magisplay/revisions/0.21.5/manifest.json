@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.rig",
+      "sha256": "7777fd6ec7d665b22a57e1b6a7eca147b2db9ba263bb0333c9adbeafe5402e32"
+    },
+    {
+      "tgi": "01661233:18000001:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.modl",
+      "sha256": "39291ed703d797b41b05fdb805a1bf52c708e0ab807d1f3cfa7e16484211ad3f"
+    },
+    {
+      "tgi": "01D10F34:18000000:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.mlod",
+      "sha256": "00d1e45f42b9453ec4a7a15045bbc5f560a2e37c2cea3865b2fb3ff902110029"
+    },
+    {
+      "tgi": "D382BF57:00000000:BCFFA4E036C5AA87",
+      "file": "assets/Magisplay.ftpt",
+      "sha256": "fe9891c797d9ca88c824659254744e23dd35d5742fa9ac532a6fe0570e85373d"
+    },
+    {
+      "tgi": "D3044521:00000000:B2560C5308B57EC5",
+      "file": "assets/Magisplay.rslt",
+      "sha256": "544722eb1668f6e71015e91644804da73949eeef49caedd1a0023fc57f4a2dc3"
+    },
+    {
+      "tgi": "736884F1:18000001:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.vpxy",
+      "sha256": "b56c47cfa6fe16154301997fbdff3a2fbce7cb7c68c900b9c88d531d10a30839"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

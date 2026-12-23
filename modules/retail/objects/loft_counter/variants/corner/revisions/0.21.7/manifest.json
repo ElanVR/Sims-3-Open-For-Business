@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.modl",
+      "sha256": "a7f7c41c91bad8d0b9bf0eacfa6d5e3e2a64007f8e8854ba819be9113db9e902"
+    },
+    {
+      "tgi": "01D10F34:18000000:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.mlod",
+      "sha256": "8af12e525695ff24d1b1aeb0edd3f761d434b1bbe219e023fc7ae05eb2d78795"
+    },
+    {
+      "tgi": "0333406C:00000000:1E609F3BEA2721BC",
+      "file": "assets/LoftCounterCorner.xml",
+      "sha256": "22edad37fe0f80657179fbb1abc804e3faaf869fa3562aa342d6367fd86b75bd"
+    },
+    {
+      "tgi": "D382BF57:00000000:8881AD7A52176560",
+      "file": "assets/LoftCounterCorner.ftpt",
+      "sha256": "263f5015d0405f6653e3d061db2057af99a6ba8fcd575d7e52dd4d22223933c5"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

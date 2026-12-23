@@ -1,0 +1,157 @@
+{
+  "version": 22,
+  "name": "ElanvrOpenForBusinessRegister",
+  "common_name": "Elanvr.OpenForBusiness.CashRegister.Name",
+  "common_desc": "Elanvr.OpenForBusiness.CashRegister.Description",
+  "common_version": 12,
+  "name_guid": 13817399536059035477,
+  "desc_guid": 6204471811506840810,
+  "price": 750,
+  "status": 97,
+  "png": 0,
+  "rooms": 128,
+  "function": 4,
+  "subcategory": 256,
+  "objk_index": 12,
+  "tgi": [
+    {
+      "type": 11720834,
+      "group": 134217728,
+      "instance": 9570543533132905555
+    },
+    {
+      "type": 11720834,
+      "group": 134217728,
+      "instance": 9086082859669666180
+    },
+    {
+      "type": 11720834,
+      "group": 134217728,
+      "instance": 9570543533132905553
+    },
+    {
+      "type": 11720834,
+      "group": 134217728,
+      "instance": 9570543533132905551
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8500810507577736364
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 7999730169898550508
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 18762677654586462
+    },
+    {
+      "type": 53690476,
+      "group": 0,
+      "instance": 10418978592295610411
+    },
+    {
+      "type": 53690476,
+      "group": 0,
+      "instance": 18085216634903632073
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8051814783294676416
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 10317031889985420870
+    },
+    {
+      "type": 53690476,
+      "group": 0,
+      "instance": 8051814783294676354
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 14565041054774402626
+    },
+    {
+      "type": 0,
+      "group": 0,
+      "instance": 0
+    },
+    {
+      "type": 11720834,
+      "group": 134217728,
+      "instance": 0
+    }
+  ],
+  "placement": 270368,
+  "wall": 0,
+  "object_type": 0,
+  "keys": {
+    "OBJD": 14565041054774402637,
+    "OBJK": 14565041054774402626,
+    "Name": 13817399536059035477,
+    "Description": 6204471811506840810
+  },
+  "source_objd": [
+    832458525,
+    134217728,
+    10000272
+  ],
+  "source_model": [
+    1936229617,
+    402653185,
+    6940843303569358842
+  ],
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.BusinessRegister",
+  "model_provenance": "Original local TS2 cash register; native TS3 catalog, counter routes and footprint",
+  "registration": {
+    "native_counter_slots": {
+      "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\GameData\\Shared\\Packages\\DeltaBuild0.package",
+      "resource": [
+        3540272417,
+        0,
+        4068282071054530612
+      ],
+      "sha256": "93e1a4194ae01a9af478992847a33a61b1b50f9a051ce57627e863d3faf703e0",
+      "cashier": [
+        0.0,
+        0.0,
+        0.6549999713897705
+      ],
+      "containment_center": [
+        0.0,
+        1.0,
+        -0.07199999690055847
+      ]
+    },
+    "source_cashier_route": [
+      0.0,
+      -1.0000000000000002,
+      0.8745927039999517
+    ],
+    "source_customer_route": [
+      0.0,
+      -1.0,
+      -0.655407267389819
+    ],
+    "scene_offset_from_containment": [
+      0.0,
+      0.0,
+      -0.14759273570962272
+    ],
+    "offset_driver": "transformBone",
+    "scene_root_above_counter": [
+      0.0,
+      1.0,
+      -0.2195927326101812
+    ],
+    "original_actor_spacing_m": 1.5299999713897707
+  }
+}

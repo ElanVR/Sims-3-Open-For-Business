@@ -1,0 +1,29 @@
+{
+  "component": "badges/headlines",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/badges/headlines/layouts/packaged/Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "49389ef6ad9f431ef7ec4dd89c1b2fe536158acf9223d06382f295ea1f9d0972",
+      "tgi": "025C95B6:00000000:35FF2683EED0BD4A",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/layouts/source/Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "49389ef6ad9f431ef7ec4dd89c1b2fe536158acf9223d06382f295ea1f9d0972",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentHeadline.xml"
+    }
+  ]
+}

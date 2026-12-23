@@ -1,0 +1,150 @@
+{
+  "label": "FoodTemple",
+  "folder": "modules/retail/objects/food_temple",
+  "business": "retail",
+  "script_class": "RefrigeratedDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:223BD5476C91C4C5",
+      "category": "textures/diffuse",
+      "sha256": "c3718d71c4a1be58b242e13dce5df9e513c43c22442a62b2707b67bbdc6a7bb1",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/223BD5476C91C4C5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:4869157B34F33AE0",
+      "category": "textures/diffuse",
+      "sha256": "64b2c8d523bb0ab065713cd2a62041c267dcf0ad95d37b0d9bab7a862effae5b",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/4869157B34F33AE0.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:B36FF3D884B1D5B5",
+      "category": "textures/diffuse",
+      "sha256": "6dab1434a6b0e76335cf7ebd8113fdbcdf7ec776e1cad01865ff43357607b1ae",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/B36FF3D884B1D5B5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:BD4428C29B0E8D68",
+      "category": "textures/diffuse",
+      "sha256": "34de10d4ceb77cc1bc8fb778fb57616d23ecf0e47fef2e0c42f7c86f61375cf6",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/BD4428C29B0E8D68.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:E3DEC454FA3E14CD",
+      "category": "textures/diffuse",
+      "sha256": "f03be947207d725dd79450cb3656cc6a144e013f7a4f43056a4ed56191f5ef3f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/E3DEC454FA3E14CD.dds"
+    },
+    {
+      "tgi": "01661233:18000001:F9EB05FCC24AEA9B",
+      "category": "models/render",
+      "sha256": "27431f4c7fad373a6e3d585eafa3dfea14d9f48b9b71769d13c9ee70caef3431",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/FoodTemple.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:F9EB05FCC24AEA9B",
+      "category": "models/render",
+      "sha256": "1b49c2dde793c057025f937373c21cccfcd26142763137c9107d1cb102d0419f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/FoodTemple.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:592B3C14A105E402",
+      "category": "catalog/bindings",
+      "sha256": "93a3886d1e1c50ddd3c99345a993352379ac94fda9415b82380c9e0574fb8890",
+      "package_source": "resources/generated/retail/shop_fixtures/FoodTemple.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:5BEC81C4BFB39A81",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:592B3C14A105E40D",
+      "category": "catalog/definitions",
+      "sha256": "0b13bc9053a6125930eed8c3f8651f103909193679dd87a5a784049e5bbae60a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/FoodTemple.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:F9EB05FCC24AEA9B",
+      "category": "models/references",
+      "sha256": "99980be62e9de1a8fa90776532596a7c310ae323c40fd74f21a2fe0d0e7832f9",
+      "package_source": "resources/generated/retail/shop_fixtures/FoodTemple.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:F9EB05FCC24AEA9B",
+      "category": "models/rig",
+      "sha256": "23d946c17eabf8072bce68859e4066f69ed53b5320b038591e6c8e5801722051",
+      "package_source": "resources/generated/overlays/catalog_repairs/FoodTemple.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:1A62CB66E92C33FB",
+      "category": "models/placement",
+      "sha256": "6a2c560f6df08bd7da1a165fe2832742ca197e65025da6c664d81934f34f08f8",
+      "package_source": "resources/generated/overlays/catalog_repairs/FoodTemple.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:D3D9DF1E8C66CB95",
+      "category": "models/placement",
+      "sha256": "2a7935015efc72e644dee399bfe67bb516843ea150dae97be714caa2ca06c96d",
+      "package_source": "resources/generated/retail/shop_fixtures/FoodTemple.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "B36FF3D884B1D5B5",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "fooddisplayfreezercase_frame_chrome"
+      },
+      "diffuse_texture": "4869157B34F33AE0",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "fooddisplayfreezercase_frame_wood"
+      },
+      "diffuse_texture": "E3DEC454FA3E14CD",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "2": "fooddisplayfreezercase_body_chrome"
+      },
+      "diffuse_texture": "223BD5476C91C4C5",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "2": "fooddisplayfreezercase_body_wood"
+      },
+      "diffuse_texture": "BD4428C29B0E8D68",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.3",
+    "folder": "modules/retail/objects/food_temple/revisions/0.25.3",
+    "manifest": "modules/retail/objects/food_temple/revisions/0.25.3/manifest.json"
+  }
+}

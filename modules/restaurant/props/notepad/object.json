@@ -1,0 +1,56 @@
+{
+  "label": "RestaurantNotepad",
+  "folder": "modules/restaurant/props/notepad",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:3CFA990C0EF1839B",
+      "category": "textures/diffuse",
+      "sha256": "e2efe243dd75809de04ca46cfffe403bb49f9d27468fc0e7b6c75608dd3b90d8",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantNotepad.dds"
+    },
+    {
+      "tgi": "01661233:18000001:752797397E45BF09",
+      "category": "models/render",
+      "sha256": "768a632c49b461cf256127aff69ef2712269b12e960ed35adf2b9bac44360a5e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantNotepad_752797397E45BF09.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:752797397E45BF09",
+      "category": "models/render",
+      "sha256": "5ece91a0eebd5d79cd8d3f3b912c30643f30825768ba3c5d14e13d78908ddaaf",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantNotepad_752797397E45BF09.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:0224714D2F722470",
+      "category": "catalog/bindings",
+      "sha256": "9d4b3b5492b4b5f968974ecbaef69ccd5c7e8f85ec0a3318cee2f7715175a785",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantNotepad.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:0224714D2F72247F",
+      "category": "catalog/definitions",
+      "sha256": "ccedbcaf68efdaefe460ac5162bff29e26fb311a43ba05e5a2a521efc248aade",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantNotepad.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:752797397E45BF09",
+      "category": "models/references",
+      "sha256": "deb357c91a0c4b1684226e301bf13ebc9fd827efdd21609f8b1d6c3bea6d8cf7",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantNotepad.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:752797397E45BF09",
+      "category": "models/rig",
+      "sha256": "59a658cc61ea1a7343e1b27d8cecfaee8b60d9eb162cb2f89289b1a9191c4fb2",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantNotepad.rig"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_order"
+}

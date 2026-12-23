@@ -1,0 +1,24 @@
+{
+  "crash": "2026-10-12T08:14:34-06:00",
+  "version": "0.12.4",
+  "user_timing": "Console closed, game froze/crashed a second later",
+  "exception": "ACCESS_VIOLATION read 0x00000084",
+  "instruction": {
+    "module": "TS3W.exe",
+    "address": "0x00e56a2b",
+    "decoded": "mov edx, dword ptr [ecx + eax]",
+    "eax": "0x74",
+    "ecx": "0x10"
+  },
+  "last_trace": {
+    "time": "08:14:27",
+    "party": 1,
+    "diner": "Marty Keaton",
+    "id": 29103,
+    "step": "ASSIGNED ArrivePodium"
+  },
+  "start_report_found": false,
+  "limited_minidump": "Bytecode address 0x7a5e2306 absent from captured memory; exact managed method cannot be recovered",
+  "inference": "Timing is consistent with deferred START snapshot. The unsafe query responsible is not proven. New candidate removes snapshot native rescans and records stage acknowledgements.",
+  "runtime_fix_verified": false
+}

@@ -1,0 +1,47 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/shared/objects/clothing_sale_sign/variants/off/revisions/0.21.7",
+    "manifest": "modules/shared/objects/clothing_sale_sign/variants/off/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:0254B77902111867",
+      "file": "assets/ClothingSaleSignOff_01661233_18000001_0254B77902111867.modl",
+      "sha256": "ea19c703f48a9faffaf0dd26c5b824e932e7a780e2f629e2bb764a2200634c43"
+    },
+    {
+      "tgi": "01D10F34:18000000:0254B77902111867",
+      "file": "assets/ClothingSaleSignOff_01D10F34_18000000_0254B77902111867.mlod",
+      "sha256": "54335073b864b903d240369df4148f4c800ca74f9aae792803f8bda835ad6928"
+    },
+    {
+      "tgi": "319E4F1D:00000000:825A5EF19B814809",
+      "file": "assets/ClothingSaleSignOff_319E4F1D_00000000_825A5EF19B814809.objd",
+      "sha256": "72723c6abc04f8d986b0835554c7e640365a7f430d00bdbea453289ec94daed8"
+    },
+    {
+      "tgi": "033A1435:02111867:B223AD9EC5C0002C",
+      "file": "assets/ClothingSaleSignOff_033A1435_02111867_B223AD9EC5C0002C.txtc",
+      "sha256": "06039b1736e776fc3b5f996aa39c41490192e706552a9bc9eeba77ef6c98506f"
+    },
+    {
+      "tgi": "033A1435:02111867:FB1DECF4A07E93E5",
+      "file": "assets/ClothingSaleSignOff_033A1435_02111867_FB1DECF4A07E93E5.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    },
+    {
+      "tgi": "033A1435:02111867:0C4B00DF81825EC3",
+      "file": "assets/ClothingSaleSignOff_033A1435_02111867_0C4B00DF81825EC3.txtc",
+      "sha256": "06039b1736e776fc3b5f996aa39c41490192e706552a9bc9eeba77ef6c98506f"
+    },
+    {
+      "tgi": "033A1435:02111867:BDA7B7CAC43DE2D8",
+      "file": "assets/ClothingSaleSignOff_033A1435_02111867_BDA7B7CAC43DE2D8.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,66 @@
+Function args=0 stack=10 constants=18
+K0 = 'GetPrimitiveParameter'
+K1 = 1.0
+K2 = 2.0
+K3 = 'GetTemp'
+K4 = 0.0
+K5 = 'GenericDataTable'
+K6 = 'new'
+K7 = 'gObjectDataTableID'
+K8 = 'Bandatron Customer'
+K9 = 'Shop2'
+K10 = 'OwnerEmployeeMultBonus'
+K11 = 'GetProperty'
+K12 = 'Bandatron'
+K13 = 'Current Points'
+K14 = None
+K15 = 'Shop2Tuning'
+K16 = 'strBonus'
+K17 = 'SetProperty'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0001 LOADK        A=1 B=0 C=1 Bx=1 1.0
+0002 CALL         A=0 B=2 C=2 Bx=1026 
+0003 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0004 LOADK        A=2 B=0 C=2 Bx=2 2.0
+0005 CALL         A=1 B=2 C=2 Bx=1026 
+0006 GETGLOBAL    A=2 B=0 C=3 Bx=3 'GetTemp'
+0007 LOADK        A=3 B=0 C=4 Bx=4 0.0
+0008 CALL         A=2 B=2 C=2 Bx=1026 
+0009 GETGLOBAL    A=3 B=0 C=5 Bx=5 'GenericDataTable'
+0010 GETTABLE     A=3 B=3 C=256 Bx=1792 
+0011 GETGLOBAL    A=4 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0012 LOADK        A=5 B=0 C=4 Bx=4 0.0
+0013 CALL         A=4 B=2 C=2 Bx=1026 
+0014 GETGLOBAL    A=5 B=0 C=7 Bx=7 'gObjectDataTableID'
+0015 GETTABLE     A=5 B=5 C=258 Bx=2818 
+0016 LOADK        A=6 B=0 C=8 Bx=8 'Bandatron Customer'
+0017 CALL         A=3 B=4 C=2 Bx=2050 
+0018 GETGLOBAL    A=4 B=0 C=9 Bx=9 'Shop2'
+0019 GETTABLE     A=4 B=4 C=260 Bx=2308 
+0020 MOVE         A=5 B=2 C=0 Bx=1024 
+0021 CALL         A=4 B=2 C=2 Bx=1026 
+0022 SELF         A=5 B=3 C=261 Bx=1797 
+0023 GETGLOBAL    A=7 B=0 C=5 Bx=5 'GenericDataTable'
+0024 GETTABLE     A=7 B=7 C=262 Bx=3846 
+0025 GETTABLE     A=7 B=7 C=263 Bx=3847 
+0026 CALL         A=5 B=3 C=2 Bx=1538 
+0027 EQ           A=0 B=5 C=264 Bx=2824 
+0028 JMP          A=0 B=256 C=0 Bx=131072 jump 30
+0029 LOADK        A=5 B=0 C=4 Bx=4 0.0
+0030 GETGLOBAL    A=6 B=0 C=15 Bx=15 'Shop2Tuning'
+0031 GETTABLE     A=6 B=6 C=266 Bx=3338 
+0032 MUL          A=6 B=0 C=6 Bx=6 
+0033 MUL          A=6 B=6 C=4 Bx=3076 
+0034 ADD          A=5 B=5 C=6 Bx=2566 
+0035 GETGLOBAL    A=6 B=0 C=15 Bx=15 'Shop2Tuning'
+0036 GETTABLE     A=6 B=6 C=266 Bx=3338 
+0037 MUL          A=6 B=1 C=6 Bx=518 
+0038 MUL          A=6 B=6 C=4 Bx=3076 
+0039 ADD          A=5 B=5 C=6 Bx=2566 
+0040 SELF         A=6 B=3 C=267 Bx=1803 
+0041 GETGLOBAL    A=8 B=0 C=5 Bx=5 'GenericDataTable'
+0042 GETTABLE     A=8 B=8 C=262 Bx=4358 
+0043 GETTABLE     A=8 B=8 C=263 Bx=4359 
+0044 MOVE         A=9 B=5 C=0 Bx=2560 
+0045 CALL         A=6 B=4 C=1 Bx=2049 
+0046 RETURN       A=0 B=1 C=0 Bx=512 

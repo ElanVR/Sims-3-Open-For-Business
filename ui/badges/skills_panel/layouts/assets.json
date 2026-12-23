@@ -1,0 +1,98 @@
+{
+  "component": "badges/skills_panel",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/badges/skills_panel/layouts/packaged/Elanvr.OpenForBusiness.TalentTabs.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentTabs.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "9d1d9dbf25bf34b8867e7357ee24cfb632f3b94f67e5fbc4ee81746e7c654bdc",
+      "tgi": "025C95B6:00000000:1FD6076F14D88322",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/packaged/Elanvr.OpenForBusiness.TalentScroll.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentScroll.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "c7e288f31e3caa492c6d23b9e1ccd4c3cb4736f114b63aa43405a320c9fa5cbb",
+      "tgi": "025C95B6:00000000:F4BCDDFD90D026A9",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/packaged/Elanvr.OpenForBusiness.TalentRow.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentRow.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "a411235d5550a31b17442761a1981d54958a4a662033b3b4870df0885150b682",
+      "tgi": "025C95B6:00000000:D0271DDA973A6E6A",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/packaged/Elanvr.OpenForBusiness.TalentEmpty.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentEmpty.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "1913d981341b1b3e7ed0cf2fc2bbbffac70e5dd3c7c7fc9891ebbda5f901ecb4",
+      "tgi": "025C95B6:00000000:CA2C1D4F6746490D",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/source/Elanvr.OpenForBusiness.TalentEmpty.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentEmpty.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "1913d981341b1b3e7ed0cf2fc2bbbffac70e5dd3c7c7fc9891ebbda5f901ecb4",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentEmpty.xml"
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/source/Elanvr.OpenForBusiness.TalentRow.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentRow.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "a411235d5550a31b17442761a1981d54958a4a662033b3b4870df0885150b682",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentRow.xml"
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/source/Elanvr.OpenForBusiness.TalentScroll.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentScroll.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "c7e288f31e3caa492c6d23b9e1ccd4c3cb4736f114b63aa43405a320c9fa5cbb",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentScroll.xml"
+    },
+    {
+      "path": "ui/badges/skills_panel/layouts/source/Elanvr.OpenForBusiness.TalentTabs.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentTabs.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/skills_panel"
+      ],
+      "sha256": "9d1d9dbf25bf34b8867e7357ee24cfb632f3b94f67e5fbc4ee81746e7c654bdc",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentTabs.xml"
+    }
+  ]
+}

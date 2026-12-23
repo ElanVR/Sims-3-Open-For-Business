@@ -1,0 +1,47 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/club_counter/variants/corner/revisions/0.21.7",
+    "manifest": "modules/retail/objects/club_counter/variants/corner/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:26C52383F98AC3DD",
+      "file": "assets/ClubCounterCorner_01661233_18000001_26C52383F98AC3DD.modl",
+      "sha256": "33388adf0d330045b90b8569a20947375ab31a468e49dc357d60d6fd221e9d81"
+    },
+    {
+      "tgi": "01D10F34:18000000:26C52383F98AC3DD",
+      "file": "assets/ClubCounterCorner_01D10F34_18000000_26C52383F98AC3DD.mlod",
+      "sha256": "932a494e7f1604f26d252007fdc32cf119edc486f61e0f8ea987476c38b8cac2"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E866E2EBAAC455D3",
+      "file": "assets/ClubCounterCorner_319E4F1D_00000000_E866E2EBAAC455D3.objd",
+      "sha256": "5a2069a2c928c43b3ffaaec2c1c95e6af338187f2a2192bd43cba7ce827b8461"
+    },
+    {
+      "tgi": "033A1435:886E4E32:398B9BF63BE4C195",
+      "file": "assets/ClubCounterCorner_033A1435_886E4E32_398B9BF63BE4C195.txtc",
+      "sha256": "6637793a6c9798ae4752c67448613223d2442afaa61f4979fe1438d156b9c56f"
+    },
+    {
+      "tgi": "033A1435:886E4E32:46FF50DCB2C50DFA",
+      "file": "assets/ClubCounterCorner_033A1435_886E4E32_46FF50DCB2C50DFA.txtc",
+      "sha256": "8c918609ae4d429730fb7f23ba7f98226fb7b2db2c443a24552ea8f74f3f5a4d"
+    },
+    {
+      "tgi": "033A1435:886E4E32:CC765F5C150BFF3E",
+      "file": "assets/ClubCounterCorner_033A1435_886E4E32_CC765F5C150BFF3E.txtc",
+      "sha256": "6637793a6c9798ae4752c67448613223d2442afaa61f4979fe1438d156b9c56f"
+    },
+    {
+      "tgi": "033A1435:886E4E32:A0646638409EF7CF",
+      "file": "assets/ClubCounterCorner_033A1435_886E4E32_A0646638409EF7CF.txtc",
+      "sha256": "8c918609ae4d429730fb7f23ba7f98226fb7b2db2c443a24552ea8f74f3f5a4d"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

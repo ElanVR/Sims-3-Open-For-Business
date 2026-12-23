@@ -1,0 +1,483 @@
+{
+  "component": "badges/headlines",
+  "assets": [
+    {
+      "path": "ui/badges/headlines/textures/goldregisterbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldregisterbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "e0faacaff5cc7b5788e91f781503127d083752f49ad511d580512a8fd55c264e",
+      "tgi": "2F7D0004:00000000:11694F26CF6A0685",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silverflowercraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silverflowercraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "91b6697cedd2894f8a7767c4cb6448c91f00e43c979642d9e13f20ae3426190e",
+      "tgi": "2F7D0004:00000000:15BA07823F8084DE",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silverregisterbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silverregisterbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "c6293d306e81f1264bcfdc488c580c9adc9aeb623497151cf8cb68a3c8d05a76",
+      "tgi": "2F7D0004:00000000:21C3CD47FB1B2FA6",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzesalesbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzesalesbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "47e9362206198f8b7ff3cefc9045e6db582a44dab3c60fd7f7aec653774ca48f",
+      "tgi": "2F7D0004:00000000:28DD5A399A12242C",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldtoymakingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldtoymakingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "aa6be3a685bcc410559fe361cf2d81c706dfb90df1a89ab260d68283d06f1b50",
+      "tgi": "2F7D0004:00000000:3288805D65A3E0F3",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgetoymakingdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgetoymakingdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "b7deff98196058663ab9fee492674d0c7540b74a518092fc8ae4eb35b39c4136",
+      "tgi": "2F7D0004:00000000:37A04E6C67731476",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldrobotcraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldrobotcraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "0175a1978fee9201a98abef3896bb1267fc06727176aa6c0ad3efaa9cfd4e863",
+      "tgi": "2F7D0004:00000000:3969999F8295AEEC",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzeflowercraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzeflowercraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "ab33490e5e3760077dc73a48c825bfe756de73c6ce2db63a647d6d8ca8dc1eb9",
+      "tgi": "2F7D0004:00000000:3D6C50ABDFA23F93",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgetoymakingsingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgetoymakingsingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "0e7ffa7bdf843da61e68e0e8b19eb096a6a912a092b06bd72c3cf8a9cefc0c69",
+      "tgi": "2F7D0004:00000000:3FCEF77BAF17AA95",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgeregisterdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgeregisterdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "d631fdebcfcd83a53c272c87c397e533af61673c043b42641fdba9a4c1ae6467",
+      "tgi": "2F7D0004:00000000:42D0E13CD854C856",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzecosmotologybadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzecosmotologybadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "188e3555e09487ed99030451fe4e2739bc561221a8f72f32206eb629841772e6",
+      "tgi": "2F7D0004:00000000:4934922D23A46DA7",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldrestockingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldrestockingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "e4310f30de7284823a9331df820621ed202ce3b8d2e141cc2d7b7ab072fe97e7",
+      "tgi": "2F7D0004:00000000:543A177608E9D107",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzeregisterbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzeregisterbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "6caef5b21b949220aba3a29f6e764f95f23eaee34166cfa44c196d5a05b4d2cd",
+      "tgi": "2F7D0004:00000000:5AF8B8DAB32AB64F",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgeflowercraftingdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgeflowercraftingdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "c2374e69288c2d2d6c60f6ed9ae81adee49c7259700b4e2dd4e833d110a8ecb6",
+      "tgi": "2F7D0004:00000000:60F61A696BD21BAE",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silvertoymakingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silvertoymakingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "eea6aa9b497c1e1788d415114cd3262ea4ccda2d60292812e9ffacaca97ed5b4",
+      "tgi": "2F7D0004:00000000:6D8E684B13A6B1A6",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silverrestockingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silverrestockingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "f928fb1e7e17c5fde93cdc6002f721dfb8fdef4c284fef4059e8308faf36e54c",
+      "tgi": "2F7D0004:00000000:7929299A3615C6B0",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silvercosmotologybadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silvercosmotologybadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "0df7fcbcb49f8b4d3027307e23007f9f2c0e22491b7d32e6d2993153bfc645fe",
+      "tgi": "2F7D0004:00000000:894F01BB3AD83E68",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgerobotsingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgerobotsingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "deaf613c9af7b9a706faefb778ac7fbc5cc69a3a51f8b1611cffee63f52e03ff",
+      "tgi": "2F7D0004:00000000:8BF2BE80BDD0A10E",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgerobotdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgerobotdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "f238d4e081b784274ddb2c6ce6ed86c1e4985635981d2d2b413b4c5786fa88a9",
+      "tgi": "2F7D0004:00000000:8D2B648DE385DE2D",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzerobotcraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzerobotcraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "d7bcb8c2d225e716a2e412c4e53ecf2ca22292ef200e9105988640bf94ef981e",
+      "tgi": "2F7D0004:00000000:98FE1FCD495BA0F6",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgecosmotologysingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgecosmotologysingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "478bfcfda50f4db167e61f8ed9d2a6028cea8887585d0dfdff3bac93811dc41e",
+      "tgi": "2F7D0004:00000000:99F602FE875E6663",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgesalessingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgesalessingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "26c4f7e796911f4cd445c38485bcada0aa3fc208460c27279ca445f090f2640e",
+      "tgi": "2F7D0004:00000000:9C04696809FFA80E",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgesalesdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgesalesdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "677fb61eb08d65022eacbdcd0b58e52c4472b53c11dc2f161b04bea34632cb31",
+      "tgi": "2F7D0004:00000000:9D3D0F752FB4E52D",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgeflowercraftingsingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgeflowercraftingsingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "8c2ae4a8aa9247ec319526b5ad1859558dccb5f8930b1fc4ddea4037ea9b44a5",
+      "tgi": "2F7D0004:00000000:9F2E1F3EEC553B7D",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silversalesbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silversalesbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "32fc5299eaf2a68bb061ca693656fd8862aec7ade99ce24848bb554e68163e26",
+      "tgi": "2F7D0004:00000000:A160FF98327AA157",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgeregistersingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgeregistersingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "dae19df18af1a795626d7da5d5a93bdd6b6ed1a063cfceaaa519c2aa8bdf282d",
+      "tgi": "2F7D0004:00000000:A1858A4737FC6775",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldsalesbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldsalesbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "858cd12ca87dbe094df21d7e3fd8e310c22ba9edb6d91781753e8578f9d17a5c",
+      "tgi": "2F7D0004:00000000:A2BA8587CA57F226",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgestockingsingleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgestockingsingleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "7b6af8ebc6bb6da1993e3b253bfbf5d4219ec00e538736667106093c7b94fe8b",
+      "tgi": "2F7D0004:00000000:A807C46B85AC8EB8",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/silverrobotcraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\silverrobotcraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "b26b22d3255b22a4334612e4c254a50f14cba99632a7527c05004e2778e97724",
+      "tgi": "2F7D0004:00000000:C5C71B56440CBC81",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzerestockingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzerestockingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "1406968a2962ff0aec159565a75362d3371887acafd97ba769183f37ae526af8",
+      "tgi": "2F7D0004:00000000:CBFA7DBFDA2EE095",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldflowercraftingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldflowercraftingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "5b5a85e8ac2d9d3fe35c2818ea1a2d7a19809828212552e80623a163aac7b302",
+      "tgi": "2F7D0004:00000000:CF4E760795BD070D",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/goldcosmotologybadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\goldcosmotologybadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "de1432ec91941a5284f9af3578d371eb27a8a55d5aebc7ba81a12469d3ecb8a2",
+      "tgi": "2F7D0004:00000000:D0DE79A9182D179D",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgecosmotologydoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgecosmotologydoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "6a2312e5a32787327c67e1f3ac0117d72a9d99bf155795949cf3d77c461125e2",
+      "tgi": "2F7D0004:00000000:DE8D1EB0E7E13E18",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/badgestockdoubleplus.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\badgestockdoubleplus.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "e2d1b877caccbdcd918fc0878774c9f4a13b25f18f592df9ecc574248627c963",
+      "tgi": "2F7D0004:00000000:E6DB410D70A5564B",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/textures/bronzetoymakingbadge.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\bronzetoymakingbadge.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "1086e8a866de7d5f84b6b90b5789b1f2290e7a1958bd6a92cb420a0f729bc616",
+      "tgi": "2F7D0004:00000000:FF4753852EADFF11",
+      "evidence": [
+        "BadgeArt.Key: headline atlas"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/layouts/packaged/Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "49389ef6ad9f431ef7ec4dd89c1b2fe536158acf9223d06382f295ea1f9d0972",
+      "tgi": "025C95B6:00000000:35FF2683EED0BD4A",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/badges/headlines/layouts/source/Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.TalentHeadline.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "badges/headlines"
+      ],
+      "sha256": "49389ef6ad9f431ef7ec4dd89c1b2fe536158acf9223d06382f295ea1f9d0972",
+      "legacy": "assets/Elanvr.OpenForBusiness.TalentHeadline.xml"
+    }
+  ]
+}

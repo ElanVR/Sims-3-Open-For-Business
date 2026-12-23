@@ -1,0 +1,223 @@
+{
+  "version": "0.22.0",
+  "role": "awning_tool_catalog_and_internal_models",
+  "inherits": "../0.21.7/manifest.json",
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:1C41EB7872F81658",
+      "file": "assets/AwningTool05QCross.dds",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968"
+    },
+    {
+      "tgi": "01661233:18000001:195D996FF340A45A",
+      "file": "assets/AwningTool05QCross.modl",
+      "sha256": "b3c53877c770bc42f24d739dff5e950294e909d79c2d4bd6b2025174e80c32a6"
+    },
+    {
+      "tgi": "01D10F34:18000000:195D996FF340A45A",
+      "file": "assets/AwningTool05QCross.mlod",
+      "sha256": "04c66573b4d3b5dc57de4543bc5384c0adcc5ec8ac8f447610a51b450c64e11f"
+    },
+    {
+      "tgi": "00B2D882:00000000:B73ED763C0383904",
+      "file": "assets/AwningTool05QT.dds",
+      "sha256": "a8c00a27b9e23abfab49766d5f220ffb8cf4616726f24208138a55f17c696b1a"
+    },
+    {
+      "tgi": "01661233:18000001:C1B5F7F211FC1B86",
+      "file": "assets/AwningTool05QT.modl",
+      "sha256": "607f918bd71815788d1d46ac53264c34f0a11eca8096237e478bbc2349373c9d"
+    },
+    {
+      "tgi": "01D10F34:18000000:C1B5F7F211FC1B86",
+      "file": "assets/AwningTool05QT.mlod",
+      "sha256": "cf3c9c3be1a3cc6bf1308c5550becb7170f9bdf4f8ace0abf8228aaca3afa4c0"
+    },
+    {
+      "tgi": "00B2D882:00000000:E4FAA83ACC355A83",
+      "file": "assets/AwningTool05HCross.dds",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968"
+    },
+    {
+      "tgi": "01661233:18000001:BAAD15B7D37CBCF1",
+      "file": "assets/AwningTool05HCross.modl",
+      "sha256": "e4e65bad18b0966c0b0f3cb2b139689626d2d603582c15fe134bda180278de53"
+    },
+    {
+      "tgi": "01D10F34:18000000:BAAD15B7D37CBCF1",
+      "file": "assets/AwningTool05HCross.mlod",
+      "sha256": "0d6cba6e8750577ff45118da2f9eb1ac1e0580ce5bdd2e79f09d485bc520cb52"
+    },
+    {
+      "tgi": "00B2D882:00000000:FE96ECC14871B75F",
+      "file": "assets/AwningTool05HT.dds",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968"
+    },
+    {
+      "tgi": "01661233:18000001:3165DDE0922EA4ED",
+      "file": "assets/AwningTool05HT.modl",
+      "sha256": "1523a74bb3c99c2180ae93f9467856f88d9e5d0dc9fb7b2f3f53aa2186a1013a"
+    },
+    {
+      "tgi": "01D10F34:18000000:3165DDE0922EA4ED",
+      "file": "assets/AwningTool05HT.mlod",
+      "sha256": "cfcb700e0380dad75b55c5c8948a420d736edbe85aa90c8764be46117719e064"
+    },
+    {
+      "tgi": "00B2D882:00000000:A0DB793ED3846E89",
+      "file": "assets/AwningTool05HCapPole.dds",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968"
+    },
+    {
+      "tgi": "01661233:18000001:1AE20272AC3E32EF",
+      "file": "assets/AwningTool05HCapPole.modl",
+      "sha256": "d7cb574a0282b785f187ad5be3a818277440e7510452b442697b0f58bd45cedd"
+    },
+    {
+      "tgi": "01D10F34:18000000:1AE20272AC3E32EF",
+      "file": "assets/AwningTool05HCapPole.mlod",
+      "sha256": "444b15a182d5435918e730aa38fdee0de50f7203953567e49bb1d82904f34602"
+    },
+    {
+      "tgi": "00B2D882:00000000:099AABC5FF1FF50A",
+      "file": "assets/AwningTool05Isolated.dds",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968"
+    },
+    {
+      "tgi": "01661233:18000001:EAD10DF120AF00B4",
+      "file": "assets/AwningTool05Isolated.modl",
+      "sha256": "81efff274dd045aa006ed477caae404cb0b9850ee6ea5fe3e233253226faab0f"
+    },
+    {
+      "tgi": "01D10F34:18000000:EAD10DF120AF00B4",
+      "file": "assets/AwningTool05Isolated.mlod",
+      "sha256": "9025b14f2d1b9f7f1334160c4706f975c3040f0c31ebf42d173b1cf0be592fee"
+    },
+    {
+      "tgi": "319E4F1D:00000000:BC05E6FE4C6D393C",
+      "file": "assets/Awning040.objd",
+      "sha256": "df097bfcf7fc2565d003876c2e7e6f67df9684fe376e650fe8ec5d5aec17277d"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:195D996FF340A45A",
+      "file": "assets/AwningTool05QCross.rig",
+      "sha256": "26809ccfb57ad2cce6f0598ea15e854621b5378dfd9405220dd3d05f5e7a9b8a"
+    },
+    {
+      "tgi": "D382BF57:00000000:4BD5A5E27D609180",
+      "file": "assets/AwningTool05QCross.ftpt",
+      "sha256": "bfab2ba3eeff8fc7e05d0beaed5045a70380deb3914eda657be0ace6c2a316c3"
+    },
+    {
+      "tgi": "D3044521:00000000:C145C31C87DD834E",
+      "file": "assets/AwningTool05QCross.rslt",
+      "sha256": "f933055145c5275fd544db26e6ed56e61f0d658d1f02091e22a9cf226859a0be"
+    },
+    {
+      "tgi": "736884F1:18000001:195D996FF340A45A",
+      "file": "assets/AwningTool05QCross.vpxy",
+      "sha256": "a9442b68dfc91d5f9349255ea181b0d74bbaabaf762d2e063487bb12fc59238a"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:C1B5F7F211FC1B86",
+      "file": "assets/AwningTool05QT.rig",
+      "sha256": "c9e3a55befefb54197680de8aef9c33c2d3ebce5090f5884c3602d638fd87f63"
+    },
+    {
+      "tgi": "D382BF57:00000000:C96FE6D416F97154",
+      "file": "assets/AwningTool05QT.ftpt",
+      "sha256": "d77a89fe6e03702e36ae8474a18947b2dbb19c4a2cfc2a69bcf937648a162fee"
+    },
+    {
+      "tgi": "D3044521:00000000:5BA201E4B5C9E47A",
+      "file": "assets/AwningTool05QT.rslt",
+      "sha256": "008febeb716ee51ad77b6cf8ca035869f2333ed2b91d094157c6bdf18400e683"
+    },
+    {
+      "tgi": "736884F1:18000001:C1B5F7F211FC1B86",
+      "file": "assets/AwningTool05QT.vpxy",
+      "sha256": "985923043182de84413573df25cfda19875736949008d1129e6b379cd975b22d"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:BAAD15B7D37CBCF1",
+      "file": "assets/AwningTool05HCross.rig",
+      "sha256": "0e0c21ec2c1d4d8432414d1c2e0181ca1e00a6d7f87d995ad8a82ef828d47494"
+    },
+    {
+      "tgi": "D382BF57:00000000:805DA7EE28B9C1CB",
+      "file": "assets/AwningTool05HCross.ftpt",
+      "sha256": "73af52ad124c3103829c76605ba547e7651d0bcc44bac1055a5ce51a3d2fba3c"
+    },
+    {
+      "tgi": "D3044521:00000000:227CAEFFF0211041",
+      "file": "assets/AwningTool05HCross.rslt",
+      "sha256": "6f4e8abda999e397d119d0cc3559f2f7d82e55295c57631d959103cd767a2288"
+    },
+    {
+      "tgi": "736884F1:18000001:BAAD15B7D37CBCF1",
+      "file": "assets/AwningTool05HCross.vpxy",
+      "sha256": "585ce2c8b93d66b785d9f7e8fb2a006f21b953862dfb3856e9ac555eeff2c761"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:3165DDE0922EA4ED",
+      "file": "assets/AwningTool05HT.rig",
+      "sha256": "692ec087cbea7618d4c1b87842d8faca53fd9f0d8ab19eb04e8c7767c8fee170"
+    },
+    {
+      "tgi": "D382BF57:00000000:C9010F64B737E9AF",
+      "file": "assets/AwningTool05HT.ftpt",
+      "sha256": "307d9e459da5dcf896075732c4d7779f04bb3d3b53a1417137e6fe404237d60d"
+    },
+    {
+      "tgi": "D3044521:00000000:7897276E232F95ED",
+      "file": "assets/AwningTool05HT.rslt",
+      "sha256": "74f7cfe23ecc6f99f2f91e9addd1ea8bfb168d60d4f69b2283ed55870924e43c"
+    },
+    {
+      "tgi": "736884F1:18000001:3165DDE0922EA4ED",
+      "file": "assets/AwningTool05HT.vpxy",
+      "sha256": "8ea125dbf894f225e1ebf30267a827659d821a6f597c961c9beab7a9918c5529"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:1AE20272AC3E32EF",
+      "file": "assets/AwningTool05HCapPole.rig",
+      "sha256": "b1056d96e48fdc252c62c86d73dfc5456c0e5fea4901155078e23f8eba070df2"
+    },
+    {
+      "tgi": "D382BF57:00000000:74E05E1B873C21B1",
+      "file": "assets/AwningTool05HCapPole.ftpt",
+      "sha256": "f5f4483cb3e387571fc2fd9846a84b31e7fcc330928f663d65b22b60a1ed204e"
+    },
+    {
+      "tgi": "D3044521:00000000:0572E79C46C1368F",
+      "file": "assets/AwningTool05HCapPole.rslt",
+      "sha256": "7078f5e6cb5eb89f63b9a37c70d81a07ef36b237b645ffc3f7fec44c15d563e4"
+    },
+    {
+      "tgi": "736884F1:18000001:1AE20272AC3E32EF",
+      "file": "assets/AwningTool05HCapPole.vpxy",
+      "sha256": "ad5d98535c8f351cb99ee2cd8443d608b2f8ee45630a1ae2054b0c7dd9310669"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:EAD10DF120AF00B4",
+      "file": "assets/AwningTool05Isolated.rig",
+      "sha256": "2860fe856ff8c546a2361ffa3620908028149be8917195b59df6944f027c0428"
+    },
+    {
+      "tgi": "D382BF57:00000000:40EBEE3607DEBFCA",
+      "file": "assets/AwningTool05Isolated.ftpt",
+      "sha256": "a248853d751659075c626af299da0ee372d0d609bdacff1a06221da864ba4dc7"
+    },
+    {
+      "tgi": "D3044521:00000000:5DE873C05A462220",
+      "file": "assets/AwningTool05Isolated.rslt",
+      "sha256": "b34babb013173a1520c95bd4529e2a02d23b5d9d2171950e2031cc54ea63392b"
+    },
+    {
+      "tgi": "736884F1:18000001:EAD10DF120AF00B4",
+      "file": "assets/AwningTool05Isolated.vpxy",
+      "sha256": "ad1bba06e840cd1e0174a25df1219c51b999d9ab1d8e8b04772ae7a559b0c942"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

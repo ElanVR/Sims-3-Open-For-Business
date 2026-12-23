@@ -1,0 +1,99 @@
+{
+  "original_effect": {
+    "file": "research/customer_indicator/effects/EP3_EA5118B0_0000000000000004.bin",
+    "sha256": "bef4bdac1bfddadc682e4527a8ba13b9887afe0046b17aa991f78d3469bc32c7",
+    "type": 3931183280,
+    "group": 3931183281,
+    "instance": 4,
+    "prefix": {
+      "record_offset": 117308,
+      "name_offset": 117589,
+      "version": 8,
+      "flags": 18014407099416576,
+      "life": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "rotate_type": 1,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "rotate_x": [
+        0.0,
+        6.2829999923706055
+      ],
+      "rotate_y": [
+        0.0
+      ],
+      "rates": [
+        1.0
+      ],
+      "rate_time": 1.0,
+      "rate_cycles": 0,
+      "rate_scale": 0.0,
+      "size": [
+        1.0
+      ],
+      "alpha": [
+        1.0
+      ],
+      "colour": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "model": "buyBarSimolean_buybarsimolean_shpe"
+    }
+  },
+  "native_material": {
+    "file": "research/customer_indicator/native_plumbbob/01661233_00000001_0000000000375553.bin",
+    "sha256": "268622fa705cdbea2b5f7ee374a5af6fc127358f055274318d785f7df791cbfd",
+    "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\GameData\\Shared\\Packages\\FullBuild0.package",
+    "key": [
+      23466547,
+      1,
+      3626323
+    ]
+  },
+  "native_shader": {
+    "source": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\Shaders_Win32.precomp",
+    "sha256": "d16ce5d5a5aac7978c91fd9f04fbdc39e979e58743cfde0e53d3accf7d81f981",
+    "sblk_offset": 84759004,
+    "sblk_file": "research/customer_indicator/native_plumbbob/Plumbob.sblk",
+    "programs": [
+      {
+        "index": 12793,
+        "offset": 17449168,
+        "file": "Plumbob.vs.bin",
+        "assembly": "Plumbob.vs.asm",
+        "sha256": "e7c3e319b0c7211dd4703fac91381757414cec1faaeac3a6657351c895a6917e"
+      },
+      {
+        "index": 12794,
+        "offset": 17449927,
+        "file": "Plumbob.ps.bin",
+        "assembly": "Plumbob.ps.asm",
+        "sha256": "78c54c70b21f8f901f63bb9c2582c02ccdd75b2ce1e3602f9b70419c7c537d86"
+      }
+    ],
+    "clock": "GameTimeData.x",
+    "speed_units": "radians per game-render time second",
+    "speed_register": "c9.x",
+    "time_register": "c8.x",
+    "bounce_register": "c10.x",
+    "minimum_diffuse_factor": 0.2
+  },
+  "period_seconds": 3,
+  "angular_speed": 2.0943951023931953,
+  "parser_scope": "Version 8 particle prefix through model name only; suffix not decoded",
+  "reader_reference": "https://raw.githubusercontent.com/LazyDuchess/OpenTS2/bdabb07f4689ed91803a3d86dcbc8870b8832878/Assets/Scripts/OpenTS2/Files/Formats/DBPF/EffectsCodec.cs"
+}

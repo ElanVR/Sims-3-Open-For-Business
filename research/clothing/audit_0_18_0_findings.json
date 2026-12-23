@@ -1,0 +1,172 @@
+{
+  "version": "0.18.0",
+  "audit_date": "2026-10-18",
+  "scope": "Clothing racks, fitting booths, commercial decision, basket/payment boundary, outfits, restocking, romance and recovery",
+  "native_game_executed": false,
+  "gameplay_changed": false,
+  "findings": [
+    {
+      "id": "CLOTH-01",
+      "priority": "high",
+      "status": "confirmed_from_source",
+      "area": "suggestion",
+      "difference": "Real outfit selected before suggestion; Chat completion queues purchase with interest 99 instead of original sales acceptance and continued consideration",
+      "mod": [
+        "src/ClothingSuggest.cs:60",
+        "src/ClothingSuggest.cs:112",
+        "src/ClothingSuggest.cs:151"
+      ],
+      "original": [
+        "7FE10572:2063",
+        "7FE10572:2066",
+        "7FE10572:2057",
+        "7FE10572:2069"
+      ]
+    },
+    {
+      "id": "CLOTH-02",
+      "priority": "high",
+      "status": "confirmed_from_source",
+      "area": "try_on",
+      "difference": "Mirror continuation, return to booth and return garments to rack absent; current preview exits and restores immediately after four waits",
+      "mod": [
+        "src/ClothingTryOn.cs:30",
+        "src/CustomerBehaviour.cs:61"
+      ],
+      "original": [
+        "7FE10572:2010",
+        "7FE10572:2020",
+        "7F48AF7A:2001",
+        "7F48AF7A:200A"
+      ]
+    },
+    {
+      "id": "CLOTH-03",
+      "priority": "high",
+      "status": "reproduced_with_original_bytecode_and_explicit_native_fixtures",
+      "area": "restock_cost",
+      "difference": "Current cost is 20 simoleons lower per clothing unit for all six standard wholesale multipliers",
+      "mod": [
+        "src/ClothingRules.cs:60",
+        "src/Market.cs:189"
+      ],
+      "evidence": "research/clothing/audit_0_18_0_restock.json"
+    },
+    {
+      "id": "CLOTH-04",
+      "priority": "medium",
+      "status": "confirmed_from_source",
+      "area": "restock_confirmation",
+      "difference": "Generic stock menu quotes one clothing unit while downstream restock charges all affordable missing units; dedicated partial restock works",
+      "mod": [
+        "src/BusinessUI.cs:139",
+        "src/Market.cs:194",
+        "src/ClothingRetail.cs:28"
+      ]
+    },
+    {
+      "id": "CLOTH-05",
+      "priority": "medium",
+      "status": "confirmed_from_source",
+      "area": "eligibility",
+      "difference": "Maternity blocks all try-on; native selectable check substitutes autonomy rule; category restrictions not fully reproduced",
+      "mod": [
+        "src/ClothingTryOn.cs:17",
+        "src/ClothingOutfits.cs:48"
+      ],
+      "original": [
+        "7FE10572:2012",
+        "7FE10572:2041"
+      ]
+    },
+    {
+      "id": "CLOTH-06",
+      "priority": "design",
+      "status": "architectural_adaptation",
+      "area": "wardrobe",
+      "difference": "Complete per-recipient TS3 outfits through CAS; no separate underwear collection or original household acquired garment catalog",
+      "mod": [
+        "src/ClothingOutfits.cs:26",
+        "src/ClothingDelivery.cs:9"
+      ]
+    },
+    {
+      "id": "CLOTH-07",
+      "priority": "medium",
+      "status": "confirmed_from_source",
+      "area": "unowned_community",
+      "difference": "Tariff helper has no live purchase path; registered open business required",
+      "mod": [
+        "src/ClothingRules.cs:29",
+        "src/ClothingInteractions.cs:83"
+      ],
+      "original": [
+        "7FE10572:2001",
+        "7FE10572:2011"
+      ]
+    },
+    {
+      "id": "CLOTH-08",
+      "priority": "medium",
+      "status": "confirmed_from_source",
+      "area": "fixture_value",
+      "difference": "No stock-based fixture value reduction; basic catalog price 3000 instead of extracted EP3 OBJD 2500",
+      "mod": [
+        "src/ClothingObjects.cs:6",
+        "tools/build_clothing_objects.py:24"
+      ],
+      "original": [
+        "7FE10572:2077",
+        "4F424A44:7F78DB89:41A7",
+        "4F424A44:7F66753A:41A7"
+      ]
+    },
+    {
+      "id": "CLOTH-09",
+      "priority": "medium",
+      "status": "architectural_adaptation_and_source_difference",
+      "area": "romance",
+      "difference": "Native TS3 relationship/eligibility and effects replace parts of TS2; unconditional same-room cheers can override differentiated reactions",
+      "mod": [
+        "src/ClothingBoothSocials.cs:58",
+        "src/ClothingBoothSocials.cs:80"
+      ],
+      "original": [
+        "7F48AF7A:2007",
+        "7F48AF7A:2013",
+        "7F48AF7A:2016",
+        "7F48AF7A:2017"
+      ]
+    },
+    {
+      "id": "CLOTH-10",
+      "priority": "medium",
+      "status": "confirmed_from_source_and_conversion_notes",
+      "area": "choreography_and_assets",
+      "difference": "Fixed browse phases, adapted restock timing, incomplete original audio/facial/material animation",
+      "mod": [
+        "src/ClothingInteractions.cs:29",
+        "src/ClothingInteractions.cs:115"
+      ],
+      "evidence": "research/clothing/ASSET_CONVERSION.md"
+    }
+  ],
+  "verified_existing": [
+    "four racks and two booths",
+    "10/15 stock capacities",
+    "stock removal at selection",
+    "NPC fake token does not change wardrobe",
+    "real outfits delivered at payment with rollback",
+    "depleted rack persists empty",
+    "affordable partial restock",
+    "employee partial restock requests",
+    "booth visibility and preview recovery",
+    "mixed business compatibility"
+  ],
+  "uncertainties": [
+    "No native TS3 animation/routing/CAS/concurrency execution in this audit",
+    "Not all native TS2 C++ dialog internals decoded",
+    "Immediate checkout policy for player-directed TS2 owned clothing purchase not asserted as parity defect"
+  ],
+  "report": "docs/AUDITORIA_ROPA_Y_PROBADORES_0_18_0.md"
+}

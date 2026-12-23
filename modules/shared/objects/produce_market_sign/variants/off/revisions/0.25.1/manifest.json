@@ -1,0 +1,47 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/shared/objects/produce_market_sign/variants/off/revisions/0.21.7",
+    "manifest": "modules/shared/objects/produce_market_sign/variants/off/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:7257E2DB3FEFBB9A",
+      "file": "assets/ProduceMarketSignOff_01661233_18000001_7257E2DB3FEFBB9A.modl",
+      "sha256": "bbca52c49f2be922030564ce83a4540a52a00b638b754f27394fda4b3c571865"
+    },
+    {
+      "tgi": "01D10F34:18000000:7257E2DB3FEFBB9A",
+      "file": "assets/ProduceMarketSignOff_01D10F34_18000000_7257E2DB3FEFBB9A.mlod",
+      "sha256": "b33aebfbe16c85f26a7cbd404ef3bada7523414168f78053db5fe0603c5739be"
+    },
+    {
+      "tgi": "319E4F1D:00000000:C36BF40412DCE11A",
+      "file": "assets/ProduceMarketSignOff_319E4F1D_00000000_C36BF40412DCE11A.objd",
+      "sha256": "32db17c890ca0e6b496868a25801dda790118487bb4e07f90ad44445fcb34b77"
+    },
+    {
+      "tgi": "033A1435:3FEFBB9A:F80514D6F794D520",
+      "file": "assets/ProduceMarketSignOff_033A1435_3FEFBB9A_F80514D6F794D520.txtc",
+      "sha256": "d78fec95df626fe59962dded5aab78a7ea7a0aa6163b617fed4cb7700d010900"
+    },
+    {
+      "tgi": "033A1435:3FEFBB9A:0A1643EA91542B91",
+      "file": "assets/ProduceMarketSignOff_033A1435_3FEFBB9A_0A1643EA91542B91.txtc",
+      "sha256": "b71bbe54b67278ae3ccfbcdc782d1c0a07509abb71244e13f93cffde7e4c42a0"
+    },
+    {
+      "tgi": "033A1435:3FEFBB9A:28BF8F7DB82361B7",
+      "file": "assets/ProduceMarketSignOff_033A1435_3FEFBB9A_28BF8F7DB82361B7.txtc",
+      "sha256": "d78fec95df626fe59962dded5aab78a7ea7a0aa6163b617fed4cb7700d010900"
+    },
+    {
+      "tgi": "033A1435:3FEFBB9A:8C5FF6272728CD24",
+      "file": "assets/ProduceMarketSignOff_033A1435_3FEFBB9A_8C5FF6272728CD24.txtc",
+      "sha256": "b71bbe54b67278ae3ccfbcdc782d1c0a07509abb71244e13f93cffde7e4c42a0"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

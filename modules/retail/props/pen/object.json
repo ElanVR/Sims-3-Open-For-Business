@@ -1,0 +1,56 @@
+{
+  "label": "Pen",
+  "folder": "modules/retail/props/pen",
+  "business": "retail",
+  "script_class": null,
+  "scripts": [
+    "modules/retail/logic/animations/TradeAnimationSession.cs",
+    "modules/retail/logic/checkout/Checkout.cs",
+    "modules/retail/objects/cash_register/scripts/BusinessRegister.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:DD38FCE7A32759F6",
+      "category": "textures/diffuse",
+      "sha256": "ebdd4c5b77277ae8524fd3f83943c318d3004aca968336cf1d0cf6a387eef061",
+      "package_source": "resources/generated/retail/trade_objects/Pen.dds"
+    },
+    {
+      "tgi": "01661233:18000001:B67B33CFC84C6D10",
+      "category": "models/render",
+      "sha256": "76310f6a6d77f1ab4886c0e447a710e6d83af5e4988b132a79dc3e9db9e2c443",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Pen_B67B33CFC84C6D10.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:B67B33CFC84C6D10",
+      "category": "models/render",
+      "sha256": "f6bc411e70f52af3dfc8a775669f07f727d726c6264202010eb5815fdf12fcf3",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Pen_B67B33CFC84C6D10.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:0A1A1FD6AA08DC53",
+      "category": "catalog/bindings",
+      "sha256": "c6ea521fc72e545ee23dac177e3453998be82ea3d27e80e9518b91fb76fcaeed",
+      "package_source": "resources/generated/retail/trade_objects/Pen.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:0A1A1FD6AA08DC5C",
+      "category": "catalog/definitions",
+      "sha256": "77db52cb09f9ecebc0e087aae336e89043b85a0f49022ebc39de9d2d7cc0d3bd",
+      "package_source": "resources/generated/retail/trade_objects/Pen.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:B67B33CFC84C6D10",
+      "category": "models/references",
+      "sha256": "f0e4df4ba170943fa57fe4a039438f312a701202fc237ff93585eadf65e1ceb0",
+      "package_source": "resources/generated/retail/trade_objects/Pen.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:B67B33CFC84C6D10",
+      "category": "models/rig",
+      "sha256": "6b1ae905d91cb22bb0b4290e77ea87eb610f2ef578226c750991d6be8f4c570c",
+      "package_source": "resources/generated/retail/trade_objects/Pen.rig"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/trade_objects"
+}

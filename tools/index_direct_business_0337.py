@@ -1,0 +1,28 @@
+"""Index the verified additive0.33.7 installation and retain predecessor metadata."""
+from pathlib import Path
+import sys,subprocess,shutil,copy
+B=Path(__file__).resolve().parents[1];sys.path[:0]=[str(B),str(B/'tools')]
+from package_direct_business_0337 import O,BASEHASH,VERSION,sha,load,dump,compile_proof,gate_proof,focused_proof
+from dbpf import read_index,read_resource
+from index_pet_shops_0320 import junction
+def main():
+ m=load(O/'candidate/manifest.json');installed=load(O/'candidate/installation.json');assert m['status']=='PASS'and installed['installed_sha256']==m['package_sha256']==sha(installed['installed_package'])and sha(installed['backup'])==BASEHASH
+ compile_proof();gate_proof();focused_proof();r=subprocess.run(['powershell','-NoProfile','-NonInteractive','-Command','if (@(Get-Process TS3,TS3W -ErrorAction SilentlyContinue).Count) { exit 1 }'],capture_output=True);assert r.returncode==0
+ backup=O/'metadata_before';assert not backup.exists();backup.mkdir()
+ for name in ['current_release.json','current_resource_lock.json','asset_views.json']:shutil.copyfile(B/'.project'/name,backup/name)
+ lock=load(B/'.project/current_resource_lock.json');assert lock['version']=='0.33.6'and lock['package_sha256']==BASEHASH
+ old={tuple(r[k]for k in ['type','group','instance']):r for r in lock['resources']};patches={tuple(r[k]for k in ['type','group','instance']):r for r in m['patches']};assert len(old)==5122 and len(patches)==30 and len(set(patches)&set(old))==24 and len(set(patches)-set(old))==6
+ views=load(B/'.project/asset_views.json');prefix='resources/generated/overlays/direct_business_0_33_7/';junction(B/prefix,O,views);rows=[]
+ for e in read_index(O/'candidate/Elanvr_OpenForBusiness_TS3.package'):
+  k=e[:3];raw=read_resource(O/'candidate/Elanvr_OpenForBusiness_TS3.package',e);row=copy.deepcopy(old[k])if k in old else dict(type=k[0],group=k[1],instance=k[2],original_path=None)
+  if k in patches:
+   p=patches[k];assert raw==(O/p['file']).read_bytes()and sha(O/p['file'])==p['sha256'];row.update(path=prefix+p['file'],sha256=p['sha256'],size=len(raw))
+  else:assert row['sha256']==sha(B/row['path'])and row['size']==len(raw)
+  rows.append(row)
+ assert len(rows)==5128;lock.update(version=VERSION,package_sha256=m['package_sha256'],resources=rows)
+ current=load(B/'.project/current_release.json');assert current['version']=='0.33.6';current.update(version=VERSION,assembly_version=VERSION+'.0',candidate=True,package=str(O/'candidate/Elanvr_OpenForBusiness_TS3.package'),sha256=m['package_sha256'],asset_manifest=str(O/'candidate/manifest.json'),installation=installed,resources=5128,sources=210,in_game_tested=False,direct_hiring_status='original_profile_and_accept_reject_pair_relation10_and_single_bonus_approved_pending_native_test',recruitment_age='teen_or_above_with_existing_residential_hidden_role_filters',stock_interactions_status='direct_toggle_price_existing_restock_and_exact_wholesale_amounts_pending_native_test',employee_marker_status='original_mesh_and_colors_native_human_plumbob_slot_offset_pending_visual_test',direct_business_evidence=prefix+'tests/release_verification.json',localization_status='23_STBL_six_hiring_stock_messages_numeric_lookup_preserved')
+ dump(B/'.project/current_release.json',current);dump(B/'.project/current_resource_lock.json',lock);dump(B/'.project/asset_views.json',views);dump(O/'indexed.json',dict(status='PASS',version=VERSION,resources=5128,package_sha256=m['package_sha256'],native_game_tested=False,saves_changed=False))
+ p=B/'README.md';s=p.read_text(encoding='utf8');a=s.index('Entrega actual:');z=s.index('\n',a);s=s[:a]+'Entrega actual: **0.33.7 candidata instalada**, [contratación directa, mercancía e indicadores](docs/CONTRATAR_MERCANCIA_INDICADORES_0_33_7.md). Añade Negocio → Contratar con perfil y escenas originales; mercancía con acciones directas y precio mayorista exacto; esferas con anclaje del plumbob humano. Conserva caja, bolsas y salidas0.33.6. 5128 recursos/210 fuentes/23 idiomas; prueba visual TS3 pendiente.'+s[z:];p.write_text(s,encoding='utf8')
+ with (B/'AGENTS.md').open('a',encoding='utf8')as f:f.write('\n- Desde0.33.7 EmployeeHire usa SocialInteraction.BeginSocialInteraction y receptor propio; cuatro OfferJob originales/dos grafos finitos, una escena y un finish. Oferta de candidato unico en BusinessDialog.OfferJob no sortea ni contrata hasta completar escena. Relacion TS3>=10 y bonus unico+10/-4 autorizados; Social A/B+10/+5 o-4/-8. Confirmar abandono de ocupacion antes del Market.Hire compartido. Revalidar mundo/negocio/cupo y no contratar tras cancelar. Nuevo empleado presente/Unassigned; diferir limpieza del rol de cliente y activacion hasta terminar colas, restaurar carry al rechazar. Elegibilidad TeenOrAbove con residencia y filtros previos. StockControl distingue Toggle/Price directamente; sin menu Gestionar mercancia, bind idempotente, no duplicar precio especializado de PetShopDisplay; bloquear retirada con cesta/devolucion/reserva viva. PetPriceDialog.ShowStock reutiliza panel existente y TicketPriceChoice permite importes exactos por franja; preservar constructor de tres argumentos para entradas/mascotas, respetar BandPercent mayorista y redondeo real. EmployeeMarkers usa RightCarry y offset nativo humano(.097,1.58,-.113), AttachToSlot occupy=false forceBindPose=false; no Head, actor controller ni PlumbBob.Singleton. Conservar modelos/colores/LOD y NPC publicos sin esfera.23STBL extienden6cadenas; localizador seguro0303 intacto. Ver docs/CONTRATAR_MERCANCIA_INDICADORES_0_33_7.md; pruebas locales no certifican render/contactos/guardado TS3.\n')
+ print('Indexed0.33.7; native visual and interaction validation pending.')
+if __name__=='__main__':main()

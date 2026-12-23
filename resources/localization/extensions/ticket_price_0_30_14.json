@@ -1,0 +1,45 @@
+{
+  "source_table": "53545223:FFFFFFFF:00000000000000D8",
+  "resource_sha256": "668232b25df930fecdc25605833b823f6216ba6d5731586a01fedcc3d8e3e2bf",
+  "phrases": {
+    "Precio actual:": 11,
+    "Precio personalizado:": 12,
+    "Personalizar precio": 13,
+    "Aumentar precio": 14,
+    "Disminuir precio": 15,
+    "Precio personalizado": 30
+  },
+  "authored_greek": {
+    "Precio actual:": "Τρέχουσα τιμή:",
+    "Precio personalizado:": "Προσαρμοσμένη τιμή:",
+    "Personalizar precio": "Προσαρμογή τιμής",
+    "Aumentar precio": "Αύξηση τιμής",
+    "Disminuir precio": "Μείωση τιμής",
+    "Precio personalizado": "Προσαρμοσμένη τιμή"
+  },
+  "authored_short_price_label": {
+    "en-US": "Price",
+    "zh-CHS": "价格",
+    "zh-TW": "價格",
+    "cs-CZ": "Cena",
+    "da-DK": "Pris",
+    "nl-NL": "Prijs",
+    "fi-FI": "Hinta",
+    "fr-FR": "Prix",
+    "de-DE": "Preis",
+    "el-GR": "Τιμή",
+    "hu-HU": "Ár",
+    "it-IT": "Prezzo",
+    "ja-JP": "価格",
+    "ko-KR": "가격",
+    "no-NO": "Pris",
+    "pl-PL": "Cena",
+    "pt-PT": "Preço",
+    "pt-BR": "Preço",
+    "ru-RU": "Цена",
+    "es-ES": "Precio",
+    "es-MX": "Precio",
+    "sv-SE": "Pris",
+    "th-TH": "ราคา"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "archive": "20261012_104607_478.zip",
+  "traces": [
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-33__0092F5F4.xml",
+      "version": "0.12.6",
+      "content": "NATIVE; party=3; step=ASSIGNED Eat; actorId=197; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f44915ead0"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-33__A80C79D4.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=3; step=BEGIN Eat; stage=Eating; diner=197"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-33__DF4696B9.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=3; step=BEGIN Seat; stage=Eating; diner=197"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-34__E2D80F37.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=1; step=DONE Seat; stage=Eating; diner=136"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-38__21060193.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=1; step=FAIL Eat; stage=Eating; diner=136"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-38__8AE54DD4.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=3; step=DONE Seat; stage=Eating; diner=197"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-41__2CC95AAA.xml",
+      "version": "0.12.6",
+      "content": "NATIVE; party=1; step=ASSIGNED Eat; actorId=136; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f44916b8b0"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-41__6423722D.xml",
+      "version": "0.12.6",
+      "content": "NATIVE; party=1; step=ASSIGNED Seat; actorId=136; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f44916b8b0"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-41__A222CB70.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=1; step=BEGIN Seat; stage=Eating; diner=136"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-41__CDDB2229.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=1; step=BEGIN Eat; stage=Eating; diner=136"
+    },
+    {
+      "file": "20261012_104607_478/ScriptError_DESKTOP-IS2B3T7__10-12-2026__10-45-42__163F870A.xml",
+      "version": "0.12.6",
+      "content": "RESTAURANT; party=3; step=FAIL Eat; stage=Eating; diner=197"
+    }
+  ],
+  "observed": "Same diners receive simultaneous Seat/Eat while Eating, Seat done then Eat fail.",
+  "source_contract": "Untuned wrappers lack posture preconditions; native Posture.GetTransition falls back to standing. Explicit Sitting added for waits and eat.",
+  "native_game_fix_verified": false
+}

@@ -1,0 +1,143 @@
+{
+  "label": "LoftCounterCorner",
+  "folder": "modules/retail/objects/loft_counter/variants/corner",
+  "business": "retail",
+  "script_class": "LoftShopCounter",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:087338BED88751FF",
+      "category": "textures/specular",
+      "sha256": "e3d7d86bbd61c5f9a873c19fc88b6bd4b5ad709174a04658b707cafae43b45e5",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_087338BED88751FF.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:122DCC7129AD0A38",
+      "category": "textures/diffuse",
+      "sha256": "3012cd7980e93059c0230ea62f99b9584b15aaa59cd1752c715f62c3d2e2d24b",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounterCorner.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:2E06EE1148E493FC",
+      "category": "textures/specular",
+      "sha256": "50497bef49310fca15c231001288686853f3dc4cc06cdbe0effa8c0a24920627",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_2E06EE1148E493FC.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:824CA9EFE3A45C52",
+      "category": "textures/diffuse",
+      "sha256": "1a9323df1928a3f45f65d025684b63c41e8847fb538e7fc007fb1c564ee08e27",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterCorner.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D3D6E44EA9A961ED",
+      "category": "textures/diffuse",
+      "sha256": "a4800633062e75fee1c7b6a80e096fe63134bea24ffd5a31ca7be3ecd8961e72",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterCorner.matched3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D608A65B4BA84B70",
+      "category": "textures/diffuse",
+      "sha256": "d877bb4fdd2999ce34d8e142093a13949c4afa83719ad71a3f19cbbefc284fcd",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterCorner.swatch1.dds"
+    },
+    {
+      "tgi": "01661233:18000001:D183AB372916233A",
+      "category": "models/render",
+      "sha256": "f3195ea86fb8434f3fced50fcfaec44711c49555f4ac4dcd99c1c671c45e7ec0",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounterCorner.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:D183AB372916233A",
+      "category": "models/render",
+      "sha256": "67c1415207bc58a50c2ecf17beea9e088fae94828d74fad1597e503389f1e688",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounterCorner.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:6461241268BB6C35",
+      "category": "catalog/bindings",
+      "sha256": "659166f732cca8da3a6a596de93faa9df0f7a20e7736399f1f9120a6f81c04c3",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounterCorner.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:1E609F3BEA2721BC",
+      "category": "materials/compositors",
+      "sha256": "d9f414e1bd0f10dfcb6a2d3dc74e89603b656d1ab0d80aa7ffb05c199ae38f63",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounterTop.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:6461241268BB6C3A",
+      "category": "catalog/definitions",
+      "sha256": "956c3cd8d62af4e69130420c94adb7d4fb2d3fcf549de137ad316c693b5dcfae",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounterCorner.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:D183AB372916233A",
+      "category": "models/references",
+      "sha256": "dcfa9e19e4b49176ff6debe6078f22e7341f28c6e3f098e4961a46b31f0a48a9",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounterCorner.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:D183AB372916233A",
+      "category": "models/rig",
+      "sha256": "20d9cee70a9ce72fd60c42b374941a7ac41696845427bb7c2d4e77e4cfa10111",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterCorner.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:7605D4E3BACFD92E",
+      "category": "models/placement",
+      "sha256": "88c016bdfdb56a028b2da87a8043be11be68edd0965afe8584797ddfeab73406",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterCorner.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:8881AD7A52176560",
+      "category": "models/placement",
+      "sha256": "e55f620f065992b7fe011ce350be5c4bb297acc1db7c1954f12c0642fcedfbed",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounterCorner.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "122DCC7129AD0A38",
+      "specular_texture": "087338BED88751FF"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "countercommercialloft_counterfinish_green"
+      },
+      "diffuse_texture": "D608A65B4BA84B70",
+      "specular_texture": "2E06EE1148E493FC"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "1": "countercommercialloft_countertop_butcherblock"
+      },
+      "diffuse_texture": "824CA9EFE3A45C52",
+      "specular_texture": "087338BED88751FF"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "countercommercialloft_counterfinish_green",
+        "1": "countercommercialloft_countertop_butcherblock"
+      },
+      "diffuse_texture": "D3D6E44EA9A961ED",
+      "specular_texture": "2E06EE1148E493FC"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/loft_counter/variants/corner/revisions/0.25.2",
+    "manifest": "modules/retail/objects/loft_counter/variants/corner/revisions/0.25.2/manifest.json"
+  }
+}

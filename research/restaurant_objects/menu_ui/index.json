@@ -1,0 +1,922 @@
+[
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA8100",
+    "sha256": "8fa9f92c755d9493c9c2e71543c54be2aced2527919aa4a3b1408baeb7bc2bde",
+    "file": "EP3_00000000ABBA8100.txt",
+    "matches": [
+      "tRect id=0x8bdeffab area=(270,133,271,134) fillcolor=(0,0,0) caption=\"skills popup anchor\" winflag_visible=no winflag_enabled=no winflag_moveable=no winflag_sortable",
+      "latRect id=0x4bdeff00 area=(150,3,407,148) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "id=0x4bdeff0a area=(156,37,237,53) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "0x4bdeff0c area=(156,51,237,67) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "d=0x4bdeff0b area=(156,65,237,81) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "en id=0x4bdeff11 area=(156,79,237,95) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      " id=0x4bdeff12 area=(156,93,237,109) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "4bdeff0f area=(156,107,237,123) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "0x4bdeff09 area=(156,121,237,137) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r",
+      "tn id=0x506e0940 area=(325,3,365,33) fillcolor=(192,192,192) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills\" tipres={7f96c284,00db0012} tipoffsets=(0,0) tipflag=0x01000000 align=center >\r"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "0000000049064820",
+    "sha256": "48026d2b6afcde90ce8960c913260f5e3c2a5a888d2566844b7619f3d3f96b2b",
+    "file": "EP3_0000000049064820.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000CC16A50A",
+    "sha256": "6f008398af01c8b5384b605f39ff4ccdbfb07aec0ce067bf2af23adcea0ca433",
+    "file": "EP3_00000000CC16A50A.txt",
+    "matches": [
+      "IGZWinText area=(27,237,283,257) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x0000b006 area=(60,259,279,275) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b007 area=(60,277,279,293) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b008 area=(60,295,279,311) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b009 area=(60,313,279,329) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "0000000049060004",
+    "sha256": "21aeee1b41bda7af289c793daad03006ee9a649d700ffa155541899efab9a7cf",
+    "file": "EP3_0000000049060004.txt",
+    "matches": [
+      "tn id=0x0000f100 area=(63,26,103,73) fillcolor=(204,204,204) caption=\"food\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "tipsdelay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Food\" tipres={7fa7dc7c,0096005d} tipoffsets=(0,0) tipflag=0x01000000 align=center btnclicksnd=",
+      "=IGZWinBMP id=0x000b1001 area=(71,8,95,46) fillcolor=(0,0,0) caption=\"food icon\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no win",
+      "id=0x000b1000 area=(9,54,59,93) fillcolor=(204,204,204) caption=\"back food\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag_"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "0000000049060005",
+    "sha256": "fd91d0b0f068357d53aaff90b1885f77d4714f333404a63265a8c277b0861a28",
+    "file": "EP3_0000000049060005.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(34,62,54,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(30,62,50,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA4000",
+    "sha256": "30f958cc00a10b785a1d80cb27c4d1633b4a274a0ecc18b8d51456fe30533538",
+    "file": "EP3_00000000ABBA4000.txt",
+    "matches": [
+      "atRect id=0x50983300 area=(68,126,258,252) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "Text iid=IGZWinText area=(-70,-25,230,2) fillcolor=(0,128,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "n id=0x5098330a area=(98,0,179,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x5098330c area=(98,18,179,34) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x5098330b area=(98,36,179,52) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x50983311 area=(98,54,179,70) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "en id=0x50983312 area=(98,72,179,88) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "0x5098330f area=(98,90,179,106) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x50983309 area=(98,108,179,124) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA9500",
+    "sha256": "8fa5d880ea07bfb075eea0c84e487eb29ba6a2c6c0c98e827d64277663e4a911",
+    "file": "EP3_00000000ABBA9500.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(0,113,300,140) fillcolor=(0,128,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "atRect id=0x000000a6 area=(64,139,254,265) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "n id=0x5098330a area=(98,0,179,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x5098330c area=(98,18,179,34) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x5098330b area=(98,36,179,52) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x50983311 area=(98,54,179,70) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "en id=0x50983312 area=(98,72,179,88) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "0x5098330f area=(98,90,179,106) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x50983309 area=(98,108,179,124) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "000000002CB242F8",
+    "sha256": "5a10fb283c2b19f2909bf4345d054034372bb7ed0e74b3e1961d2b4b75936c58",
+    "file": "EP3_000000002CB242F8.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(128,73,238,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(128,68,238,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(21,10,297,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "0000000049065003",
+    "sha256": "ac0d8e0f83b4bb9754baa875615449295b6a0dba5df68ac9f034e15ef3043d2f",
+    "file": "EP3_0000000049065003.txt",
+    "matches": [
+      "n=\"A toddler&apos;s job is growing up, and they have fun learning new skills. Supportive family members help them learn everything they need to know.\" captionres={7f",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "ey study when the meter is full. Having your Sims build the indicated Skills expands the meter, opening up more room to fill with academic activities. Your Sim gets ",
+      "atRect id=0x000000a6 area=(303,32,493,134) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "inBMP id=0xd06e0e90 area=(101,-32,196,108) fillcolor=(0,0,0) caption=\"Skills tab - MIN\" wparam=\"0x0300d422,uint32,1\" winflag_visible=no winflag_enabled=yes winflag_m",
+      "inBMP id=0xd06e0e91 area=(101,-32,196,108) fillcolor=(0,0,0) caption=\"Skills tab - MAX\" wparam=\"0x0300d422,uint32,1\" winflag_visible=yes winflag_enabled=yes winflag_",
+      "ext iid=IGZWinText area=(-10,-29,108,-6) fillcolor=(0,136,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "y=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "elay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "lay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA9000",
+    "sha256": "a0c7c487fce82dbe3961319f76aa05de58341674587ac4ba3c1e536d69801fff",
+    "file": "EP3_00000000ABBA9000.txt",
+    "matches": [
+      "tRect id=0x0000abcd area=(0,0,444,240) fillcolor=(0,0,0) caption=\"Buy Food - Owned Lot\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortabl",
+      "Text iid=IGZWinText area=(208,73,318,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(205,68,315,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(51,10,377,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "000000004906501D",
+    "sha256": "1f2699b9bdfbd814ae14b3f9a264a84689260a9a58c4abdb1f2551ea0e663ca0",
+    "file": "EP3_000000004906501D.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeabl"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "000000004906502F",
+    "sha256": "697cf7c5ddf42abdafc66f7763c185f1ba4059e82b7e1c1726dce5c5a42e574c",
+    "file": "EP3_000000004906502F.txt",
+    "matches": [
+      "0x000000a9 area=(24,153,280,173) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x000000aa area=(57,174,276,190) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ab area=(57,192,276,208) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ac area=(57,210,276,226) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ad area=(57,228,276,244) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000CB980E83",
+    "sha256": "654c320cb33c13438dbe9da3d7041b1555c79cc31c3fa75a5eb92ad5f5960057",
+    "file": "EP3_00000000CB980E83.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000CAFE5020",
+    "sha256": "0b3b987e8b5ce8be1427716355a03b6a28890f080a9b7372701d156a56d83d49",
+    "file": "EP3_00000000CAFE5020.txt",
+    "matches": [
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great dining, and there&apos;s some great dance spots for Sims who l",
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great dining, and there&apos;s some great dance spots for Sims who l"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA9100",
+    "sha256": "3bcd291b7291d8768299e3492898009ed19e6124e500e5d825388af730f41f5b",
+    "file": "EP3_00000000ABBA9100.txt",
+    "matches": [
+      "tRect id=0x0000abcd area=(0,0,444,240) fillcolor=(0,0,0) caption=\"Buy Food - Owned Lot\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA8000",
+    "sha256": "31506e83245fbe1e99b5a87e54f0345cb3683b9599179cbe921df27210710e81",
+    "file": "EP3_00000000ABBA8000.txt",
+    "matches": [
+      "tRect id=0x8bdeffab area=(270,143,271,144) fillcolor=(0,0,0) caption=\"skills popup anchor\" winflag_visible=no winflag_enabled=no winflag_moveable=no winflag_sortable",
+      "latRect id=0x4bdeff00 area=(150,3,337,143) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "ZWinBMP iid=IGZWinBMP area=(108,0,183,140) fillcolor=(0,0,0) caption=\"Skills tab\" wparam=\"0x0300d422,uint32,1\" winflag_visible=no winflag_enabled=yes winflag_moveabl",
+      " id=0x4bdeff0a area=(95,32,176,48) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x4bdeff0c area=(95,46,176,62) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x4bdeff0b area=(95,60,176,76) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x4bdeff11 area=(95,74,176,90) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "n id=0x4bdeff12 area=(95,88,176,104) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "x4bdeff0f area=(95,102,176,118) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x4bdeff09 area=(95,116,176,132) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r",
+      "tn id=0x506e0940 area=(284,4,324,34) fillcolor=(192,192,192) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills\" tipres={7f96c284,00db0012} tipoffsets=(0,0) tipflag=0x01000000 align=center >\r"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000ABBA8009",
+    "sha256": "09f0d489b38b7b8c506942425867ad8012537039afdb472301c618603a792907",
+    "file": "EP3_00000000ABBA8009.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortabl"
+    ]
+  },
+  {
+    "pack": "EP3",
+    "instance": "00000000EECA0025",
+    "sha256": "90dedb749828ed240660228fd5d69377ef53697195308217f6f008d1ac422d97",
+    "file": "EP3_00000000EECA0025.txt",
+    "matches": [
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M",
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "0000000049064820",
+    "sha256": "48026d2b6afcde90ce8960c913260f5e3c2a5a888d2566844b7619f3d3f96b2b",
+    "file": "EP2_0000000049064820.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "00000000CC16A50A",
+    "sha256": "6f008398af01c8b5384b605f39ff4ccdbfb07aec0ce067bf2af23adcea0ca433",
+    "file": "EP2_00000000CC16A50A.txt",
+    "matches": [
+      "IGZWinText area=(27,237,283,257) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x0000b006 area=(60,259,279,275) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b007 area=(60,277,279,293) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b008 area=(60,295,279,311) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000b009 area=(60,313,279,329) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "0000000049060004",
+    "sha256": "f8dde0e77a68758cd63cc05ee37ffe214a97c111006392cefad792bcfbd65838",
+    "file": "EP2_0000000049060004.txt",
+    "matches": [
+      "tn id=0x0000f100 area=(63,26,103,73) fillcolor=(204,204,204) caption=\"food\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "tipsdelay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Food\" tipres={7fa7dc7c,0096005d} tipoffsets=(0,0) tipflag=0x01000000 align=center btnclicksnd=",
+      "=IGZWinBMP id=0x000b1001 area=(71,8,95,46) fillcolor=(0,0,0) caption=\"food icon\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no win",
+      "id=0x000b1000 area=(9,14,59,53) fillcolor=(204,204,204) caption=\"back food\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag_"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "0000000049060005",
+    "sha256": "27f0ccdc7574b53d444252e79865192b5f8b765424c9cf94cc748a5236cf2926",
+    "file": "EP2_0000000049060005.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(34,62,54,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(30,62,50,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "000000002CB242F8",
+    "sha256": "5a10fb283c2b19f2909bf4345d054034372bb7ed0e74b3e1961d2b4b75936c58",
+    "file": "EP2_000000002CB242F8.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(128,73,238,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(128,68,238,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(21,10,297,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "0000000049065003",
+    "sha256": "dbe602317743b747a45b8e320ade33a30ed356a6e1f74a1cd6ba96bcae7fa3d6",
+    "file": "EP2_0000000049065003.txt",
+    "matches": [
+      "n=\"A toddler&apos;s job is growing up, and they have fun learning new skills. Supportive family members help them learn everything they need to know.\" captionres={7f",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "ey study when the meter is full. Having your Sims build the indicated Skills expands the meter, opening up more room to fill with academic activities. Your Sim gets ",
+      "latRect id=0x000000a6 area=(303,6,493,132) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "y=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "elay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "lay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "000000004906501D",
+    "sha256": "1f2699b9bdfbd814ae14b3f9a264a84689260a9a58c4abdb1f2551ea0e663ca0",
+    "file": "EP2_000000004906501D.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeabl"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "000000004906502F",
+    "sha256": "697cf7c5ddf42abdafc66f7763c185f1ba4059e82b7e1c1726dce5c5a42e574c",
+    "file": "EP2_000000004906502F.txt",
+    "matches": [
+      "0x000000a9 area=(24,153,280,173) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x000000aa area=(57,174,276,190) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ab area=(57,192,276,208) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ac area=(57,210,276,226) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000ad area=(57,228,276,244) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "00000000CB980E83",
+    "sha256": "df452f9f8d41c3c4ee5d3b04c3cc9b9a305783c7a2682aab16635ad08b1c987d",
+    "file": "EP2_00000000CB980E83.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "00000000CAFE5020",
+    "sha256": "9f2cd68556be62710090e5e29b8f9cf6a39513b3bce246db1f476e43d4098423",
+    "file": "EP2_00000000CAFE5020.txt",
+    "matches": [
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great Dining, and there&apos;s some great dance spots for Sims who l",
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great Dining, and there&apos;s some great dance spots for Sims who l"
+    ]
+  },
+  {
+    "pack": "EP2",
+    "instance": "00000000EECA0025",
+    "sha256": "90dedb749828ed240660228fd5d69377ef53697195308217f6f008d1ac422d97",
+    "file": "EP2_00000000EECA0025.txt",
+    "matches": [
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M",
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA8100",
+    "sha256": "8fa9f92c755d9493c9c2e71543c54be2aced2527919aa4a3b1408baeb7bc2bde",
+    "file": "EP9_00000000ABBA8100.txt",
+    "matches": [
+      "tRect id=0x8bdeffab area=(270,133,271,134) fillcolor=(0,0,0) caption=\"skills popup anchor\" winflag_visible=no winflag_enabled=no winflag_moveable=no winflag_sortable",
+      "latRect id=0x4bdeff00 area=(150,3,407,148) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "id=0x4bdeff0a area=(156,37,237,53) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "0x4bdeff0c area=(156,51,237,67) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "d=0x4bdeff0b area=(156,65,237,81) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "en id=0x4bdeff11 area=(156,79,237,95) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      " id=0x4bdeff12 area=(156,93,237,109) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "4bdeff0f area=(156,107,237,123) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "0x4bdeff09 area=(156,121,237,137) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r",
+      "tn id=0x506e0940 area=(325,3,365,33) fillcolor=(192,192,192) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills\" tipres={7f96c284,00db0012} tipoffsets=(0,0) tipflag=0x01000000 align=center >\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ACDC5000",
+    "sha256": "595aa41d0f8372d36fea40678825bd72ee4908a89f6371fafc3678fc6dffbb73",
+    "file": "EP9_00000000ACDC5000.txt",
+    "matches": [
+      "ere they can learn about local culture and customs, sample unique new foods or relax in exotic locales. Travel with family or friends and save simoleons by staying ",
+      "ere they can learn about local culture and customs, sample unique new foods or relax in exotic locales. Travel with family or friends and save simoleons by staying "
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "0000000049064820",
+    "sha256": "802525c5533c82ccb444243ee8e06d5a24f6d20d7b1d70bc2cd87afed982a23b",
+    "file": "EP9_0000000049064820.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000CC16A50A",
+    "sha256": "dd4863601247ceb7c57e9c3d82a5a30ab2d7fc3b6c36af9d8b0e0d2144ac235b",
+    "file": "EP9_00000000CC16A50A.txt",
+    "matches": [
+      "IGZWinText area=(27,237,283,257) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x0000ba06 area=(60,259,279,275) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000ba07 area=(60,277,279,293) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000ba08 area=(60,295,279,311) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x0000ba09 area=(60,313,279,329) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000FEEDEABF",
+    "sha256": "242314781c4f6de5a94d532a53e89772bb1959133e164e3fd4fab2c4af589cbf",
+    "file": "EP9_00000000FEEDEABF.txt",
+    "matches": [
+      "inText id=0x0000a000 area=(31,53,237,89) fillcolor=(0,128,0) caption=\"Food in Inventory\" captionres={7f96c284,00ee0002} winflag_visible=yes winflag_enabled=yes winf",
+      "=0x0000b000 area=(313,53,520,83) fillcolor=(0,128,0) caption=\"Stocked Food\" captionres={7f96c284,00ee0003} winflag_visible=yes winflag_enabled=yes winflag_moveable=",
+      " id=0x0000d000 area=(22,14,529,42) fillcolor=(0,128,0) caption=\"Stock Food\" captionres={7f96c284,00ee0001} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "0000000049060004",
+    "sha256": "c0b1796b57da4c2c03eeec37751740c0d666d3a02f2ecd33e11f5aa7df21451a",
+    "file": "EP9_0000000049060004.txt",
+    "matches": [
+      "tn id=0x0000f100 area=(63,26,103,73) fillcolor=(204,204,204) caption=\"food\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "tipsdelay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Food\" tipres={7fa7dc7c,0096005d} tipoffsets=(0,0) tipflag=0x01000000 align=center btnclicksnd=",
+      "=IGZWinBMP id=0x000b1001 area=(71,8,95,46) fillcolor=(0,0,0) caption=\"food icon\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no win",
+      "id=0x000b1000 area=(9,54,59,93) fillcolor=(204,204,204) caption=\"back food\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag_"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "0000000049060005",
+    "sha256": "79ba0e8d95d567dcb6db49aa652009734eaae9ad205ee3a890ca224a78df085a",
+    "file": "EP9_0000000049060005.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(34,62,54,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "Btn id=0x57defbf4 area=(30,62,50,87) fillcolor=(204,204,204) caption=\"Skills and Major\" captionres={7f96c284,00c8001d} wparam=\"0x030000f0,string,currentNeighborhoodt",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills and Major\" tipres={7f96c284,00c8001d} tipoffsets=(0,0) tipflag=0x01000000 align=center b"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000FEEDBAA5",
+    "sha256": "9cf69397088ca487fef115da13fa35b2da5bf0509db00c4eb0fff911b26a2685",
+    "file": "EP9_00000000FEEDBAA5.txt",
+    "matches": [
+      "ace. Furthermore, don&apos;t expect them to tolerate a dirty or cheap food bowl.|||0xcb980e90\" tipres={7f549c7f,009a0014} tipoffsets=(0,0) tipflag=0x01000000 align="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA4000",
+    "sha256": "30f958cc00a10b785a1d80cb27c4d1633b4a274a0ecc18b8d51456fe30533538",
+    "file": "EP9_00000000ABBA4000.txt",
+    "matches": [
+      "atRect id=0x50983300 area=(68,126,258,252) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "Text iid=IGZWinText area=(-70,-25,230,2) fillcolor=(0,128,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "n id=0x5098330a area=(98,0,179,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x5098330c area=(98,18,179,34) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x5098330b area=(98,36,179,52) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x50983311 area=(98,54,179,70) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "en id=0x50983312 area=(98,72,179,88) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "0x5098330f area=(98,90,179,106) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x50983309 area=(98,108,179,124) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA9500",
+    "sha256": "8fa5d880ea07bfb075eea0c84e487eb29ba6a2c6c0c98e827d64277663e4a911",
+    "file": "EP9_00000000ABBA9500.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(0,113,300,140) fillcolor=(0,128,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "atRect id=0x000000a6 area=(64,139,254,265) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "n id=0x5098330a area=(98,0,179,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x5098330c area=(98,18,179,34) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x5098330b area=(98,36,179,52) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x50983311 area=(98,54,179,70) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "en id=0x50983312 area=(98,72,179,88) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "0x5098330f area=(98,90,179,106) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x50983309 area=(98,108,179,124) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000002CB242F8",
+    "sha256": "5a10fb283c2b19f2909bf4345d054034372bb7ed0e74b3e1961d2b4b75936c58",
+    "file": "EP9_000000002CB242F8.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(128,73,238,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(128,68,238,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(21,10,297,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000DAFEAA01",
+    "sha256": "212ff1522480d1b302dfeefc4cb72437077af81911a1b9bf49c0e2ac4724f11b",
+    "file": "EP9_00000000DAFEAA01.txt",
+    "matches": [
+      "inText id=0x0000a000 area=(31,53,237,89) fillcolor=(0,128,0) caption=\"Food in Inventory\" captionres={7f96c284,00ee0002} winflag_visible=yes winflag_enabled=yes winf",
+      "=0x0000b000 area=(313,53,520,83) fillcolor=(0,128,0) caption=\"Stocked Food\" captionres={7f96c284,00ee0003} winflag_visible=yes winflag_enabled=yes winflag_moveable=",
+      " id=0x0000d000 area=(22,14,529,42) fillcolor=(0,128,0) caption=\"Stock Food\" captionres={7f96c284,00ee0001} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000000BB40013",
+    "sha256": "e0f467fc63450e602aa3e6f9c2008df8c576ad01e2a3a4940f601584ddadc838",
+    "file": "EP9_000000000BB40013.txt",
+    "matches": [
+      "y=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000000BB4001A",
+    "sha256": "947ac4965369ef568e1acff17f46aa7bce88e6457a5f9154265d04cca903a26d",
+    "file": "EP9_000000000BB4001A.txt",
+    "matches": [
+      "r they\u00e2\u20ac\u2122re drawn to the arts, can\u00e2\u20ac\u2122t stop dancing, passionate about food, or fascinated by science, they\u00e2\u20ac\u2122re sure to discover a field they adore. So dabble in a "
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000000BB4001C",
+    "sha256": "0d1f7c5c1b3a288cae05e9db236bc1812d7b1e9a81e8ea1d2fabb37dfe0b4214",
+    "file": "EP9_000000000BB4001C.txt",
+    "matches": [
+      "=0x00002003 area=(75,56,325,86) fillcolor=(0,128,0) caption=\"Select a Dish\" captionres={7fa7dc7c,bb410014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "0000000049065003",
+    "sha256": "81c2b3d0422abf0f8dacb55b7e6610f1b3e41e9c6f7566c1fba6a762101841cd",
+    "file": "EP9_0000000049065003.txt",
+    "matches": [
+      "n=\"A toddler&apos;s job is growing up, and they have fun learning new skills. Supportive family members help them learn everything they need to know.\" captionres={7f",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "ey study when the meter is full. Having your Sims build the indicated Skills expands the meter, opening up more room to fill with academic activities. Your Sim gets ",
+      "atRect id=0x000000a6 area=(303,32,493,134) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "inBMP id=0xd06e0e90 area=(101,-32,196,108) fillcolor=(0,0,0) caption=\"Skills tab - MIN\" wparam=\"0x0300d422,uint32,1\" winflag_visible=no winflag_enabled=yes winflag_m",
+      "inBMP id=0xd06e0e91 area=(101,-32,196,108) fillcolor=(0,0,0) caption=\"Skills tab - MAX\" wparam=\"0x0300d422,uint32,1\" winflag_visible=yes winflag_enabled=yes winflag_",
+      "ext iid=IGZWinText area=(-10,-29,108,-6) fillcolor=(0,136,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "y=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "elay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "lay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA9000",
+    "sha256": "a0c7c487fce82dbe3961319f76aa05de58341674587ac4ba3c1e536d69801fff",
+    "file": "EP9_00000000ABBA9000.txt",
+    "matches": [
+      "tRect id=0x0000abcd area=(0,0,444,240) fillcolor=(0,0,0) caption=\"Buy Food - Owned Lot\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortabl",
+      "Text iid=IGZWinText area=(208,73,318,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(205,68,315,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(51,10,377,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000004906501D",
+    "sha256": "1f2699b9bdfbd814ae14b3f9a264a84689260a9a58c4abdb1f2551ea0e663ca0",
+    "file": "EP9_000000004906501D.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeabl"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "000000004906502F",
+    "sha256": "27c61f98b9f5e217db2a2c3c3244305f5790a317194e09aab49feb759315bb26",
+    "file": "EP9_000000004906502F.txt",
+    "matches": [
+      "0x000000b1 area=(24,153,280,173) fillcolor=(0,128,0) caption=\"Focused Skills\" captionres={7f96c284,00c90006} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "Text id=0x000000b2 area=(57,174,276,190) fillcolor=(0,128,0) caption=\"Skill 1\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000b3 area=(57,192,276,208) fillcolor=(0,128,0) caption=\"Skill 2\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000b4 area=(57,210,276,226) fillcolor=(0,128,0) caption=\"Skill 3\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl",
+      "Text id=0x000000b5 area=(57,228,276,244) fillcolor=(0,128,0) caption=\"Skill 4\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfl"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000FEED2000",
+    "sha256": "a0df7e1902c2a414685a6f6d80e517a3c403570ed060a992e6b723b90f2a16b8",
+    "file": "EP9_00000000FEED2000.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000FEED2008",
+    "sha256": "266680b9d8eb31f641b3f635bde5ecd699d7e7a861ed9bd11ea476ae9c1d6e39",
+    "file": "EP9_00000000FEED2008.txt",
+    "matches": [
+      "ace. Furthermore, don&apos;t expect them to tolerate a dirty or cheap food bowl.\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000CB980E83",
+    "sha256": "654c320cb33c13438dbe9da3d7041b1555c79cc31c3fa75a5eb92ad5f5960057",
+    "file": "EP9_00000000CB980E83.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000CAFE5020",
+    "sha256": "0b3b987e8b5ce8be1427716355a03b6a28890f080a9b7372701d156a56d83d49",
+    "file": "EP9_00000000CAFE5020.txt",
+    "matches": [
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great dining, and there&apos;s some great dance spots for Sims who l",
+      "the new hot spot where your Sims can cut loose and party all night!!  Food-loving Sims can find great dining, and there&apos;s some great dance spots for Sims who l"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA9100",
+    "sha256": "3bcd291b7291d8768299e3492898009ed19e6124e500e5d825388af730f41f5b",
+    "file": "EP9_00000000ABBA9100.txt",
+    "matches": [
+      "tRect id=0x0000abcd area=(0,0,444,240) fillcolor=(0,0,0) caption=\"Buy Food - Owned Lot\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000FEEDCA07",
+    "sha256": "d714644d15d30c4b66d6f755d0f9dd8c362ea36cc8a9e9fdf2d2a787ed308940",
+    "file": "EP9_00000000FEEDCA07.txt",
+    "matches": [
+      "ace. Furthermore, don&apos;t expect them to tolerate a dirty or cheap food bowl.|||0xcb980e90\" tipres={7f549c7f,009a0014} tipoffsets=(0,0) tipflag=0x01000000 align="
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000C11F0006",
+    "sha256": "556a0b4b5b0d6c869f3ebf44b9aced1ac5720b63d46d03c481d71b7e86d6f57f",
+    "file": "EP9_00000000C11F0006.txt",
+    "matches": [
+      "atRect id=0x50983300 area=(68,126,296,252) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winfla",
+      "Text iid=IGZWinText area=(-70,-5,230,22) fillcolor=(0,128,0) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      " id=0x5098330a area=(138,0,219,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "0x5098330c area=(138,18,219,34) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "d=0x5098330b area=(138,36,219,52) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "en id=0x50983311 area=(138,54,219,70) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "n id=0x50983312 area=(138,72,219,88) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "x5098330f area=(138,90,219,106) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "0x50983309 area=(138,108,219,124) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000C11F0008",
+    "sha256": "73c714c5cfad206b6067dc6a7aba8490ddcc8805c3410c0c3489020384fbf99d",
+    "file": "EP9_00000000C11F0008.txt",
+    "matches": [
+      "d=0x00001001 area=(125,81,253,107) fillcolor=(0,128,0) caption=\"Magic Skill\" captionres={7fa7dc7c,03210009} winflag_visible=yes winflag_enabled=yes winflag_moveable=",
+      " id=0x5098330a area=(263,87,344,103) fillcolor=(0,0,0) caption=\"magic skill level\" wparam=\"0x030092ac,bool,1\" winflag_visible=yes winflag_enabled=yes winflag_moveabl"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000C11F0020",
+    "sha256": "a67926423276dd5ecad7c40db848ff920f62960a9a78cdefff5fe28cba58f973",
+    "file": "EP9_00000000C11F0020.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA8000",
+    "sha256": "31506e83245fbe1e99b5a87e54f0345cb3683b9599179cbe921df27210710e81",
+    "file": "EP9_00000000ABBA8000.txt",
+    "matches": [
+      "tRect id=0x8bdeffab area=(270,143,271,144) fillcolor=(0,0,0) caption=\"skills popup anchor\" winflag_visible=no winflag_enabled=no winflag_moveable=no winflag_sortable",
+      "latRect id=0x4bdeff00 area=(150,3,337,143) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sortable=no winflag",
+      "ZWinBMP iid=IGZWinBMP area=(108,0,183,140) fillcolor=(0,0,0) caption=\"Skills tab\" wparam=\"0x0300d422,uint32,1\" winflag_visible=no winflag_enabled=yes winflag_moveabl",
+      " id=0x4bdeff0a area=(95,32,176,48) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "=0x4bdeff0c area=(95,46,176,62) fillcolor=(0,0,0) caption=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "id=0x4bdeff0b area=(95,60,176,76) fillcolor=(0,0,0) caption=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "Gen id=0x4bdeff11 area=(95,74,176,90) fillcolor=(0,0,0) caption=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "n id=0x4bdeff12 area=(95,88,176,104) fillcolor=(0,0,0) caption=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "x4bdeff0f area=(95,102,176,118) fillcolor=(0,0,0) caption=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=0x4bdeff09 area=(95,116,176,132) fillcolor=(0,0,0) caption=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r",
+      "tn id=0x506e0940 area=(284,4,324,34) fillcolor=(192,192,192) caption=\"Skills\" captionres={7f96c284,00db0012} winflag_visible=yes winflag_enabled=yes winflag_moveable",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills\" tipres={7f96c284,00db0012} tipoffsets=(0,0) tipflag=0x01000000 align=center >\r"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000ABBA8009",
+    "sha256": "09f0d489b38b7b8c506942425867ad8012537039afdb472301c618603a792907",
+    "file": "EP9_00000000ABBA8009.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sortabl"
+    ]
+  },
+  {
+    "pack": "EP9",
+    "instance": "00000000EECA0025",
+    "sha256": "8ee7729a28262d556e43ee27af8f50db7d2848af914fb69b6c898e6e23ddae85",
+    "file": "EP9_00000000EECA0025.txt",
+    "matches": [
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M",
+      "You may include materials created with the Tools &amp; Materials on your personal noncommercial website f",
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M",
+      "You may include materials created with the Tools &amp; Materials on your personal noncommercial website f"
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "0000000049065003",
+    "sha256": "5e8e040bd047aa6322c8955ceaa911a6fbb7e403a08b4e31f3a9fe2f4b40d0af",
+    "file": "Base_0000000049065003.txt",
+    "matches": [
+      "n=\"A toddler&apos;s job is growing up, and they have fun learning new skills. Supportive family members help them learn everything they need to know.\" captionres={7f",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "y|This is your Sims&apos; daily pay. It&apos;s quite handy for buying food, purchasing items for the home, hiring service people, and most importantly, paying the b",
+      "latRect id=0x000000a6 area=(303,6,493,132) fillcolor=(0,0,0) caption=\"Skills\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no winfla",
+      "y=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Mechanical Skill|Being handy around the house can save money in expensive repair costs and allows your Sim",
+      " to advance in certain careers. Sims can improve this skill by studying do-it-yourself books from a bookshelf or by repairing broken items at home.\r",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Charisma Skill|Sims know that good communication, public speaking ability and confidence are essential s",
+      "uld spend some time practicing in front of any mirror to improve this skill. Nice, outgoing Sims are especially good at building charisma.\r",
+      "elay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Body Skill|Strength, dexterity and speed can be improved by swimming or working out on the exercise ",
+      "machine. Keep your Sim in shape and their body skill will be especially valuable in the Athletic or Military career tracks. Active Sims can bu",
+      "ild this skill more quickly than others.\r",
+      "lay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Logic Skill|Logic combines deduction and organization ability. Sims can play chess or use the telesco",
+      "pe to improve this skill which will be useful in the Medicine and Science career tracks. This is a good skill for ",
+      "o tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Creativity Skill|Let your Sims try a hand at painting and playing the piano to improve their creativity; i",
+      "t can play an important part in many different career tracks. This skill includes artistic and musical ability as well as the potential for invention. A light-hea",
+      "=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Cleaning Skill|It goes without saying that a clean house is a happy house, but Sims should work on their",
+      "quicker and easier. They can tidy up around the house to improve this skill; it comes most naturally to neater Sims.\r",
+      "n id=0x4bdeff01 area=(98,0,179,16) fillcolor=(0,0,0) caption=\"Cooking Skill|Sims that keep reading and cooking to build this skill will be surprised by how much more"
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "000000004906501D",
+    "sha256": "1f2699b9bdfbd814ae14b3f9a264a84689260a9a58c4abdb1f2551ea0e663ca0",
+    "file": "Base_000000004906501D.txt",
+    "matches": [
+      "inText id=0x000000a1 area=(13,11,394,34) fillcolor=(0,128,0) caption=\"Skill Name\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no wi",
+      "nText id=0x000000a2 area=(92,35,315,111) fillcolor=(0,128,0) caption=\"Skill Description\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeabl"
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "000000002CB242F8",
+    "sha256": "a0aa791d7696a16cb4dc770af343c57aaad40fa90baf353ff335390f80d7d115",
+    "file": "Base_000000002CB242F8.txt",
+    "matches": [
+      "Text iid=IGZWinText area=(128,73,238,91) fillcolor=(0,128,0) caption=\"Food Units\" captionres={7fa7dc7c,008d0003} winflag_visible=no winflag_enabled=yes winflag_move",
+      "Text iid=IGZWinText area=(128,68,238,96) fillcolor=(0,128,0) caption=\"Food Cost\" captionres={7fa7dc7c,008d0012} winflag_visible=yes winflag_enabled=yes winflag_move",
+      "t iid=IGZWinText area=(21,10,297,37) fillcolor=(0,128,0) caption=\"Buy Food\" captionres={7fa7dc7c,008d0014} winflag_visible=yes winflag_enabled=yes winflag_moveable="
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "0000000049064820",
+    "sha256": "805e52033c8ca054295cfee8559fb277488f08b4e657cd67e1bc33b9bd6ff828",
+    "file": "Base_0000000049064820.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "0000000049060004",
+    "sha256": "d6738686da0220b8a3ba20dac3931bec846861f3f55e7ab96bc7be8374b9a847",
+    "file": "Base_0000000049060004.txt",
+    "matches": [
+      "tn id=0x0000f100 area=(63,26,103,73) fillcolor=(204,204,204) caption=\"food\" winflag_visible=yes winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no winflag",
+      "tipsdelay=no tipstimeout=no style=standard gutters=(0,0,0,0) tiptext=\"Food\" tipres={7fa7dc7c,0096005d} tipoffsets=(0,0) tipflag=0x01000000 align=center btnclicksnd=",
+      "=IGZWinBMP id=0x000b1001 area=(71,8,95,46) fillcolor=(0,0,0) caption=\"food icon\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no win",
+      "id=0x000b1000 area=(9,14,59,53) fillcolor=(204,204,204) caption=\"back food\" winflag_visible=no winflag_enabled=yes winflag_moveable=yes winflag_sizeable=no winflag_"
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "0000000049060005",
+    "sha256": "e8963633e6d254509596b84ced17014441524acbef9a1d2d721de9d72e937834",
+    "file": "Base_0000000049060005.txt",
+    "matches": [
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente",
+      "s tipsdelay=no tipstimeout=no style=toggle gutters=(0,0,0,0) tiptext=\"Skills &amp; Career\" tipres={7f96c284,00860003} tipoffsets=(0,0) tipflag=0x01000000 align=cente"
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "00000000CB980E83",
+    "sha256": "802a95d136dd6b34d3e8f9fe0c1d121a67baca32ce16544fcdf2e22ffaeb96ef",
+    "file": "Base_00000000CB980E83.txt",
+    "matches": [
+      "t=\"Active|Active Sims are almost always on the move but need a lot of food and sleep to keep up their hectic pace. They&apos;re apt to be happiest while breaking a "
+    ]
+  },
+  {
+    "pack": "Base",
+    "instance": "00000000EECA0025",
+    "sha256": "90dedb749828ed240660228fd5d69377ef53697195308217f6f008d1ac422d97",
+    "file": "Base_00000000EECA0025.txt",
+    "matches": [
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M",
+      "ogos, or alter or remove any of EA\u00e2\u20ac\u2122s trademark or copyright notices included in or with the Tools &amp; Materials or EA\u00e2\u20ac\u2122s products. Your right to use Tools &amp; M"
+    ]
+  }
+]

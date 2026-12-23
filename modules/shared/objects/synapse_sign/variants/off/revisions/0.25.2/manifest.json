@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/shared/objects/synapse_sign/variants/off/revisions/0.25.1",
+    "manifest": "modules/shared/objects/synapse_sign/variants/off/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:F50198A425F42FC3",
+      "file": "assets/SynapseSignOff_0333406C_00000000_F50198A425F42FC3.xml",
+      "sha256": "ddd1831bbe99c8fb17e4f00c7e678532bab9426091d0ca33665e0b450863dc74"
+    },
+    {
+      "tgi": "319E4F1D:00000000:3161FF240A156603",
+      "file": "assets/SynapseSignOff_319E4F1D_00000000_3161FF240A156603.objd",
+      "sha256": "795bc5c9d47a43edbfaed6861274d6fff41aa6e9e0154e8a2e3c28a5c962083b"
+    },
+    {
+      "tgi": "033A1435:2B03DA6D:2E681E14DCC423DE",
+      "file": "assets/SynapseSignOff_033A1435_2B03DA6D_2E681E14DCC423DE.txtc",
+      "sha256": "8bf19badfd18a9f985e3ee5977e92425ef45b2cac02dc4f9988b09e3222b3b8e"
+    },
+    {
+      "tgi": "033A1435:2B03DA6D:9BD8A07B7A03B6B5",
+      "file": "assets/SynapseSignOff_033A1435_2B03DA6D_9BD8A07B7A03B6B5.txtc",
+      "sha256": "8bf19badfd18a9f985e3ee5977e92425ef45b2cac02dc4f9988b09e3222b3b8e"
+    },
+    {
+      "tgi": "0341ACC9:2B03DA6D:4644F851DF17C4D0",
+      "file": "assets/SynapseSignOff_0341ACC9_2B03DA6D_4644F851DF17C4D0.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

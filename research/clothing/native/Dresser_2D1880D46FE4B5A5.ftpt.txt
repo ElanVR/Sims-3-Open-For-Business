@@ -1,0 +1,68 @@
+s3pi.GenericRCOLResource.FTPT
+Tag : System.String
+ResourceType : System.UInt32
+Version : System.UInt32
+FootprintAreas : s3pi.GenericRCOLResource.FTPT+AreaList
+SlotAreas : s3pi.GenericRCOLResource.FTPT+AreaList
+Value : System.String
+ParentTGIBlocks : s3pi.Interfaces.DependentList`1[[s3pi.Interfaces.TGIBlock, s3pi.Interfaces, Version=1705.20.1719.31187, Culture=neutral, PublicKeyToken=null]]
+ContentFields : System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+RecommendedApiVersion : System.Int32
+Stream : System.IO.Stream
+AsBytes : System.Byte[]
+Data : System.IO.BinaryReader
+RequestedApiVersion : System.Int32
+Item : s3pi.Interfaces.TypedValue
+Version: 0x00000006
+--- AreaList: FootprintAreas (0x3) ---
+--- FootprintAreas[0] ---
+   Name: 0x909E52F6
+   Priority: 0x00
+   AreaTypeFlags: 0x00000006 (ForPathing, IsEnabled)
+   --- PolygonPointList: ClosedPolygon (0x4) ---
+      [0]: [X: -0.925003] [Z: -0.424869]
+      [1]: [X: -0.925003] [Z: 0.235131]
+      [2]: [X: 0.924999] [Z: 0.235131]
+      [3]: [X: 0.924999] [Z: -0.424869]
+   ---
+   AllowIntersectionFlags: 0x00000000 (None)
+   SurfaceTypeFlags: 0x00000003 (Terrain, Floor)
+   SurfaceAttributeFlags: 0x00000003 (Inside, Outside)
+   LevelOffset: 0x00
+   Lower: [X: -0.925003] [Z: -0.424869]
+   Upper: [X: 0.924999] [Z: 0.235131]
+--- FootprintAreas[1] ---
+   Name: 0x6DF0AFE0
+   Priority: 0x00
+   AreaTypeFlags: 0x00000005 (ForPlacement, IsEnabled)
+   --- PolygonPointList: ClosedPolygon (0x4) ---
+      [0]: [X: -0.925003] [Z: -0.424868]
+      [1]: [X: -0.925] [Z: 0.567528]
+      [2]: [X: 0.925] [Z: 0.567528]
+      [3]: [X: 0.924999] [Z: -0.424868]
+   ---
+   AllowIntersectionFlags: 0x00000000 (None)
+   SurfaceTypeFlags: 0x00000003 (Terrain, Floor)
+   SurfaceAttributeFlags: 0x00000003 (Inside, Outside)
+   LevelOffset: 0x00
+   Lower: [X: -0.925003] [Z: -0.424868]
+   Upper: [X: 0.925] [Z: 0.567528]
+--- FootprintAreas[2] ---
+   Name: 0xD48CB336
+   Priority: 0x00
+   AreaTypeFlags: 0x00000002 (ForPathing)
+   --- PolygonPointList: ClosedPolygon (0x4) ---
+      [0]: [X: -0.925003] [Z: 0.235916]
+      [1]: [X: -0.925] [Z: 0.567528]
+      [2]: [X: 0.925] [Z: 0.567528]
+      [3]: [X: 0.924999] [Z: 0.235916]
+   ---
+   AllowIntersectionFlags: 0x00000000 (None)
+   SurfaceTypeFlags: 0x00000003 (Terrain, Floor)
+   SurfaceAttributeFlags: 0x00000003 (Inside, Outside)
+   LevelOffset: 0x00
+   Lower: [X: -0.925003] [Z: 0.235916]
+   Upper: [X: 0.925] [Z: 0.567528]
+---
+--- AreaList: SlotAreas (0x0) ---
+---

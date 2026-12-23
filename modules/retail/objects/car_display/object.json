@@ -1,0 +1,92 @@
+{
+  "label": "CarDisplay",
+  "folder": "modules/retail/objects/car_display",
+  "business": "retail",
+  "script_class": "CarDisplay",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:324BC09A1CB6D1AA",
+      "category": "textures/specular",
+      "sha256": "44ec23a214a97dc1173fbc5c44fe837f495d6e6fdf5fe2dd9217d073ad38d077",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_324BC09A1CB6D1AA.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:886C25440CC8BA62",
+      "category": "textures/diffuse",
+      "sha256": "8d17d28171e24d4debfccffdd934f04a46f7dd57c668ae3102c8bb6573b8d883",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/886C25440CC8BA62.dds"
+    },
+    {
+      "tgi": "01661233:18000001:F20A7B1EDFF6870C",
+      "category": "models/render",
+      "sha256": "8488bf0e86e41fdb81b364d9de85af4348026d8b71ad287c82c51a24dc13cbe3",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/CarDisplay.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:F20A7B1EDFF6870C",
+      "category": "models/render",
+      "sha256": "e7476c15586f5c530db8ad76240e2e3d93026f4540e135b3840123c79bbfce36",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/CarDisplay.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:76D39540C420C867",
+      "category": "catalog/bindings",
+      "sha256": "cbff287cb0defe976d39c1910c189ed084ef0013dd4d74664dd0f00a9ecc4310",
+      "package_source": "resources/generated/retail/commercial_objects/CarDisplay.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:E72463CF7BF96C78",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:76D39540C420C868",
+      "category": "catalog/definitions",
+      "sha256": "50ec79908f16d1233bb65dbbdebc615c2ff8ff18ca8f6892d74865de6aae7a0b",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/CarDisplay.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:F20A7B1EDFF6870C",
+      "category": "models/references",
+      "sha256": "8c51196dd239d73b595a0001039cba05cefb0ce3ded73c76bb7cad259af4c7cd",
+      "package_source": "resources/generated/retail/commercial_objects/CarDisplay.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:F20A7B1EDFF6870C",
+      "category": "models/rig",
+      "sha256": "bb0c4b316085061d7b138e4d391356e25ed9a3846a565010458226cbcf093a3c",
+      "package_source": "resources/generated/retail/car_display_fix/CarDisplay.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:3C572172448957A8",
+      "category": "models/placement",
+      "sha256": "d611e08e42b7b68bf19afa05a895a445d759cc9306ada01b7165203bc6fefd9c",
+      "package_source": "resources/generated/retail/car_display_fix/CarDisplay.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:7A702DB496D958B2",
+      "category": "models/placement",
+      "sha256": "84001a0565d2953c839fbd209f8426f5db108819a8ec4a884fac4629d4f0d1bb",
+      "package_source": "resources/generated/retail/commercial_objects/CarDisplay.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "886C25440CC8BA62",
+      "specular_texture": "324BC09A1CB6D1AA"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.4",
+    "folder": "modules/retail/objects/car_display/revisions/0.25.4",
+    "manifest": "modules/retail/objects/car_display/revisions/0.25.4/manifest.json"
+  }
+}

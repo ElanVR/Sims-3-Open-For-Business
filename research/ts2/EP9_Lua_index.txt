@@ -1,0 +1,561 @@
+TriggerJealousy
+Temperature - Get Weather Mod
+ShoppingSetPriceOfEverything
+PetsFreeWillOn
+GetConstantEdith
+Tokens_Neighbor_RemoveToken
+DecrementVoodooUsageToken
+HidingFunctions
+FindBestRegister
+Attraction
+Tokens_Object_RemoveToken
+Business - Set Customer Loyalty Star Level
+Tokens_Neighbor_SetToken_ValueAtIndex
+STRtoBuyBar
+Learned Behaviors - Get Most Recent
+NPC - Get Outfit GUID for Type in T[0,1]
+Apartment - BaseLot - UpdateObjects
+Pond Frozen State - Set
+Display Case - Message Register
+Business - Create Business
+DeleteSong
+Season - Days Standard - Set
+CreateCustomerInfoTable
+Learned Behaviors - Set Most Recent
+ShoppingGetPriceByPercent
+Weather - Sky Clarity - Set
+CustomStation_StartStation
+TestSittingPlacement
+Money - Add
+Weather - Accumulation Level - Get
+MotiveAndSkillIndex
+BugCollectingRandomBugInCategory
+KissingPointsUnlockScript
+InitHobbyValues
+IdExistInArray
+SetNameFromStringset
+SetupDefaultLTA
+GetRandomAccessibleLocationFromObject
+spellsManageReagents
+DanceCompetitionAddContestant
+Vacation - AnyVacationNeighborhoodAssociated
+getSpellAlignment
+Season - Days Additional - Get
+Vacation - CreateVacationParty
+Shop2ShoppingMoitve
+SimOnTopOfMe
+Vacation - VacationGlobals
+SetRoommateId
+BFF - InitializeSims
+GetNextObjectToAppreciate
+AttractionScore
+ShoppingGetValueByPercent
+DivideBigNumber
+Weather - Accumulation Type - Set
+Tokens_Object_SetToken_ValueAtIndex
+Catalog - Copy Name and Description
+ShoppingForceGoodDeal
+ObjectDataTable
+Business - CalcRemoteCallComplete
+Weather - Temperature Outdoors - Get
+CopyArray
+BusinessRewardsPoints
+Weather - IsOutsideForWeather
+GetLoyaltyGainFromProfit
+Shopping
+SocialTestConstants
+SocialModifier
+Apartment - SetMinRent
+CarBlockingStreet
+GetValidDowntown
+isSimXInQueue
+SnowballFight_PickMoves
+LycanthropyGetSavedTrait
+VacationCollectionUnlock
+PercentCalculate
+Build PieMenu
+Shopping - Get Rand Available Obj For Sale
+Apartment - Clean Out Apartment
+Vacation - AddSimToParty
+LTA Superpowers
+Cancel - Interaction
+PopulateMenuInfoArrays
+IncLTAEvent
+CountResidents
+World - Is Object On Driveway
+EnableSave
+Garden_Plants_Many
+ShoppingSetPriceOfType
+Season - Current Season - Set
+Shop2Functions
+Business - Remove Business
+Get NIDs Apartment
+Catalog - Get Catalog Name for Dialog
+BuildApartmentWallAdjacencies
+PetCollarCheck
+IsAnyoneInApartment
+Weather - Rain - Place Puddle
+CreateBandatronCustomerTable
+Macro - Print Matching Selectors
+SnowballFight_Place8x8
+AddOwnership
+Witch - Set Spectral Cat Catalog
+Tokens_Neighbor_GetToken_ValueAtIndex
+GetOverallGardenScore
+SetGardeningScore_Trees
+VerifyBandatronCustomer
+LTAUpdate
+GetXUnknownNeighbors
+Business - Remove Customer Data
+ConstantAccess
+OrchardTrees_Many
+UpdateBandatronCustomer
+Badges
+RoomLightPercent
+WitchGlobalScripts
+Business - Update Cached Fair Wage
+SnowballFight_UpdatePlayerList
+TranslateObjectsToGUIDs
+Learned Behaviors - Get Learning Level
+Weather - Precipitation Intensity - Get
+SimulatorGlobal
+BFF - Update Link
+GameCompWinner
+Camera - Is Indoors
+Math
+Temperature - Get Season To Blend With
+BusinessLotsController
+DrivewayGlobals
+PersonalTraits
+GetObjectsOfCategory
+NoiseCollector
+IsRoomInApartment
+MotiveDecay - Create
+Lot - Get Lot Type
+ObjectCopiesSaved
+Season - Days Standard - Get
+SetToNextLotTokenWithSelector
+GetBaseLotId
+FindRestockFood
+PlaceOnFreeAdjoiningWall
+ShoppingGetPrice
+ResetShop
+Global
+SeasonsConstants
+Business - Networking Reward
+DrivewayAdjacency
+TableSort
+GetLTAPointsForEvent
+Business - Set Wage Level
+removeSpellTokens
+Business - Is Business Flag Set
+Weather - Accumulation Level - Set
+BFF - Link As BFF
+DanceCompetitionRemoveContestant
+PreoccupationTuning
+PetChooseReaction
+Shopping - Is User Created Sim Allowed
+Fishing_EligibleForEmitter
+Career - CalculatePTO
+ShowObjectsInMe
+Apartments - IsBaseItem
+Business - Get Best Object For Job
+OwnershipChallengeChance
+GetNeighborhoodIDFromLot
+Fishing_Tuning
+Shopping - Place Window Shopping Marker
+Crafting - Get Badge Speed Modifier
+MakeTokenLeftover
+Tokens_Object_GetToken_ValueAtIndex
+BugCollectionRename
+Business - Calculate Restock Value
+Shopping - Get Random Purchased Object
+OwnershipChallenge
+Vacation - AnyValidLotsToGoTo
+Business - Calculate Wholesale Discount
+hotSpringFindASeat
+Vacation - SetVacationPartyTokenProperty
+ConnectMyNeighbors
+Vacation - Reset Group Leader Token Properties
+MotiveDecay - RemoveByIndex
+AllowFoodTest
+SetMotives
+MotiveDecay
+HideObjectsInMe
+renameToWitch
+memoryWipingFlashyThing
+Fishing_GetReelInTile
+Object - Get Random Object Accessible By Sim
+LeftoversExist
+ConnectedColumns
+CustomStationInteractionTest
+BFFInitTest
+GetSubscriptionPrice
+Business - Add Employee
+Employee Management Controller
+Apartment - Restore Objects
+FindHobbyists
+GarageGlobals
+FindLocationNearStage
+InteractionSubQueue
+DanceCompetitionArrayInit
+PokerCompareHands
+SnowballFight
+ObjectData
+ColumnsConnected
+Fishing_CanFishHere
+InteractionQueue
+Business - Populate Employee Array
+MarcoPoloFindPortal
+BFF - Init Family
+Find - Random Obj In Room
+Apartments - Register For Save
+Macro - Remove Current Business
+Global - Get Neighborhood Type
+CompareObjectLevels
+plantsimAddClothingToWardrobe
+NumberToDivMod
+Constants_NeighborhoodTypes
+Neighborhood - NumberLotsByType
+Vacation - AnyValidLotToGoToByNHID
+GardenTuning
+GetApartmentInfo
+PersonData
+spellsChooseConjureFood
+SaveEnabled
+ValidateMenuObjects
+ShoppingSetPriceByPercent
+calculateAlignmentAdjust
+PetsMotiveTuning
+GetObjectsOnSameTile
+UI - Invalidate Sim Thumbnail
+JuicerTestEnoughIngredients
+NPC_IsType
+Shopping - Get Object Price Markup
+Puddle_IsSurroundedByPuddles
+ElapsedTimeMinutes
+FindAnyVacationHome
+calculateSkillAdjust
+DecrementTokenValueInAllNID
+SprinklerMessage
+ObjectDefinition
+Vacation - GetSimsInPartyByNID
+SnowballFight_Init
+GetRandomTownieParents
+DanceCompetitionGlobals
+Season - Current Season - Get
+Robot Constants
+Vacation - GetVacationPartyTokenProperty
+Msg_SeasonChanged_Subscribe
+CreatePuddle
+EmployeeManagementController
+GetLoadBearingRoom
+MTInit
+Employee - Quit Chance
+renameSimTownieMaker
+Apartments - RemoveNonBaseItems
+Food
+Lot - Count Lots Owned By Sim
+PirateShip-GetRandomSimPlayingPirate
+SnowballFight_Place5x5
+GetNumConstantsInTable
+IsObjectInRangeOf
+Apartment - Update Object Copies
+Puddle_IsOnTerrain
+Award - Edit Catalog Strings
+Weather - Precipitation Type - Set
+Tokens_Object_GetToken_AsArray
+LTA Superpowers - IsPowerUnlocked
+Business - Clean Up Person Data of All Employees
+addToSkateQueue
+findLocationForWitch
+Object - Get Selector Category
+Is Apartment Door
+Apartments - HideNonBaseItems
+ValidateGUID
+Vacation - GetPIDbyFamilyID
+Msg_SeasonChanged_Unsubscribe
+SnowballFight_GetRoutingSlotInTemp0
+SetEmitterStrength
+Randomize Object Array
+FadeHelper
+World - Is Object On Beach
+Time
+UpdateSimChooserUI
+FindTowniesWithRelationship
+DanceCompetitionVerifyContestant
+Shop2Tuning
+SetDescriptionFromStringset
+BFF - Has Link With SimNID
+tileOkForFuego
+Business - Has Reward
+DiningSort
+FindAdjacentLocation
+Business - Set Customer Loyalty
+Display Case - Start Live Mode
+Apartments - Hide Object
+Business - Set Reward
+ValidateMenuObjectGuids
+BugCollectingChooseBug
+SimGoingSteadyTest
+SnowballFight_GetPlayersSlot
+Vacation - Total Cost
+Lot - Set Owner
+Vacation - GetNextVacationPID
+Plead - Can Family Plead
+Lot - Get Value
+TimeUnfreezeObject
+SetToNextTokenWithSelector
+World - Is Object On Locked Tile
+Game Tips - Check Wage Levels
+Lot - Set Lot Imposter Dirty
+Business - Remove Employee
+Vacation - RemoveSimFromParty
+Business - Calculate Restock From Value
+PetsEmitterTuning
+Fishing_ChooseFishType
+Tokens_Object_SetToken_FromArray
+Neighborhood - NumberOfLotsByTypeByNBH
+Weather - Precipitation Intensity - Set
+Vacation - Move Token
+SetOnStuffMotives
+Vacation - GetVacationLotID
+GetAvgLTRStraysToFamily
+Shopping - Get Total Price For Food
+ResetObjectLocation
+Business - Clear Business Flag
+TimeFreezeObject
+Garden_Plots_Many
+PokerScoreHand
+Percentage
+Preoccupation
+adjustAlignmentByPersonality
+ShoppingSetPrice
+ShoppingBargain
+EligibleSimsArray
+NPC_Constants
+Vacation - RemoveVacationTokensFromInventory
+JuicerTuning
+Weather - Sky Clarity - Get
+TimeFreezeAllObjects
+PopulateDeadSimArray
+LotValue
+Season - Neighborhood Season Of Quadrant - Get
+CreateShoppingTable
+ScoreSinglePlant
+Find - ClosestPersonOfType
+Vacation - GetSimsInPartyByPID
+PatchDownloads
+Badges - Calc Skill Mod
+Lot - Is Owned [Get in Temp0 - Owner nID]
+PostLightingUpdate
+ShoppingBargainGet
+Shopping - Get Random Obj For Sale
+Puddle
+MotiveDecay - RemoveAllModifiersOfCategory
+LongTermAspiration
+Learned Behaviors - Modify Ads
+Poker
+GetConstantEdithByGUID
+ApartmentFunctions
+Weather - Precipitation Type - Get
+CalculateSkillAlignmentUpdate
+witchUpdateSkewer
+BadgeWantVerification
+Business - Calculate Remote Payout
+Business - Get Wholesale Discount Value
+ClosingStoreScript
+TurnOnOffCount
+Learned Behaviors - Initialize on Pet
+Family
+VerifyLinkedFamily
+NumberObjectsOfCategory
+Motives
+Hobby_Initialization
+OutfitData
+Shop2IncrementByRelBit
+renameWitchObject
+Move In - Clear Employee and Customer Data
+Vacation - IsLotValidToGoTo
+Is Roommate
+getWitchLotType
+AdModification
+Business - Clean Up Dead Sim's Data
+PopulateEmailArray
+RewardNames
+Puddle_FillArrayWithAdjacentPuddles
+Business - Calculate Shop Rank
+CustomerInterestTuning
+GetMaxFamilyConstants
+World - Is Object On Terrain
+TransitionsEnabled
+Season - Days Additional - Set
+Business - Remove Family as Employees and Customers
+Season - Current Quadrant - Get
+GiveIconicFriendJobBoost
+determineCoatColour
+MoveObjectToLocation
+DanceCompetitionIsSimContestant
+Apartment - Find Suite Controller
+QuickSort
+Neighbor
+IsAccessibleRoom
+NeighborData
+GetSomeoneToChatWith
+FreezeGlobals
+vigilanceRemoveExpiredTokens
+Weather - Accumulation Type - Get
+FindPeeLocation
+GetMainFeedbackIndex
+Apartment - SetMaxRent
+GardenClubFunctions
+BigfootFlipoutFindInteraction
+ShoppingAdModify
+CanGainPointsForEvent
+LycanthropySetSavedTrait
+Shopping - Find Obj For Window Shopping
+NeighborDataTable
+zenGardenFlushLocalsToArray
+MoveToObjectLocation
+Investing - GetInvestmentBonus
+GetRandonPetParents
+SendUpdateMotiveUI
+FindIconicHobbyist
+Servo - Set Default Name and Bio
+ShoppingInventory
+MarcoPoloPlaceOutOfPoolMarker
+PickQualifyingHobby
+Shopping - Get Purchase Type
+SetMotiveDecay
+Vacation - SetVacationLotID
+GaragePlacement
+World - Is Object On Stage
+ShoppingSetValueByPercent
+MoveObjectToRandomLocation
+SocialPetTestConstants
+deQueueFromEnd
+PetOwnershipTuning
+Season - Days Total - Get
+Lot - Get Neighborhood Type
+Business - Get Wage Level
+CustomerInterestLevel
+zenGardenFlushObjAttributesToArray
+Tokens_Neighbor_SetToken_FromArray
+Lot - Transfer SimA's Lots To SimB
+Inventory
+NPC - Get Template GUID for Type in T[0,1]
+Vacation - IsSimNIDInThisVacationParty
+Shopping - Get Price For UI
+PetFunctions
+GameMessages
+FindPersonWithinXTiles
+spellGetAlignment
+GetLastSavedFunds
+FindValidWindow
+DanceCompetitionGetNumberContestants
+Tokens_Object_ClearFlag
+RegisterWithNoiseCollector
+Shop2IncrementBySkillBonus
+Business - Lot Has Business
+Macro - Print Current Business Info
+Award - Get Info
+Vacation - IsSimInAVacationParty
+MotiveDecay - RemoveModifiersMatchingParams
+renameToNormal
+GetStyleOfNthSong
+TimeUnfreezeAllObjects
+GetNumberOfSongs
+Apartment - SetMaxPeople
+SnowballFight_IsSimInPlayerList
+BigfootFindObjectToStealFromOffice
+Is Neighbors Apartment
+Vacation - RemoveVacationTokensFromLot
+GetXGardenMembers
+CheckObjectOwner
+SetGardeningScore_Plants
+OwnershipAdModify
+Business - Set Business Flag
+Shopping - Find Something Better
+CheckValidParts
+Pond Frozen State - Get
+Money - Subtract
+Catalog - Set Made By Info
+Weather - Get Next Weather
+Shop2IncrementByRelGain
+Produce_SetCatalogName
+Karaoke_PetHowlAdMods
+LotTypesConstants
+FindStrayToVisit
+EmitTiming-DecrementTimeouts
+Tokens
+zenGardenRandomQuadrant
+Macro - Increase Profit
+NPC - Is NPC a Valid Visitor
+Lot - Is Valid
+isObjectInQueueAdvertisingToX
+GetShoppingCount
+Business - First Simolean Award Check
+FindRandomAccessibleLocation
+LotClassification
+Business - Remove Businesses from Sim's Lots
+PatchAllRelationships
+DanceCompetitionTestState
+Fishing_PlaceFXEmitters
+PetBeg_PlaceFoodBlob
+HomeLotInfo
+CheckBestBoost
+test
+PetSocAdjAdv
+Business - Create Rewards Table
+DanceCompetitionChangeState
+Fishing
+GetObjectsUnder
+Season - Current Quadrant - Set
+SetAptControlRoom
+spellsModifyMotiveByDifference
+DanceCompetitionDecideWinner
+DoesSimHaveAGroup
+BFF - Remove Link
+SnowballFight_RemovePlayer
+Send Badge Gain Message
+Robot - Cleanable Object
+SnowballFight_IncBlockIndex
+Robot - Is Sim Servo
+Learned Behaviors - Set Learning Level
+removeSimXFromQueue
+Business - Get Customer Loyalty Star Level
+ChairsSurroundingBed
+IsHobbyLotFlagSet
+DisablingFunctions
+Deed - Edit Catalog Strings
+Tokens_Neighbor_GetToken_AsArray
+Display Case - Stop Live Mode
+Fishing_IsValidDestination
+ShoppingGetValue
+LTA Superpowers - UnlockSuperpower
+MarcoPoloPlaceRouteMarker
+Apartment - Find Apartment Door
+UpdateAndCapLTA
+Weather - Temperature Outdoors - Set
+unnameWitchObject
+Business - Is Employee
+Lot Transition - Is Token a Sim
+Vacation - IsSimInThisVacationParty
+IsSameObjectGroupID
+Business - Get In Temp 0 - Customer Loyalty
+Apartment - CalculateSuitePrice
+GetObjectLocation
+Relationships
+PopulateNeighborArray
+generateSummonArray
+InitialGardenScoring
+Hobby
+Is Apartment Resident
+Lot - Get Family Current Occupied Lot
+GetFriendsForPromotion
+Playground_NextObject
+Lot - Sim Owns Vacation Home
+ShoppingSetValue
+Puddle_DoesAdjacentPuddleExist
+AverageRelationshipBetweenApartments
+GardenClubTuning

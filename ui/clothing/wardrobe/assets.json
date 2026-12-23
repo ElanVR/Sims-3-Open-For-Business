@@ -1,0 +1,54 @@
+{
+  "component": "clothing/wardrobe",
+  "assets": [
+    {
+      "path": "ui/clothing/wardrobe/textures/a9b30215.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30215.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "1ed3a1878d5b7169dd36c4588be2f0d6bde34388b6bdd39328b11171c8000deb",
+      "tgi": "2F7D0004:00000000:293E2EF69B5D722D",
+      "evidence": [
+        "layout:ClothingCollection"
+      ]
+    },
+    {
+      "path": "ui/clothing/wardrobe/textures/a9b30210.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30210.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "5c53ec73df2523613717b8e4359f480e1946557b1687a2f84a16f2efb8c604f2",
+      "tgi": "2F7D0004:00000000:6B5CA3205DAD94C8",
+      "evidence": [
+        "layout:ClothingCollection"
+      ]
+    },
+    {
+      "path": "ui/clothing/wardrobe/layouts/packaged/Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "9b3db3b0bf17d6896ceb7c9cf736c4800da6117bf73baba21eec14e83b69c340",
+      "tgi": "025C95B6:00000000:64EB3BEC4D065B8C",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/clothing/wardrobe/layouts/source/Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "9b3db3b0bf17d6896ceb7c9cf736c4800da6117bf73baba21eec14e83b69c340",
+      "legacy": "assets/Elanvr.OpenForBusiness.ClothingCollection.xml"
+    }
+  ]
+}

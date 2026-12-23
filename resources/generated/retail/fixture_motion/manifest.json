@@ -1,0 +1,559 @@
+{
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5712741717387161881,
+      "file": "a_elanvrOFB_foodDisplayCase_get_x.clip",
+      "name": "a_elanvrOFB_foodDisplayCase_get_x",
+      "sha256": "8e84441e2ca0a0a67dfaa87816c59a82404184af0247c1d40310910883e7401c"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2114594451610532275,
+      "file": "o_elanvrOFB_food_freezer_a.clip",
+      "name": "o_elanvrOFB_food_freezer_a",
+      "sha256": "e5094fef6d123d72b263f7abc53aa67242ec7001bd8c481ad57ce05c19e26e9c"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 14111251577385870656,
+      "file": "ElanvrOFBFoodDisplayCase.jazz",
+      "name": "ElanvrOFBFoodDisplayCase",
+      "sha256": "1dc58cda51501fd591d3427fc24f5da1b99df07dbee7fd4b6c98bd4740e7aa1a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3816276696369734973,
+      "file": "a_elanvrOFB_foodDisplayLow_get_x.clip",
+      "name": "a_elanvrOFB_foodDisplayLow_get_x",
+      "sha256": "e76abe3b3fa626ac12802d4446573b9b922f7aefbe8b8d525e1b846427d33bea"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 15842195349237956810,
+      "file": "ElanvrOFBFoodDisplayLow.jazz",
+      "name": "ElanvrOFBFoodDisplayLow",
+      "sha256": "21949e9f0b15230f20ef76d2fb2600abec9065e475cb7ee317721b5f214a3dd1"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14719940972128153881,
+      "file": "c_elanvrOFB_foodDisplayCase_get_x.clip",
+      "name": "c_elanvrOFB_foodDisplayCase_get_x",
+      "sha256": "ac02477787b95ea6ecfc298f45bbcc8b35c7ec5c053e1447fe61e002787e46ef"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2114594451610532273,
+      "file": "o_elanvrOFB_food_freezer_c.clip",
+      "name": "o_elanvrOFB_food_freezer_c",
+      "sha256": "e95ec5becbb2d95afe0f03d7b5ab5d8751c85e23627907c9fe37b864c84d7ab8"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 412239579905467762,
+      "file": "ElanvrOFBFoodDisplayCaseChild.jazz",
+      "name": "ElanvrOFBFoodDisplayCaseChild",
+      "sha256": "004d839d0a9db9cddd34016f93bfea1bc17b121e94b7a4f856743951be42cbc7"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13255821515338294589,
+      "file": "c_elanvrOFB_foodDisplayLow_get_x.clip",
+      "name": "c_elanvrOFB_foodDisplayLow_get_x",
+      "sha256": "45c70b8792df139029662047f8acb5700d22a4e500ac5b7867c8be95afce4db1"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3542874760890698636,
+      "file": "o_elanvrOFB_food_child_stool.clip",
+      "name": "o_elanvrOFB_food_child_stool",
+      "sha256": "9247b99719be175943e5577e47099ab086edbd109232c754e8f5cda4ea51f639"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 8977921087721209524,
+      "file": "ElanvrOFBFoodDisplayLowChild.jazz",
+      "name": "ElanvrOFBFoodDisplayLowChild",
+      "sha256": "282f2d13cbc05b5dd5ab4e05d67023f1d6b26aaec7aeec46b264dc937ba01f2c"
+    }
+  ],
+  "clips": [
+    {
+      "source": "a2o-foodDisplayCase-get",
+      "duration_ms": 3566,
+      "frames": 108,
+      "deferred_ik": [],
+      "max_foot_error_m": 6.704565974169998e-16,
+      "max_hand_error_m": 0.004354568252728848,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2",
+      "original_events": [
+        {
+          "time_ms": 16,
+          "type": 1005,
+          "length": 129,
+          "text": "event=100\ncomment=make basket disappear\nsnapObjectRoot=auSkel2:__accessoryMarketBasket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 200,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 408,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 666,
+          "type": 1014,
+          "length": 70,
+          "text": "sound_name=foodcase_door_open\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 841,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 1016,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 1591,
+          "type": 1005,
+          "length": 164,
+          "text": "event=101\ncomment=make basket appear\nsnapObjectRoot=auSkel2:__accessoryMarketBasket__\nsnapTargetSlot=auSkel1:__R_Hand_grip__\nsnapObjectPose=o2a-foodDisplayCase-get\n"
+        },
+        {
+          "time_ms": 1625,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_basket_get\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 2466,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_door_close\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 3100,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 3333,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5712741717387161881,
+      "file": "a_elanvrOFB_foodDisplayCase_get_x.clip",
+      "name": "a_elanvrOFB_foodDisplayCase_get_x",
+      "sha256": "8e84441e2ca0a0a67dfaa87816c59a82404184af0247c1d40310910883e7401c"
+    },
+    {
+      "source": "o2a-fooddisplayFrdge-door-anim",
+      "duration_ms": 3566,
+      "frames": 108,
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2114594451610532275,
+      "file": "o_elanvrOFB_food_freezer_a.clip",
+      "name": "o_elanvrOFB_food_freezer_a",
+      "sha256": "e5094fef6d123d72b263f7abc53aa67242ec7001bd8c481ad57ce05c19e26e9c"
+    },
+    {
+      "source": "a2o-foodDisplayLow-get",
+      "duration_ms": 1566,
+      "frames": 48,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.993894892652047e-16,
+      "max_hand_error_m": 5.578801654593729e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2",
+      "original_events": [
+        {
+          "time_ms": 16,
+          "type": 1005,
+          "length": 129,
+          "text": "event=100\ncomment=make basket disappear\nsnapObjectRoot=auSkel1:__accessoryMarketBasket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 466,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_basket_get\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 608,
+          "type": 1005,
+          "length": 168,
+          "text": "event=101\ncomment=make basket appear\nsnapObjectRoot=auSkel1:__accessoryMarketBasket__\nsnapTargetSlot=auSkel2:__R_Hand_grip__\nsnapObjectPose=o2a-foodDisplayLow-get-pose\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3816276696369734973,
+      "file": "a_elanvrOFB_foodDisplayLow_get_x.clip",
+      "name": "a_elanvrOFB_foodDisplayLow_get_x",
+      "sha256": "e76abe3b3fa626ac12802d4446573b9b922f7aefbe8b8d525e1b846427d33bea"
+    },
+    {
+      "source": "c2o-foodDisplayCase-get",
+      "duration_ms": 3625,
+      "frames": 110,
+      "deferred_ik": [],
+      "max_foot_error_m": 6.037336159577639e-16,
+      "max_hand_error_m": 4.511882036597708e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2",
+      "original_events": [
+        {
+          "time_ms": 16,
+          "type": 1005,
+          "length": 129,
+          "text": "event=100\ncomment=make basket disappear\nsnapObjectRoot=cuSkel2:__accessoryMarketBasket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 733,
+          "type": 1014,
+          "length": 70,
+          "text": "sound_name=foodcase_door_open\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 1708,
+          "type": 1005,
+          "length": 169,
+          "text": "event=101\ncomment=make basket appear\nsnapObjectRoot=cuSkel2:__accessoryMarketBasket__\nsnapTargetSlot=cuSkel1:__R_Hand_grip__\nsnapObjectPose=o2c-foodDisplayCase-get-pose\n"
+        },
+        {
+          "time_ms": 1866,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_basket_get\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 2866,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_door_close\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14719940972128153881,
+      "file": "c_elanvrOFB_foodDisplayCase_get_x.clip",
+      "name": "c_elanvrOFB_foodDisplayCase_get_x",
+      "sha256": "ac02477787b95ea6ecfc298f45bbcc8b35c7ec5c053e1447fe61e002787e46ef"
+    },
+    {
+      "source": "o2c-fooddisplayFrdge-door-anim",
+      "duration_ms": 3625,
+      "frames": 110,
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2114594451610532273,
+      "file": "o_elanvrOFB_food_freezer_c.clip",
+      "name": "o_elanvrOFB_food_freezer_c",
+      "sha256": "e95ec5becbb2d95afe0f03d7b5ab5d8751c85e23627907c9fe37b864c84d7ab8"
+    },
+    {
+      "source": "c2o-foodDisplayLow-get",
+      "duration_ms": 1566,
+      "frames": 48,
+      "deferred_ik": [],
+      "max_foot_error_m": 6.714612423521196e-16,
+      "max_hand_error_m": 3.368045037175248e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2",
+      "original_events": [
+        {
+          "time_ms": 16,
+          "type": 1005,
+          "length": 129,
+          "text": "event=100\ncomment=make basket disappear\nsnapObjectRoot=cuSkel1:__accessoryMarketBasket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 500,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=foodcase_basket_get\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 550,
+          "type": 1005,
+          "length": 168,
+          "text": "event=101\ncomment=make basket appear\nsnapObjectRoot=cuSkel1:__accessoryMarketBasket__\nsnapTargetSlot=cuSkel2:__R_Hand_grip__\nsnapObjectPose=o2c-foodDisplayLow-get-pose\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13255821515338294589,
+      "file": "c_elanvrOFB_foodDisplayLow_get_x.clip",
+      "name": "c_elanvrOFB_foodDisplayLow_get_x",
+      "sha256": "45c70b8792df139029662047f8acb5700d22a4e500ac5b7867c8be95afce4db1"
+    },
+    {
+      "source": "o2c-foodDisplayLow-get-stepstool",
+      "duration_ms": 1566,
+      "frames": 48,
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3542874760890698636,
+      "file": "o_elanvrOFB_food_child_stool.clip",
+      "name": "o_elanvrOFB_food_child_stool",
+      "sha256": "9247b99719be175943e5577e47099ab086edbd109232c754e8f5cda4ea51f639"
+    }
+  ],
+  "graphs": [
+    {
+      "name": "ElanvrOFBFoodDisplayCase",
+      "instance": 14111251577385870656,
+      "actors": [
+        "x",
+        "display"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "Start"
+        ],
+        "Start": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "Start": {
+          "x": "a_elanvrOFB_foodDisplayCase_get_x",
+          "display": "o_elanvrOFB_food_freezer_a"
+        },
+        "Exit": {}
+      }
+    },
+    {
+      "name": "ElanvrOFBFoodDisplayLow",
+      "instance": 15842195349237956810,
+      "actors": [
+        "x"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "Start"
+        ],
+        "Start": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "Start": {
+          "x": "a_elanvrOFB_foodDisplayLow_get_x"
+        },
+        "Exit": {}
+      }
+    },
+    {
+      "name": "ElanvrOFBFoodDisplayCaseChild",
+      "instance": 412239579905467762,
+      "actors": [
+        "x",
+        "display"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "Start"
+        ],
+        "Start": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "Start": {
+          "x": "c_elanvrOFB_foodDisplayCase_get_x",
+          "display": "o_elanvrOFB_food_freezer_c"
+        },
+        "Exit": {}
+      }
+    },
+    {
+      "name": "ElanvrOFBFoodDisplayLowChild",
+      "instance": 8977921087721209524,
+      "actors": [
+        "x",
+        "stool"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "Start"
+        ],
+        "Start": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "Start": {
+          "x": "c_elanvrOFB_foodDisplayLow_get_x",
+          "stool": "o_elanvrOFB_food_child_stool"
+        },
+        "Exit": {}
+      }
+    }
+  ],
+  "sources": [
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "o2c-foodDisplayLow-get-stepstool_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B117339CFF3C13FB"
+      ],
+      "size": 351,
+      "sha256": "cb3456b93939a0de93f36a23f017f3d991fabc86a9b21a0f941e4fcf51286027"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "c2o-foodDisplayLow-get_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7DB0B8B0FF3DF701"
+      ],
+      "size": 9238,
+      "sha256": "d0b3db1ab5ac34ee69966e4acd80d645c74aa77a06a79e552a98e56f1a1567b0"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "c2o-foodDisplayCase-get_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1B4112AFF8B08CC"
+      ],
+      "size": 17027,
+      "sha256": "8e4f224d2a2a20e39d9a1050f5882e8303b25fbdd0a3b2dc7225d6cd159e078e"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "o2a-fooddisplayFrdge-door-anim_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "2491F46DFF56617B"
+      ],
+      "size": 805,
+      "sha256": "baff222982a050a603a2c7108df5bdc84fe31194a0d5a16e889b266e9df726c4"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "o2c-fooddisplayFrdge-door-anim_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "76D187E6FF98FD4B"
+      ],
+      "size": 637,
+      "sha256": "2ecc2ce566757cc4f08aa548cdb8cb80adb54fe9b534a7f01d9ddc1b6686a801"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "a2o-foodDisplayCase-get_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "356EF9CFFF9EF7A"
+      ],
+      "size": 17818,
+      "sha256": "bfbc8fc2b5d3617659e937aeab07f6ca1206c6cde5bc7831099665d51d6fccf8"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+      "name": "a2o-foodDisplayLow-get_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D5657DF5FF9C3C3C"
+      ],
+      "size": 9977,
+      "sha256": "60228a3febc91aa002e38f07570265e2b5893e6d6f30f14e95195f6c1bd6f718"
+    }
+  ],
+  "in_game_tested": false
+}

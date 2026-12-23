@@ -1,0 +1,137 @@
+[
+  {
+    "label": "FoodShrine",
+    "changes": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercaseempty_glass",
+        "material": "fooddisplayfreezercase-gray",
+        "multiplier": 0.5,
+        "rectangle": [
+          264,
+          0,
+          264,
+          264
+        ]
+      }
+    ],
+    "before": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercaseempty_glass",
+        "category": "blend",
+        "multiplier": 0.5,
+        "samples": 64,
+        "mean_expected": 0.1986050856763403,
+        "mean_actual": 0.3869397747487098,
+        "mae": 0.1883346890723694,
+        "max_error": 0.3843137254901962,
+        "above_01": 48
+      }
+    ],
+    "after": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercaseempty_glass",
+        "category": "blend",
+        "multiplier": 0.5,
+        "samples": 64,
+        "mean_expected": 0.1986050856763403,
+        "mean_actual": 0.19903402071142134,
+        "mae": 0.0009130330774406736,
+        "max_error": 0.001960784313725511,
+        "above_01": 0
+      }
+    ]
+  },
+  {
+    "label": "FoodTemple",
+    "changes": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercasealternateempty_glass",
+        "material": "fooddisplayfreezercase-gray",
+        "multiplier": 0.5,
+        "rectangle": [
+          264,
+          0,
+          264,
+          264
+        ]
+      }
+    ],
+    "before": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercasealternateempty_glass",
+        "category": "blend",
+        "multiplier": 0.5,
+        "samples": 64,
+        "mean_expected": 0.1986050856763403,
+        "mean_actual": 0.3869397747487098,
+        "mae": 0.1883346890723694,
+        "max_error": 0.3843137254901962,
+        "above_01": 48
+      }
+    ],
+    "after": [
+      {
+        "subset": 1,
+        "name": "fooddisplayfreezercasealternateempty_glass",
+        "category": "blend",
+        "multiplier": 0.5,
+        "samples": 64,
+        "mean_expected": 0.1986050856763403,
+        "mean_actual": 0.19903402071142134,
+        "mae": 0.0009130330774406736,
+        "max_error": 0.001960784313725511,
+        "above_01": 0
+      }
+    ]
+  },
+  {
+    "label": "CarDisplay",
+    "changes": [
+      {
+        "subset": 1,
+        "name": "glow",
+        "material": "displaycarrotatinglights-lighton",
+        "multiplier": 0.2,
+        "rectangle": [
+          1544,
+          0,
+          136,
+          136
+        ]
+      }
+    ],
+    "before": [
+      {
+        "subset": 1,
+        "name": "glow",
+        "category": "blend",
+        "multiplier": 0.2,
+        "samples": 1200,
+        "mean_expected": 0.056666666666666664,
+        "mean_actual": 0.2813374717562806,
+        "mae": 0.22467080508961393,
+        "max_error": 0.4720165536917892,
+        "above_01": 1200
+      }
+    ],
+    "after": [
+      {
+        "subset": 1,
+        "name": "glow",
+        "category": "blend",
+        "multiplier": 0.2,
+        "samples": 1200,
+        "mean_expected": 0.056666666666666664,
+        "mean_actual": 0.05784313725490197,
+        "mae": 0.0011764705882352918,
+        "max_error": 0.0015686274509804227,
+        "above_01": 0
+      }
+    ]
+  }
+]

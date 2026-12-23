@@ -1,0 +1,796 @@
+{
+  "version": "0.38.12",
+  "purpose": "Clothing rack / booth body clips re-converted without per-frame IK noise; replaces same instances.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7883331050838453905,
+      "file": "a_elanvrOFB_clothingBooth_getIn_surreptitious_x.clip",
+      "sha256": "9bc963690edb3f3ad636fc2f79b2497220bca8e26cb7902cf6574bfd9e20638f",
+      "name": "a_elanvrOFB_clothingBooth_getIn_surreptitious_x",
+      "replaces_sha256": "fd3a70b70cc2c798a293bc3e8414b6576087e76860a785906b55a7daba2b49bd",
+      "source": "a2o-clothingBooth-getIn-surreptitious",
+      "jerk_p95_mm": [
+        68.14,
+        24.02
+      ],
+      "ts2_jerk_p95_mm": 22.77,
+      "planted_foot_slide_cm": [
+        42.7,
+        27.5
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.003,
+          0.0,
+          1.4875
+        ],
+        "yaw_deg": -0.05
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7883331050838453904,
+      "file": "a_elanvrOFB_clothingBooth_getIn_surreptitious_y.clip",
+      "sha256": "aab6c71ecf927d6d021a8193d3d83309ca64bf1a4ae9801df85ffd159ae6301a",
+      "name": "a_elanvrOFB_clothingBooth_getIn_surreptitious_y",
+      "replaces_sha256": "cd451343e6184e8918fcb1c5ee49e2ce60e25d5b38bb3a32d7d51c4a540741e7",
+      "source": "a2o-clothingBooth-getIn-surreptitious",
+      "jerk_p95_mm": [
+        68.14,
+        24.02
+      ],
+      "ts2_jerk_p95_mm": 22.77,
+      "planted_foot_slide_cm": [
+        42.7,
+        27.5
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.003,
+          0.0,
+          1.4875
+        ],
+        "yaw_deg": -0.05
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9066947215612264606,
+      "file": "a_elanvrOFB_clothingBooth_getIn_x.clip",
+      "sha256": "b3c3d10513814404f0de9049f801b8df800762b34db874997bb34ac61105fe23",
+      "name": "a_elanvrOFB_clothingBooth_getIn_x",
+      "replaces_sha256": "a530f53b1bdd62efa030ac4bdb58450f603ddc87eecee55dcd3596c346253639",
+      "source": "a2o-clothingBooth-getIn",
+      "jerk_p95_mm": [
+        113.7,
+        27.04
+      ],
+      "ts2_jerk_p95_mm": 25.33,
+      "planted_foot_slide_cm": [
+        1.8,
+        2.5
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0035,
+          0.0,
+          1.4856
+        ],
+        "yaw_deg": -0.06
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7623815161041435907,
+      "file": "a_elanvrOFB_clothingBooth_getOut_x.clip",
+      "sha256": "ee3c1ed2b92a99a7ee0966eabf463dfc917a9719a80a411d652b225807072bed",
+      "name": "a_elanvrOFB_clothingBooth_getOut_x",
+      "replaces_sha256": "09c04c94be70f4cbdd18776b87a2ffbf649b932fc247255af34cc8f816165e7e",
+      "source": "a2o-clothingBooth-getOut",
+      "jerk_p95_mm": [
+        122.04,
+        23.85
+      ],
+      "ts2_jerk_p95_mm": 22.52,
+      "planted_foot_slide_cm": [
+        11.3,
+        3.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0003,
+          0.0,
+          -0.0011
+        ],
+        "yaw_deg": 179.97
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7623815161041435906,
+      "file": "a_elanvrOFB_clothingBooth_getOut_y.clip",
+      "sha256": "552f537813713e48b4f465293a87d119c762a051efda382850b174aedf5f1cac",
+      "name": "a_elanvrOFB_clothingBooth_getOut_y",
+      "replaces_sha256": "8e7a0425cab85075deb62dfc2fe1d4acc8ba02909bec29d8740dfbcab9e45ebe",
+      "source": "a2o-clothingBooth-getOut",
+      "jerk_p95_mm": [
+        122.04,
+        23.85
+      ],
+      "ts2_jerk_p95_mm": 22.52,
+      "planted_foot_slide_cm": [
+        11.3,
+        3.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0003,
+          0.0,
+          -0.0011
+        ],
+        "yaw_deg": 179.97
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7018090551245787540,
+      "file": "a_elanvrOFB_clothingBooth_kickedOut_x.clip",
+      "sha256": "cb237a82a6fb75efd16645c25dcc89beeada4019151bbde868b46997fe6b8707",
+      "name": "a_elanvrOFB_clothingBooth_kickedOut_x",
+      "replaces_sha256": "f14a803672987675a05d115c1f6cb9e19c5b6c826d24665826f783544f4e5198",
+      "source": "a2o-clothingBooth-kickedOut",
+      "jerk_p95_mm": [
+        170.89,
+        56.34
+      ],
+      "ts2_jerk_p95_mm": 56.17,
+      "planted_foot_slide_cm": [
+        34.4,
+        21.0
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0003,
+          0.0,
+          -0.0014
+        ],
+        "yaw_deg": 0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7018090551245787541,
+      "file": "a_elanvrOFB_clothingBooth_kickedOut_y.clip",
+      "sha256": "3df55ce71ece3ef6dcce483fa26524dd41d140ef8c05f86063f1e516527afab1",
+      "name": "a_elanvrOFB_clothingBooth_kickedOut_y",
+      "replaces_sha256": "a640d521e187e7f040cb258488ce80adf24c775175b28c7afc57aff866fc6d5d",
+      "source": "a2o-clothingBooth-kickedOut",
+      "jerk_p95_mm": [
+        170.89,
+        56.34
+      ],
+      "ts2_jerk_p95_mm": 56.17,
+      "planted_foot_slide_cm": [
+        34.4,
+        21.0
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0003,
+          0.0,
+          -0.0014
+        ],
+        "yaw_deg": 0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5097474031989822864,
+      "file": "a_elanvrOFB_clothingRack_browse_approval_x.clip",
+      "sha256": "8db023623fd3ffeccc0c6efdc67767ddc26f3b40bb18fa72b1e36992ecf3a09e",
+      "name": "a_elanvrOFB_clothingRack_browse_approval_x",
+      "replaces_sha256": "58ccd3c7257d4f3cae8e93bbfc8d2738330356270595410626efdb65d37578cd",
+      "source": "a2o-clothingRack-browse-approval",
+      "jerk_p95_mm": [
+        3.17,
+        1.87
+      ],
+      "ts2_jerk_p95_mm": 0.68,
+      "planted_foot_slide_cm": [
+        4.7,
+        3.9
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0001,
+          0.0,
+          -0.0004
+        ],
+        "yaw_deg": 0.27
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4056218844457472482,
+      "file": "a_elanvrOFB_clothingRack_browse_breathe_x.clip",
+      "sha256": "09794f40b8b03422797faff355f3efb7d818fc7bc8a60cf95b7718ce09209ce8",
+      "name": "a_elanvrOFB_clothingRack_browse_breathe_x",
+      "replaces_sha256": "d63134d7f02e735c7127144a04f8578b5e2aa0d4fb9460865cc1cba630961259",
+      "source": "a2o-clothingRack-browse-breathe",
+      "jerk_p95_mm": [
+        2.19,
+        1.2
+      ],
+      "ts2_jerk_p95_mm": 0.57,
+      "planted_foot_slide_cm": [
+        4.8,
+        4.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0002,
+          0.0,
+          0.0003
+        ],
+        "yaw_deg": -0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5535463218241917830,
+      "file": "a_elanvrOFB_clothingRack_browse_compareSelf_x.clip",
+      "sha256": "141f872b280269014f6a1dcb065d394084b1db8f66232014264e1f340ae8da36",
+      "name": "a_elanvrOFB_clothingRack_browse_compareSelf_x",
+      "replaces_sha256": "df47041ed020948fc3e81423b81e9fa656167caaa1dd019f7f4a9fcafb5a0b6f",
+      "source": "a2o-clothingRack-browse-compareSelf",
+      "jerk_p95_mm": [
+        49.26,
+        11.61
+      ],
+      "ts2_jerk_p95_mm": 11.8,
+      "planted_foot_slide_cm": [
+        16.0,
+        14.3
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0005,
+          0.0,
+          0.0002
+        ],
+        "yaw_deg": -0.43
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4364032713505477292,
+      "file": "a_elanvrOFB_clothingRack_browse_disapproval_x.clip",
+      "sha256": "9e9d1acb57e8f395f14fcf379ebbeef4db1b9bce7614b15fce800339282a48e4",
+      "name": "a_elanvrOFB_clothingRack_browse_disapproval_x",
+      "replaces_sha256": "c350c9400de360f9609716b5f92e720c88c446e3f0fbb9522802bfbf2b4b348d",
+      "source": "a2o-clothingRack-browse-disapproval",
+      "jerk_p95_mm": [
+        2.61,
+        1.44
+      ],
+      "ts2_jerk_p95_mm": 0.52,
+      "planted_foot_slide_cm": [
+        7.5,
+        6.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "yaw_deg": -0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3942737602336299874,
+      "file": "a_elanvrOFB_clothingRack_browse_end_x.clip",
+      "sha256": "a5b9b12564351ca3778dc853581410d699949ffd12b4984816ff62579973b81d",
+      "name": "a_elanvrOFB_clothingRack_browse_end_x",
+      "replaces_sha256": "7765fd7def3a174d3798dac8fecbc4909cffd3226f696b751de5212b1880ec5b",
+      "source": "a2o-clothingRack-browse-end",
+      "jerk_p95_mm": [
+        4.39,
+        1.22
+      ],
+      "ts2_jerk_p95_mm": 0.69,
+      "planted_foot_slide_cm": [
+        1.2,
+        0.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0004,
+          0.0,
+          -0.0003
+        ],
+        "yaw_deg": 0.08
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7862129942250144464,
+      "file": "a_elanvrOFB_clothingRack_browse_look_x.clip",
+      "sha256": "66eb7d542464cebfa166a95fc449ea899d2dd33f11a2d443ec7710e29fa6b277",
+      "name": "a_elanvrOFB_clothingRack_browse_look_x",
+      "replaces_sha256": "a68b84d4208285b5492346f1de9ea1a4031de85865aab78781649fdb087acc6d",
+      "source": "a2o-clothingRack-browse-look",
+      "jerk_p95_mm": [
+        19.53,
+        3.36
+      ],
+      "ts2_jerk_p95_mm": 3.19,
+      "planted_foot_slide_cm": [
+        1.0,
+        0.6
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0,
+          0.0,
+          -0.0002
+        ],
+        "yaw_deg": 0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7026282550391530331,
+      "file": "a_elanvrOFB_clothingRack_browse_moveClothesLeft_x.clip",
+      "sha256": "a24d019e35ef1882004f2226d44329b533443af7c5c31e5cb429b6e27f0df4c2",
+      "name": "a_elanvrOFB_clothingRack_browse_moveClothesLeft_x",
+      "replaces_sha256": "4eedcdcde82c1395209e3d04b05e8c74ef8b36121498724e677c7e292279ae72",
+      "source": "a2o-clothingRack-browse-moveClothesLeft",
+      "jerk_p95_mm": [
+        30.44,
+        10.57
+      ],
+      "ts2_jerk_p95_mm": 11.12,
+      "planted_foot_slide_cm": [
+        11.8,
+        10.9
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0002,
+          0.0,
+          -0.0002
+        ],
+        "yaw_deg": -0.0
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2139864518922306860,
+      "file": "a_elanvrOFB_clothingRack_browse_moveClothesRight_x.clip",
+      "sha256": "81a326b857d97e70a10a5cb41c8717f5dde9abf58e7912cdd2546262d5861ec8",
+      "name": "a_elanvrOFB_clothingRack_browse_moveClothesRight_x",
+      "replaces_sha256": "4d77e1a434d8a52d4629be08091562aaef8393deceb49c7f9b77b0198bcd9809",
+      "source": "a2o-clothingRack-browse-moveClothesRight",
+      "jerk_p95_mm": [
+        53.65,
+        20.75
+      ],
+      "ts2_jerk_p95_mm": 21.09,
+      "planted_foot_slide_cm": [
+        8.7,
+        7.3
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0006,
+          0.0,
+          -0.0006
+        ],
+        "yaw_deg": 0.02
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7260930044865454613,
+      "file": "a_elanvrOFB_clothingRack_browse_start_x.clip",
+      "sha256": "d2a8694d6134bc2c5bf07c0e42d8d6265d349950211aa28ab35749d5a747840b",
+      "name": "a_elanvrOFB_clothingRack_browse_start_x",
+      "replaces_sha256": "1ae5c6c61f9682230a106a5629ea302eea846d87c865c228ad49d16071420084",
+      "source": "a2o-clothingRack-browse-start",
+      "jerk_p95_mm": [
+        21.59,
+        7.93
+      ],
+      "ts2_jerk_p95_mm": 8.55,
+      "planted_foot_slide_cm": [
+        1.6,
+        1.5
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0008,
+          0.0,
+          -0.0001
+        ],
+        "yaw_deg": 0.28
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7533063622405382186,
+      "file": "a_elanvrOFB_clothingRack_clothesGet_x.clip",
+      "sha256": "254ce55f5ac4dc0a646223c8777d7932bd325ba10fe991b446d639c1567574eb",
+      "name": "a_elanvrOFB_clothingRack_clothesGet_x",
+      "replaces_sha256": "e2870efa93cd55b9ad3dd94a9ee28ec17005e276a0c859f3fffd3b0005c3435b",
+      "source": "a2o-clothingRack-clothesGet",
+      "jerk_p95_mm": [
+        32.18,
+        11.05
+      ],
+      "ts2_jerk_p95_mm": 11.39,
+      "planted_foot_slide_cm": [
+        9.2,
+        4.7
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0002,
+          0.0,
+          0.002
+        ],
+        "yaw_deg": -0.06
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18362376846504968350,
+      "file": "c_elanvrOFB_clothingBooth_getIn_x.clip",
+      "sha256": "f3f1d17764643bf881f0eec18ed0ab213d941b6c8e1077e97552e831fa988e0f",
+      "name": "c_elanvrOFB_clothingBooth_getIn_x",
+      "replaces_sha256": "d62d2cd92f7b3635f55e5fd232709073ed75f9256f8635d549439ba2f126a425",
+      "source": "c2o-clothingBooth-getIn",
+      "jerk_p95_mm": [
+        107.91,
+        34.76
+      ],
+      "ts2_jerk_p95_mm": 36.58,
+      "planted_foot_slide_cm": [
+        4.0,
+        2.4
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0049,
+          0.0,
+          1.4845
+        ],
+        "yaw_deg": -0.12
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16919244791934139651,
+      "file": "c_elanvrOFB_clothingBooth_getOut_x.clip",
+      "sha256": "66e768105a197c70a6da0ac50aa3584cb7a3fe87106189ce2d26242a68506612",
+      "name": "c_elanvrOFB_clothingBooth_getOut_x",
+      "replaces_sha256": "6ecf985a488195d7e4ba0d024dc3c73ace02ceabecd70690a2bf4d067d4c14a7",
+      "source": "c2o-clothingBooth-getOut",
+      "jerk_p95_mm": [
+        115.48,
+        26.95
+      ],
+      "ts2_jerk_p95_mm": 26.68,
+      "planted_foot_slide_cm": [
+        4.0,
+        2.6
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0001,
+          0.0,
+          0.0026
+        ],
+        "yaw_deg": 179.99
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14248788474806670736,
+      "file": "c_elanvrOFB_clothingRack_browse_approval_x.clip",
+      "sha256": "3b15631a38a7957055875b98b5fb22a40c26134f16701e93bea1d6a770c27459",
+      "name": "c_elanvrOFB_clothingRack_browse_approval_x",
+      "replaces_sha256": "4f4642c2733f9e5c94960656472e516d1107d5f0cb629a6e67f44267f671ba75",
+      "source": "c2o-clothingRack-browse-approval",
+      "jerk_p95_mm": [
+        5.72,
+        1.71
+      ],
+      "ts2_jerk_p95_mm": 1.58,
+      "planted_foot_slide_cm": [
+        3.4,
+        3.1
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0009,
+          0.0,
+          0.0002
+        ],
+        "yaw_deg": -0.13
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13803577532474036908,
+      "file": "c_elanvrOFB_clothingRack_browse_disapproval_x.clip",
+      "sha256": "ec1043553be0db2db161bffd13e26879ddaa18b0c8b14eedfddd2c00ffd5932b",
+      "name": "c_elanvrOFB_clothingRack_browse_disapproval_x",
+      "replaces_sha256": "fc17bcbee0b2101f7ed80c38bd3c4713373e44bb34da44923f544dbc4f41d00c",
+      "source": "c2o-clothingRack-browse-disapproval",
+      "jerk_p95_mm": [
+        8.02,
+        2.31
+      ],
+      "ts2_jerk_p95_mm": 3.07,
+      "planted_foot_slide_cm": [
+        1.9,
+        2.0
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0004,
+          0.0,
+          -0.0002
+        ],
+        "yaw_deg": -0.08
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13094052045153147746,
+      "file": "c_elanvrOFB_clothingRack_browse_end_x.clip",
+      "sha256": "0f17871f078c34f8e93e426d63cb7cbf0cb6c3156f7a6e5f08a0cbd5f31eefc4",
+      "name": "c_elanvrOFB_clothingRack_browse_end_x",
+      "replaces_sha256": "2144864d4c45395ffacf7918a9ba1f25c65af6456e856df76ae8c739f9737647",
+      "source": "c2o-clothingRack-browse-end",
+      "jerk_p95_mm": [
+        3.16,
+        2.45
+      ],
+      "ts2_jerk_p95_mm": 2.08,
+      "planted_foot_slide_cm": [
+        1.2,
+        1.6
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0008,
+          0.0,
+          0.0006
+        ],
+        "yaw_deg": 0.07
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17157559573142848208,
+      "file": "c_elanvrOFB_clothingRack_browse_look_x.clip",
+      "sha256": "2dc0c77f2ead97406a019cc0c80c91a5fe6fbdd3cc0178e066a4fb384f1d8927",
+      "name": "c_elanvrOFB_clothingRack_browse_look_x",
+      "replaces_sha256": "9409e9b8f3eef0af069b3550667d481747e16092d455c09ce690021a5ef8883a",
+      "source": "c2o-clothingRack-browse-look",
+      "jerk_p95_mm": [
+        18.57,
+        5.49
+      ],
+      "ts2_jerk_p95_mm": 5.55,
+      "planted_foot_slide_cm": [
+        0.5,
+        0.3
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0001,
+          0.0,
+          0.0002
+        ],
+        "yaw_deg": 0.11
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16321712181284234075,
+      "file": "c_elanvrOFB_clothingRack_browse_moveClothesLeft_x.clip",
+      "sha256": "13ee6b1ac2786ac3e4e55f2417b281d3a01b91a5ac9252590a742b2452d1bab8",
+      "name": "c_elanvrOFB_clothingRack_browse_moveClothesLeft_x",
+      "replaces_sha256": "49044a052d08227d1a2102b567096f1cc3bf32ed156643d7cbe1ad43ecea976e",
+      "source": "c2o-clothingRack-browse-moveClothesLeft",
+      "jerk_p95_mm": [
+        22.81,
+        9.79
+      ],
+      "ts2_jerk_p95_mm": 9.64,
+      "planted_foot_slide_cm": [
+        10.7,
+        10.4
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0003,
+          0.0,
+          -0.0001
+        ],
+        "yaw_deg": 0.18
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11435294149815010604,
+      "file": "c_elanvrOFB_clothingRack_browse_moveClothesRight_x.clip",
+      "sha256": "48e08e651e966c0fb7275efae0b5ba79ae135cbd976bd406da125a76c5b22c41",
+      "name": "c_elanvrOFB_clothingRack_browse_moveClothesRight_x",
+      "replaces_sha256": "2946aeacccafcacfe9af851d5283a782fe2f2fd5d8e8dd8ddea7e0fd732ad06a",
+      "source": "c2o-clothingRack-browse-moveClothesRight",
+      "jerk_p95_mm": [
+        42.45,
+        17.03
+      ],
+      "ts2_jerk_p95_mm": 17.51,
+      "planted_foot_slide_cm": [
+        7.0,
+        5.0
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0001,
+          0.0,
+          -0.0
+        ],
+        "yaw_deg": -0.08
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16700474863834014229,
+      "file": "c_elanvrOFB_clothingRack_browse_start_x.clip",
+      "sha256": "2fd4af7476cb1072e5a426dcc2605697f5e06821236d426be433273be76916d4",
+      "name": "c_elanvrOFB_clothingRack_browse_start_x",
+      "replaces_sha256": "fe400b504ecfe2a9a30ba1bd3fa106dd847e14b832c648c21dc69c4f58012bd3",
+      "source": "c2o-clothingRack-browse-start",
+      "jerk_p95_mm": [
+        19.38,
+        7.57
+      ],
+      "ts2_jerk_p95_mm": 7.8,
+      "planted_foot_slide_cm": [
+        2.0,
+        1.8
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0017,
+          0.0,
+          -0.0003
+        ],
+        "yaw_deg": 0.49
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16972608441373941802,
+      "file": "c_elanvrOFB_clothingRack_clothesGet_x.clip",
+      "sha256": "2d1ce495c55ea73a2613f6405d4d8455383817268be65343e845fea3288e1ae8",
+      "name": "c_elanvrOFB_clothingRack_clothesGet_x",
+      "replaces_sha256": "bed0f6c0c6e6095ccea9e7972971ede0547194740a051760bab821e2af24218c",
+      "source": "c2o-clothingRack-clothesGet",
+      "jerk_p95_mm": [
+        43.0,
+        11.26
+      ],
+      "ts2_jerk_p95_mm": 11.11,
+      "planted_foot_slide_cm": [
+        11.6,
+        3.7
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0001,
+          0.0,
+          0.002
+        ],
+        "yaw_deg": 0.16
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 15230580839226678419,
+      "file": "c_elanvrOFB_clothingRack_stepStool_getOff_x.clip",
+      "sha256": "1fc77c24b5e12c3e75bb0311c5e5426fa609c578222dfc8d20f79be3b3136059",
+      "name": "c_elanvrOFB_clothingRack_stepStool_getOff_x",
+      "replaces_sha256": "4a7175b37905f0abbdc7678740855eb55da393f67fc3cd4bd5f50d851852adeb",
+      "source": "c2o-clothingRack-stepStool-getOff",
+      "jerk_p95_mm": [
+        146.49,
+        21.54
+      ],
+      "ts2_jerk_p95_mm": 20.99,
+      "planted_foot_slide_cm": [
+        24.0,
+        1.5
+      ],
+      "root_alignment": {
+        "offset_m": [
+          -0.0005,
+          0.0,
+          0.0006
+        ],
+        "yaw_deg": 0.1
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18260435115739601665,
+      "file": "c_elanvrOFB_clothingRack_stepStool_getOn_x.clip",
+      "sha256": "904b27d20c63d0f52d5f13bfdadbfd30a3091ca08499919db7f7e47877f8ddec",
+      "name": "c_elanvrOFB_clothingRack_stepStool_getOn_x",
+      "replaces_sha256": "2b41b16dc33df872f5612b84d85334d2f524d06facb90efe98eac42bcef1d81e",
+      "source": "c2o-clothingRack-stepStool-getOn",
+      "jerk_p95_mm": [
+        108.28,
+        24.55
+      ],
+      "ts2_jerk_p95_mm": 24.48,
+      "planted_foot_slide_cm": [
+        13.6,
+        1.6
+      ],
+      "root_alignment": {
+        "offset_m": [
+          0.0015,
+          0.0,
+          0.0006
+        ],
+        "yaw_deg": -0.59
+      }
+    }
+  ],
+  "kept_shipped": [
+    "a_elanvrOFB_clotheschange_x",
+    "c_elanvrOFB_clotheschange_x",
+    "c_elanvrOFB_clothingRack_browse_breathe_x"
+  ],
+  "converter": "tools/reconvert_clothing_clips_03812.py (restaurant 0.36.7 re-converter + rigid root alignment)",
+  "in_game_tested": false
+}

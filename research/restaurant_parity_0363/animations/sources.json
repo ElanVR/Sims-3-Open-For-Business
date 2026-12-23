@@ -1,0 +1,441 @@
+[
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-utensilLargePot-carry_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "DEB807B3FFAF1198"
+    ],
+    "size": 480,
+    "sha256": "a68a4ba08b398d140a1a2c0f733fbc4695bd44f5eb7cc30e87f65b3c8850c7d5",
+    "file": "o2a-utensilLargePot-carry_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "a2o-glasswareBlueGlass-drinkDN-breathe_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "D457F9EBFF265E69"
+    ],
+    "size": 6597,
+    "sha256": "2686d6e154f4664c4ad210484434e05478c2bfcb8492f2ad5def1540f6adc8f9",
+    "file": "a2o-glasswareBlueGlass-drinkDN-breathe_anim.bin",
+    "duration_ms": 2833,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "a2o-glasswareBlueGlass-drinkDN-breathe-bar_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "5D2799D3FF69DEC0"
+    ],
+    "size": 6335,
+    "sha256": "5b18114f68a4494ecd313419c6407e2eb18245fe4c737fd999510f896eeb7ad1",
+    "file": "a2o-glasswareBlueGlass-drinkDN-breathe-bar_anim.bin",
+    "duration_ms": 2833,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "c2o-glasswareBlueGlass-drinkDN-breathe_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "C109648FF986542"
+    ],
+    "size": 6215,
+    "sha256": "a9821f8d2ec0d9a93007ae0290ccfc881cd3d7fa002b2a881b557cfb347bc54b",
+    "file": "c2o-glasswareBlueGlass-drinkDN-breathe_anim.bin",
+    "duration_ms": 1300,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "c2o-glasswareBlueGlass-drinkDN-breathe-bar_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "7702F0F2FFFE6F36"
+    ],
+    "size": 6123,
+    "sha256": "660497a168aa6267b81e144dc2e07feec924afb59a1729ff052d66bc114fc3f0",
+    "file": "c2o-glasswareBlueGlass-drinkDN-breathe-bar_anim.bin",
+    "duration_ms": 1300,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-toastingGlass-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "EA117185FFEF3486"
+    ],
+    "size": 341,
+    "sha256": "069888be66b89913dd4bd8895afb292fd8479d78820ae93728c02976760cf8b3",
+    "file": "o2a-toastingGlass-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-plate-transEat-table-utensilFork-Rhand-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "B9D3C591FF72F7C0"
+    ],
+    "size": 366,
+    "sha256": "a9ffec61704b6f2cccfc8ab9a9d668f2edde140afb2cdf33519c72be3b05b365",
+    "file": "o2a-plate-transEat-table-utensilFork-Rhand-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-stove-simmer-start_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "315DC02EFF01F7A5"
+    ],
+    "size": 9368,
+    "sha256": "69b921622c4da65b761433aacba14fe2d0e836a4eaec30e8ba76bdcdf330cf41",
+    "file": "a2o-stove-simmer-start_anim.bin",
+    "duration_ms": 1308,
+    "events": [
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 171,
+        "text": "event=101\ncomment=show LargePot in Rhand\nsnapObjectRoot=utensilLargepot:__utensilLargePot__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o2a-utensilLargePot-carry\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 140,
+        "text": "event=112\ncomment=hide LargePot on Stove\nsnapObjectRoot=onStove_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 144,
+        "text": "event=121\ncomment=remove LargePot from Lhand\nsnapObjectRoot=serving_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 145,
+        "text": "event=131\ncomment=remove WoodenSpoon from Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 141,
+        "text": "event=141\ncomment=hide SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 123,
+        "text": "event=151\ncomment=hide plate in Rhand\nsnapObjectRoot=plateServing:__plateServing__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 466,
+        "type": 1014,
+        "length": 64,
+        "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 666,
+        "type": 1014,
+        "length": 69,
+        "text": "sound_name=stove_fry_pan_put\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 725,
+        "type": 1005,
+        "length": 134,
+        "text": "event=102\ncomment=remove LargePot in Rhand\nsnapObjectRoot=utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 725,
+        "type": 1005,
+        "length": 207,
+        "text": "event=111\ncomment=show LargePot on Stove\nsnapObjectRoot=onStove_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=templateRange:__slot_stove_1__\nsnapObjectPose=o2a-stove-simmer-onStove-utensilLargePot-pose\n"
+      },
+      {
+        "time_ms": 808,
+        "type": 1014,
+        "length": 64,
+        "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 1158,
+        "type": 1005,
+        "length": 201,
+        "text": "event=132\ncomment=show WoodenSpoon in Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-stove-simmer-loopSeason_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "A94CD58AFFDA26C2"
+    ],
+    "size": 6710,
+    "sha256": "bb8ce3408cbff9938e12401f9f080cbf1bb27fb722029e484881855116c99cb1",
+    "file": "a2o-stove-simmer-loopSeason_anim.bin",
+    "duration_ms": 2175,
+    "events": [
+      {
+        "time_ms": 267,
+        "type": 1005,
+        "length": 201,
+        "text": "event=142\ncomment=show SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=auSkel:__L_Hand_grip__\nsnapObjectPose=o2a-stove-simmer-utensilSpiceshaker-Lhand-pose\n"
+      },
+      {
+        "time_ms": 759,
+        "type": 1014,
+        "length": 71,
+        "text": "sound_name=stove_simmer_season\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 1917,
+        "type": 1005,
+        "length": 141,
+        "text": "event=141\ncomment=hide SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-stove-simmer-loopStir_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "7123C5DBFF9CDF4F"
+    ],
+    "size": 6074,
+    "sha256": "07b268de28bc839652dc0712f1cca69ffd040d174a325fd18a423cf0bf0d09a9",
+    "file": "a2o-stove-simmer-loopStir_anim.bin",
+    "duration_ms": 3192,
+    "events": [
+      {
+        "time_ms": 433,
+        "type": 1014,
+        "length": 69,
+        "text": "sound_name=stove_simmer_stir\nsound_source=center_of_object\nbone_tag=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-stove-simmer-loopTaste_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "75AD3A0DFF06B42C"
+    ],
+    "size": 15625,
+    "sha256": "4f6745ff59ec9ac43cd4d40a722b394fad7e7ace9a4ade0c8742cfd6011bf8b6",
+    "file": "a2o-stove-simmer-loopTaste_anim.bin",
+    "duration_ms": 6233,
+    "events": [
+      {
+        "time_ms": 0,
+        "type": 1014,
+        "length": 75,
+        "text": "sound_name=vox_stove_simmer_tasteA\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 667,
+        "type": 1014,
+        "length": 70,
+        "text": "sound_name=stove_simmer_taste\nsound_source=center_of_object\nbone_tag=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-stove-simmer-stop_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "DC55083BFFC51CCD"
+    ],
+    "size": 8640,
+    "sha256": "ebee6ebc68b414832646007f153142e197d427ff1fbb1b653c6395d96860fcfc",
+    "file": "a2o-stove-simmer-stop_anim.bin",
+    "duration_ms": 1158,
+    "events": [
+      {
+        "time_ms": 408,
+        "type": 1014,
+        "length": 64,
+        "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 583,
+        "type": 1005,
+        "length": 145,
+        "text": "event=131\ncomment=remove WoodenSpoon from Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 750,
+        "type": 1014,
+        "length": 64,
+        "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-stove-simmer-onStove-utensilLargePot-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "F8907365FFC5AB11"
+    ],
+    "size": 500,
+    "sha256": "4536055fb4546fdf2b3260f4a9196f23201984f98168184ab45d3b73e324cd37",
+    "file": "o2a-stove-simmer-onStove-utensilLargePot-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-stove-simmer-utensilSpiceshaker-Lhand-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "9A933BACFF12093D"
+    ],
+    "size": 381,
+    "sha256": "df509bb65707d4d1cf83edbdc90d62dea7742c173534a370a9241a203afa741b",
+    "file": "o2a-stove-simmer-utensilSpiceshaker-Lhand-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "E619803BFF19C50B"
+    ],
+    "size": 381,
+    "sha256": "3ed543338a949646ef6eebeb9c85bf54d2270b57f8dfc8b9d444bcb45ac15f20",
+    "file": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "o2a-stove-simmer-loopTaste-WoodenSpoon-anim_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "17081081FF59E963"
+    ],
+    "size": 546,
+    "sha256": "3f6ec09dbbab95b0a0272c82dfb68e71b96adffa905a616de73bccafa9f5f66e",
+    "file": "o2a-stove-simmer-loopTaste-WoodenSpoon-anim_anim.bin",
+    "duration_ms": 6233,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-plate-eat-loopBreathe-table_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "9D4B4DE5FF2FDFE2"
+    ],
+    "size": 4102,
+    "sha256": "1adcb3c666fb789a4f715ea10cd8cc6fe70eefdc9878815b0220b3d3a6edf4bc",
+    "file": "a2o-plate-eat-loopBreathe-table_anim.bin",
+    "duration_ms": 2408,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "c2o-plate-eat-loopBreathe-table_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "D2EAAA29FF6912C8"
+    ],
+    "size": 4239,
+    "sha256": "cbb433062f1aa57d9bedaf85bcfa1b2d96d2600c1328f9a5d74a69e15c40bad8",
+    "file": "c2o-plate-eat-loopBreathe-table_anim.bin",
+    "duration_ms": 2033,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-chairDining-idle-breathe_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "DB2D58C2FF05BA72"
+    ],
+    "size": 7627,
+    "sha256": "2d48399bc7d1c55314338af1c22baf64786b79f4fb17bdcba40b90504d131185",
+    "file": "a2o-chairDining-idle-breathe_anim.bin",
+    "duration_ms": 2900,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "a2o-barstool-idle-breathe_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "C4E10840FF1604AA"
+    ],
+    "size": 6730,
+    "sha256": "054cfdf4be6dade8d9a53b154ac08decf52ad0f9f3876b26aa7bff2434828c03",
+    "file": "a2o-barstool-idle-breathe_anim.bin",
+    "duration_ms": 2900,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "c2o-barstool-idle-breathe_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "568E8B58FF07484D"
+    ],
+    "size": 6792,
+    "sha256": "26d2cd84c5a48548aefb55a99e434403e7abec86e165c55a2a83286757ddb9b5",
+    "file": "c2o-barstool-idle-breathe_anim.bin",
+    "duration_ms": 2900,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Objects00.package",
+    "name": "c2o-chairLiving-idle-sitFwd-breath_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "2FD11288FF690B42"
+    ],
+    "size": 6051,
+    "sha256": "4e123f486e2e9b0565a4e3d32f99dc702087022400d5b53266fd4ba4d5b354da",
+    "file": "c2o-chairLiving-idle-sitFwd-breath_anim.bin",
+    "duration_ms": 2875,
+    "events": []
+  }
+]

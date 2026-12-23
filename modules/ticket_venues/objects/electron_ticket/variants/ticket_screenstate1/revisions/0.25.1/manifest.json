@@ -1,0 +1,32 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate1/revisions/0.21.7",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate1/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:72BCF65AC7A2C954",
+      "file": "assets/TicketScreenstate1_01661233_18000001_72BCF65AC7A2C954.modl",
+      "sha256": "d328728c5cb9769c117531b4dd429e88aaf22869648d68b64d3f92a5123cd9f9"
+    },
+    {
+      "tgi": "01D10F34:18000000:72BCF65AC7A2C954",
+      "file": "assets/TicketScreenstate1_01D10F34_18000000_72BCF65AC7A2C954.mlod",
+      "sha256": "1aeaf47369144e1a427213366e2ed2fce83c4bd0342270737f3eac696b5b229b"
+    },
+    {
+      "tgi": "319E4F1D:00000000:81B5D9D2439977D0",
+      "file": "assets/TicketScreenstate1_319E4F1D_00000000_81B5D9D2439977D0.objd",
+      "sha256": "0703c9bbfdc034aa09ef39975c759830caf516e6eea6def73fd83be312f3bff3"
+    },
+    {
+      "tgi": "033A1435:C7A2C954:0FB40EA478E5366C",
+      "file": "assets/TicketScreenstate1_033A1435_C7A2C954_0FB40EA478E5366C.txtc",
+      "sha256": "8eb8243b12038245209353eb32bcf2410668c9f6a7ee14e31d01c48e35e37097"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

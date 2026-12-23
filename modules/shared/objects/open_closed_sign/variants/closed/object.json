@@ -1,0 +1,49 @@
+{
+  "label": "Closed",
+  "folder": "modules/shared/objects/open_closed_sign/variants/closed",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/open_closed_sign/scripts/OpenClosedSign.cs",
+    "modules/shared/objects/open_closed_sign/scripts/SignRules.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:B4141BDB2EAF1C4F",
+      "category": "textures/diffuse",
+      "sha256": "53c027d1a65f8112e3ae4d61210a168c4579455cf533a40be8070751a0d5aca0",
+      "package_source": "resources/generated/shared/open_closed/Closed.dds"
+    },
+    {
+      "tgi": "01661233:18000001:0C1C542CA93AC4C1",
+      "category": "models/render",
+      "sha256": "26b1d56a6d65847ecbe8c6c076ff4232d6d8ddf9e4a8e4b30165cb9e14b145fa",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Closed_0C1C542CA93AC4C1.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:0C1C542CA93AC4C1",
+      "category": "models/render",
+      "sha256": "1e4d45df35c36ac1e072ccc4819eb5235fb47fd649ced48e16f74ec3d96bf9a9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Closed_0C1C542CA93AC4C1.mlod"
+    },
+    {
+      "tgi": "736884F1:18000001:0C1C542CA93AC4C1",
+      "category": "models/references",
+      "sha256": "ea21275c5fa3bc0c793b91fcfd2a7dd2620dfc6c4adf06902eda2aa85603c0df",
+      "package_source": "resources/generated/shared/open_closed/Closed.vpxy"
+    },
+    {
+      "tgi": "319E4F1D:00000000:6CE7931D3AFF64DF",
+      "category": "catalog/definitions",
+      "sha256": "b1338fc562d90c9bc6283074f6444bd2593631e5cb3cf80fc2e845edd4b90acd",
+      "package_source": "resources/generated/shared/open_closed/OpenClosedSign.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:6CE7931D3AFF64D0",
+      "category": "catalog/bindings",
+      "sha256": "e34ed143e3abc89830ee98f6d4fbae3061f34fc6994af30e26a10d8257dd5a20",
+      "package_source": "resources/generated/shared/open_closed/OpenClosedSign.objk"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/open_closed"
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_B1D032E7FFDAF47D",
+    "bytes": 1544,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      "$signoutofstockwall_shadow_alpha_txmt",
+      "signoutofstockwall_shadow_alpha",
+      "StandardMaterial'",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "forceHighQualitySkinning",
+      "reflectivity",
+      "stdMatAlphaBlendMode",
+      "blend",
+      "stdMatAlphaMultiplier",
+      "0.700000",
+      "stdMatAlphaRefValue",
+      "stdMatAlphaTestEnabled",
+      "stdMatBaseTextureAddressingU",
+      "stdMatBaseText"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_67B12A6FFF9ED415",
+    "bytes": 1566,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      "\"signoutofstockceiling_surface_txmt",
+      "signoutofstockceiling_surface",
+      "StandardMaterial(",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "forceHighQualitySkinning",
+      "reflectivity",
+      "stdMatAlphaBlendMode",
+      "stdMatAlphaMultiplier",
+      "1.000000",
+      "stdMatAlphaRefValue",
+      "stdMatAlphaTestEnabled",
+      "stdMatBaseTextureAddressingU",
+      "stdMatBaseTextureAd"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_DEE1F742FF1869FA",
+    "bytes": 334,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      "signoutofstockwall_null_txmt",
+      "signoutofstockwall_null",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "reflectivity",
+      "stdMatDiffCoef",
+      "0.4,0.4,0.4,0",
+      "stdMatEmissiveCoef",
+      "0,0,0",
+      "stdMatEnvCubeCoef",
+      "0,0,0",
+      "stdMatLayer",
+      "stdMatSpecCoef",
+      "0,0,0",
+      "stdMatUntexturedDiffAlpha"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_5054F69FFF02D17B",
+    "bytes": 1669,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      " signoutofstockceiling_metal_txmt",
+      "signoutofstockceiling_metal",
+      "StandardMaterial)",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "forceHighQualitySkinning",
+      "reflectivity",
+      "stdMatAlphaBlendMode",
+      "stdMatAlphaMultiplier",
+      "1.000000",
+      "stdMatAlphaRefValue",
+      "stdMatAlphaTestEnabled",
+      "stdMatBaseTextureAddressingU",
+      "stdMatBaseTextureAddres"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_A6FA472CFF64ABFE",
+    "bytes": 16150,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "!signOutOfStockFloor_root_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_508212C5FF1CD0D6",
+    "bytes": 7786,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "!signOutOfStockShelf_root_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_D38BB740FFC35AB3",
+    "bytes": 15831,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "#signOutOfStockCeiling_root_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_02E6EAA0FFB78AE9",
+    "bytes": 11012,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      " signOutOfStockWall_root_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_034F1C95FFA8C223",
+    "bytes": 17875,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "#signOutOfStockCounter_root_rot_gmdc",
+      "?*ol>K",
+      "?*ol>K"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_E7763A18FFA9D882",
+    "bytes": 182,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "#signOutOfStockCeiling_root_rot_gmnd",
+      "cSGResource",
+      "#signOutOfStockCeiling_root_rot_gmnd"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_361B67F8FFDD08D8",
+    "bytes": 412,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      " signOutOfStockWall_root_rot_gmnd",
+      "cSGResource",
+      " signOutOfStockWall_root_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "southwallshadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "southwallshadow",
+      "signoutofstockwall_shadow_alpha",
+      "signoutofstockw"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_37B291CDFFC24012",
+    "bytes": 418,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "#signOutOfStockCounter_root_rot_gmnd",
+      "cSGResource",
+      "#signOutOfStockCounter_root_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "southwallshadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "southwallshadow",
+      "signoutofstockwall_shadow_alpha",
+      "signoutof"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_9207CA74FF0E29CF",
+    "bytes": 408,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "!signOutOfStockFloor_root_rot_gmnd",
+      "cSGResource",
+      "!signOutOfStockFloor_root_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "groundshadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "groundshadow",
+      "signoutofstockwall_shadow_alpha",
+      "signoutofstockwall_"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_647F9F9DFF7652E7",
+    "bytes": 408,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "!signOutOfStockShelf_root_rot_gmnd",
+      "cSGResource",
+      "!signOutOfStockShelf_root_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "groundshadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "groundshadow",
+      "signoutofstockwall_shadow_alpha",
+      "signoutofstockwall_"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_F9A9E7FCFF03884C",
+    "bytes": 1284,
+    "strings": [
+      "jbd$ebd$e",
+      "U$ebd$ebd$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOutOfStockCeiling_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOutOfStockCeiling_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "GameData",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signoutofstockc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_252B0E9DFFBFB439",
+    "bytes": 966,
+    "strings": [
+      "jbd$ebd$e",
+      "U$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOutOfStockCounter_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOutOfStockCounter_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "GameData",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signoutofstockcounter"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_7F1B5E75FF513D68",
+    "bytes": 1119,
+    "strings": [
+      "jbd$ebd$e",
+      "U$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOutOfStockShelf_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOutOfStockShelf_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "GameData",
+      "cDataListExtensionVm",
+      "cExtension",
+      "footprint"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_6FC517BEFF1C1A6C",
+    "bytes": 1110,
+    "strings": [
+      "jbd$ebd$e",
+      "U$ebd$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOutOfStockWall_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOutOfStockWall_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "GameData",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signoutofstockwall"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_76DF0327FF952B9E",
+    "bytes": 1433,
+    "strings": [
+      "jbd$ebd$e",
+      "U$ebd$ebd$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOutOfStockFloor_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOutOfStockFloor_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "GameData",
+      "cDataListExtensionVm",
+      "cExtension",
+      "footprint"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_08CBE427FFA4897A",
+    "bytes": 5818,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      "@uieffects-headlines-billboardtextures-silverrestockingbadge_txtr",
+      "1E)***"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_DB8641A6FFCB65A6",
+    "bytes": 1603,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      "signoutofstock-surface_txtr",
+      "{ZZXX",
+      "s}WT\\",
+      "{XXRU"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_C1E794A0FF6D9560",
+    "bytes": 383,
+    "strings": [
+      "cShape",
+      "cSGResource",
+      "#signOutOfStockCounter_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "#signOutOfStockCounter_root_rot_gmnd",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_metal",
+      "signoutofstockceiling_metal",
+      "southwallshadow",
+      "signoutofstockwall_shadow_alpha"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_DF417941FFBC9222",
+    "bytes": 5818,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      "@uieffects-headlines-billboardtextures-bronzerestockingbadge_txtr"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_11233F75FF060DF0",
+    "bytes": 326,
+    "strings": [
+      "cShape",
+      "cSGResource",
+      "#signOutOfStockCeiling_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "#signOutOfStockCeiling_root_rot_gmnd",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_metal",
+      "signoutofstockceiling_metal"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_6452CF19FFA1FCBD",
+    "bytes": 376,
+    "strings": [
+      "cShape",
+      "cSGResource",
+      "!signOutOfStockFloor_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "!signOutOfStockFloor_root_rot_gmnd",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_metal",
+      "signoutofstockceiling_metal",
+      "groundshadow",
+      "signoutofstockwall_shadow_alpha"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_C04E6295FF72DDAA",
+    "bytes": 377,
+    "strings": [
+      "cShape",
+      "cSGResource",
+      " signOutOfStockWall_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      " signOutOfStockWall_root_rot_gmnd",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_metal",
+      "signoutofstockceiling_metal",
+      "southwallshadow",
+      "signoutofstockwall_shadow_alpha"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_AB758B6BFF16ECBC",
+    "bytes": 5812,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      ">uieffects-headlines-billboardtextures-goldrestockingbadge_txtr"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_53B87C74FF45D19B",
+    "bytes": 1566,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      " signoutofstock-shadow-alpha_txtr",
+      " /|y0",
+      "]okkpT",
+      "dxttzZ",
+      "currwY",
+      "0Q`^J&",
+      "Pjggggggggi>",
+      "YwsttttttsvF",
+      "XtrssssssruE"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_922A9AF0FFD98795",
+    "bytes": 376,
+    "strings": [
+      "cShape",
+      "cSGResource",
+      "!signOutOfStockShelf_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "!signOutOfStockShelf_root_rot_gmnd",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_surface",
+      "signoutofstockceiling_metal",
+      "signoutofstockceiling_metal",
+      "groundshadow",
+      "signoutofstockwall_shadow_alpha"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_2BE796C6FF26F5C8",
+    "bytes": 4201,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "!signoutofstock-shadow-alpha0_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_41F644E8FF2FD684",
+    "bytes": 4196,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "signoutofstock-surface1_lifo",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "UUU4t_",
+      "Nc_ppp",
+      "{MkJBBJ"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_5ADE4990FF193DB9",
+    "bytes": 16484,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "signoutofstock-surface0_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_108BA8D8FFE88691",
+    "bytes": 16521,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "Auieffects-headlines-billboardtextures-silverrestockingbadge1_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_0BA3A5A0FFDE6DAC",
+    "bytes": 65673,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "Auieffects-headlines-billboardtextures-silverrestockingbadge0_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_95CAD534FF971121",
+    "bytes": 16521,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "Auieffects-headlines-billboardtextures-bronzerestockingbadge1_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_5288940FFFFD4D58",
+    "bytes": 16519,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "?uieffects-headlines-billboardtextures-goldrestockingbadge1_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_49A09977FFCBA665",
+    "bytes": 65671,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "?uieffects-headlines-billboardtextures-goldrestockingbadge0_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_8EE2D84CFFA1FA1C",
+    "bytes": 65673,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "Auieffects-headlines-billboardtextures-bronzerestockingbadge0_lifo"
+    ]
+  }
+]

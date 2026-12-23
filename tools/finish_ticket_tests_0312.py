@@ -1,0 +1,10 @@
+from pathlib import Path
+B=Path(__file__).resolve().parents[1]
+def main():
+ p=B/'tests/TicketFlow0312Tests.cs';s=p.read_text(encoding='utf8').replace('var seller=new BusinessSocial();var receiver=new InteractionInstance();Check(TicketBrowsing.BeginSales(v,seller,receiver),','var clerk=Guest(s);var seller=new BusinessSocial{Actor=clerk,Target=sim};var receiver=seller.Receive();Check(receiver!=null,').replace('TicketBrowsing.SalesReady(v,seller);Check(TicketAdmission.Considering(v),','Check(seller.Begin(),"native social synchronization returns");Check(TicketAdmission.Considering(v),').replace('var clerk=Guest(s);clerk.MoodManager','clerk.MoodManager');p.write_text(s,encoding='utf8')
+ p=B/'modules/ticket_venues/logic/TicketAdmission.cs';s=p.read_text(encoding='utf8').replace('new InteractionPriority(v.Sim.IsSelectable?InteractionPriorityLevel.UserDirected:InteractionPriorityLevel.CriticalNPCBehavior)','new InteractionPriority(InteractionPriorityLevel.UserDirected)');p.write_text(s,encoding='utf8')
+ # Disabled admission collaborators in older, isolated accounting/dispatch
+ # suites; the focused 0312 suite compiles all four actual ticket controllers.
+ p=B/'tests/CommercialAdmissionTests.cs';s=p.read_text(encoding='utf8')+'\nnamespace Elanvr.OpenForBusiness{public static class TicketBrowsing{public static bool Considering(VisitData v){return v!=null&&v.AdmissionDeciding&&!v.AdmissionAccepted;}public static bool Selling(VisitData v){return false;}public static void Forget(VisitData v){}}public static class TicketVisitors{public static bool Prepare(VisitData v){return !BusinessSession.HasPendingInteraction(v.Sim);}}}\n';p.write_text(s,encoding='utf8')
+ p=B/'tests/MixedBusinessRuntimeTests.cs';s=p.read_text(encoding='utf8').replace('public bool AdmissionEnabled,Open,StaffOnDuty;','public bool AdmissionEnabled,TicketAdmissionEnabled,Open,StaffOnDuty;')+'\nnamespace Elanvr.OpenForBusiness{public static class TicketVisitors{public static void Observe(BusinessSession session){}}}\n';p.write_text(s,encoding='utf8')
+if __name__=='__main__':main()

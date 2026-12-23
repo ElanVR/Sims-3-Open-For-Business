@@ -1,0 +1,1141 @@
+{
+  "component": "shared",
+  "assets": [
+    {
+      "path": "ui/shared/textures/robot1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\robot1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "e099823b06be0cce2020009d7ed8624da667d6488f3d1ae54f8711462275f62f",
+      "tgi": "2F7D0004:00000000:05A1AA248ED2E991",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/robot2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\robot2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "a4e21d0bc88e569554a0b17793533b28ebeb9eb631954b9ad643cf114ae9e101",
+      "tgi": "2F7D0004:00000000:05A1AA248ED2E992",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/robot3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\robot3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f33ad420dde519b0fe38f235fde32780727bc2ad5887ed0d798308bf66079f08",
+      "tgi": "2F7D0004:00000000:05A1AA248ED2E993",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24b0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24b0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "5f78f7d2008ca4253dd72918d8e6ce0b281639d8ea07957273be301ba092b27c",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24B0",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24b1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24b1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "e7df5640ee6c8260d0493e843c92e0407b59ab121bc3b5bab800b5aa8624f95f",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24B1",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24b8.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24b8.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "11825a4eb71b44c6d2667133a8e4f9069e922cb6c0e83da58b08c949de3b659b",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24B8",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24bb.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24bb.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "1c7d89c8353be5afc4fa5b0557da6a3edd69bd26c502216278a3e415f8851dcb",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24BB",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24bc.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24bc.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "03be8a6cc86e1f7649ec43c4e7bda7917e29fe5d120fa84507c34998a8db88c5",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24BC",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f68ea42f24bd.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f68ea42f24bd.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "b949f0e182669a0149f1e2966cc76f791350c9b5e2f1505644da602287f9c61a",
+      "tgi": "2F7D0004:00000000:1103F68EA42F24BD",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/1103f78ea42f260b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\1103f78ea42f260b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "e2bfe5fcc414ca809545ca8d2e901e14b2785c0b72afa035bfe2197a2b85f713",
+      "tgi": "2F7D0004:00000000:1103F78EA42F260B",
+      "evidence": [
+        "layout:Price",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/toymaking3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\toymaking3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "6b0eb2488bfa944de5c146a77818e7b48f8e5011ea0e6a1602145111946448ca",
+      "tgi": "2F7D0004:00000000:1D61C091446027E4",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/toymaking2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\toymaking2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "ce0226901724e3f7937421245f2d7e9e18d801dafa27ffe61820871339ad5838",
+      "tgi": "2F7D0004:00000000:1D61C091446027E5",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/toymaking1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\toymaking1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "95ace007055dc4c836fa79bf6a56428f927e760a7cbd01eb96313f848e8ef6f1",
+      "tgi": "2F7D0004:00000000:1D61C091446027E6",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/stocking1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\stocking1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "35273a75bc688acc72638170d4722cf8055b8dd3335d602a2707e87482f1017f",
+      "tgi": "2F7D0004:00000000:2127F636E77F1C4D",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/stocking2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\stocking2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "bdd4ad2e0bd6c970dc39e7103e3926509b9cdc25ce07092360a1beafa2edd0b1",
+      "tgi": "2F7D0004:00000000:2127F636E77F1C4E",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/stocking3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\stocking3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "399e9428b5c961bd9d4cf54744fd5d191a2f30d42d11188ecde27e8859c3e56d",
+      "tgi": "2F7D0004:00000000:2127F636E77F1C4F",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/register1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\register1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "be066e67a81b94ad8e17441642510f1598c640a801d65f237d02d29a3adbd190",
+      "tgi": "2F7D0004:00000000:2214930A97069EE9",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/register2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\register2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "dd2d1d6e90d2e0b067d06eaff780fac8b86c0b16fc1d4b8839d6e21b7d268d89",
+      "tgi": "2F7D0004:00000000:2214930A97069EEA",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/register3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\register3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "e8325b2d3869739212b9c73c4b69aa2ffc65b5b174a22e448db9d748ca30fee5",
+      "tgi": "2F7D0004:00000000:2214930A97069EEB",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/2a37e68eb23cc7f9.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2a37e68eb23cc7f9.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "perks"
+      ],
+      "sha256": "0c3fe0a7750842f7e60e02d306d410775e03ac6153b6ebee7ec4658742c94952",
+      "tgi": "2F7D0004:00000000:2A37E68EB23CC7F9",
+      "evidence": [
+        "layout:Panel",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e005_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e005_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "a346d0be6f2452c89f872f38883b7204c944ab0c9d5f274c87eb1ec78a576ad5",
+      "tgi": "2F7D0004:00000000:49745F6908FE24D4",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e005_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e005_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "25a17d619d60d0087f357f0e78889771f8e40a35139ed27ef1db72b87cff4a9f",
+      "tgi": "2F7D0004:00000000:49745F6908FE24D5",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e005_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e005_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "f1a87e629218e4f68408560335d4540a51052511fcdde00d27149aff2736ad93",
+      "tgi": "2F7D0004:00000000:49745F6908FE24D6",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e005_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e005_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "3330f8e6f1a5fb61d10b2ac842c2f3bde565a66ce747fdcff5b7c2b1d7ca6e3f",
+      "tgi": "2F7D0004:00000000:49745F6908FE24D7",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/4b272c772d318057.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\4b272c772d318057.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "3f535058c786052e7b26704981c8b686992fb07f7ac8cd41bbf4e21a605dfe30",
+      "tgi": "2F7D0004:00000000:4B272C772D318057",
+      "evidence": [
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/793994a017f8825c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\793994a017f8825c.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "ff5d72aea1d6d5079c9b62daf3f1c7f2c62fe0ff192349be53b999379ac373e7",
+      "tgi": "2F7D0004:00000000:793994A017F8825C",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/793994a017f8825d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\793994a017f8825d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "ee7391b94d1d71fcf4044e02e195676df3987858ba24dbfa5c1b05e43cd3ecab",
+      "tgi": "2F7D0004:00000000:793994A017F8825D",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/793994a017f8825e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\793994a017f8825e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "05880bb647a8f45f86d13943718f5f9a5014d354241958046bdd48ccedeaacdc",
+      "tgi": "2F7D0004:00000000:793994A017F8825E",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/793994a017f8825f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\793994a017f8825f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "947f76b3731ca799abfe3f68e42e201f9ea665c35ba6d5c8f7883d472738f8cb",
+      "tgi": "2F7D0004:00000000:793994A017F8825F",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e000_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e000_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "16dc5118e43e7f01d948ce93898242ae63f25c0a484e6ae79c4f238d69751f6e",
+      "tgi": "2F7D0004:00000000:7C08BDF08738F850",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e000_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e000_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "6122712dd896c8746040bb3cfbcdcfba1cf5d4f0a4bf0f89f1f3c2adad60add0",
+      "tgi": "2F7D0004:00000000:7C08BDF08738F851",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e000_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e000_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "e81bbe7d69cc2a1d8ed9c071269fe7e8ef754ea6bab9cb39a5bcbefc9eab4965",
+      "tgi": "2F7D0004:00000000:7C08BDF08738F852",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/ac76e000_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\ac76e000_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "4a4d79302e26c37a7de58a81bd342b1f57b14869887b1a52c4397cc87b840655",
+      "tgi": "2F7D0004:00000000:7C08BDF08738F853",
+      "evidence": [
+        "layout:Hire",
+        "layout:Panel",
+        "layout:Price"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/cosmotology1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\cosmotology1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "1d442173843876c52f3aeb3de24c05190800207d4402c02dfe7480fd87890538",
+      "tgi": "2F7D0004:00000000:8FC160984FA6C259",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/cosmotology2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\cosmotology2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "7616494ca06d06bd8cdb3c3a474a499b6dec6c0ec1aea5a8ba6438d4228e06e0",
+      "tgi": "2F7D0004:00000000:8FC160984FA6C25A",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/cosmotology3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\cosmotology3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "d87f429b465d0a4b00531d6634243897ec591cf88224a7b2bc2fef3d0d23ebee",
+      "tgi": "2F7D0004:00000000:8FC160984FA6C25B",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/91bdd4c0de316e71.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\91bdd4c0de316e71.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "cded4d258422826bb520ac14f59730cbc5c0e7bd8dfd7cd17fa0cc2be863fc50",
+      "tgi": "2F7D0004:00000000:91BDD4C0DE316E71",
+      "evidence": [
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/sales3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\sales3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "d5bf7672cc0ac58d57f3a1d9d9a2b568711e27b18ee4576a3abd57691b299254",
+      "tgi": "2F7D0004:00000000:A9F1E705D2AD6DEC",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/sales2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\sales2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f7b2e740d905efe9a4f9791ebb9cb157841d19dcad789e901417b827315bf59d",
+      "tgi": "2F7D0004:00000000:A9F1E705D2AD6DED",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/sales1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\sales1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "958264a4c48332fa034b5c02f0e0d4dd0645b1337e43fa1774d1de66d70c8de3",
+      "tgi": "2F7D0004:00000000:A9F1E705D2AD6DEE",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/b1f7ce578a0085bc.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b1f7ce578a0085bc.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "bc079e792fc37d503f1ccdd5e6ae10d284de0ab96cc10f344deddf1920d867c3",
+      "tgi": "2F7D0004:00000000:B1F7CE578A0085BC",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/b1f7ce578a0085bd.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b1f7ce578a0085bd.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "11883421869776a10d54746bf0e33184f32f82b452d8bd0b33692ad0b6e9b4cb",
+      "tgi": "2F7D0004:00000000:B1F7CE578A0085BD",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/b1f7ce578a0085be.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b1f7ce578a0085be.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "c057c9a4f893863ee5706e6e96f3b50060d6f878ba69d70b4e17b724b4389762",
+      "tgi": "2F7D0004:00000000:B1F7CE578A0085BE",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/b1f7ce578a0085bf.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b1f7ce578a0085bf.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "458ea9f477de6287c727bf8f4f6a261779ff8085fd3d1e0f43080efddf10e1b7",
+      "tgi": "2F7D0004:00000000:B1F7CE578A0085BF",
+      "evidence": [
+        "layout:TalentTabs",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/flowercrafting1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\flowercrafting1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "fbc45bf497ffbd4ae183023738234367122cd7f7ebf6e355a848c353a1f18085",
+      "tgi": "2F7D0004:00000000:F8C3FAA7F2A8794C",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/flowercrafting3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\flowercrafting3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "65dbb805c63fa89d3e2ff75ad92d9147cfdedfb84df82418b14ea48727a80460",
+      "tgi": "2F7D0004:00000000:F8C3FAA7F2A8794E",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/textures/flowercrafting2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\badges\\flowercrafting2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f9e05fc2cadd6a314d2ad384703f25d877b239bc87203ce45fc4677c4f07e14a",
+      "tgi": "2F7D0004:00000000:F8C3FAA7F2A8794F",
+      "evidence": [
+        "BadgeArt.Key: earned badge",
+        "layout:Hire",
+        "layout:Tracker"
+      ]
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_000bb405.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_000bb405.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "5ea0771bd767d1ca088562d209e51aafb1e1e55b0a034cbc692ed681e1ae542e"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_000bb410.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_000bb410.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud"
+      ],
+      "sha256": "c3461ce7241b3d82264ac03fec440c4a4467867999882a368388a024437f8135"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_ab201935.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ab201935.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "3f535058c786052e7b26704981c8b686992fb07f7ac8cd41bbf4e21a605dfe30"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_ab201945.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ab201945.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "c273a266db03d1696fbd0e7cdd6a039118ce4439c8f41a1d9c1580b859a59bd1"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2600.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2600.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "11825a4eb71b44c6d2667133a8e4f9069e922cb6c0e83da58b08c949de3b659b"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2603.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2603.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "1c7d89c8353be5afc4fa5b0557da6a3edd69bd26c502216278a3e415f8851dcb"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2604.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2604.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "03be8a6cc86e1f7649ec43c4e7bda7917e29fe5d120fa84507c34998a8db88c5"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2605.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2605.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "b949f0e182669a0149f1e2966cc76f791350c9b5e2f1505644da602287f9c61a"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2608.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2608.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "5f78f7d2008ca4253dd72918d8e6ce0b281639d8ea07957273be301ba092b27c"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2609.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2609.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "e7df5640ee6c8260d0493e843c92e0407b59ab121bc3b5bab800b5aa8624f95f"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba2610.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba2610.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "pricing"
+      ],
+      "sha256": "e2bfe5fcc414ca809545ca8d2e901e14b2785c0b72afa035bfe2197a2b85f713"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_abba5110.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba5110.png",
+      "kind": "original_atlas",
+      "owners": [
+        "business_hud",
+        "perks"
+      ],
+      "sha256": "0c3fe0a7750842f7e60e02d306d410775e03ac6153b6ebee7ec4658742c94952"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_ac76e000.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ac76e000.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "63ceda82ad4fe2410ea9374575021a8fd13198c61c83545398e55168caec4ebf"
+    },
+    {
+      "path": "ui/shared/source/atlases/499db772_ac76e005.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ac76e005.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring",
+        "perks",
+        "pricing"
+      ],
+      "sha256": "84c9ec89a524acfc05f647891d5a2a36126d387b4118abf21992816501a6b334"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f00facb_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f00facb_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "958264a4c48332fa034b5c02f0e0d4dd0645b1337e43fa1774d1de66d70c8de3"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f00facb_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f00facb_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f7b2e740d905efe9a4f9791ebb9cb157841d19dcad789e901417b827315bf59d"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f00facb_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f00facb_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "d5bf7672cc0ac58d57f3a1d9d9a2b568711e27b18ee4576a3abd57691b299254"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f1ca6f1_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f1ca6f1_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "fbc45bf497ffbd4ae183023738234367122cd7f7ebf6e355a848c353a1f18085"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f1ca6f1_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f1ca6f1_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f9e05fc2cadd6a314d2ad384703f25d877b239bc87203ce45fc4677c4f07e14a"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f1ca6f1_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f1ca6f1_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "65dbb805c63fa89d3e2ff75ad92d9147cfdedfb84df82418b14ea48727a80460"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f2eba31_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f2eba31_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "95ace007055dc4c836fa79bf6a56428f927e760a7cbd01eb96313f848e8ef6f1"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f2eba31_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f2eba31_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "ce0226901724e3f7937421245f2d7e9e18d801dafa27ffe61820871339ad5838"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f2eba31_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f2eba31_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "6b0eb2488bfa944de5c146a77818e7b48f8e5011ea0e6a1602145111946448ca"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f75ee7f_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f75ee7f_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "e099823b06be0cce2020009d7ed8624da667d6488f3d1ae54f8711462275f62f"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f75ee7f_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f75ee7f_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "a4e21d0bc88e569554a0b17793533b28ebeb9eb631954b9ad643cf114ae9e101"
+    },
+    {
+      "path": "ui/shared/source/atlases/7f75ee7f_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7f75ee7f_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "f33ad420dde519b0fe38f235fde32780727bc2ad5887ed0d798308bf66079f08"
+    },
+    {
+      "path": "ui/shared/source/atlases/7faa8142_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7faa8142_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "1d442173843876c52f3aeb3de24c05190800207d4402c02dfe7480fd87890538"
+    },
+    {
+      "path": "ui/shared/source/atlases/7faa8142_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7faa8142_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "7616494ca06d06bd8cdb3c3a474a499b6dec6c0ec1aea5a8ba6438d4228e06e0"
+    },
+    {
+      "path": "ui/shared/source/atlases/7faa8142_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7faa8142_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "d87f429b465d0a4b00531d6634243897ec591cf88224a7b2bc2fef3d0d23ebee"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fad17e1_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fad17e1_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "be066e67a81b94ad8e17441642510f1598c640a801d65f237d02d29a3adbd190"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fad17e1_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fad17e1_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "dd2d1d6e90d2e0b067d06eaff780fac8b86c0b16fc1d4b8839d6e21b7d268d89"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fad17e1_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fad17e1_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "e8325b2d3869739212b9c73c4b69aa2ffc65b5b174a22e448db9d748ca30fee5"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fbf272f_00000001.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fbf272f_00000001.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "35273a75bc688acc72638170d4722cf8055b8dd3335d602a2707e87482f1017f"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fbf272f_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fbf272f_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "bdd4ad2e0bd6c970dc39e7103e3926509b9cdc25ce07092360a1beafa2edd0b1"
+    },
+    {
+      "path": "ui/shared/source/atlases/7fbf272f_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7fbf272f_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "badges/skills_panel",
+        "business_hud",
+        "employees/hiring"
+      ],
+      "sha256": "399e9428b5c961bd9d4cf54744fd5d191a2f30d42d11188ecde27e8859c3e56d"
+    }
+  ]
+}

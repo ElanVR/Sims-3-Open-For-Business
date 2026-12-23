@@ -1,0 +1,5 @@
+<complate name="OFBOriginalAtlas" typeConverter="Medator.ComplateConverter, Medator">
+ <variables><param type="texture" name="Atlas" default="" uiCategory="Textures" /></variables>
+ <texturePart part="($partType)" uniqueTextureSpace="false"><destination textureName="DiffuseMap">
+ <step type="DrawImage" texture="($Atlas)" enableFiltering="true" enableBlending="false" colorWrite="All" />
+ </destination></texturePart></complate>

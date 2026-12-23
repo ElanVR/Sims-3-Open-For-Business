@@ -1,0 +1,233 @@
+Business - Calculate Shop Rank
+Macro - Remove Current Business
+PatchDownloads
+SimulatorGlobal
+GarageGlobals
+Move In - Clear Employee and Customer Data
+Business - Networking Reward
+ShoppingGetPriceByPercent
+CompareObjectLevels
+Display Case - Start Live Mode
+Deed - Edit Catalog Strings
+Money - Add
+NPC_IsType
+GetObjectsOfCategory
+CreateBandatronCustomerTable
+FindRestockFood
+AllowFoodTest
+GetObjectsUnder
+HidingFunctions
+Tokens_Object_GetToken_ValueAtIndex
+Macro - Print Matching Selectors
+Tokens_Object_GetToken_AsArray
+SocialTestConstants
+Lot - Is Valid
+Shopping - Get Total Price For Food
+Shopping - Get Purchase Type
+Business - Get Best Object For Job
+BadgeWantVerification
+CreatePuddle
+Business - Lot Has Business
+GetConstantEdith
+Shopping - Get Rand Available Obj For Sale
+ConnectMyNeighbors
+ValidateMenuObjectGuids
+Servo - Set Default Name and Bio
+Tokens_Object_SetToken_FromArray
+Business - Is Business Flag Set
+Business - Calculate Remote Payout
+Business - Set Wage Level
+Business - Get Wage Level
+ShoppingAdModify
+ShoppingForceGoodDeal
+GameMessages
+GetSomeoneToChatWith
+Business - Set Business Flag
+Find - ClosestPersonOfType
+Poker
+Business - First Simolean Award Check
+VerifyBandatronCustomer
+RewardNames
+OutfitData
+Shopping
+TableSort
+ResetShop
+Display Case - Stop Live Mode
+FadeHelper
+FindAdjacentLocation
+PercentCalculate
+SocialModifier
+Business - Is Employee
+Business - Set Customer Loyalty
+GetRandomTownieParents
+Shop2IncrementByRelBit
+Game Tips - Check Wage Levels
+Award - Get Info
+Shopping - Find Obj For Window Shopping
+Food
+Business - Calculate Wholesale Discount
+Tokens_Neighbor_GetToken_AsArray
+ShoppingSetPriceOfType
+Catalog - Set Made By Info
+Business - Clean Up Person Data of All Employees
+Business - Set Customer Loyalty Star Level
+Business - Remove Business
+HideObjectsInMe
+ShoppingGetValue
+Display Case - Message Register
+GaragePlacement
+ShoppingSetPrice
+Neighbor
+ObjectDefinition
+LotValue
+Global
+GetLastSavedFunds
+Money - Subtract
+Shopping - Get Price For UI
+NPC - Is NPC a Valid Visitor
+ShoppingBargain
+ColumnsConnected
+Business - Populate Employee Array
+Business - Create Rewards Table
+Business - Clean Up Dead Sim's Data
+NPC - Get Template GUID for Type in T[0,1]
+ShoppingSetPriceOfEverything
+Catalog - Copy Name and Description
+ObjectDataTable
+ShoppingSetValue
+Business - Get Wholesale Discount Value
+DrivewayAdjacency
+Constants_NeighborhoodTypes
+TranslateObjectsToGUIDs
+Robot Constants
+Tokens_Neighbor_SetToken_FromArray
+NPC_Constants
+CheckBestBoost
+BusinessLotsController
+Shop2IncrementByRelGain
+GetValidDowntown
+DoesSimHaveAGroup
+Lot - Get Neighborhood Type
+Employee Management Controller
+Award - Edit Catalog Strings
+PopulateMenuInfoArrays
+Hire Employees - Randomize Dialog Array
+Business - Calculate Restock From Value
+ObjectData
+UpdateBandatronCustomer
+Shopping - Get Random Obj For Sale
+TriggerJealousy
+PokerScoreHand
+Business - Calculate Restock Value
+Badges
+DisablingFunctions
+Family
+Time
+PatchAllRelationships
+HomeLotInfo
+AttractionScore
+Percentage
+Relationships
+Lot - Get Value
+ShoppingBargainGet
+Business - Has Reward
+Tokens
+CreateShoppingTable
+Business - Clear Business Flag
+PopulateEmailArray
+Lot - Set Owner
+FindBestRegister
+Robot - Is Sim Servo
+Crafting - Get Badge Speed Modifier
+GetObjectLocation
+Lot - Get Lot Type
+Business - Set Reward
+CheckValidParts
+ElapsedTimeMinutes
+Inventory
+EmployeeManagementController
+PersonalTraits
+CustomerInterestTuning
+Business - Add Employee
+GetShoppingCount
+ClosingStoreScript
+NPC - Get Outfit GUID for Type in T[0,1]
+Business - Update Cached Fair Wage
+DiningSort
+ConnectedColumns
+Business - Create Business
+Shop2IncrementBySkillBonus
+Business - Get Customer Loyalty Star Level
+Robot - Cleanable Object
+ShowObjectsInMe
+Shop2ShoppingMoitve
+Business - Remove Family as Employees and Customers
+Shop2Tuning
+MTInit
+PopulateNeighborArray
+ShoppingInventory
+GetSubscriptionPrice
+CountResidents
+Cancel - Interaction
+PopulateDeadSimArray
+BusinessRewardsPoints
+TurnOnOffCount
+CustomerInterestLevel
+ShoppingGetValueByPercent
+SaveEnabled
+Macro - Increase Profit
+EligibleSimsArray
+NumberToDivMod
+GetNeighborhoodIDFromLot
+PersonData
+MoveObjectToLocation
+ValidateGUID
+Tokens_Object_SetToken_ValueAtIndex
+ShoppingSetValueByPercent
+NeighborData
+FindValidWindow
+Business - Remove Businesses from Sim's Lots
+NeighborDataTable
+STRtoBuyBar
+ConstantAccess
+QuickSort
+Shopping - Place Window Shopping Marker
+MotiveAndSkillIndex
+TransitionsEnabled
+Lot Transition - Is Token a Sim
+GetLoyaltyGainFromProfit
+CreateCustomerInfoTable
+Business - Get In Temp 0 - Customer Loyalty
+ShoppingSetPriceByPercent
+CopyArray
+Tokens_Neighbor_SetToken_ValueAtIndex
+Send Badge Gain Message
+Lot - Transfer SimA's Lots To SimB
+SetMotiveDecay
+Shopping - Get Object Price Markup
+Lot - Count Lots Owned By Sim
+Shopping - Is User Created Sim Allowed
+Tokens_Object_RemoveToken
+Shop2Functions
+Lot - Get Family Current Occupied Lot
+Attraction
+UI - Invalidate Sim Thumbnail
+Business - Remove Customer Data
+CarBlockingStreet
+SimGoingSteadyTest
+DrivewayGlobals
+Badges - Calc Skill Mod
+Lot - Is Owned [Get in Temp0 - Owner nID]
+Tokens_Neighbor_GetToken_ValueAtIndex
+Shopping - Get Random Purchased Object
+Employee - Quit Chance
+PokerCompareHands
+ShoppingGetPrice
+Shopping - Find Something Better
+ValidateMenuObjects
+Tokens_Neighbor_RemoveToken
+Business - Remove Employee
+GetObjectsOnSameTile
+Macro - Print Current Business Info
+Business - CalcRemoteCallComplete
+InteractionQueue

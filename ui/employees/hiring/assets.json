@@ -1,0 +1,397 @@
+{
+  "component": "employees/hiring",
+  "assets": [
+    {
+      "path": "ui/employees/hiring/textures/2800b295fc5d1b4c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2800b295fc5d1b4c.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "dbdf01ba27693c5e2e6e87a909436005e212e44458d4f0225044b1327453d5b9",
+      "tgi": "2F7D0004:00000000:2800B295FC5D1B4C",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/2800b295fc5d1b4d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2800b295fc5d1b4d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "a4c3babb90f64833314863054d6f5aaa65c8cd806d68df5334f113242b595217",
+      "tgi": "2F7D0004:00000000:2800B295FC5D1B4D",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/2800b295fc5d1b4e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2800b295fc5d1b4e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "fc1416abfde2e938688a4913e0d28524d8356ebd7253d2f2725267d255d2d8ac",
+      "tgi": "2F7D0004:00000000:2800B295FC5D1B4E",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/2800b295fc5d1b4f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2800b295fc5d1b4f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "8f9e488e731d197249337cdc7d9626893657d11f18305c121bebde89cf3d953f",
+      "tgi": "2F7D0004:00000000:2800B295FC5D1B4F",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/3c5a498ebcbd1aa3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\3c5a498ebcbd1aa3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "74ae76b71a4b780dba1fc7231c481f836ee807f6f99a96bdcb154b4e65256bcd",
+      "tgi": "2F7D0004:00000000:3C5A498EBCBD1AA3",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/3c5a498ebcbd1aa4.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\3c5a498ebcbd1aa4.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "c443e6b70f584d387e6947672280f9484e4ebe44b8e3763710a296a2a70d6552",
+      "tgi": "2F7D0004:00000000:3C5A498EBCBD1AA4",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/9b80a3dfa5076e88.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\9b80a3dfa5076e88.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "d47e0108b29efb9e87f3e93a4f03c9fc6415cd2d8a30dff1622894e2f7311425",
+      "tgi": "2F7D0004:00000000:9B80A3DFA5076E88",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/9b80a3dfa5076e89.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\9b80a3dfa5076e89.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "f6280b61a4e7d580811636d0b7555cace2d77024657fe2987150715e2594680a",
+      "tgi": "2F7D0004:00000000:9B80A3DFA5076E89",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/9b80a3dfa5076e8a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\9b80a3dfa5076e8a.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "72deb91c0c564a8dcb39d0d0706b55ea994f652422f6c8c33811ebafb340a512",
+      "tgi": "2F7D0004:00000000:9B80A3DFA5076E8A",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/9b80a3dfa5076e8b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\9b80a3dfa5076e8b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "8b164be1ebc5011425612acbcfbbf5784fcafe0c58268bb185dfc5f641867a55",
+      "tgi": "2F7D0004:00000000:9B80A3DFA5076E8B",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/b4c0160c992bcf8d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b4c0160c992bcf8d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "f0b52630d387819e0e9a38feb46eecab4e85c24b9f70f7fb179058f6e5d03e38",
+      "tgi": "2F7D0004:00000000:B4C0160C992BCF8D",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/b4c0160c992bcf8e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\b4c0160c992bcf8e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "70bcdd896cd79852e03473f35639f583bba6cb753bc898e6c314bed24559141d",
+      "tgi": "2F7D0004:00000000:B4C0160C992BCF8E",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/ba10598e72d7452e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\ba10598e72d7452e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "a0d6db3baecbbee782d16508f40f697c0844215070a2535264692f2bba5a3c68",
+      "tgi": "2F7D0004:00000000:BA10598E72D7452E",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cb380bf870e7e49c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cb380bf870e7e49c.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "2c1f987ec0fd72f038f1eba00b0d633cab55de06a65b6b9358c0c00bdf0d34db",
+      "tgi": "2F7D0004:00000000:CB380BF870E7E49C",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cb380bf870e7e49d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cb380bf870e7e49d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "f1292faa1b3945783718ad36a3e8aeaf9cb0e91536ad57d1b7d617baae4b0a7d",
+      "tgi": "2F7D0004:00000000:CB380BF870E7E49D",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cb380bf870e7e49e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cb380bf870e7e49e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "4676763c0585a5426c9140e12efdb6b8dc52484f0a95db08555b59ba591a59dd",
+      "tgi": "2F7D0004:00000000:CB380BF870E7E49E",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cb380bf870e7e49f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cb380bf870e7e49f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "b5eca883b191edc5bc89a3b102dcacc2f0308976580c3b23f0e69b2e983cddd0",
+      "tgi": "2F7D0004:00000000:CB380BF870E7E49F",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cf4f58edf03aa048.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cf4f58edf03aa048.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "9a45782986df4674301d8a668ca51bf48a8bc98b6ca059c4e0cf7392df5865dc",
+      "tgi": "2F7D0004:00000000:CF4F58EDF03AA048",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cf4f58edf03aa049.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cf4f58edf03aa049.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "448b57933dc01d9dd04f542d7e19f8556699b371f8bedd2b31b31f9d122d0f86",
+      "tgi": "2F7D0004:00000000:CF4F58EDF03AA049",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cf4f58edf03aa04a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cf4f58edf03aa04a.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "7c1303127ea7cce0a04896282a7122af967d84185d721a9c4ddeb2af91612c3f",
+      "tgi": "2F7D0004:00000000:CF4F58EDF03AA04A",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/textures/cf4f58edf03aa04b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\cf4f58edf03aa04b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "d85fe8e820895d54216d863c39e79afc4aa67df9809875be08e49d37ce78e8c4",
+      "tgi": "2F7D0004:00000000:CF4F58EDF03AA04B",
+      "evidence": [
+        "layout:Hire"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/layouts/packaged/Elanvr.OpenForBusiness.Hire.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Hire.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "2ece576ddb6b099aac8264e7a169a3d7381f96a378822112b1768498d3fa27e1",
+      "tgi": "025C95B6:00000000:0A44DEAB6CD7ED1A",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/layouts/source/Elanvr.OpenForBusiness.Hire.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Hire.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "2ece576ddb6b099aac8264e7a169a3d7381f96a378822112b1768498d3fa27e1",
+      "legacy": "assets/Elanvr.OpenForBusiness.Hire.xml"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_abba7400.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba7400.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "d12705992bdb9b91ca6927f21fcf892ec1b63a4470b8a8826e5c91cdfefe2e90"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_abba7401.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba7401.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "59539794499bfea3b47d8229f8670b7738e6530c18510f2534203d7ebe2cd016"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_abba7402.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba7402.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "74ae76b71a4b780dba1fc7231c481f836ee807f6f99a96bdcb154b4e65256bcd"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_abba7405.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba7405.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "c443e6b70f584d387e6947672280f9484e4ebe44b8e3763710a296a2a70d6552"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_abba8190.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba8190.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "a0d6db3baecbbee782d16508f40f697c0844215070a2535264692f2bba5a3c68"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_ac76d990.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ac76d990.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "251a5b2ae76094ddea7418572197c6a323fd959ad62c0b8abf70bbe8bde82553"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_ac76d995.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ac76d995.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "5e6f4e161545349fffdb85d0f64b9312e77fd7123dfcb1a9edb5a3f09a1aaa6d"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_ccb00245.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ccb00245.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "f0b52630d387819e0e9a38feb46eecab4e85c24b9f70f7fb179058f6e5d03e38"
+    },
+    {
+      "path": "ui/employees/hiring/source/atlases/499db772_ccb00246.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_ccb00246.png",
+      "kind": "original_atlas",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "70bcdd896cd79852e03473f35639f583bba6cb753bc898e6c314bed24559141d"
+    }
+  ],
+  "current_revision": "0.23.1",
+  "active_layout": "layouts/revisions/0.23.1/packaged/Elanvr.OpenForBusiness.Hire.xml",
+  "current_resources": [
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 739961066642468122,
+      "file": "ui/Elanvr.OpenForBusiness.Hire.xml",
+      "sha256": "472d4fc8d813d46535ff8ebdf81a3c1592d79df1a9338812a349ec8234eb5170",
+      "label": "Hire"
+    }
+  ],
+  "generator": "tools/build_hiring_ui_0231.py",
+  "logic_revision": "0.23.3",
+  "logic_documentation": "docs/CONTRATACION_0_23_3.md"
+}

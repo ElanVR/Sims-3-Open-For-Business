@@ -1,0 +1,29 @@
+{
+  "component": "perks",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/perks/layouts/packaged/Elanvr.OpenForBusiness.Panel.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Panel.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "e9a044e340ebcc1d920ce684db52e4f00a766415968677e1233394ed292c327a",
+      "tgi": "025C95B6:00000000:0774BF8C7F027986",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/perks/layouts/source/Elanvr.OpenForBusiness.Panel.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Panel.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "e9a044e340ebcc1d920ce684db52e4f00a766415968677e1233394ed292c327a",
+      "legacy": "assets/Elanvr.OpenForBusiness.Panel.xml"
+    }
+  ]
+}

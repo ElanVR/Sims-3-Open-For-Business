@@ -1,0 +1,734 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 1466192380254388585,
+      "file": "RestaurantMenu.rig",
+      "sha256": "6bffbdcd6da7eee387be79755cc7008c17598701702f1511a037376b9f82a849"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 13120338930439988987,
+      "file": "RestaurantMenu.dds",
+      "sha256": "6d4ec131f7e5ef30a9f7c87b9e95e728c229bb4f62729f0f07e23c73ff79e672"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 1466192380254388585,
+      "file": "RestaurantMenu.vpxy",
+      "sha256": "1a856acc1a178f3976f41fd50bb113ccd876e59b4debb4d9f1d1e887d845a011"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 1466192380254388585,
+      "file": "RestaurantMenu.modl",
+      "sha256": "612228a70b724eff41c49aa277306905d15f4c47a0c5ddebb34bbf81f7f5ad7d"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 1466192380254388585,
+      "file": "RestaurantMenu.mlod",
+      "sha256": "5e3dfa8ff38e56000d2a317ed220e7ea48638878b7ffa2d3d26ce7ce533da5ad"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 4847283175180965983,
+      "file": "RestaurantMenu.objd",
+      "sha256": "da61f27b8c0aeaf3fc548bb697a79f6bf61b882532ed6b16048993cf02a26888"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 4847283175180965968,
+      "file": "RestaurantMenu.objk",
+      "sha256": "50798d6268f84d8236b9c5a8c9d57f3ce5422b5e189a24f17fbe0cdc2efa36cd"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 13471672601912037598,
+      "file": "RestaurantMenu.ngmp",
+      "sha256": "680052913067be08b23d6d4d44142e3d2b7483f3e2e27ab704dff0c92d90fb4d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "sha256": "8b06909ab000c0597a62f0fcf5dd50eef9a4c879daf86f259377f956772555db"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 523791903421701507,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina",
+      "sha256": "0b0eb5e4a7bfe15c6e03b793080b21412a1664e8a037586588a01218ef852f6a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9530991158162693507,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina",
+      "sha256": "8875f46711527a21e4bb4d49c9427521449ab190e1a1e8d2017ff8423d033f0d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4790243768497469643,
+      "file": "a_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_loop_x",
+      "sha256": "711af9e8798787e2425c21af129244a8e6f8a105fc6b822c8c71215d3c142a40"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8049456962194556680,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada",
+      "sha256": "cfd109c0b543b14b5be58216170c95e1d8d37c821a91908397b56080f3bbd860"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17056656216935548680,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada",
+      "sha256": "4999456a07a7ccc557c9e45fa407f692cb2d4ff737db3a6eca9336f0a441eeff"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7074825748757682966,
+      "file": "a_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_end_x",
+      "sha256": "2fee694bb11bdce8fb58663af6f543c11ab7c5c18135a3962383a920f1ed871e"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2454693202335754031,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda",
+      "sha256": "a9fe4b809369f62028aef16807abe72373f7f27d71fd23897e359ff5bca8d8db"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11606007645152601903,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda",
+      "sha256": "1526a161ae7d268b038601c3d123741b3b6ca8ae0635ae55212783e37c9eb2ee"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 3371401972573724293,
+      "file": "ElanvrOFBRestaurantBrowse.jazz",
+      "name": "ElanvrOFBRestaurantBrowse",
+      "sha256": "1bd369846b6b09e6e6a606f83bf83d1fe1733571a1d5408690b344d610caa49d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "sha256": "3ce6e1249e8d36a8c19fdc029f77338547f98a86adb11da2d190bda55bc2ac9d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9530991158162693505,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc",
+      "sha256": "1dcbe7f6b8781993401c3a0655bd08af9bfc1bfa673ffb831bb1fcaf176a9eaa"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 523791903421701505,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc",
+      "sha256": "4725db5e6d72c303afe8876d52a8492f70790a96a8bac629ef70ca4bfc8a0fbf"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13941558211314317515,
+      "file": "c_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_loop_x",
+      "sha256": "4ecd8d057cc1105a3851532719c1515c113cb42d3717fdf36d0ed75164b0f538"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17056656216935548682,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc",
+      "sha256": "757ed6158cfde0f0f28634bde8ec21013dd955fa009b23b2b03bad206e929e46"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8049456962194556682,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc",
+      "sha256": "74de59f85df15a385a57561cb52689c5988f9d9ac851ea9d5f4ad33306091651"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16226140191574530838,
+      "file": "c_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_end_x",
+      "sha256": "a51c1d36099256590a752b7a9c7681bdb7b57305986784110def831b9458257f"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11606007645152601901,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc",
+      "sha256": "2e5ef137b4f90fc7f05bf934cff75e71ff0138af7701584f732e2b7cee54450a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2454693202335754029,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc",
+      "sha256": "ac4ad495e054a787d6085f02d3a9fbbf9e38db12354b218030eba4f6e85b05d2"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 4323895767583208501,
+      "file": "ElanvrOFBRestaurantBrowseChild.jazz",
+      "name": "ElanvrOFBRestaurantBrowseChild",
+      "sha256": "e2703b92fcc4253b46491d6753ce3f418cd131220dd981b7c99030a9e7c7f786"
+    }
+  ],
+  "objects": [
+    {
+      "label": "RestaurantMenu",
+      "model": 1466192380254388585,
+      "texture": 13120338930439988987,
+      "axes_rotation": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "bones": [
+        "b__ROOT__",
+        "offsetBone",
+        "transformBone",
+        "_slot_0",
+        "OFB_attachment",
+        "accessorymenu",
+        "root_trans",
+        "root_rot",
+        "slot_hand_l_ik"
+      ],
+      "bone_policy": {
+        "flags": 35,
+        "opposite": "own index",
+        "reference": "native non-mirrored TS3 object bones"
+      },
+      "palette": [
+        {
+          "name": "accessorymenu",
+          "hash": 3649837712,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_trans",
+          "hash": 1552940978,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_rot",
+          "hash": 4169709139,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_reception\\assets\\E519C933_1C0532FA_070273EFFF215D9B.bin",
+      "source_cres_sha256": "32ed9c78f8b246d51a45fb8b11abc7f3d8ac15fb483297b0f6aa4d3bdec196e0",
+      "source_gmdc_sha256": "37de940eae21d46b9336ce8d4636a98a5bb87d1ee18bbc19559e1f27f0161b38",
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 1466192380254388585,
+          "file": "RestaurantMenu.rig",
+          "sha256": "6bffbdcd6da7eee387be79755cc7008c17598701702f1511a037376b9f82a849"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 13120338930439988987,
+          "file": "RestaurantMenu.dds",
+          "sha256": "6d4ec131f7e5ef30a9f7c87b9e95e728c229bb4f62729f0f07e23c73ff79e672"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 1466192380254388585,
+          "file": "RestaurantMenu.vpxy",
+          "sha256": "1a856acc1a178f3976f41fd50bb113ccd876e59b4debb4d9f1d1e887d845a011"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 1466192380254388585,
+          "file": "RestaurantMenu.modl",
+          "sha256": "612228a70b724eff41c49aa277306905d15f4c47a0c5ddebb34bbf81f7f5ad7d"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 1466192380254388585,
+          "file": "RestaurantMenu.mlod",
+          "sha256": "5e3dfa8ff38e56000d2a317ed220e7ea48638878b7ffa2d3d26ce7ce533da5ad"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 4847283175180965983,
+          "file": "RestaurantMenu.objd",
+          "sha256": "da61f27b8c0aeaf3fc548bb697a79f6bf61b882532ed6b16048993cf02a26888"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 4847283175180965968,
+          "file": "RestaurantMenu.objk",
+          "sha256": "50798d6268f84d8236b9c5a8c9d57f3ce5422b5e189a24f17fbe0cdc2efa36cd"
+        }
+      ],
+      "name": "ElanvrOFBPropRestaurantMenu",
+      "keys": {
+        "OBJD": 4847283175180965983,
+        "OBJK": 4847283175180965968
+      }
+    }
+  ],
+  "clips": [
+    {
+      "source": "a2o-podium-browse-menu-general-begin",
+      "duration_ms": 1333,
+      "frames": 41,
+      "deferred_ik": [],
+      "max_foot_error_m": 1.2948987442391537e-16,
+      "max_hand_error_m": 4.878984946956307e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 117,
+          "text": "event=100\nevent=100\ncomment=\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 600,
+          "type": 1005,
+          "length": 170,
+          "text": "event=101\nevent=101\ncomment=show menu\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o-accessoryMenu-podium-rh-pose\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "sha256": "8b06909ab000c0597a62f0fcf5dd50eef9a4c879daf86f259377f956772555db"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 523791903421701507,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina",
+      "sha256": "0b0eb5e4a7bfe15c6e03b793080b21412a1664e8a037586588a01218ef852f6a"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9530991158162693507,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBegina",
+      "sha256": "8875f46711527a21e4bb4d49c9427521449ab190e1a1e8d2017ff8423d033f0d"
+    },
+    {
+      "source": "a2o-podium-browse-menu-general-loop",
+      "duration_ms": 3000,
+      "frames": 91,
+      "deferred_ik": [],
+      "max_foot_error_m": 1.2948987442391537e-16,
+      "max_hand_error_m": 3.379462171739212e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4790243768497469643,
+      "file": "a_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_loop_x",
+      "sha256": "711af9e8798787e2425c21af129244a8e6f8a105fc6b822c8c71215d3c142a40"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 91,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8049456962194556680,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada",
+      "sha256": "cfd109c0b543b14b5be58216170c95e1d8d37c821a91908397b56080f3bbd860"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 91,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17056656216935548680,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReada",
+      "sha256": "4999456a07a7ccc557c9e45fa407f692cb2d4ff737db3a6eca9336f0a441eeff"
+    },
+    {
+      "source": "a2o-podium-browse-menu-general-end",
+      "duration_ms": 1600,
+      "frames": 49,
+      "deferred_ik": [],
+      "max_foot_error_m": 1.2948987442391537e-16,
+      "max_hand_error_m": 5.802176783577771e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 333,
+          "type": 1005,
+          "length": 126,
+          "text": "event=102\nevent=102\ncomment=hide menu\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7074825748757682966,
+      "file": "a_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "name": "a_elanvrOFB_podium_browse_menu_general_end_x",
+      "sha256": "2fee694bb11bdce8fb58663af6f543c11ab7c5c18135a3962383a920f1ed871e"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 49,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2454693202335754031,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda",
+      "sha256": "a9fe4b809369f62028aef16807abe72373f7f27d71fd23897e359ff5bca8d8db"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 49,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11606007645152601903,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEnda",
+      "sha256": "1526a161ae7d268b038601c3d123741b3b6ca8ae0635ae55212783e37c9eb2ee"
+    },
+    {
+      "source": "a2o-podium-browse-menu-general-begin",
+      "duration_ms": 1333,
+      "frames": 41,
+      "deferred_ik": [],
+      "max_foot_error_m": 3.331222422768353e-16,
+      "max_hand_error_m": 3.705655205693184e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 117,
+          "text": "event=100\nevent=100\ncomment=\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 600,
+          "type": 1005,
+          "length": 170,
+          "text": "event=101\nevent=101\ncomment=show menu\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o-accessoryMenu-podium-rh-pose\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "sha256": "3ce6e1249e8d36a8c19fdc029f77338547f98a86adb11da2d190bda55bc2ac9d"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9530991158162693505,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc",
+      "sha256": "1dcbe7f6b8781993401c3a0655bd08af9bfc1bfa673ffb831bb1fcaf176a9eaa"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 523791903421701505,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuBeginc",
+      "sha256": "4725db5e6d72c303afe8876d52a8492f70790a96a8bac629ef70ca4bfc8a0fbf"
+    },
+    {
+      "source": "a2o-podium-browse-menu-general-loop",
+      "duration_ms": 3000,
+      "frames": 91,
+      "deferred_ik": [],
+      "max_foot_error_m": 3.331222422768353e-16,
+      "max_hand_error_m": 2.237726045655905e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13941558211314317515,
+      "file": "c_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_loop_x",
+      "sha256": "4ecd8d057cc1105a3851532719c1515c113cb42d3717fdf36d0ed75164b0f538"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 91,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17056656216935548682,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc",
+      "sha256": "757ed6158cfde0f0f28634bde8ec21013dd955fa009b23b2b03bad206e929e46"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 91,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8049456962194556682,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuReadc",
+      "sha256": "74de59f85df15a385a57561cb52689c5988f9d9ac851ea9d5f4ad33306091651"
+    },
+    {
+      "source": "a2o-podium-browse-menu-general-end",
+      "duration_ms": 1600,
+      "frames": 49,
+      "deferred_ik": [],
+      "max_foot_error_m": 3.331222422768353e-16,
+      "max_hand_error_m": 2.423651445728339e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 333,
+          "type": 1005,
+          "length": 126,
+          "text": "event=102\nevent=102\ncomment=hide menu\nsnapObjectRoot=accessoryMenu1:__accessoryMenu__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16226140191574530838,
+      "file": "c_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "name": "c_elanvrOFB_podium_browse_menu_general_end_x",
+      "sha256": "a51c1d36099256590a752b7a9c7681bdb7b57305986784110def831b9458257f"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 49,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11606007645152601901,
+      "file": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc.clip",
+      "name": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc",
+      "sha256": "2e5ef137b4f90fc7f05bf934cff75e71ff0138af7701584f732e2b7cee54450a"
+    },
+    {
+      "source": "o-accessoryMenu-podium-rh-pose",
+      "frames": 49,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "c2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2454693202335754029,
+      "file": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc.clip",
+      "name": "a2o_elanvrOFB_accessoryMenu_podium_rh_pose_menuEndc",
+      "sha256": "ac4ad495e054a787d6085f02d3a9fbbf9e38db12354b218030eba4f6e85b05d2"
+    }
+  ],
+  "graphs": [
+    {
+      "name": "ElanvrOFBRestaurantBrowse",
+      "age": "a",
+      "show_event": 101,
+      "hide_event": 102,
+      "phases": [
+        "Begin",
+        "Read",
+        "End"
+      ]
+    },
+    {
+      "name": "ElanvrOFBRestaurantBrowseChild",
+      "age": "c",
+      "show_event": 101,
+      "hide_event": 102,
+      "phases": [
+        "Begin",
+        "Read",
+        "End"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "a2o-podium-browse-menu-general-begin_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B0F381A2FF2D0D32"
+      ],
+      "size": 6854,
+      "sha256": "8093f69192f2fa0d92630ed34b04d0c3901e597fb783ead9a2f9a79263c2d6af"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "a2o-podium-browse-menu-general-loop_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D4456B17FFF27C7B"
+      ],
+      "size": 6954,
+      "sha256": "078bbe10a50745763aaf0067f8f39a826ce47925eecee428b214b4d7115f73ab"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "a2o-podium-browse-menu-general-end_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9C8EAE9FF268023"
+      ],
+      "size": 5966,
+      "sha256": "8dd394f7f8cacfb2fd7d92b189746067be0fc57459c5d923c3260cc714e57a8c"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "o-accessoryMenu-podium-rh-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F3A38591FF9BFF96"
+      ],
+      "size": 357,
+      "sha256": "0e2b6cd8ee1eaeabc64bf93a98ee276103d98d130650341098f877751ddf2c0e"
+    }
+  ],
+  "in_game_tested": false,
+  "limitations": [
+    "No original facial or sound channels",
+    "Child standing browse is adapted from the adult standing source, not a distinct original child browse clip",
+    "Host guidance uses native TS3 group-follow routing semantics; original host social gesture remains pending"
+  ]
+}

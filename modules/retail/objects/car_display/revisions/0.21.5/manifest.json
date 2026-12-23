@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.rig",
+      "sha256": "8b935d49a2ba0c4266e56116b84ae8b4229ee5d7bfc275133af196871e1d7282"
+    },
+    {
+      "tgi": "01661233:18000001:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.modl",
+      "sha256": "279b6fa4193d876ef76db759abed8dfba9273800818f79c4033a4e3f696f517a"
+    },
+    {
+      "tgi": "01D10F34:18000000:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.mlod",
+      "sha256": "30ab2039d751b3e06130c65004e4f5e1792cadb11d68eafa5ea6317685b3836b"
+    },
+    {
+      "tgi": "D382BF57:00000000:7A702DB496D958B2",
+      "file": "assets/CarDisplay.ftpt",
+      "sha256": "e3290280a184543bb7c38f9119125a3e797fab63a072625b3d7576f241b87b8f"
+    },
+    {
+      "tgi": "736884F1:18000001:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.vpxy",
+      "sha256": "647cd330a382280586551a7bb576bff6ae6da3fd900a97fd4c83f360449ac240"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:779A9E6F6DC4FA91",
+      "file": "assets/o_elanvrOFB_commercial_o_displayCarRotating_rotate360_platform.clip",
+      "sha256": "d9f1aa4ecc4eda419a9f2c6618013a51d3f7549a08434bca5fd2eb4c965f8207"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

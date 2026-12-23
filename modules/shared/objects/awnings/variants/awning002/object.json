@@ -1,0 +1,96 @@
+{
+  "label": "Awning002",
+  "folder": "modules/shared/objects/awnings/variants/awning002",
+  "business": "shared",
+  "script_class": "CommercialAwning",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs",
+    "modules/core/build_buy/AwningBuilder.cs",
+    "modules/core/build_buy/AwningGrid.cs",
+    "modules/shared/objects/awnings/scripts/AwningCatalog.cs",
+    "ui/awning_tool/scripts/AwningToolUI.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:BD17C49F7A914E80",
+      "category": "textures/specular",
+      "sha256": "f54e22728b0406e78f59231e1e41897b9c648174ed0714b44e3f94e5319bf1b4",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_BD17C49F7A914E80.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:BE0402F839E2C5D4",
+      "category": "textures/diffuse",
+      "sha256": "e4df1efd34da3337424e51f2fea67e425c22c9b0ea4789d285abce678b9b8255",
+      "package_source": "resources/generated/retail/commercial_objects/Awning004.dds"
+    },
+    {
+      "tgi": "01661233:18000001:95314A77A73C7636",
+      "category": "models/render",
+      "sha256": "e8cb27325d03de176703e5d88f0cf2552ee12b80769300d5f2d770141898fca0",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning002.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:95314A77A73C7636",
+      "category": "models/render",
+      "sha256": "601cd98a46f7022dd777adf8104b6078068a74c0a809f680b858a941617d7f8d",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning002.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:4A8AFB6AD5C3C739",
+      "category": "catalog/bindings",
+      "sha256": "cca3871c9aaaddfc656ccb18ff65a4755ee87145555aad57fe4e8ab9449e6d39",
+      "package_source": "resources/generated/retail/commercial_objects/Awning002.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:23D79635662648F4",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:4A8AFB6AD5C3C736",
+      "category": "catalog/definitions",
+      "sha256": "afbe3dd6e600600ea1ef55dc0d0511efbba37953701f1296475b581fdb941002",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning002.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:95314A77A73C7636",
+      "category": "models/references",
+      "sha256": "b01ab981b34619a609a748b42e948e1d64c87fecc02f9ef6b874115153acf680",
+      "package_source": "resources/generated/retail/commercial_objects/Awning002.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:95314A77A73C7636",
+      "category": "models/rig",
+      "sha256": "8e247d030fe57517cecf144652a576a62a6d25f1702fe6542079d812b416582a",
+      "package_source": "resources/generated/retail/commercial_objects/Awning002.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:DB6875729F34458A",
+      "category": "models/placement",
+      "sha256": "4204c411d8e84f2aa6fe667bd059872a600334acd52adb9d3a2559470ea3a0c1",
+      "package_source": "resources/generated/retail/commercial_objects/Awning002.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:4306282799ECCD04",
+      "category": "models/placement",
+      "sha256": "ff65693bdee767ebfa116cee93eb7c07c6ebc585398a119fb6311a3d27edebee",
+      "package_source": "resources/generated/retail/commercial_objects/Awning002.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "BE0402F839E2C5D4",
+      "specular_texture": "BD17C49F7A914E80"
+    }
+  ],
+  "active_revision": {
+    "version": "0.22.0",
+    "folder": "modules/shared/objects/awnings/variants/awning002/revisions/0.22.0",
+    "manifest": "modules/shared/objects/awnings/variants/awning002/revisions/0.22.0/manifest.json"
+  }
+}

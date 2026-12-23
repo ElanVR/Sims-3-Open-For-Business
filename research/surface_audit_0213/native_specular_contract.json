@@ -1,0 +1,196 @@
+{
+  "source": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\Shaders_Win32.precomp",
+  "sha256": "d16ce5d5a5aac7978c91fd9f04fbdc39e979e58743cfde0e53d3accf7d81f981",
+  "link_shader_count": 15689,
+  "sblk_offset": 75228148,
+  "pass_relative_offset": 1060,
+  "vertex_shader_index": 3940,
+  "pixel_shader_index": 4017,
+  "parameters": [
+    {
+      "sequence": 565148,
+      "fields": [
+        {
+          "hash": "7AE50F62",
+          "register": 0,
+          "encoded": "B40006B4",
+          "source": "C02D0000"
+        },
+        {
+          "hash": "A8DCA877",
+          "register": 180,
+          "encoded": "042D0404",
+          "source": "8000C000"
+        },
+        {
+          "hash": "42AA7159",
+          "register": 184,
+          "encoded": "042E0404",
+          "source": "8000C000"
+        },
+        {
+          "hash": "B4D8A81E",
+          "register": 188,
+          "encoded": "042F2601",
+          "source": "80010000"
+        },
+        {
+          "hash": "AEED2E06",
+          "register": 192,
+          "encoded": "03301E01",
+          "source": "80010000"
+        },
+        {
+          "hash": "575CCA40",
+          "register": 195,
+          "encoded": "0130C401",
+          "source": "80003000"
+        },
+        {
+          "hash": "80586EAB",
+          "register": 196,
+          "encoded": "01310401",
+          "source": "80003000"
+        },
+        {
+          "hash": "817C48E4",
+          "register": 197,
+          "encoded": "01314601",
+          "source": "80004000"
+        },
+        {
+          "hash": "516681CD",
+          "register": 198,
+          "encoded": "01318601",
+          "source": "00004000"
+        },
+        {
+          "hash": "F2EEA6EC",
+          "register": 199,
+          "encoded": "0131C201",
+          "source": "80002000"
+        },
+        {
+          "hash": "583DF357",
+          "register": 200,
+          "encoded": "01320001",
+          "source": "00001004"
+        },
+        {
+          "hash": "35C492B4",
+          "register": 201,
+          "encoded": "01324601",
+          "source": "80004000"
+        },
+        {
+          "hash": "2D4E507E",
+          "register": 202,
+          "encoded": "01328201",
+          "source": "00002005"
+        },
+        {
+          "hash": "F12E27C3",
+          "register": 203,
+          "encoded": "0132C201",
+          "source": "00002007"
+        },
+        {
+          "hash": "B63546AC",
+          "register": 204,
+          "encoded": "01330401",
+          "source": "00003009"
+        },
+        {
+          "hash": "91EEBAFF",
+          "register": 205,
+          "encoded": "01334401",
+          "source": "0000300C"
+        },
+        {
+          "hash": "651F4FFD",
+          "register": 0,
+          "encoded": "01001001",
+          "source": "0000100F"
+        }
+      ]
+    },
+    {
+      "sequence": 565164,
+      "fields": [
+        {
+          "hash": "1E04B76D",
+          "register": 0,
+          "encoded": "04000404",
+          "source": "8000C000"
+        },
+        {
+          "hash": "30EA53AF",
+          "register": 4,
+          "encoded": "04010404",
+          "source": "8000C000"
+        },
+        {
+          "hash": "C1A01019",
+          "register": 8,
+          "encoded": "02020602",
+          "source": "80008000"
+        },
+        {
+          "hash": "637DAA05",
+          "register": 10,
+          "encoded": "01028601",
+          "source": "00004000"
+        },
+        {
+          "hash": "2CE11842",
+          "register": 11,
+          "encoded": "0102C401",
+          "source": "00003004"
+        },
+        {
+          "hash": "F755F7FF",
+          "register": 12,
+          "encoded": "01030001",
+          "source": "00001007"
+        },
+        {
+          "hash": "8D456EE2",
+          "register": 13,
+          "encoded": "01034601",
+          "source": "00004008"
+        },
+        {
+          "hash": "039B656E",
+          "register": 14,
+          "encoded": "01038601",
+          "source": "0000400C"
+        },
+        {
+          "hash": "FB66A8CB",
+          "register": 15,
+          "encoded": "0103C001",
+          "source": "00001010"
+        },
+        {
+          "hash": "65259630",
+          "register": 16,
+          "encoded": "01040401",
+          "source": "00003011"
+        },
+        {
+          "hash": "E77A2B60",
+          "register": 17,
+          "encoded": "01044001",
+          "source": "00001014"
+        }
+      ]
+    }
+  ],
+  "actual_contract": {
+    "specular_rgb": "SpecularMap.rgb * Specular.xyz",
+    "power": "Uniform MATD Shininess; no SpecularMap alpha in this traced Phong variant",
+    "compositor_destination": "SpecMap",
+    "exact_per_swatch_power_via_texture": false
+  },
+  "native_game_executed": false
+}

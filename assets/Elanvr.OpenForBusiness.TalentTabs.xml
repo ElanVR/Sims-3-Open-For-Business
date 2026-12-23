@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graph class="Layout" type="Layout">
+  <object cls="Window" clsid="0x4ec1b8d8" id="0x00000001">
+    <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x00002003" />
+    <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0xd0fb6000" />
+    <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,34,76" />
+    <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+    <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+    <prop name="Children" propid="0xeec1b00b" type="object" count="2">
+      <object cls="Button" clsid="0xeeefe2c3">
+        <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x0000200b" />
+        <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0xd0fb6001" />
+        <prop name="Area" propid="0xeec1b005" type="rectf" value="0,0,32,28" />
+        <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+        <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+        <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0x062eae08" />
+        <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="4" />
+        <prop name="Caption" propid="0xeec1b00a" type="string" value="" />
+        <prop name="ButtonType" propid="0xeec1d003" type="uint32" value="1" />
+        <prop name="CaptionHAlign" propid="0xeec1d00c" type="uint32" value="1" />
+        <prop name="CaptionVAlign" propid="0xeec1d00d" type="uint32" value="1" />
+        <prop name="CaptionOverflow" propid="0xeec1d00f" type="uint32" value="3" />
+        <prop name="CaptionColors" propid="0xeec1d00b" type="uint32" count="8">
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+        </prop>
+        <prop name="ButtonDrawable" propid="0xeec1b007" type="object">
+          <object cls="StdDrawable" clsid="0xb03c196f">
+            <prop name="Image" propid="0x0f3ac75e" type="image" count="8">
+              <value type="image" key="2f7d0004:00000000:793994a017f8825d" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825c" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825e" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825f" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825e" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825e" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825e" />
+              <value type="image" key="2f7d0004:00000000:793994a017f8825f" />
+            </prop>
+            <prop name="ScaleType" propid="0xef3c000a" type="uint32" value="1" />
+            <prop name="ScaleFactor" propid="0xef3c000b" type="pointf" value="1,1" />
+          </object>
+        </prop>
+        <prop name="ButtonGroupID" propid="0xeec1d005" type="uint32" value="3506135139" />
+      </object>
+      <object cls="Button" clsid="0xeeefe2c3">
+        <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x0000200b" />
+        <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0xd0fb6002" />
+        <prop name="Area" propid="0xeec1b005" type="rectf" value="0,36,32,64" />
+        <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+        <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+        <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0x062eae08" />
+        <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="4" />
+        <prop name="Caption" propid="0xeec1b00a" type="string" value="" />
+        <prop name="ButtonType" propid="0xeec1d003" type="uint32" value="1" />
+        <prop name="CaptionHAlign" propid="0xeec1d00c" type="uint32" value="1" />
+        <prop name="CaptionVAlign" propid="0xeec1d00d" type="uint32" value="1" />
+        <prop name="CaptionOverflow" propid="0xeec1d00f" type="uint32" value="3" />
+        <prop name="CaptionColors" propid="0xeec1d00b" type="uint32" count="8">
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+          <value>0xff0b246e</value>
+        </prop>
+        <prop name="ButtonDrawable" propid="0xeec1b007" type="object">
+          <object cls="StdDrawable" clsid="0xb03c196f">
+            <prop name="Image" propid="0x0f3ac75e" type="image" count="8">
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bf" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085be" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bc" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bd" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bc" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bc" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bc" />
+              <value type="image" key="2f7d0004:00000000:b1f7ce578a0085bd" />
+            </prop>
+            <prop name="ScaleType" propid="0xef3c000a" type="uint32" value="1" />
+            <prop name="ScaleFactor" propid="0xef3c000b" type="pointf" value="1,1" />
+          </object>
+        </prop>
+        <prop name="ButtonGroupID" propid="0xeec1d005" type="uint32" value="3506135139" />
+      </object>
+    </prop>
+  </object>
+</graph>

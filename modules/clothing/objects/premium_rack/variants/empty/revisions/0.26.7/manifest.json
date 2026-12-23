@@ -1,0 +1,37 @@
+{
+  "version": "0.26.7",
+  "role": "active_clothing_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:9B369708BF014A45",
+      "file": "assets/8EAF13DE_00000000_9B369708BF014A45.rig",
+      "sha256": "d79d9d077e2d18b0a699051127c06021efeede92571ba2cb7f09a5422a060b06"
+    },
+    {
+      "tgi": "D3044521:00000000:A327E119DCE988D5",
+      "file": "assets/D3044521_00000000_A327E119DCE988D5.rslt",
+      "sha256": "0fc5684d36b624dd5eb13ad7565a0742d83dbfbc9733ea9a265caa02ce6716c6"
+    },
+    {
+      "tgi": "01661233:18000001:9B369708BF014A45",
+      "file": "assets/01661233_18000001_9B369708BF014A45.modl",
+      "sha256": "51b15ed1b05c74656e610dc00fe9928e9052a9a28497cece1b37b20695e05557"
+    },
+    {
+      "tgi": "01D10F34:18000000:9B369708BF014A45",
+      "file": "assets/01D10F34_18000000_9B369708BF014A45.mlod",
+      "sha256": "b5f1be2fe26fea0d0bcdfd7440ea83380413f954b3ce831a832a65f0e644659b"
+    },
+    {
+      "tgi": "D382BF57:00000000:1C2FC647609E75F7",
+      "file": "assets/D382BF57_00000000_1C2FC647609E75F7.ftpt",
+      "sha256": "247d0907a5c937d39ebfa07529ddc63f63bac4ff3573494b8762860784b9279a"
+    },
+    {
+      "tgi": "736884F1:18000001:9B369708BF014A45",
+      "file": "assets/736884F1_18000001_9B369708BF014A45.vpxy",
+      "sha256": "9fabd48ae9055f5c799922cdf87d6c63366de7b1c5afbda509e77f55884f999a"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

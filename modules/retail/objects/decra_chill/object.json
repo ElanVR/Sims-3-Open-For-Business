@@ -1,0 +1,136 @@
+{
+  "label": "DecraChill",
+  "folder": "modules/retail/objects/decra_chill",
+  "business": "retail",
+  "script_class": "RefrigeratedDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:260C87EDD9F235F9",
+      "category": "textures/diffuse",
+      "sha256": "cd552d2037861ffdc3c1af565afb4aa1655e131eb19bc68170783185617e1864",
+      "package_source": "resources/generated/retail/shop_fixtures/DecraChill.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:4A49B1B8FC1F7071",
+      "category": "textures/diffuse",
+      "sha256": "aff986fd587e8f5a18ed063da10fd47e44fb7080ca1b0391f8c757f146b451b5",
+      "package_source": "resources/generated/overlays/catalog_repairs/DecraChill.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:6A6C277AEC237AC9",
+      "category": "textures/diffuse",
+      "sha256": "4c003da32f5f2196f33b7ab9e300df4aef4c27eb3d7905bb5777e1fe01a37d46",
+      "package_source": "resources/generated/overlays/catalog_repairs/DecraChill.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D62EEB5C8DBAFF32",
+      "category": "textures/diffuse",
+      "sha256": "da4deb28789d0b7d7de34812ed8206f8c825e250622eb6f0c200fc854ce3b123",
+      "package_source": "resources/generated/overlays/catalog_repairs/DecraChill.swatch3.dds"
+    },
+    {
+      "tgi": "01661233:18000001:076DD87D03F979FF",
+      "category": "models/render",
+      "sha256": "6b604a6d7b681e194a10c71a1430388d76172cc82956b4e3127069e40f5277fd",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/DecraChill.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:076DD87D03F979FF",
+      "category": "models/render",
+      "sha256": "67bc558717cc5a8dc63dcc3e2560e8dadc1e9bc0f86318c91b5f1653ec8ab9e0",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/DecraChill.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:E6B9B62C776E6C6E",
+      "category": "catalog/bindings",
+      "sha256": "a91b6ffed3cc777db231d4bc9842a3bab1abce23a8772f729419ddadb4291ba3",
+      "package_source": "resources/generated/retail/shop_fixtures/DecraChill.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:75B2671C485BC1D9",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E6B9B62C776E6C61",
+      "category": "catalog/definitions",
+      "sha256": "0be5542299586d7630b1bd57b9f224c9cec187ee0fef8cbab7741b1460a7897c",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/DecraChill.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:076DD87D03F979FF",
+      "category": "models/references",
+      "sha256": "230f723b9b29fbba94356123ef6446647a4cc5af94152144c6523d6c7a02efc6",
+      "package_source": "resources/generated/retail/shop_fixtures/DecraChill.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:076DD87D03F979FF",
+      "category": "models/rig",
+      "sha256": "f1f2bead80ebda6e597037baad72bdfff2b369ead1f8900c2354122ebdaf9888",
+      "package_source": "resources/generated/overlays/catalog_repairs/DecraChill.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:F1549EB16534B33F",
+      "category": "models/placement",
+      "sha256": "b49e28d6f7a9bcb2d65ffca7c9ee5efef80319ac4d945b6c0d58feda737f8543",
+      "package_source": "resources/generated/overlays/catalog_repairs/DecraChill.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:3C3406C889EB09C1",
+      "category": "models/placement",
+      "sha256": "892a06eee700e50f4d063e0de66dd5899d7bbd74661ec5e25de04b7c0a1cb998",
+      "package_source": "resources/generated/retail/shop_fixtures/DecraChill.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "260C87EDD9F235F9",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displaycaserefrigerator_surface_dark"
+      },
+      "diffuse_texture": "4A49B1B8FC1F7071",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displaycaserefrigerator_surface_light"
+      },
+      "diffuse_texture": "6A6C277AEC237AC9",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displaycaserefrigerator_surface_white"
+      },
+      "diffuse_texture": "D62EEB5C8DBAFF32",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/decra_chill/revisions/0.25.2",
+    "manifest": "modules/retail/objects/decra_chill/revisions/0.25.2/manifest.json"
+  }
+}

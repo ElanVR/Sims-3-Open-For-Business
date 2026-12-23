@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:B0B72711233F2B0C",
+      "file": "assets/VeggiStuf.modl",
+      "sha256": "d1fb001c447c256fb3bb30c7a4e43e5830c8340b39908b39f47aa2302d4bb698"
+    },
+    {
+      "tgi": "01D10F34:18000000:B0B72711233F2B0C",
+      "file": "assets/VeggiStuf.mlod",
+      "sha256": "ee18fd7bde40cdfaaac543bc201f6efde54bc145bbd30cd803488b948971e354"
+    },
+    {
+      "tgi": "0333406C:00000000:5D38C8DA0ADC2972",
+      "file": "assets/VeggiStuf.xml",
+      "sha256": "d4b9119a15e62733a3e4f011f06685dfbb052b8a65ad3f0ee573c6ee74c3cb9d"
+    },
+    {
+      "tgi": "D382BF57:00000000:54BAF077FF6E3CB2",
+      "file": "assets/VeggiStuf.ftpt",
+      "sha256": "501c578b90ddaaaa8364609801e81dde96f36fb29d5d0c03762846b014e9097c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

@@ -1,0 +1,149 @@
+Function args=0 stack=16 constants=25
+K0 = 'GlobalObjManager'
+K1 = 'GetPrimitiveParameter'
+K2 = 0.0
+K3 = 'verifyObjectId'
+K4 = 'GetObjectData'
+K5 = 'ObjData'
+K6 = 'category'
+K7 = 22.0
+K8 = 'SetScriptReturnValue'
+K9 = 'getObjectIds'
+K10 = 'kQuery_ForPartsofMultiTileObject'
+K11 = 'ipairs'
+K12 = 'room'
+K13 = None
+K14 = 'kQuery_ByObjectDataField'
+K15 = 'For Sale Flags'
+K16 = 1.0
+K17 = 'getDistanceBetweenObjects'
+K18 = 3.0
+K19 = 'table'
+K20 = 'insert'
+K21 = 'getn'
+K22 = 'math'
+K23 = 'random'
+K24 = 'SetTemp'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GlobalObjManager'
+0001 GETGLOBAL    A=1 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0002 LOADK        A=2 B=0 C=2 Bx=2 0.0
+0003 CALL         A=1 B=2 C=2 Bx=1026 
+0004 SELF         A=2 B=0 C=253 Bx=253 
+0005 MOVE         A=4 B=1 C=0 Bx=512 
+0006 CALL         A=2 B=3 C=2 Bx=1538 
+0007 LOADBOOL     A=3 B=1 C=0 Bx=512 
+0008 EQ           A=0 B=2 C=3 Bx=1027 
+0009 JMP          A=0 B=256 C=10 Bx=131082 jump 21
+0010 GETGLOBAL    A=2 B=0 C=4 Bx=4 'GetObjectData'
+0011 MOVE         A=3 B=1 C=0 Bx=512 
+0012 GETGLOBAL    A=4 B=0 C=5 Bx=5 'ObjData'
+0013 GETTABLE     A=4 B=4 C=256 Bx=2304 
+0014 CALL         A=2 B=3 C=2 Bx=1538 
+0015 EQ           A=1 B=2 C=257 Bx=1281 
+0016 JMP          A=0 B=256 C=6 Bx=131078 jump 24
+0017 GETGLOBAL    A=3 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0018 LOADBOOL     A=4 B=0 C=0 Bx=0 
+0019 CALL         A=3 B=2 C=1 Bx=1025 
+0020 JMP          A=0 B=256 C=2 Bx=131074 jump 24
+0021 GETGLOBAL    A=2 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0022 LOADBOOL     A=3 B=0 C=0 Bx=0 
+0023 CALL         A=2 B=2 C=1 Bx=1025 
+0024 SELF         A=2 B=0 C=259 Bx=259 
+0025 GETTABLE     A=4 B=0 C=260 Bx=260 
+0026 MOVE         A=5 B=1 C=0 Bx=512 
+0027 CALL         A=2 B=4 C=2 Bx=2050 
+0028 LOADNIL      A=3 B=4 C=0 Bx=2048 
+0029 GETGLOBAL    A=5 B=0 C=11 Bx=11 'ipairs'
+0030 MOVE         A=6 B=2 C=0 Bx=1024 
+0031 CALL         A=5 B=2 C=5 Bx=1029 
+0032 TFORPREP     A=5 B=256 C=19 Bx=131091 jump 53
+0033 SELF         A=9 B=0 C=253 Bx=253 
+0034 MOVE         A=11 B=8 C=0 Bx=4096 
+0035 CALL         A=9 B=3 C=2 Bx=1538 
+0036 LOADBOOL     A=10 B=1 C=0 Bx=512 
+0037 EQ           A=0 B=9 C=10 Bx=4618 
+0038 JMP          A=0 B=256 C=10 Bx=131082 jump 50
+0039 GETGLOBAL    A=9 B=0 C=4 Bx=4 'GetObjectData'
+0040 MOVE         A=10 B=8 C=0 Bx=4096 
+0041 GETGLOBAL    A=11 B=0 C=5 Bx=5 'ObjData'
+0042 GETTABLE     A=11 B=11 C=262 Bx=5894 
+0043 CALL         A=9 B=3 C=2 Bx=1538 
+0044 LT           A=0 B=252 C=9 Bx=129033 
+0045 JMP          A=0 B=256 C=6 Bx=131078 jump 53
+0046 MOVE         A=3 B=8 C=0 Bx=4096 
+0047 MOVE         A=4 B=9 C=0 Bx=4608 
+0048 JMP          A=0 B=256 C=5 Bx=131077 jump 55
+0049 JMP          A=0 B=256 C=2 Bx=131074 jump 53
+0050 GETGLOBAL    A=9 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0051 LOADBOOL     A=10 B=0 C=0 Bx=0 
+0052 CALL         A=9 B=2 C=1 Bx=1025 
+0053 TFORLOOP     A=5 B=0 C=1 Bx=1 
+0054 JMP          A=0 B=255 C=489 Bx=131049 jump 33
+0055 EQ           A=1 B=3 C=263 Bx=1799 
+0056 JMP          A=0 B=256 C=1 Bx=131073 jump 59
+0057 EQ           A=0 B=4 C=263 Bx=2311 
+0058 JMP          A=0 B=256 C=3 Bx=131075 jump 63
+0059 GETGLOBAL    A=5 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0060 LOADBOOL     A=6 B=0 C=0 Bx=0 
+0061 CALL         A=5 B=2 C=1 Bx=1025 
+0062 RETURN       A=0 B=1 C=0 Bx=512 
+0063 SELF         A=5 B=0 C=259 Bx=259 
+0064 GETTABLE     A=7 B=0 C=264 Bx=264 
+0065 GETGLOBAL    A=8 B=0 C=5 Bx=5 'ObjData'
+0066 GETTABLE     A=8 B=8 C=262 Bx=4358 
+0067 MOVE         A=9 B=4 C=0 Bx=2048 
+0068 CALL         A=5 B=5 C=2 Bx=2562 
+0069 NEWTABLE     A=6 B=0 C=0 Bx=0 
+0070 GETGLOBAL    A=7 B=0 C=11 Bx=11 'ipairs'
+0071 MOVE         A=8 B=5 C=0 Bx=2560 
+0072 CALL         A=7 B=2 C=5 Bx=1029 
+0073 TFORPREP     A=7 B=256 C=27 Bx=131099 jump 102
+0074 SELF         A=11 B=0 C=253 Bx=253 
+0075 MOVE         A=13 B=10 C=0 Bx=5120 
+0076 CALL         A=11 B=3 C=2 Bx=1538 
+0077 LOADBOOL     A=12 B=1 C=0 Bx=512 
+0078 EQ           A=0 B=11 C=12 Bx=5644 
+0079 JMP          A=0 B=256 C=18 Bx=131090 jump 99
+0080 GETGLOBAL    A=11 B=0 C=4 Bx=4 'GetObjectData'
+0081 MOVE         A=12 B=10 C=0 Bx=5120 
+0082 GETGLOBAL    A=13 B=0 C=5 Bx=5 'ObjData'
+0083 GETTABLE     A=13 B=13 C=265 Bx=6921 
+0084 CALL         A=11 B=3 C=2 Bx=1538 
+0085 EQ           A=0 B=11 C=266 Bx=5898 
+0086 JMP          A=0 B=256 C=14 Bx=131086 jump 102
+0087 SELF         A=12 B=0 C=267 Bx=267 
+0088 MOVE         A=14 B=10 C=0 Bx=5120 
+0089 MOVE         A=15 B=3 C=0 Bx=1536 
+0090 CALL         A=12 B=4 C=2 Bx=2050 
+0091 LE           A=0 B=12 C=268 Bx=6412 
+0092 JMP          A=0 B=256 C=8 Bx=131080 jump 102
+0093 GETGLOBAL    A=13 B=0 C=19 Bx=19 'table'
+0094 GETTABLE     A=13 B=13 C=270 Bx=6926 
+0095 MOVE         A=14 B=6 C=0 Bx=3072 
+0096 MOVE         A=15 B=10 C=0 Bx=5120 
+0097 CALL         A=13 B=3 C=1 Bx=1537 
+0098 JMP          A=0 B=256 C=2 Bx=131074 jump 102
+0099 GETGLOBAL    A=11 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0100 LOADBOOL     A=12 B=0 C=0 Bx=0 
+0101 CALL         A=11 B=2 C=1 Bx=1025 
+0102 TFORLOOP     A=7 B=0 C=1 Bx=1 
+0103 JMP          A=0 B=255 C=481 Bx=131041 jump 74
+0104 GETGLOBAL    A=7 B=0 C=19 Bx=19 'table'
+0105 GETTABLE     A=7 B=7 C=271 Bx=3855 
+0106 MOVE         A=8 B=6 C=0 Bx=3072 
+0107 CALL         A=7 B=2 C=2 Bx=1026 
+0108 LT           A=0 B=252 C=7 Bx=129031 
+0109 JMP          A=0 B=256 C=8 Bx=131080 jump 119
+0110 GETGLOBAL    A=8 B=0 C=22 Bx=22 'math'
+0111 GETTABLE     A=8 B=8 C=273 Bx=4369 
+0112 MOVE         A=9 B=7 C=0 Bx=3584 
+0113 CALL         A=8 B=2 C=2 Bx=1026 
+0114 GETGLOBAL    A=9 B=0 C=24 Bx=24 'SetTemp'
+0115 LOADK        A=10 B=0 C=2 Bx=2 0.0
+0116 GETTABLE     A=11 B=6 C=8 Bx=3080 
+0117 CALL         A=9 B=3 C=1 Bx=1537 
+0118 JMP          A=0 B=256 C=2 Bx=131074 jump 122
+0119 GETGLOBAL    A=8 B=0 C=8 Bx=8 'SetScriptReturnValue'
+0120 LOADBOOL     A=9 B=0 C=0 Bx=0 
+0121 CALL         A=8 B=2 C=1 Bx=1025 
+0122 RETURN       A=0 B=1 C=0 Bx=512 

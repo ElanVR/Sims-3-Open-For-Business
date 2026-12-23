@@ -1,0 +1,3569 @@
+{
+  "ClothingRack": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_53DFA835FF0D545E.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode4",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009",
+      "OFB_morph_0010",
+      "OFB_morph_0011",
+      "OFB_morph_0012",
+      "OFB_morph_0013",
+      "OFB_morph_0014",
+      "OFB_morph_0015",
+      "OFB_morph_0016",
+      "OFB_morph_0017",
+      "OFB_morph_0018",
+      "OFB_morph_0019",
+      "OFB_morph_0020",
+      "OFB_morph_0021",
+      "OFB_morph_0022",
+      "OFB_morph_0023",
+      "OFB_morph_0024",
+      "OFB_morph_0025",
+      "OFB_morph_0026",
+      "OFB_morph_0027",
+      "OFB_morph_0028",
+      "OFB_morph_0029",
+      "OFB_morph_0030",
+      "OFB_morph_0031",
+      "OFB_morph_0032",
+      "OFB_morph_0033",
+      "OFB_morph_0034",
+      "OFB_morph_0035",
+      "OFB_morph_0036",
+      "OFB_morph_0037",
+      "OFB_morph_0038",
+      "OFB_morph_0039",
+      "OFB_morph_0040",
+      "OFB_morph_0041",
+      "OFB_morph_0042",
+      "OFB_morph_0043",
+      "OFB_morph_0044",
+      "OFB_morph_0045",
+      "OFB_morph_0046",
+      "OFB_morph_0047",
+      "OFB_morph_0048",
+      "OFB_morph_0049",
+      "OFB_morph_0050",
+      "OFB_morph_0051",
+      "OFB_morph_0052",
+      "OFB_morph_0053",
+      "OFB_morph_0054",
+      "OFB_morph_0055",
+      "OFB_morph_0056",
+      "OFB_morph_0057",
+      "OFB_morph_0058",
+      "OFB_morph_0059",
+      "OFB_morph_0060",
+      "OFB_morph_0061",
+      "OFB_morph_0062",
+      "OFB_morph_0063",
+      "OFB_morph_0064",
+      "OFB_morph_0065",
+      "OFB_morph_0066",
+      "OFB_morph_0067",
+      "OFB_morph_0068",
+      "OFB_morph_0069",
+      "OFB_morph_0070",
+      "OFB_morph_0071",
+      "OFB_morph_0072",
+      "OFB_morph_0073",
+      "OFB_morph_0074",
+      "OFB_morph_0075",
+      "OFB_morph_0076",
+      "OFB_morph_0077",
+      "OFB_morph_0078",
+      "OFB_morph_0079",
+      "OFB_morph_0080",
+      "OFB_morph_0081",
+      "OFB_morph_0082",
+      "OFB_morph_0083",
+      "OFB_morph_0084",
+      "OFB_morph_0085",
+      "OFB_morph_0086",
+      "OFB_morph_0087",
+      "OFB_morph_0088",
+      "OFB_morph_0089",
+      "OFB_morph_0090",
+      "OFB_morph_0091",
+      "OFB_morph_0092",
+      "OFB_morph_0093",
+      "OFB_morph_0094",
+      "OFB_morph_0095",
+      "OFB_morph_0096",
+      "OFB_morph_0097",
+      "OFB_morph_0098",
+      "OFB_morph_0099",
+      "OFB_morph_0100"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode4": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.10771845281124115,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.006571857258677483,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10605922341346741,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3689999580383303,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "ClothingRackEmpty": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_53DFA835FF0D545E.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode4",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode4": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.10771845281124115,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.006571857258677483,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10605922341346741,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3689999580383303,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "ClothingRackPremium": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_BFC25F08FF13531A.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009",
+      "OFB_morph_0010",
+      "OFB_morph_0011",
+      "OFB_morph_0012",
+      "OFB_morph_0013",
+      "OFB_morph_0014",
+      "OFB_morph_0015",
+      "OFB_morph_0016",
+      "OFB_morph_0017",
+      "OFB_morph_0018",
+      "OFB_morph_0019",
+      "OFB_morph_0020",
+      "OFB_morph_0021",
+      "OFB_morph_0022",
+      "OFB_morph_0023",
+      "OFB_morph_0024",
+      "OFB_morph_0025",
+      "OFB_morph_0026",
+      "OFB_morph_0027",
+      "OFB_morph_0028",
+      "OFB_morph_0029",
+      "OFB_morph_0030",
+      "OFB_morph_0031",
+      "OFB_morph_0032",
+      "OFB_morph_0033",
+      "OFB_morph_0034",
+      "OFB_morph_0035",
+      "OFB_morph_0036",
+      "OFB_morph_0037",
+      "OFB_morph_0038",
+      "OFB_morph_0039",
+      "OFB_morph_0040",
+      "OFB_morph_0041",
+      "OFB_morph_0042",
+      "OFB_morph_0043",
+      "OFB_morph_0044",
+      "OFB_morph_0045",
+      "OFB_morph_0046",
+      "OFB_morph_0047",
+      "OFB_morph_0048",
+      "OFB_morph_0049",
+      "OFB_morph_0050",
+      "OFB_morph_0051",
+      "OFB_morph_0052",
+      "OFB_morph_0053",
+      "OFB_morph_0054",
+      "OFB_morph_0055",
+      "OFB_morph_0056",
+      "OFB_morph_0057",
+      "OFB_morph_0058",
+      "OFB_morph_0059",
+      "OFB_morph_0060",
+      "OFB_morph_0061",
+      "OFB_morph_0062",
+      "OFB_morph_0063",
+      "OFB_morph_0064",
+      "OFB_morph_0065",
+      "OFB_morph_0066",
+      "OFB_morph_0067",
+      "OFB_morph_0068",
+      "OFB_morph_0069",
+      "OFB_morph_0070",
+      "OFB_morph_0071",
+      "OFB_morph_0072",
+      "OFB_morph_0073",
+      "OFB_morph_0074",
+      "OFB_morph_0075",
+      "OFB_morph_0076",
+      "OFB_morph_0077",
+      "OFB_morph_0078",
+      "OFB_morph_0079",
+      "OFB_morph_0080",
+      "OFB_morph_0081",
+      "OFB_morph_0082",
+      "OFB_morph_0083",
+      "OFB_morph_0084",
+      "OFB_morph_0085",
+      "OFB_morph_0086",
+      "OFB_morph_0087",
+      "OFB_morph_0088",
+      "OFB_morph_0089",
+      "OFB_morph_0090",
+      "OFB_morph_0091",
+      "OFB_morph_0092",
+      "OFB_morph_0093",
+      "OFB_morph_0094",
+      "OFB_morph_0095",
+      "OFB_morph_0096",
+      "OFB_morph_0097",
+      "OFB_morph_0098",
+      "OFB_morph_0099",
+      "OFB_morph_0100",
+      "OFB_morph_0101",
+      "OFB_morph_0102",
+      "OFB_morph_0103",
+      "OFB_morph_0104",
+      "OFB_morph_0105",
+      "OFB_morph_0106",
+      "OFB_morph_0107",
+      "OFB_morph_0108",
+      "OFB_morph_0109",
+      "OFB_morph_0110",
+      "OFB_morph_0111",
+      "OFB_morph_0112",
+      "OFB_morph_0113",
+      "OFB_morph_0114",
+      "OFB_morph_0115",
+      "OFB_morph_0116",
+      "OFB_morph_0117",
+      "OFB_morph_0118",
+      "OFB_morph_0119",
+      "OFB_morph_0120",
+      "OFB_morph_0121",
+      "OFB_morph_0122",
+      "OFB_morph_0123",
+      "OFB_morph_0124",
+      "OFB_morph_0125",
+      "OFB_morph_0126",
+      "OFB_morph_0127",
+      "OFB_morph_0128",
+      "OFB_morph_0129",
+      "OFB_morph_0130",
+      "OFB_morph_0131",
+      "OFB_morph_0132",
+      "OFB_morph_0133",
+      "OFB_morph_0134",
+      "OFB_morph_0135",
+      "OFB_morph_0136",
+      "OFB_morph_0137",
+      "OFB_morph_0138",
+      "OFB_morph_0139",
+      "OFB_morph_0140",
+      "OFB_morph_0141",
+      "OFB_morph_0142"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7680000066757203,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3689999580383303,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.012000000104308128,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.010999999940395355,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "ClothingRackPremiumEmpty": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_BFC25F08FF13531A.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7680000066757203,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3689999580383303,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.012000000104308128,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.010999999940395355,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "ClothingDressRack": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_5E8684F2FF9F282F.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "OFBNode16",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009",
+      "OFB_morph_0010",
+      "OFB_morph_0011",
+      "OFB_morph_0012",
+      "OFB_morph_0013",
+      "OFB_morph_0014",
+      "OFB_morph_0015",
+      "OFB_morph_0016",
+      "OFB_morph_0017",
+      "OFB_morph_0018",
+      "OFB_morph_0019",
+      "OFB_morph_0020",
+      "OFB_morph_0021",
+      "OFB_morph_0022",
+      "OFB_morph_0023",
+      "OFB_morph_0024",
+      "OFB_morph_0025",
+      "OFB_morph_0026",
+      "OFB_morph_0027",
+      "OFB_morph_0028",
+      "OFB_morph_0029",
+      "OFB_morph_0030",
+      "OFB_morph_0031",
+      "OFB_morph_0032",
+      "OFB_morph_0033",
+      "OFB_morph_0034",
+      "OFB_morph_0035",
+      "OFB_morph_0036",
+      "OFB_morph_0037",
+      "OFB_morph_0038",
+      "OFB_morph_0039",
+      "OFB_morph_0040",
+      "OFB_morph_0041",
+      "OFB_morph_0042",
+      "OFB_morph_0043",
+      "OFB_morph_0044",
+      "OFB_morph_0045",
+      "OFB_morph_0046",
+      "OFB_morph_0047",
+      "OFB_morph_0048",
+      "OFB_morph_0049",
+      "OFB_morph_0050",
+      "OFB_morph_0051",
+      "OFB_morph_0052",
+      "OFB_morph_0053",
+      "OFB_morph_0054",
+      "OFB_morph_0055",
+      "OFB_morph_0056",
+      "OFB_morph_0057",
+      "OFB_morph_0058",
+      "OFB_morph_0059",
+      "OFB_morph_0060",
+      "OFB_morph_0061",
+      "OFB_morph_0062",
+      "OFB_morph_0063",
+      "OFB_morph_0064",
+      "OFB_morph_0065",
+      "OFB_morph_0066",
+      "OFB_morph_0067",
+      "OFB_morph_0068",
+      "OFB_morph_0069",
+      "OFB_morph_0070",
+      "OFB_morph_0071",
+      "OFB_morph_0072",
+      "OFB_morph_0073",
+      "OFB_morph_0074",
+      "OFB_morph_0075",
+      "OFB_morph_0076",
+      "OFB_morph_0077",
+      "OFB_morph_0078",
+      "OFB_morph_0079",
+      "OFB_morph_0080",
+      "OFB_morph_0081",
+      "OFB_morph_0082",
+      "OFB_morph_0083",
+      "OFB_morph_0084",
+      "OFB_morph_0085",
+      "OFB_morph_0086",
+      "OFB_morph_0087",
+      "OFB_morph_0088",
+      "OFB_morph_0089",
+      "OFB_morph_0090",
+      "OFB_morph_0091",
+      "OFB_morph_0092",
+      "OFB_morph_0093",
+      "OFB_morph_0094",
+      "OFB_morph_0095",
+      "OFB_morph_0096",
+      "OFB_morph_0097",
+      "OFB_morph_0098",
+      "OFB_morph_0099",
+      "OFB_morph_0100",
+      "OFB_morph_0101",
+      "OFB_morph_0102",
+      "OFB_morph_0103",
+      "OFB_morph_0104",
+      "OFB_morph_0105",
+      "OFB_morph_0106",
+      "OFB_morph_0107",
+      "OFB_morph_0108",
+      "OFB_morph_0109",
+      "OFB_morph_0110",
+      "OFB_morph_0111",
+      "OFB_morph_0112",
+      "OFB_morph_0113",
+      "OFB_morph_0114",
+      "OFB_morph_0115",
+      "OFB_morph_0116",
+      "OFB_morph_0117",
+      "OFB_morph_0118",
+      "OFB_morph_0119",
+      "OFB_morph_0120",
+      "OFB_morph_0121",
+      "OFB_morph_0122",
+      "OFB_morph_0123",
+      "OFB_morph_0124",
+      "OFB_morph_0125",
+      "OFB_morph_0126",
+      "OFB_morph_0127",
+      "OFB_morph_0128",
+      "OFB_morph_0129",
+      "OFB_morph_0130",
+      "OFB_morph_0131",
+      "OFB_morph_0132",
+      "OFB_morph_0133",
+      "OFB_morph_0134",
+      "OFB_morph_0135",
+      "OFB_morph_0136",
+      "OFB_morph_0137",
+      "OFB_morph_0138",
+      "OFB_morph_0139",
+      "OFB_morph_0140",
+      "OFB_morph_0141",
+      "OFB_morph_0142",
+      "OFB_morph_0143",
+      "OFB_morph_0144",
+      "OFB_morph_0145",
+      "OFB_morph_0146",
+      "OFB_morph_0147",
+      "OFB_morph_0148",
+      "OFB_morph_0149",
+      "OFB_morph_0150",
+      "OFB_morph_0151",
+      "OFB_morph_0152",
+      "OFB_morph_0153",
+      "OFB_morph_0154",
+      "OFB_morph_0155",
+      "OFB_morph_0156",
+      "OFB_morph_0157",
+      "OFB_morph_0158",
+      "OFB_morph_0159",
+      "OFB_morph_0160",
+      "OFB_morph_0161",
+      "OFB_morph_0162",
+      "OFB_morph_0163",
+      "OFB_morph_0164",
+      "OFB_morph_0165",
+      "OFB_morph_0166",
+      "OFB_morph_0167",
+      "OFB_morph_0168",
+      "OFB_morph_0169",
+      "OFB_morph_0170",
+      "OFB_morph_0171",
+      "OFB_morph_0172",
+      "OFB_morph_0173",
+      "OFB_morph_0174",
+      "OFB_morph_0175",
+      "OFB_morph_0176",
+      "OFB_morph_0177",
+      "OFB_morph_0178",
+      "OFB_morph_0179",
+      "OFB_morph_0180",
+      "OFB_morph_0181",
+      "OFB_morph_0182",
+      "OFB_morph_0183",
+      "OFB_morph_0184",
+      "OFB_morph_0185",
+      "OFB_morph_0186",
+      "OFB_morph_0187",
+      "OFB_morph_0188",
+      "OFB_morph_0189",
+      "OFB_morph_0190",
+      "OFB_morph_0191",
+      "OFB_morph_0192",
+      "OFB_morph_0193",
+      "OFB_morph_0194",
+      "OFB_morph_0195",
+      "OFB_morph_0196",
+      "OFB_morph_0197",
+      "OFB_morph_0198",
+      "OFB_morph_0199",
+      "OFB_morph_0200",
+      "OFB_morph_0201",
+      "OFB_morph_0202",
+      "OFB_morph_0203",
+      "OFB_morph_0204",
+      "OFB_morph_0205",
+      "OFB_morph_0206",
+      "OFB_morph_0207",
+      "OFB_morph_0208"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3688504695892336,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "OFBNode16": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "ClothingDressRackEmpty": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_5E8684F2FF9F282F.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "OFBNode16",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3688504695892336,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "OFBNode16": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "ClothingDressRackPremium": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_49533A94FFADF153.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3688504695892336,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "ClothingDressRackPremiumEmpty": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_49533A94FFADF153.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingrack",
+      "root_trans",
+      "OFBNode5",
+      "root_rot",
+      "route_clothingrack_0_n_c",
+      "route_clothingrack_0_s_c",
+      "shirt_3_trans",
+      "shirt_2_trans",
+      "shirt_1_trans",
+      "slot_clothingrack_childgrab_surface",
+      "slot_clothingrack_adultgrab_surface",
+      "route_clothingrack_1_s",
+      "route_clothingrack_0_n",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "RoutingSlot_2",
+      "RoutingSlot_3"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingrack": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode5": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n_c": {
+        "p": [
+          0.0,
+          -1.1102230246251565e-16,
+          -0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingrack_0_s_c": {
+        "p": [
+          0.0,
+          1.1102230246251565e-16,
+          0.7279999852180482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_3_trans": {
+        "p": [
+          0.1080000028014183,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_2_trans": {
+        "p": [
+          0.00699999975040555,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "shirt_1_trans": {
+        "p": [
+          -0.10599999874830246,
+          1.5999999046325684,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_childgrab_surface": {
+        "p": [
+          0.0,
+          0.7683978676795961,
+          -1.1102230246251565e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingrack_adultgrab_surface": {
+        "p": [
+          0.0,
+          1.3688504695892336,
+          -2.220446049250313e-16
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_1_s": {
+        "p": [
+          0.011716031469404697,
+          2.220446049250313e-16,
+          0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingrack_0_n": {
+        "p": [
+          -0.011082912795245647,
+          -2.220446049250313e-16,
+          -0.810000002384186
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      }
+    }
+  },
+  "FittingBooth": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_A568A8B6FF825617.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingbooth",
+      "slot_clothingbooth_memeffect_fx",
+      "slot_clothingbooth_1",
+      "slot_clothingbooth_0",
+      "root_trans",
+      "OFBNode8",
+      "route_clothingbooth_1_n",
+      "route_clothingbooth_0_n",
+      "root_rot",
+      "r_curtain_6_trans",
+      "r_curtain_5_trans",
+      "r_curtain_4_trans",
+      "r_curtain_3_trans",
+      "r_curtain_2_trans",
+      "r_curtain_1_trans",
+      "r_curtain_0_trans",
+      "l_curtain_6_trans",
+      "l_curtain_5_trans",
+      "l_curtain_4_trans",
+      "l_curtain_3_trans",
+      "l_curtain_2_trans",
+      "l_curtain_1_trans",
+      "l_curtain_0_trans",
+      "OFBNode26",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009",
+      "OFB_morph_0010",
+      "OFB_morph_0011",
+      "OFB_morph_0012",
+      "OFB_morph_0013",
+      "OFB_morph_0014",
+      "OFB_morph_0015",
+      "OFB_morph_0016",
+      "OFB_morph_0017",
+      "OFB_morph_0018",
+      "OFB_morph_0019",
+      "OFB_morph_0020",
+      "OFB_morph_0021",
+      "OFB_morph_0022",
+      "OFB_morph_0023",
+      "OFB_morph_0024",
+      "OFB_morph_0025",
+      "OFB_morph_0026",
+      "OFB_morph_0027",
+      "OFB_morph_0028",
+      "OFB_morph_0029",
+      "OFB_morph_0030",
+      "OFB_morph_0031",
+      "OFB_morph_0032",
+      "OFB_morph_0033",
+      "OFB_morph_0034",
+      "OFB_morph_0035",
+      "OFB_morph_0036",
+      "OFB_morph_0037",
+      "OFB_morph_0038",
+      "OFB_morph_0039",
+      "OFB_morph_0040",
+      "OFB_morph_0041",
+      "OFB_morph_0042",
+      "OFB_morph_0043",
+      "OFB_morph_0044",
+      "OFB_morph_0045",
+      "OFB_morph_0046",
+      "OFB_morph_0047",
+      "OFB_morph_0048",
+      "OFB_morph_0049",
+      "OFB_morph_0050",
+      "OFB_morph_0051",
+      "OFB_morph_0052",
+      "OFB_morph_0053",
+      "OFB_morph_0054",
+      "OFB_morph_0055",
+      "OFB_morph_0056",
+      "OFB_morph_0057",
+      "OFB_morph_0058",
+      "OFB_morph_0059",
+      "OFB_morph_0060",
+      "OFB_morph_0061",
+      "OFB_morph_0062",
+      "OFB_morph_0063",
+      "OFB_morph_0064",
+      "OFB_morph_0065",
+      "OFB_morph_0066",
+      "OFB_morph_0067",
+      "OFB_morph_0068",
+      "OFB_morph_0069",
+      "OFB_morph_0070",
+      "OFB_morph_0071",
+      "OFB_morph_0072",
+      "OFB_morph_0073",
+      "OFB_morph_0074",
+      "OFB_morph_0075",
+      "OFB_morph_0076",
+      "OFB_morph_0077",
+      "OFB_morph_0078",
+      "OFB_morph_0079",
+      "OFB_morph_0080",
+      "OFB_morph_0081",
+      "OFB_morph_0082",
+      "OFB_morph_0083",
+      "OFB_morph_0084",
+      "OFB_morph_0085",
+      "OFB_morph_0086",
+      "OFB_morph_0087",
+      "OFB_morph_0088",
+      "OFB_morph_0089",
+      "OFB_morph_0090",
+      "OFB_morph_0091",
+      "OFB_morph_0092",
+      "OFB_morph_0093",
+      "OFB_morph_0094",
+      "OFB_morph_0095",
+      "OFB_morph_0096",
+      "OFB_morph_0097",
+      "OFB_morph_0098",
+      "OFB_morph_0099",
+      "OFB_morph_0100",
+      "OFB_morph_0101",
+      "OFB_morph_0102",
+      "OFB_morph_0103",
+      "OFB_morph_0104",
+      "OFB_morph_0105",
+      "OFB_morph_0106",
+      "OFB_morph_0107",
+      "OFB_morph_0108",
+      "OFB_morph_0109",
+      "OFB_morph_0110",
+      "OFB_morph_0111",
+      "OFB_morph_0112",
+      "OFB_morph_0113",
+      "OFB_morph_0114",
+      "OFB_morph_0115",
+      "OFB_morph_0116",
+      "OFB_morph_0117",
+      "OFB_morph_0118",
+      "OFB_morph_0119",
+      "OFB_morph_0120",
+      "OFB_morph_0121",
+      "OFB_morph_0122",
+      "OFB_morph_0123",
+      "OFB_morph_0124",
+      "OFB_morph_0125",
+      "OFB_morph_0126",
+      "OFB_morph_0127",
+      "OFB_morph_0128",
+      "OFB_morph_0129",
+      "OFB_morph_0130",
+      "OFB_morph_0131",
+      "OFB_morph_0132",
+      "OFB_morph_0133",
+      "OFB_morph_0134",
+      "OFB_morph_0135",
+      "OFB_morph_0136",
+      "OFB_morph_0137",
+      "OFB_morph_0138",
+      "OFB_morph_0139",
+      "OFB_morph_0140",
+      "OFB_morph_0141",
+      "OFB_morph_0142",
+      "OFB_morph_0143",
+      "OFB_morph_0144",
+      "OFB_morph_0145",
+      "OFB_morph_0146",
+      "OFB_morph_0147",
+      "OFB_morph_0148",
+      "OFB_morph_0149",
+      "OFB_morph_0150",
+      "OFB_morph_0151",
+      "OFB_morph_0152",
+      "OFB_morph_0153",
+      "OFB_morph_0154",
+      "OFB_morph_0155",
+      "OFB_morph_0156",
+      "OFB_morph_0157",
+      "OFB_morph_0158",
+      "OFB_morph_0159",
+      "OFB_morph_0160",
+      "OFB_morph_0161",
+      "OFB_morph_0162",
+      "OFB_morph_0163",
+      "OFB_morph_0164",
+      "OFB_morph_0165",
+      "OFB_morph_0166",
+      "OFB_morph_0167",
+      "OFB_morph_0168",
+      "OFB_morph_0169",
+      "OFB_morph_0170",
+      "OFB_morph_0171",
+      "OFB_morph_0172",
+      "OFB_morph_0173",
+      "OFB_morph_0174",
+      "OFB_morph_0175",
+      "OFB_morph_0176",
+      "OFB_morph_0177",
+      "OFB_morph_0178",
+      "OFB_morph_0179",
+      "OFB_morph_0180",
+      "OFB_morph_0181",
+      "OFB_morph_0182",
+      "OFB_morph_0183",
+      "OFB_morph_0184",
+      "OFB_morph_0185",
+      "OFB_morph_0186",
+      "OFB_morph_0187",
+      "OFB_morph_0188",
+      "OFB_morph_0189",
+      "OFB_morph_0190",
+      "OFB_morph_0191",
+      "OFB_morph_0192",
+      "OFB_morph_0193",
+      "OFB_morph_0194",
+      "OFB_morph_0195",
+      "OFB_morph_0196",
+      "OFB_morph_0197",
+      "OFB_morph_0198",
+      "OFB_morph_0199",
+      "OFB_morph_0200",
+      "OFB_morph_0201",
+      "OFB_morph_0202",
+      "OFB_morph_0203",
+      "OFB_morph_0204",
+      "OFB_morph_0205",
+      "OFB_morph_0206",
+      "OFB_morph_0207",
+      "OFB_morph_0208",
+      "OFB_morph_0209",
+      "OFB_morph_0210",
+      "OFB_morph_0211",
+      "OFB_morph_0212",
+      "OFB_morph_0213",
+      "OFB_morph_0214",
+      "OFB_morph_0215",
+      "OFB_morph_0216",
+      "OFB_morph_0217",
+      "OFB_morph_0218",
+      "OFB_morph_0219",
+      "OFB_morph_0220",
+      "OFB_morph_0221",
+      "OFB_morph_0222",
+      "OFB_morph_0223",
+      "OFB_morph_0224",
+      "OFB_morph_0225",
+      "OFB_morph_0226",
+      "OFB_morph_0227",
+      "OFB_morph_0228",
+      "OFB_morph_0229",
+      "OFB_morph_0230",
+      "OFB_morph_0231",
+      "OFB_morph_0232",
+      "OFB_morph_0233",
+      "OFB_morph_0234",
+      "OFB_morph_0235",
+      "OFB_morph_0236",
+      "OFB_morph_0237",
+      "OFB_morph_0238",
+      "OFB_morph_0239",
+      "OFB_morph_0240",
+      "OFB_morph_0241",
+      "OFB_morph_0242",
+      "OFB_morph_0243",
+      "OFB_morph_0244",
+      "OFB_morph_0245",
+      "OFB_morph_0246",
+      "OFB_morph_0247",
+      "OFB_morph_0248",
+      "OFB_morph_0249",
+      "OFB_morph_0250",
+      "OFB_morph_0251",
+      "OFB_morph_0252",
+      "OFB_morph_0253",
+      "OFB_morph_0254",
+      "OFB_morph_0255",
+      "OFB_morph_0256",
+      "OFB_morph_0257",
+      "OFB_morph_0258",
+      "OFB_morph_0259",
+      "OFB_morph_0260",
+      "OFB_morph_0261",
+      "OFB_morph_0262",
+      "OFB_morph_0263",
+      "OFB_morph_0264",
+      "OFB_morph_0265",
+      "OFB_morph_0266",
+      "OFB_morph_0267",
+      "OFB_morph_0268",
+      "OFB_morph_0269",
+      "OFB_morph_0270",
+      "OFB_morph_0271",
+      "OFB_morph_0272",
+      "OFB_morph_0273",
+      "OFB_morph_0274",
+      "OFB_morph_0275",
+      "OFB_morph_0276"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingbooth": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingbooth_memeffect_fx": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingbooth_1": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingbooth_0": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          -3.469446951953614e-18,
+          -0.0216760877519846
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode8": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingbooth_1_n": {
+        "p": [
+          0.0033594733104109764,
+          0.0,
+          -1.4878453016281128
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "route_clothingbooth_0_n": {
+        "p": [
+          0.0033594733104109764,
+          0.0,
+          -1.4878453016281128
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          -3.469446951953614e-18,
+          -0.0216760877519846
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_6_trans": {
+        "p": [
+          0.014999999664723873,
+          0.023559359833598026,
+          -0.5802015308290721
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_5_trans": {
+        "p": [
+          0.014999999664723873,
+          0.39230939745903004,
+          -0.5802015308290721
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_4_trans": {
+        "p": [
+          0.014999999664723873,
+          0.7610594034194946,
+          -0.5802015308290722
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_3_trans": {
+        "p": [
+          0.014999999664723873,
+          1.1298093795776367,
+          -0.5802015308290724
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_2_trans": {
+        "p": [
+          0.014999999664723873,
+          1.4985593557357788,
+          -0.5801983717828989
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_1_trans": {
+        "p": [
+          0.014999999664723873,
+          1.8673093318939211,
+          -0.5801953319460154
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_0_trans": {
+        "p": [
+          0.014999999664723873,
+          2.2331900596618657,
+          -0.5802014116197829
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_6_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.023559359833598137,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_5_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.39230939745903015,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_4_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.7610594034194947,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_3_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.129809379577637,
+          -0.594280267134309
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_2_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.4985593557357788,
+          -0.5942771676927805
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_1_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.867309331893921,
+          -0.5942741278558974
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_0_trans": {
+        "p": [
+          -0.019999999552965164,
+          2.2331900596618657,
+          -0.5942802075296645
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode26": {
+        "p": [
+          0.0,
+          -3.469446951953614e-18,
+          -0.0216760877519846
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "FittingBoothModern": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_6B07993EFF66DA70.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "clothingbooth",
+      "slot_clothingbooth_memeffect_fx",
+      "slot_clothingbooth_0",
+      "root_trans",
+      "OFBNode7",
+      "route_clothingbooth_0_n",
+      "root_rot",
+      "camera_rot",
+      "r_curtain_6_trans",
+      "r_curtain_5_trans",
+      "r_curtain_4_trans",
+      "r_curtain_3_trans",
+      "r_curtain_2_trans",
+      "r_curtain_1_trans",
+      "r_curtain_0_trans",
+      "l_curtain_6_trans",
+      "l_curtain_5_trans",
+      "l_curtain_4_trans",
+      "l_curtain_3_trans",
+      "l_curtain_2_trans",
+      "l_curtain_1_trans",
+      "l_curtain_0_trans",
+      "RoutingSlot_0",
+      "RoutingSlot_1",
+      "OFB_morph_0000",
+      "OFB_morph_0001",
+      "OFB_morph_0002",
+      "OFB_morph_0003",
+      "OFB_morph_0004",
+      "OFB_morph_0005",
+      "OFB_morph_0006",
+      "OFB_morph_0007",
+      "OFB_morph_0008",
+      "OFB_morph_0009",
+      "OFB_morph_0010",
+      "OFB_morph_0011",
+      "OFB_morph_0012",
+      "OFB_morph_0013",
+      "OFB_morph_0014",
+      "OFB_morph_0015",
+      "OFB_morph_0016",
+      "OFB_morph_0017",
+      "OFB_morph_0018",
+      "OFB_morph_0019",
+      "OFB_morph_0020",
+      "OFB_morph_0021",
+      "OFB_morph_0022",
+      "OFB_morph_0023",
+      "OFB_morph_0024",
+      "OFB_morph_0025",
+      "OFB_morph_0026",
+      "OFB_morph_0027",
+      "OFB_morph_0028",
+      "OFB_morph_0029",
+      "OFB_morph_0030",
+      "OFB_morph_0031",
+      "OFB_morph_0032",
+      "OFB_morph_0033",
+      "OFB_morph_0034",
+      "OFB_morph_0035",
+      "OFB_morph_0036",
+      "OFB_morph_0037",
+      "OFB_morph_0038",
+      "OFB_morph_0039",
+      "OFB_morph_0040",
+      "OFB_morph_0041",
+      "OFB_morph_0042",
+      "OFB_morph_0043",
+      "OFB_morph_0044",
+      "OFB_morph_0045",
+      "OFB_morph_0046",
+      "OFB_morph_0047",
+      "OFB_morph_0048",
+      "OFB_morph_0049",
+      "OFB_morph_0050",
+      "OFB_morph_0051",
+      "OFB_morph_0052",
+      "OFB_morph_0053",
+      "OFB_morph_0054",
+      "OFB_morph_0055",
+      "OFB_morph_0056",
+      "OFB_morph_0057",
+      "OFB_morph_0058",
+      "OFB_morph_0059",
+      "OFB_morph_0060",
+      "OFB_morph_0061",
+      "OFB_morph_0062",
+      "OFB_morph_0063",
+      "OFB_morph_0064",
+      "OFB_morph_0065",
+      "OFB_morph_0066",
+      "OFB_morph_0067",
+      "OFB_morph_0068",
+      "OFB_morph_0069",
+      "OFB_morph_0070",
+      "OFB_morph_0071",
+      "OFB_morph_0072",
+      "OFB_morph_0073",
+      "OFB_morph_0074",
+      "OFB_morph_0075",
+      "OFB_morph_0076",
+      "OFB_morph_0077",
+      "OFB_morph_0078",
+      "OFB_morph_0079",
+      "OFB_morph_0080",
+      "OFB_morph_0081",
+      "OFB_morph_0082",
+      "OFB_morph_0083",
+      "OFB_morph_0084",
+      "OFB_morph_0085",
+      "OFB_morph_0086",
+      "OFB_morph_0087",
+      "OFB_morph_0088",
+      "OFB_morph_0089",
+      "OFB_morph_0090",
+      "OFB_morph_0091",
+      "OFB_morph_0092",
+      "OFB_morph_0093",
+      "OFB_morph_0094",
+      "OFB_morph_0095",
+      "OFB_morph_0096",
+      "OFB_morph_0097",
+      "OFB_morph_0098",
+      "OFB_morph_0099",
+      "OFB_morph_0100",
+      "OFB_morph_0101",
+      "OFB_morph_0102",
+      "OFB_morph_0103",
+      "OFB_morph_0104",
+      "OFB_morph_0105",
+      "OFB_morph_0106",
+      "OFB_morph_0107",
+      "OFB_morph_0108",
+      "OFB_morph_0109",
+      "OFB_morph_0110",
+      "OFB_morph_0111",
+      "OFB_morph_0112",
+      "OFB_morph_0113",
+      "OFB_morph_0114",
+      "OFB_morph_0115",
+      "OFB_morph_0116",
+      "OFB_morph_0117",
+      "OFB_morph_0118",
+      "OFB_morph_0119",
+      "OFB_morph_0120",
+      "OFB_morph_0121",
+      "OFB_morph_0122",
+      "OFB_morph_0123",
+      "OFB_morph_0124",
+      "OFB_morph_0125",
+      "OFB_morph_0126",
+      "OFB_morph_0127",
+      "OFB_morph_0128",
+      "OFB_morph_0129",
+      "OFB_morph_0130",
+      "OFB_morph_0131",
+      "OFB_morph_0132",
+      "OFB_morph_0133",
+      "OFB_morph_0134",
+      "OFB_morph_0135",
+      "OFB_morph_0136",
+      "OFB_morph_0137",
+      "OFB_morph_0138",
+      "OFB_morph_0139",
+      "OFB_morph_0140",
+      "OFB_morph_0141",
+      "OFB_morph_0142",
+      "OFB_morph_0143",
+      "OFB_morph_0144",
+      "OFB_morph_0145",
+      "OFB_morph_0146",
+      "OFB_morph_0147",
+      "OFB_morph_0148",
+      "OFB_morph_0149",
+      "OFB_morph_0150",
+      "OFB_morph_0151",
+      "OFB_morph_0152",
+      "OFB_morph_0153",
+      "OFB_morph_0154",
+      "OFB_morph_0155",
+      "OFB_morph_0156",
+      "OFB_morph_0157",
+      "OFB_morph_0158",
+      "OFB_morph_0159",
+      "OFB_morph_0160",
+      "OFB_morph_0161",
+      "OFB_morph_0162",
+      "OFB_morph_0163",
+      "OFB_morph_0164",
+      "OFB_morph_0165",
+      "OFB_morph_0166",
+      "OFB_morph_0167",
+      "OFB_morph_0168",
+      "OFB_morph_0169",
+      "OFB_morph_0170",
+      "OFB_morph_0171",
+      "OFB_morph_0172",
+      "OFB_morph_0173",
+      "OFB_morph_0174",
+      "OFB_morph_0175",
+      "OFB_morph_0176",
+      "OFB_morph_0177",
+      "OFB_morph_0178",
+      "OFB_morph_0179",
+      "OFB_morph_0180",
+      "OFB_morph_0181",
+      "OFB_morph_0182",
+      "OFB_morph_0183",
+      "OFB_morph_0184",
+      "OFB_morph_0185",
+      "OFB_morph_0186",
+      "OFB_morph_0187",
+      "OFB_morph_0188",
+      "OFB_morph_0189",
+      "OFB_morph_0190",
+      "OFB_morph_0191",
+      "OFB_morph_0192",
+      "OFB_morph_0193",
+      "OFB_morph_0194",
+      "OFB_morph_0195",
+      "OFB_morph_0196",
+      "OFB_morph_0197",
+      "OFB_morph_0198",
+      "OFB_morph_0199",
+      "OFB_morph_0200",
+      "OFB_morph_0201",
+      "OFB_morph_0202",
+      "OFB_morph_0203",
+      "OFB_morph_0204",
+      "OFB_morph_0205",
+      "OFB_morph_0206",
+      "OFB_morph_0207",
+      "OFB_morph_0208",
+      "OFB_morph_0209",
+      "OFB_morph_0210",
+      "OFB_morph_0211",
+      "OFB_morph_0212",
+      "OFB_morph_0213",
+      "OFB_morph_0214",
+      "OFB_morph_0215",
+      "OFB_morph_0216",
+      "OFB_morph_0217",
+      "OFB_morph_0218",
+      "OFB_morph_0219",
+      "OFB_morph_0220",
+      "OFB_morph_0221",
+      "OFB_morph_0222",
+      "OFB_morph_0223",
+      "OFB_morph_0224",
+      "OFB_morph_0225",
+      "OFB_morph_0226",
+      "OFB_morph_0227",
+      "OFB_morph_0228",
+      "OFB_morph_0229",
+      "OFB_morph_0230",
+      "OFB_morph_0231",
+      "OFB_morph_0232",
+      "OFB_morph_0233",
+      "OFB_morph_0234",
+      "OFB_morph_0235",
+      "OFB_morph_0236",
+      "OFB_morph_0237",
+      "OFB_morph_0238",
+      "OFB_morph_0239",
+      "OFB_morph_0240",
+      "OFB_morph_0241",
+      "OFB_morph_0242",
+      "OFB_morph_0243",
+      "OFB_morph_0244",
+      "OFB_morph_0245",
+      "OFB_morph_0246",
+      "OFB_morph_0247",
+      "OFB_morph_0248",
+      "OFB_morph_0249",
+      "OFB_morph_0250",
+      "OFB_morph_0251",
+      "OFB_morph_0252",
+      "OFB_morph_0253",
+      "OFB_morph_0254",
+      "OFB_morph_0255",
+      "OFB_morph_0256",
+      "OFB_morph_0257",
+      "OFB_morph_0258",
+      "OFB_morph_0259",
+      "OFB_morph_0260",
+      "OFB_morph_0261",
+      "OFB_morph_0262",
+      "OFB_morph_0263",
+      "OFB_morph_0264",
+      "OFB_morph_0265",
+      "OFB_morph_0266",
+      "OFB_morph_0267",
+      "OFB_morph_0268",
+      "OFB_morph_0269",
+      "OFB_morph_0270",
+      "OFB_morph_0271",
+      "OFB_morph_0272",
+      "OFB_morph_0273",
+      "OFB_morph_0274"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "clothingbooth": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingbooth_memeffect_fx": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_clothingbooth_0": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          0.0,
+          -3.469446951953614e-18,
+          -0.0216760877519846
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "OFBNode7": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_clothingbooth_0_n": {
+        "p": [
+          0.0033594733104109764,
+          0.0,
+          -1.4878453016281128
+        ],
+        "q": [
+          0.0,
+          0.9999999999961204,
+          0.0,
+          -2.7855251118927465e-06
+        ]
+      },
+      "root_rot": {
+        "p": [
+          0.0,
+          -3.469446951953614e-18,
+          -0.0216760877519846
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "camera_rot": {
+        "p": [
+          -0.31407806277275085,
+          2.632243633270264,
+          0.17022041045129255
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_6_trans": {
+        "p": [
+          0.014999999664723873,
+          0.023559359833598026,
+          -0.5802015308290721
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_5_trans": {
+        "p": [
+          0.014999999664723873,
+          0.39230939745903004,
+          -0.5802015308290721
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_4_trans": {
+        "p": [
+          0.014999999664723873,
+          0.7610594034194946,
+          -0.5802015308290722
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_3_trans": {
+        "p": [
+          0.014999999664723873,
+          1.1298093795776367,
+          -0.5802015308290724
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_2_trans": {
+        "p": [
+          0.014999999664723873,
+          1.4985593557357788,
+          -0.5801983717828989
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_1_trans": {
+        "p": [
+          0.014999999664723873,
+          1.8673093318939211,
+          -0.5801953319460154
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "r_curtain_0_trans": {
+        "p": [
+          0.014999999664723873,
+          2.2331900596618657,
+          -0.5802014116197829
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_6_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.023559359833598137,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_5_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.39230939745903015,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_4_trans": {
+        "p": [
+          -0.019999999552965164,
+          0.7610594034194947,
+          -0.5942802671343088
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_3_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.129809379577637,
+          -0.594280267134309
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_2_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.4985593557357788,
+          -0.5942771676927805
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_1_trans": {
+        "p": [
+          -0.019999999552965164,
+          1.867309331893921,
+          -0.5942741278558974
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "l_curtain_0_trans": {
+        "p": [
+          -0.019999999552965164,
+          2.2331900596618657,
+          -0.5942802075296645
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "ClothingParcel": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_2AEE6195FF33A070.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "pileclothe",
+      "clothe_trans",
+      "clothe_rot"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "pileclothe": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "clothe_trans": {
+        "p": [
+          0.0,
+          0.06709665060043336,
+          -1.3877787807814457e-17
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "clothe_rot": {
+        "p": [
+          -0.00015259141218848526,
+          0.06709142196723407,
+          6.457673589464752e-05
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "ClothingStepStool": {
+    "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_9951DB23FF0FF1B3.bin",
+    "bones": [
+      "b__ROOT__",
+      "offsetBone",
+      "transformBone",
+      "_slot_0",
+      "OFB_attachment",
+      "stepstool",
+      "slot_stepstool_0",
+      "route_stepstool_0_n",
+      "root_trans",
+      "root_rot"
+    ],
+    "axis": [
+      -0.7071067811865476,
+      0.0,
+      0.0,
+      0.7071067811865476
+    ],
+    "placement": [
+      0,
+      0,
+      0
+    ],
+    "world": {
+      "stepstool": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "slot_stepstool_0": {
+        "p": [
+          0.0,
+          0.22475714981555941,
+          -2.7755575615628914e-17
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "route_stepstool_0_n": {
+        "p": [
+          0.0,
+          2.7755575615628914e-17,
+          0.17639066278934482
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_trans": {
+        "p": [
+          -0.11309091001749039,
+          0.14236995577812195,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "root_rot": {
+        "p": [
+          -0.11309091001749039,
+          0.14236995577812195,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

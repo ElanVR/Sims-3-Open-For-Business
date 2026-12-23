@@ -1,0 +1,42 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:BF03C2030312C885",
+      "file": "assets/TicketMachine.rig",
+      "sha256": "97b8d03930dc3e726779041ecdf280d186b989472a0ef2569c1057b423cb22c0"
+    },
+    {
+      "tgi": "01661233:18000001:BF03C2030312C885",
+      "file": "assets/TicketMachine.modl",
+      "sha256": "bbaf54bd57e1badf1f8932a44a1b4e3ee7c316efbdf48df7a09ffb7871005b75"
+    },
+    {
+      "tgi": "01D10F34:18000000:BF03C2030312C885",
+      "file": "assets/TicketMachine.mlod",
+      "sha256": "f943108d6297c52358003207ce8b4189997212ae911daa8e39df45286b680ad5"
+    },
+    {
+      "tgi": "D382BF57:00000000:40A931DF7974AC37",
+      "file": "assets/TicketMachine.ftpt",
+      "sha256": "88d7c48024d328bb3cbc024e641a05bef1e8f5e120b9122cf43c2ef9236af90d"
+    },
+    {
+      "tgi": "D3044521:00000000:C6F40C1420F95415",
+      "file": "assets/TicketMachine.rslt",
+      "sha256": "1c77a73aeaf1cfbe5dcf4aace1cb24fb62072b0b10d97cd7089080fc3fc7d663"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:60F803FC9A659854",
+      "file": "assets/o_elanvrOFB_commercial_o2a_bandATron_use_machine.clip",
+      "sha256": "fdb45c9f775bc2e3d03a3969449fefd128abaa71e2f0d9e2c4b595fae7b2a531"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:10446E009E750942",
+      "file": "assets/o_elanvrOFB_commercial_o2c_bandATron_use_machine.clip",
+      "sha256": "e58d18a9cf72e3e4ed4d56ad935b2d384687e1a59f4402c85651ce872bea73e4"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

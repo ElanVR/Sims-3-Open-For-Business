@@ -1,0 +1,9 @@
+{
+  "source": "Installed TS3 primary assemblies, selective ilspy decompilation",
+  "assemblies": {
+    "local_refs\\Sims3GameplayObjects.dll": "356dc01b4f1d0817822a2cd6f470cff763307911ed2cf22481eb6446bba512ae",
+    "local_refs\\Sims3GameplaySystems.dll": "f9b2e5ef2ebd09ff26ec5d173ff8b72752573f741430972edc8fdbb3c6bc93fd"
+  },
+  "reason": "ChairDining and ChairBarStool use direct ISittable and native PartComponent; GameObject.Sittable is a separate optional SittableComponent",
+  "runtime_test": false
+}

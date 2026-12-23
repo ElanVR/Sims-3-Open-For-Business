@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.modl",
+      "sha256": "e9990cd44cc165ea8ea6e8341edd59f40eeda1a6520b3fbdd9e3a749800ff7f9"
+    },
+    {
+      "tgi": "01D10F34:18000000:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay.mlod",
+      "sha256": "6def4180ba4ef208d33bf98730083e49c5b3cfaa526be928d35c30522aa856f9"
+    },
+    {
+      "tgi": "0333406C:00000000:E72463CF7BF96C78",
+      "file": "assets/CarDisplay.xml",
+      "sha256": "247d2899fd834e57e2863a545627e548657406d3e42f745c59be2bb1efd0a3e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

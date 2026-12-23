@@ -1,0 +1,27 @@
+{
+  "resources": [
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 10996435243280916869,
+      "file": "ClothingRack.objd",
+      "sha256": "0ebaf1b886fd22bf2666f98b2a357823a39fc89ff7bb43e80e6325c80030fd50",
+      "previous_sha256": "2e082bf6f147311aaad8d837ef1a8a02376527c6b5f19b8017c49b34a5a85a1d",
+      "price_offset": 285,
+      "previous_price": 3000,
+      "price": 2500
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15496916562739683464,
+      "file": "ClothingDressRack.objd",
+      "sha256": "7e02ebf295e4b486a045e89c48f51469da42cb44de2429fb4cbfa789b3364e1e",
+      "previous_sha256": "adf2d6f11e96cb11c8eb9a3cea27c437712aad7fb7566b5991e02819929ff6da",
+      "price_offset": 315,
+      "previous_price": 3000,
+      "price": 2500
+    }
+  ],
+  "baseline_sha256": "f156eb5aeb3590743cde0543cfac580e249808c26408e0b6507f9214cbe0450c"
+}

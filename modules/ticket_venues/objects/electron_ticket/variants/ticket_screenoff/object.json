@@ -1,0 +1,93 @@
+{
+  "label": "TicketScreenoff",
+  "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff",
+  "business": "ticket_venues",
+  "script_class": "CommercialProp",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs",
+    "modules/ticket_venues/logic/TicketAdmission.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:016D842893392C1B",
+      "category": "textures/diffuse",
+      "sha256": "4254cf1463d688f6cf3afbfe7fada492e32bc4dfbee74aecbb7c23a293bece8b",
+      "package_source": "resources/generated/overlays/catalog_repairs/TicketScreenstate3.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "01661233:18000001:909DD8358361B389",
+      "category": "models/render",
+      "sha256": "9f27316fc5e528d8520da92e856fa29e8a3da35c2ed4c8aa7a98cebfd935dac2",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenoff.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:909DD8358361B389",
+      "category": "models/render",
+      "sha256": "bc7d271469c408b99a0160eef0fd0a5d6a1a90b22e1d8de9dc132c19b0ff63ca",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenoff.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:7D5B75DD5C2F1DF0",
+      "category": "catalog/bindings",
+      "sha256": "01332afaf91b2193fa1a573557336c6517adc2912e12b3937e1c91a1aa03e69d",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenoff.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:973B2528972552A1",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:7D5B75DD5C2F1DFF",
+      "category": "catalog/definitions",
+      "sha256": "e91b2a14fb761d84f6a2124ebfeeea1d155cdca5149d7490c80e1c8a5c541c39",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenoff.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:909DD8358361B389",
+      "category": "models/references",
+      "sha256": "bd8b191379abb5fadf086cb43c2bc6c1d025089b5400c1eff15bf6caab78fad7",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenoff.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:909DD8358361B389",
+      "category": "models/rig",
+      "sha256": "fda9eaefd6347d0e003be31f480730cf6ff7faf84b4ceecf42a0f88b7bd6959a",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenoff.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:B8C192012C926C29",
+      "category": "models/placement",
+      "sha256": "60598b254345c99643756b2ad29fd99f48d9f40d5e5f9eacffdb46dd113da4ee",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenoff.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:58C3BC2800DAF273",
+      "category": "models/placement",
+      "sha256": "a89a72892e22f4c990ed8253ff64190441decc15dec077699930a792a7b2b673",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenoff.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "016D842893392C1B",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/revisions/0.25.2",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/revisions/0.25.2/manifest.json"
+  }
+}

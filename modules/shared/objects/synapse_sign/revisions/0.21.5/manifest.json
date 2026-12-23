@@ -1,0 +1,22 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign.modl",
+      "sha256": "b4bbfdc87e8eda6c950826aa2cf86c0ae0bd94d7f8c015363c0b9cdefba999f7"
+    },
+    {
+      "tgi": "01D10F34:18000000:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign.mlod",
+      "sha256": "194129923d96db7ee7e89af869001b1d28cc63af8d760479ec428d54317f16bf"
+    },
+    {
+      "tgi": "736884F1:18000001:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign.vpxy",
+      "sha256": "8d83adeda72a0159d1bfa51279fceb81701e59d4345019f872906bf22bffd7dc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

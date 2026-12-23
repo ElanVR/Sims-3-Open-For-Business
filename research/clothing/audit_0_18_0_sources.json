@@ -1,0 +1,29 @@
+{
+  "scope": "Selected clothing groups from EP3 and EP9, not whole executable behavior",
+  "original": [
+    {
+      "version": "EP3",
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\Objects\\objects.package",
+      "extracted_manifest_sha256": "4865e748a6cd6e3368bcf5feb8b26637447e6388ed1aef57b86f502ec985e0cd",
+      "resources_checked": 300,
+      "mismatches": []
+    },
+    {
+      "version": "EP9",
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP9\\TSData\\Res\\Objects\\objects.package",
+      "extracted_manifest_sha256": "947ba5ad55e1a6b9deb59e39cf95a82d4cfc6cff5e4e97fd554a65d22774ddd6",
+      "resources_checked": 393,
+      "mismatches": []
+    }
+  ],
+  "native_game_executed": false,
+  "mod": {
+    "version": "0.18.0",
+    "installed": "D:\\Sims 3 Saves\\Los Sims 3\\Mods\\Packages\\Elanvr_OpenForBusiness_TS3.package",
+    "installed_sha256": "f156eb5aeb3590743cde0543cfac580e249808c26408e0b6507f9214cbe0450c",
+    "release_sha256": "f156eb5aeb3590743cde0543cfac580e249808c26408e0b6507f9214cbe0450c",
+    "source_mismatches": [],
+    "in_game_tested": false
+  },
+  "status": "PASS"
+}

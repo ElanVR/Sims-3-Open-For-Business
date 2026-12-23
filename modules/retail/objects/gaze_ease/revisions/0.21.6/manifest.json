@@ -1,0 +1,19 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:D713EF4B76F1C001",
+      "file": "assets/GazeEase.modl",
+      "sha256": "e7da14ac72ef642882094d21081c24b4f5ff40b03ee82b85d9318bd5a10018ac"
+    },
+    {
+      "tgi": "01D10F34:18000000:D713EF4B76F1C001",
+      "file": "assets/GazeEase.mlod",
+      "sha256": "a0cb1affcfe0367d7179c7263831866bc1882d0ece909fa10b485d5a42b12e2d"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

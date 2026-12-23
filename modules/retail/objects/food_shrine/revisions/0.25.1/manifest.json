@@ -1,0 +1,47 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/food_shrine/revisions/0.21.7",
+    "manifest": "modules/retail/objects/food_shrine/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:297A44AB3E8936E9",
+      "file": "assets/FoodShrine_01661233_18000001_297A44AB3E8936E9.modl",
+      "sha256": "4b0ef5c0cb5e41eb93d47964e84a82fda94e42de9874cedcfd5251f80dcb9b42"
+    },
+    {
+      "tgi": "01D10F34:18000000:297A44AB3E8936E9",
+      "file": "assets/FoodShrine_01D10F34_18000000_297A44AB3E8936E9.mlod",
+      "sha256": "21c8e63d82cd93eabd04c226509a220cfc18581383e4d528b0ee814662408781"
+    },
+    {
+      "tgi": "319E4F1D:00000000:2B7456FF2CF04CDF",
+      "file": "assets/FoodShrine_319E4F1D_00000000_2B7456FF2CF04CDF.objd",
+      "sha256": "c6ea89b7ab2fbd4f58b7bb6865eca7c1fd5a1660bfdd0d836dc7dad10e4928f9"
+    },
+    {
+      "tgi": "033A1435:3E8936E9:CFA71F86A1335BB6",
+      "file": "assets/FoodShrine_033A1435_3E8936E9_CFA71F86A1335BB6.txtc",
+      "sha256": "b8ad322bcbceb0a3b0fc192a6b6c1d5b724053529e8eb791111792afae112e9d"
+    },
+    {
+      "tgi": "033A1435:3E8936E9:18A680E4AB5AFB67",
+      "file": "assets/FoodShrine_033A1435_3E8936E9_18A680E4AB5AFB67.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    },
+    {
+      "tgi": "033A1435:3E8936E9:4D8FE09C4BE8EC98",
+      "file": "assets/FoodShrine_033A1435_3E8936E9_4D8FE09C4BE8EC98.txtc",
+      "sha256": "b8ad322bcbceb0a3b0fc192a6b6c1d5b724053529e8eb791111792afae112e9d"
+    },
+    {
+      "tgi": "033A1435:3E8936E9:6347BB4E36BD13A9",
+      "file": "assets/FoodShrine_033A1435_3E8936E9_6347BB4E36BD13A9.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

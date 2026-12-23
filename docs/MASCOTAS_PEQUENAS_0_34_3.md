@@ -1,0 +1,17 @@
+# Mascotas pequeñas como mercancía — 0.34.3
+
+Los terrarios de roedores, tortugas, lagartos y serpientes, la jaula de pájaros y el árbol para pájaros comparten `MinorPetTerrarium`. El adaptador utiliza esa herencia, incluidas subclases personalizadas, y excluye explícitamente `AntFarm`. No transforma objetos decorativos ni terrarios de insectos en vendedores de mascotas.
+
+Solo se marca un hábitat con una mascota viva, sin uso ni reserva incompatible. El producto usa el valor y nombre nativos de la mascota. Las acciones comerciales se ejecutan desde el hábitat: poner/retirar de la venta, cambiar precio, comprar, mostrar el producto y reponer. La interfaz de precio muestra la miniatura de la mascota cuando está presente; reutiliza los textos ya localizados. No se vende ni clona el hábitat. Los hábitats de negocios públicos sin propietario se incorporan al flujo automático cuando ya contienen una mascota viva.
+
+Al decidir la compra, se retira la mascota real a la custodia de la cesta. El hábitat permanece vacío en el solar y sirve de objetivo para Reponer. El cobro normal transfiere la mascota al inventario del comprador; las transacciones conservan el cobro, validación y devolución existentes. No se repone una unidad mientras su compra o devolución sigue pendiente. Una compra abandonada devuelve el mismo animal. Reponer crea una mascota de la misma especie, aplica el coste mayorista al propietario y conserva el circuito público de reposición a la hora o al recargar.
+
+Mientras es mercancía, las acciones nativas normales del hábitat y de la mascota se bloquean sin tooltip para ocultarlas del menú y de la autonomía. Se conservan las definiciones originales para restaurarlas al retirar de la venta. Las aves usan suspensión nativa del comportamiento de jaula para no volar a otro expositor: el árbol devuelve siempre DoorIsOpen=true, aunque se cierre IsOpen.
+
+La muerte de MinorPet no depende de una alarma desmontable. Su hilo Simulate llama a DeathUpdate cada 24 horas y modifica cuatro contadores individuales. SmallPetLife guarda estos contadores y el hambre original, establece vida protegida y evita inanición mientras hay stock, sin modificar ajustes compartidos de especie ni detener las animaciones de los terrarios. Restaurar vida normal reutiliza la misma mascota y sus valores originales al entregar o retirar de la venta. La instantánea es persistente y Recover no la vuelve a capturar sobre los valores protegidos. Una devolución irrecuperable se conserva pendiente, no destruye ni duplica al animal.
+
+Las pruebas ejecutan el adaptador real con fronteras nativas simuladas: 183 comprobaciones cubren las seis familias, una subclase personalizada, exclusiones, vacío/muerto, custodia, devoluciones, protección durante miles de días simulados, recuperación, entrega y reposición privada/pública. Cuatro controles negativos reintroducen falta de protección, venta del contenedor, pérdida de vida original y reconocimiento de objetos ajenos; deben fallar. La DLL se compila contra las bibliotecas reales y se ejecutan las 59 suites. La persistencia binaria, menús, rutas y render efectivos requieren prueba en TS3.
+
+El paquete cambia solo S3SA: mantiene los otros 5574 recursos y los 23 STBL. Conserva las variantes de bolsa de 0.34.2 y las escenas aceptadas de Contratar y ¡Somos una piña!.
+
+Etapa: `D:/TS3_Modding_Build/OFB/small_pet_retail_0_34_3/`. Los originales nativos de investigación están en research y los informes en tests.

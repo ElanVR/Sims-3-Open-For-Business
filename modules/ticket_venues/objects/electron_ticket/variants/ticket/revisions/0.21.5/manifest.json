@@ -1,0 +1,57 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:C09FB330D1D8F274",
+      "file": "assets/Ticket.modl",
+      "sha256": "9182f351792d2b24312372a5cd449b5cf439f84d51443cb3db40ade430c92c40"
+    },
+    {
+      "tgi": "01D10F34:18000000:C09FB330D1D8F274",
+      "file": "assets/Ticket.mlod",
+      "sha256": "52e87b3ca80fdb59b6b5650b222045745d61b93678b837138a5d19fe9a21943f"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:2A47BDEAF631B236",
+      "file": "assets/a2o_elanvrOFB_clothing_ticket_aHand.clip",
+      "sha256": "59bd63bba1502262f9cf00957e15cd9799c6d6b58a1422c18aab45340e2b0153"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:A947BDEAF631B236",
+      "file": "assets/c2o_elanvrOFB_clothing_ticket_aHand.clip",
+      "sha256": "24d5ec99e7303184b2f59e7a12f7901681c5ae7792ba627e6081a19f54b117de"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:72CF1D05DE11DA85",
+      "file": "assets/a2o_elanvrOFB_clothing_printed_aSlot.clip",
+      "sha256": "76c3a0be3b9f8672abbefc2fda043a5ebd87081081cb222dc11ab0a5431e01de"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:F1CF1D05DE11DA85",
+      "file": "assets/c2o_elanvrOFB_clothing_printed_aSlot.clip",
+      "sha256": "f755b2cfd7d953f07386f0b030ab121f1ba89af52b85315d91f6e6f01170b8f2"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:F70539F841AC0024",
+      "file": "assets/c2o_elanvrOFB_clothing_ticket_cHand.clip",
+      "sha256": "49a7969c38cd7165f9133d4bd6af10fc4c1403bcd14b9e5bbe568c635c8edd08"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:740539F841AC0024",
+      "file": "assets/a2o_elanvrOFB_clothing_ticket_cHand.clip",
+      "sha256": "2e86ae02595956e9be2fd87d20f3401e15e583ec77bb242cec854f3ad969f436"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:D749CD12EE67D46F",
+      "file": "assets/c2o_elanvrOFB_clothing_printed_cSlot.clip",
+      "sha256": "9e33df80e90458721b52300c3b32b36ea2d702be4e7d7889410ad9bd68597dd0"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:5449CD12EE67D46F",
+      "file": "assets/a2o_elanvrOFB_clothing_printed_cSlot.clip",
+      "sha256": "6f2253b9e6412bf42fe1b9fe69b00622f2ff126e9e773cd83595376c3ef4f994"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

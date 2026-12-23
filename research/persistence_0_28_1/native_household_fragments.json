@@ -1,0 +1,26 @@
+[
+  {
+    "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\customer_audit\\NativeHousehold.cs",
+    "source_sha256": "de3987ab737028fc4b39fef24c70796b27aedbd28f526cfa93b6737a94a61961",
+    "fragment": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Household.persistent_fields.cs",
+    "fragment_sha256": "59ecfb9c64cbaebec0ecba95e3ba8a20b99bca29eeb94ec7c53041a5a302d639",
+    "begin": "[PersistableStatic]\n\t\tprivate static Household sTouristHousehold;",
+    "end_exclusive": "private static List<Household> sHouseholdToDeleteList"
+  },
+  {
+    "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\customer_audit\\NativeHousehold.cs",
+    "source_sha256": "de3987ab737028fc4b39fef24c70796b27aedbd28f526cfa93b6737a94a61961",
+    "fragment": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Household.Cleanup.cs",
+    "fragment_sha256": "db32aa79ba61869f8a26840151f0c3a5a7b2331c972f7ab5bcb675f776215f31",
+    "begin": "public static void Cleanup()",
+    "end_exclusive": "public static void CleanupBadlySavedInventories()"
+  },
+  {
+    "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\native\\SimDescription.cs",
+    "source_sha256": "c7446472af3bdd00e62ff10e84c6f742eb4d1f1b6620afe4975405ce847c9ca7",
+    "fragment": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\SimDescription.OnWorldLoadFinished.cs",
+    "fragment_sha256": "88672de82d1f718cb1f63a26dca88ed6415c5b1c10386a3f2236965e745f42f7",
+    "begin": "public static void OnWorldLoadFinished()",
+    "end_exclusive": "public SimDescription()"
+  }
+]

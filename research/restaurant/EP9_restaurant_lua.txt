@@ -1,0 +1,569 @@
+
+## ShoppingGetValueByPercent
+Function args=0 stack=12 constants=18
+K0 = 'GetPrimitiveParameter'
+K1 = 0.0
+K2 = 1.0
+K3 = 2.0
+K4 = 'GenericDataTable'
+K5 = 'new'
+K6 = 'gObjectDataTableID'
+K7 = 'Sales Info'
+K8 = 'GetProperty'
+K9 = 'SalesTable'
+K10 = 'Object Value'
+K11 = None
+K12 = 1.0000000000000004e-06
+K13 = 10000.0
+K14 = 'math'
+K15 = 'round'
+K16 = 'mod'
+K17 = 'SetTemp'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0001 LOADK        A=1 B=0 C=1 Bx=1 0.0
+0002 CALL         A=0 B=2 C=2 Bx=1026 
+0003 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0004 LOADK        A=2 B=0 C=2 Bx=2 1.0
+0005 CALL         A=1 B=2 C=2 Bx=1026 
+0006 GETGLOBAL    A=2 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0007 LOADK        A=3 B=0 C=3 Bx=3 2.0
+0008 CALL         A=2 B=2 C=2 Bx=1026 
+0009 GETGLOBAL    A=3 B=0 C=4 Bx=4 'GenericDataTable'
+0010 GETTABLE     A=3 B=3 C=255 Bx=1791 
+0011 MOVE         A=4 B=0 C=0 Bx=0 
+0012 GETGLOBAL    A=5 B=0 C=6 Bx=6 'gObjectDataTableID'
+0013 GETTABLE     A=5 B=5 C=257 Bx=2817 
+0014 LOADK        A=6 B=0 C=7 Bx=7 'Sales Info'
+0015 CALL         A=3 B=4 C=2 Bx=2050 
+0016 LOADK        A=4 B=0 C=1 Bx=1 0.0
+0017 LOADK        A=5 B=0 C=1 Bx=1 0.0
+0018 LOADK        A=6 B=0 C=1 Bx=1 0.0
+0019 SELF         A=7 B=3 C=258 Bx=1794 
+0020 GETGLOBAL    A=9 B=0 C=4 Bx=4 'GenericDataTable'
+0021 GETTABLE     A=9 B=9 C=259 Bx=4867 
+0022 GETTABLE     A=9 B=9 C=260 Bx=4868 
+0023 CALL         A=7 B=3 C=2 Bx=1538 
+0024 EQ           A=0 B=7 C=261 Bx=3845 
+0025 JMP          A=0 B=256 C=0 Bx=131072 jump 27
+0026 LOADK        A=7 B=0 C=2 Bx=2 1.0
+0027 DIV          A=8 B=1 C=2 Bx=514 
+0028 MUL          A=8 B=7 C=8 Bx=3592 
+0029 ADD          A=7 B=8 C=262 Bx=4358 
+0030 LT           A=0 B=251 C=7 Bx=128519 
+0031 JMP          A=0 B=256 C=9 Bx=131081 jump 42
+0032 DIV          A=5 B=7 C=263 Bx=3847 
+0033 GETGLOBAL    A=8 B=0 C=14 Bx=14 'math'
+0034 GETTABLE     A=8 B=8 C=265 Bx=4361 
+0035 GETGLOBAL    A=9 B=0 C=14 Bx=14 'math'
+0036 GETTABLE     A=9 B=9 C=266 Bx=4874 
+0037 MOVE         A=10 B=7 C=0 Bx=3584 
+0038 LOADK        A=11 B=0 C=13 Bx=13 10000.0
+0039 CALL         A=9 B=3 C=0 Bx=1536 
+0040 CALL         A=8 B=0 C=2 Bx=2 
+0041 MOVE         A=6 B=8 C=0 Bx=4096 
+0042 GETGLOBAL    A=8 B=0 C=17 Bx=17 'SetTemp'
+0043 LOADK        A=9 B=0 C=1 Bx=1 0.0
+0044 MOVE         A=10 B=5 C=0 Bx=2560 
+0045 CALL         A=8 B=3 C=1 Bx=1537 
+0046 GETGLOBAL    A=8 B=0 C=17 Bx=17 'SetTemp'
+0047 LOADK        A=9 B=0 C=2 Bx=2 1.0
+0048 MOVE         A=10 B=6 C=0 Bx=3072 
+0049 CALL         A=8 B=3 C=1 Bx=1537 
+0050 RETURN       A=0 B=1 C=0 Bx=512 
+
+## PopulateMenuInfoArrays
+Function args=0 stack=23 constants=24
+K0 = 'GetObjectArrayCopy'
+K1 = 'GetPrimitiveParameter'
+K2 = 0.0
+K3 = 1.0
+K4 = 2.0
+K5 = 'GlobalObjManager'
+K6 = 'nFood'
+K7 = 'TuningTables'
+K8 = 'Tuning'
+K9 = 'TuningVars'
+K10 = 'ObjectDefinition'
+K11 = 'new'
+K12 = 'getObjectGUIDFromObjectId'
+K13 = 'getField'
+K14 = 'ObjDef'
+K15 = 'guid_1 - Read Only'
+K16 = 'guid_2 - Read Only'
+K17 = 'table'
+K18 = 'insert'
+K19 = 'GetConstantWithGuid'
+K20 = 'CreateObjectGUID'
+K21 = 'Menu - Req. Skill - Single'
+K22 = 100.0
+K23 = 'SetObjectArray'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0001 GETGLOBAL    A=1 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0002 LOADK        A=2 B=0 C=2 Bx=2 0.0
+0003 CALL         A=1 B=2 C=2 Bx=1026 
+0004 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0005 LOADK        A=3 B=0 C=3 Bx=3 1.0
+0006 CALL         A=2 B=2 C=0 Bx=1024 
+0007 CALL         A=0 B=0 C=2 Bx=2 
+0008 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0009 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0010 LOADK        A=3 B=0 C=4 Bx=4 2.0
+0011 CALL         A=2 B=2 C=2 Bx=1026 
+0012 LOADK        A=3 B=0 C=2 Bx=2 0.0
+0013 CALL         A=1 B=3 C=2 Bx=1538 
+0014 GETGLOBAL    A=2 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0015 GETGLOBAL    A=3 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0016 LOADK        A=4 B=0 C=4 Bx=4 2.0
+0017 CALL         A=3 B=2 C=2 Bx=1026 
+0018 LOADK        A=4 B=0 C=3 Bx=3 1.0
+0019 CALL         A=2 B=3 C=2 Bx=1538 
+0020 GETGLOBAL    A=3 B=0 C=5 Bx=5 'GlobalObjManager'
+0021 NEWTABLE     A=4 B=0 C=0 Bx=0 
+0022 NEWTABLE     A=5 B=0 C=0 Bx=0 
+0023 GETGLOBAL    A=6 B=0 C=6 Bx=6 'nFood'
+0024 GETTABLE     A=6 B=6 C=257 Bx=3329 
+0025 GETTABLE     A=6 B=6 C=258 Bx=3330 
+0026 GETGLOBAL    A=7 B=0 C=6 Bx=6 'nFood'
+0027 GETTABLE     A=7 B=7 C=259 Bx=3843 
+0028 MOVE         A=8 B=0 C=0 Bx=0 
+0029 LOADNIL      A=9 B=11 C=0 Bx=5632 
+0030 TFORPREP     A=8 B=256 C=52 Bx=131124 jump 84
+0031 GETGLOBAL    A=12 B=0 C=10 Bx=10 'ObjectDefinition'
+0032 GETTABLE     A=12 B=12 C=261 Bx=6405 
+0033 SELF         A=13 B=3 C=262 Bx=1798 
+0034 MOVE         A=15 B=11 C=0 Bx=5632 
+0035 CALL         A=13 B=3 C=0 Bx=1536 
+0036 CALL         A=12 B=0 C=2 Bx=2 
+0037 SELF         A=13 B=12 C=263 Bx=6407 
+0038 GETGLOBAL    A=15 B=0 C=14 Bx=14 'ObjDef'
+0039 GETTABLE     A=15 B=15 C=265 Bx=7945 
+0040 CALL         A=13 B=3 C=2 Bx=1538 
+0041 SELF         A=14 B=12 C=263 Bx=6407 
+0042 GETGLOBAL    A=16 B=0 C=14 Bx=14 'ObjDef'
+0043 GETTABLE     A=16 B=16 C=266 Bx=8458 
+0044 CALL         A=14 B=3 C=2 Bx=1538 
+0045 LOADBOOL     A=15 B=0 C=0 Bx=0 
+0046 GETGLOBAL    A=16 B=0 C=17 Bx=17 'table'
+0047 GETTABLE     A=16 B=16 C=268 Bx=8460 
+0048 MOVE         A=17 B=5 C=0 Bx=2560 
+0049 GETGLOBAL    A=18 B=0 C=19 Bx=19 'GetConstantWithGuid'
+0050 GETGLOBAL    A=19 B=0 C=20 Bx=20 'CreateObjectGUID'
+0051 MOVE         A=20 B=14 C=0 Bx=7168 
+0052 MOVE         A=21 B=13 C=0 Bx=6656 
+0053 CALL         A=19 B=3 C=2 Bx=1538 
+0054 MOVE         A=20 B=6 C=0 Bx=3072 
+0055 GETTABLE     A=21 B=7 C=271 Bx=3855 
+0056 CALL         A=18 B=4 C=2 Bx=2050 
+0057 DIV          A=18 B=18 C=272 Bx=9488 
+0058 CALL         A=16 B=3 C=1 Bx=1537 
+0059 MOVE         A=16 B=1 C=0 Bx=512 
+0060 LOADNIL      A=17 B=19 C=0 Bx=9728 
+0061 TFORPREP     A=16 B=256 C=6 Bx=131078 jump 69
+0062 EQ           A=0 B=19 C=13 Bx=9741 
+0063 JMP          A=0 B=256 C=4 Bx=131076 jump 69
+0064 GETTABLE     A=20 B=2 C=18 Bx=1042 
+0065 EQ           A=0 B=20 C=14 Bx=10254 
+0066 JMP          A=0 B=256 C=1 Bx=131073 jump 69
+0067 LOADBOOL     A=15 B=1 C=0 Bx=512 
+0068 JMP          A=0 B=256 C=1 Bx=131073 jump 71
+0069 TFORLOOP     A=16 B=0 C=1 Bx=1 
+0070 JMP          A=0 B=255 C=502 Bx=131062 jump 62
+0071 TEST         A=15 B=15 C=0 Bx=7680 
+0072 JMP          A=0 B=256 C=5 Bx=131077 jump 79
+0073 GETGLOBAL    A=16 B=0 C=17 Bx=17 'table'
+0074 GETTABLE     A=16 B=16 C=268 Bx=8460 
+0075 MOVE         A=17 B=4 C=0 Bx=2048 
+0076 LOADK        A=18 B=0 C=3 Bx=3 1.0
+0077 CALL         A=16 B=3 C=1 Bx=1537 
+0078 JMP          A=0 B=256 C=4 Bx=131076 jump 84
+0079 GETGLOBAL    A=16 B=0 C=17 Bx=17 'table'
+0080 GETTABLE     A=16 B=16 C=268 Bx=8460 
+0081 MOVE         A=17 B=4 C=0 Bx=2048 
+0082 LOADK        A=18 B=0 C=2 Bx=2 0.0
+0083 CALL         A=16 B=3 C=1 Bx=1537 
+0084 TFORLOOP     A=8 B=0 C=1 Bx=1 
+0085 JMP          A=0 B=255 C=456 Bx=131016 jump 31
+0086 GETGLOBAL    A=8 B=0 C=23 Bx=23 'SetObjectArray'
+0087 GETGLOBAL    A=9 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0088 LOADK        A=10 B=0 C=2 Bx=2 0.0
+0089 CALL         A=9 B=2 C=2 Bx=1026 
+0090 GETGLOBAL    A=10 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0091 LOADK        A=11 B=0 C=3 Bx=3 1.0
+0092 CALL         A=10 B=2 C=2 Bx=1026 
+0093 ADD          A=10 B=10 C=253 Bx=5373 
+0094 MOVE         A=11 B=4 C=0 Bx=2048 
+0095 CALL         A=8 B=4 C=1 Bx=2049 
+0096 GETGLOBAL    A=8 B=0 C=23 Bx=23 'SetObjectArray'
+0097 GETGLOBAL    A=9 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0098 LOADK        A=10 B=0 C=2 Bx=2 0.0
+0099 CALL         A=9 B=2 C=2 Bx=1026 
+0100 GETGLOBAL    A=10 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0101 LOADK        A=11 B=0 C=3 Bx=3 1.0
+0102 CALL         A=10 B=2 C=2 Bx=1026 
+0103 ADD          A=10 B=10 C=254 Bx=5374 
+0104 MOVE         A=11 B=5 C=0 Bx=2560 
+0105 CALL         A=8 B=4 C=1 Bx=2049 
+0106 RETURN       A=0 B=1 C=0 Bx=512 
+
+## AllowFoodTest
+Function args=0 stack=7 constants=15
+K0 = 'GlobalObjManager'
+K1 = 'getObjectGUIDFromObjectId'
+K2 = 'GetPrimitiveParameter'
+K3 = 0.0
+K4 = 'GetObjectSemiAttribute'
+K5 = 'nFood'
+K6 = 'SemiAttributes'
+K7 = 'Menu Time Availability'
+K8 = 1.0
+K9 = 'GetConstantWithGuid'
+K10 = 'TuningTables'
+K11 = 'Tuning'
+K12 = 'TuningVars'
+K13 = 'Menu - Req. Skill - Single'
+K14 = 'SetScriptReturnValue'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GlobalObjManager'
+0001 SELF         A=0 B=0 C=251 Bx=251 
+0002 GETGLOBAL    A=2 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0003 LOADK        A=3 B=0 C=3 Bx=3 0.0
+0004 CALL         A=2 B=2 C=0 Bx=1024 
+0005 CALL         A=0 B=0 C=2 Bx=2 
+0006 GETGLOBAL    A=1 B=0 C=4 Bx=4 'GetObjectSemiAttribute'
+0007 GETGLOBAL    A=2 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0008 LOADK        A=3 B=0 C=3 Bx=3 0.0
+0009 CALL         A=2 B=2 C=2 Bx=1026 
+0010 GETGLOBAL    A=3 B=0 C=5 Bx=5 'nFood'
+0011 GETTABLE     A=3 B=3 C=256 Bx=1792 
+0012 GETTABLE     A=3 B=3 C=257 Bx=1793 
+0013 CALL         A=1 B=3 C=2 Bx=1538 
+0014 GETGLOBAL    A=2 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0015 LOADK        A=3 B=0 C=8 Bx=8 1.0
+0016 CALL         A=2 B=2 C=2 Bx=1026 
+0017 GETGLOBAL    A=3 B=0 C=9 Bx=9 'GetConstantWithGuid'
+0018 MOVE         A=4 B=0 C=0 Bx=0 
+0019 GETGLOBAL    A=5 B=0 C=5 Bx=5 'nFood'
+0020 GETTABLE     A=5 B=5 C=260 Bx=2820 
+0021 GETTABLE     A=5 B=5 C=261 Bx=2821 
+0022 GETGLOBAL    A=6 B=0 C=5 Bx=5 'nFood'
+0023 GETTABLE     A=6 B=6 C=262 Bx=3334 
+0024 GETTABLE     A=6 B=6 C=263 Bx=3335 
+0025 CALL         A=3 B=4 C=2 Bx=2050 
+0026 LE           A=0 B=3 C=2 Bx=1538 
+0027 JMP          A=0 B=256 C=3 Bx=131075 jump 32
+0028 GETGLOBAL    A=2 B=0 C=14 Bx=14 'SetScriptReturnValue'
+0029 LOADBOOL     A=3 B=1 C=0 Bx=512 
+0030 CALL         A=2 B=2 C=1 Bx=1025 
+0031 JMP          A=0 B=256 C=2 Bx=131074 jump 35
+0032 GETGLOBAL    A=2 B=0 C=14 Bx=14 'SetScriptReturnValue'
+0033 LOADBOOL     A=3 B=0 C=0 Bx=0 
+0034 CALL         A=2 B=2 C=1 Bx=1025 
+0035 RETURN       A=0 B=1 C=0 Bx=512 
+
+## ValidateMenuObjects
+Function args=0 stack=16 constants=25
+K0 = 'GetObjectArrayCopy'
+K1 = 'GetPrimitiveParameter'
+K2 = 0.0
+K3 = 1.0
+K4 = 'GlobalObjManager'
+K5 = 'getObjectGUIDFromObjectId'
+K6 = 'ObjectDefinition'
+K7 = 'new'
+K8 = 'getField'
+K9 = 'ObjDef'
+K10 = 'guid_1 - Read Only'
+K11 = 'guid_2 - Read Only'
+K12 = 'tostring'
+K13 = 'nFood'
+K14 = 'invalidDiningFoods'
+K15 = 'fixupGraphicState'
+K16 = None
+K17 = 'SetObjectData'
+K18 = 'ObjData'
+K19 = 'graphic'
+K20 = '-7273'
+K21 = 11360.0
+K22 = 'table'
+K23 = 'insert'
+K24 = 'SetObjectArray'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0001 GETGLOBAL    A=1 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0002 LOADK        A=2 B=0 C=2 Bx=2 0.0
+0003 CALL         A=1 B=2 C=2 Bx=1026 
+0004 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0005 LOADK        A=3 B=0 C=3 Bx=3 1.0
+0006 CALL         A=2 B=2 C=0 Bx=1024 
+0007 CALL         A=0 B=0 C=2 Bx=2 
+0008 GETGLOBAL    A=1 B=0 C=4 Bx=4 'GlobalObjManager'
+0009 NEWTABLE     A=2 B=0 C=0 Bx=0 
+0010 MOVE         A=3 B=0 C=0 Bx=0 
+0011 LOADNIL      A=4 B=6 C=0 Bx=3072 
+0012 TFORPREP     A=3 B=256 C=49 Bx=131121 jump 63
+0013 SELF         A=7 B=1 C=255 Bx=767 
+0014 MOVE         A=9 B=6 C=0 Bx=3072 
+0015 CALL         A=7 B=3 C=2 Bx=1538 
+0016 GETGLOBAL    A=8 B=0 C=6 Bx=6 'ObjectDefinition'
+0017 GETTABLE     A=8 B=8 C=257 Bx=4353 
+0018 MOVE         A=9 B=7 C=0 Bx=3584 
+0019 CALL         A=8 B=2 C=2 Bx=1026 
+0020 SELF         A=9 B=8 C=258 Bx=4354 
+0021 GETGLOBAL    A=11 B=0 C=9 Bx=9 'ObjDef'
+0022 GETTABLE     A=11 B=11 C=260 Bx=5892 
+0023 CALL         A=9 B=3 C=2 Bx=1538 
+0024 SELF         A=10 B=8 C=258 Bx=4354 
+0025 GETGLOBAL    A=12 B=0 C=9 Bx=9 'ObjDef'
+0026 GETTABLE     A=12 B=12 C=261 Bx=6405 
+0027 CALL         A=10 B=3 C=2 Bx=1538 
+0028 GETGLOBAL    A=11 B=0 C=12 Bx=12 'tostring'
+0029 MOVE         A=12 B=9 C=0 Bx=4608 
+0030 CALL         A=11 B=2 C=2 Bx=1026 
+0031 MOVE         A=9 B=11 C=0 Bx=5632 
+0032 GETGLOBAL    A=11 B=0 C=13 Bx=13 'nFood'
+0033 GETTABLE     A=11 B=11 C=264 Bx=5896 
+0034 GETTABLE     A=11 B=11 C=9 Bx=5641 
+0035 TEST         A=11 B=11 C=0 Bx=5632 
+0036 JMP          A=0 B=256 C=5 Bx=131077 jump 43
+0037 GETGLOBAL    A=11 B=0 C=13 Bx=13 'nFood'
+0038 GETTABLE     A=11 B=11 C=264 Bx=5896 
+0039 GETTABLE     A=11 B=11 C=9 Bx=5641 
+0040 EQ           A=0 B=11 C=10 Bx=5642 
+0041 JMP          A=0 B=256 C=0 Bx=131072 jump 43
+0042 JMP          A=0 B=256 C=19 Bx=131091 jump 63
+0043 GETGLOBAL    A=11 B=0 C=13 Bx=13 'nFood'
+0044 GETTABLE     A=11 B=11 C=265 Bx=5897 
+0045 GETTABLE     A=11 B=11 C=7 Bx=5639 
+0046 EQ           A=1 B=11 C=266 Bx=5898 
+0047 JMP          A=0 B=256 C=5 Bx=131077 jump 54
+0048 GETGLOBAL    A=12 B=0 C=17 Bx=17 'SetObjectData'
+0049 MOVE         A=13 B=6 C=0 Bx=3072 
+0050 GETGLOBAL    A=14 B=0 C=18 Bx=18 'ObjData'
+0051 GETTABLE     A=14 B=14 C=269 Bx=7437 
+0052 MOVE         A=15 B=11 C=0 Bx=5632 
+0053 CALL         A=12 B=4 C=1 Bx=2049 
+0054 EQ           A=0 B=9 C=270 Bx=4878 
+0055 JMP          A=0 B=256 C=1 Bx=131073 jump 58
+0056 EQ           A=1 B=10 C=271 Bx=5391 
+0057 JMP          A=0 B=256 C=4 Bx=131076 jump 63
+0058 GETGLOBAL    A=12 B=0 C=22 Bx=22 'table'
+0059 GETTABLE     A=12 B=12 C=273 Bx=6417 
+0060 MOVE         A=13 B=2 C=0 Bx=1024 
+0061 MOVE         A=14 B=6 C=0 Bx=3072 
+0062 CALL         A=12 B=3 C=1 Bx=1537 
+0063 TFORLOOP     A=3 B=0 C=1 Bx=1 
+0064 JMP          A=0 B=255 C=459 Bx=131019 jump 13
+0065 GETGLOBAL    A=3 B=0 C=24 Bx=24 'SetObjectArray'
+0066 GETGLOBAL    A=4 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0067 LOADK        A=5 B=0 C=2 Bx=2 0.0
+0068 CALL         A=4 B=2 C=2 Bx=1026 
+0069 GETGLOBAL    A=5 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0070 LOADK        A=6 B=0 C=3 Bx=3 1.0
+0071 CALL         A=5 B=2 C=2 Bx=1026 
+0072 MOVE         A=6 B=2 C=0 Bx=1024 
+0073 CALL         A=3 B=4 C=1 Bx=2049 
+0074 RETURN       A=0 B=1 C=0 Bx=512 
+
+## DiningSort
+Function args=0 stack=12 constants=13
+K0 = 1.0
+K1 = 2.0
+K2 = 4.0
+K3 = 5.0
+K4 = 3.0
+K5 = 'pairs'
+K6 = 'GetObjectArrayCopy'
+K7 = 'GetTemp'
+K8 = 0.0
+K9 = 'table'
+K10 = 'getn'
+K11 = 'Quicksort'
+K12 = 'SetObjectArray'
+0000 NEWTABLE     A=0 B=4 C=0 Bx=2048 
+0001 LOADK        A=1 B=0 C=0 Bx=0 1.0
+0002 LOADK        A=2 B=0 C=1 Bx=1 2.0
+0003 LOADK        A=3 B=0 C=2 Bx=2 4.0
+0004 LOADK        A=4 B=0 C=3 Bx=3 5.0
+0005 SETLIST      A=0 B=0 C=3 Bx=3 
+0006 LOADK        A=1 B=0 C=4 Bx=4 3.0
+0007 NEWTABLE     A=2 B=0 C=0 Bx=0 
+0008 GETGLOBAL    A=3 B=0 C=5 Bx=5 'pairs'
+0009 MOVE         A=4 B=0 C=0 Bx=0 
+0010 CALL         A=3 B=2 C=5 Bx=1029 
+0011 TFORPREP     A=3 B=256 C=6 Bx=131078 jump 19
+0012 GETGLOBAL    A=7 B=0 C=6 Bx=6 'GetObjectArrayCopy'
+0013 GETGLOBAL    A=8 B=0 C=7 Bx=7 'GetTemp'
+0014 LOADK        A=9 B=0 C=8 Bx=8 0.0
+0015 CALL         A=8 B=2 C=2 Bx=1026 
+0016 GETTABLE     A=9 B=0 C=5 Bx=5 
+0017 CALL         A=7 B=3 C=2 Bx=1538 
+0018 SETTABLE     A=2 B=5 C=7 Bx=2567 
+0019 TFORLOOP     A=3 B=0 C=1 Bx=1 
+0020 JMP          A=0 B=255 C=502 Bx=131062 jump 12
+0021 GETGLOBAL    A=3 B=0 C=9 Bx=9 'table'
+0022 GETTABLE     A=3 B=3 C=260 Bx=1796 
+0023 GETTABLE     A=4 B=2 C=250 Bx=1274 
+0024 CALL         A=3 B=2 C=2 Bx=1026 
+0025 GETGLOBAL    A=4 B=0 C=11 Bx=11 'Quicksort'
+0026 MOVE         A=5 B=1 C=0 Bx=512 
+0027 MOVE         A=6 B=2 C=0 Bx=1024 
+0028 LOADK        A=7 B=0 C=0 Bx=0 1.0
+0029 MOVE         A=8 B=3 C=0 Bx=1536 
+0030 CALL         A=4 B=5 C=1 Bx=2561 
+0031 GETGLOBAL    A=4 B=0 C=5 Bx=5 'pairs'
+0032 MOVE         A=5 B=2 C=0 Bx=1024 
+0033 CALL         A=4 B=2 C=5 Bx=1029 
+0034 TFORPREP     A=4 B=256 C=6 Bx=131078 jump 42
+0035 GETGLOBAL    A=8 B=0 C=12 Bx=12 'SetObjectArray'
+0036 GETGLOBAL    A=9 B=0 C=7 Bx=7 'GetTemp'
+0037 LOADK        A=10 B=0 C=8 Bx=8 0.0
+0038 CALL         A=9 B=2 C=2 Bx=1026 
+0039 GETTABLE     A=10 B=0 C=6 Bx=6 
+0040 GETTABLE     A=11 B=2 C=6 Bx=1030 
+0041 CALL         A=8 B=4 C=1 Bx=2049 
+0042 TFORLOOP     A=4 B=0 C=1 Bx=1 
+0043 JMP          A=0 B=255 C=502 Bx=131062 jump 35
+0044 RETURN       A=0 B=1 C=0 Bx=512 
+
+## ValidateMenuObjectGuids
+Function args=0 stack=11 constants=10
+K0 = 'GetObjectArrayCopy'
+K1 = 'GetPrimitiveParameter'
+K2 = 0.0
+K3 = 1.0
+K4 = 'tostring'
+K5 = 'nFood'
+K6 = 'invalidDiningFoods'
+K7 = 'table'
+K8 = 'insert'
+K9 = 'SetObjectArray'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0001 GETGLOBAL    A=1 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0002 LOADK        A=2 B=0 C=2 Bx=2 0.0
+0003 CALL         A=1 B=2 C=2 Bx=1026 
+0004 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0005 LOADK        A=3 B=0 C=3 Bx=3 1.0
+0006 CALL         A=2 B=2 C=0 Bx=1024 
+0007 CALL         A=0 B=0 C=2 Bx=2 
+0008 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetObjectArrayCopy'
+0009 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0010 LOADK        A=3 B=0 C=2 Bx=2 0.0
+0011 CALL         A=2 B=2 C=2 Bx=1026 
+0012 GETGLOBAL    A=3 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0013 LOADK        A=4 B=0 C=3 Bx=3 1.0
+0014 CALL         A=3 B=2 C=2 Bx=1026 
+0015 ADD          A=3 B=3 C=253 Bx=1789 
+0016 CALL         A=1 B=3 C=2 Bx=1538 
+0017 NEWTABLE     A=2 B=0 C=0 Bx=0 
+0018 NEWTABLE     A=3 B=0 C=0 Bx=0 
+0019 MOVE         A=4 B=0 C=0 Bx=0 
+0020 LOADNIL      A=5 B=7 C=0 Bx=3584 
+0021 TFORPREP     A=4 B=256 C=25 Bx=131097 jump 48
+0022 GETGLOBAL    A=8 B=0 C=4 Bx=4 'tostring'
+0023 MOVE         A=9 B=7 C=0 Bx=3584 
+0024 CALL         A=8 B=2 C=2 Bx=1026 
+0025 MOVE         A=7 B=8 C=0 Bx=4096 
+0026 GETGLOBAL    A=8 B=0 C=5 Bx=5 'nFood'
+0027 GETTABLE     A=8 B=8 C=256 Bx=4352 
+0028 GETTABLE     A=8 B=8 C=7 Bx=4103 
+0029 TEST         A=8 B=8 C=0 Bx=4096 
+0030 JMP          A=0 B=256 C=6 Bx=131078 jump 38
+0031 GETGLOBAL    A=8 B=0 C=5 Bx=5 'nFood'
+0032 GETTABLE     A=8 B=8 C=256 Bx=4352 
+0033 GETTABLE     A=8 B=8 C=7 Bx=4103 
+0034 GETTABLE     A=9 B=1 C=6 Bx=518 
+0035 EQ           A=0 B=8 C=9 Bx=4105 
+0036 JMP          A=0 B=256 C=0 Bx=131072 jump 38
+0037 JMP          A=0 B=256 C=9 Bx=131081 jump 48
+0038 GETGLOBAL    A=8 B=0 C=7 Bx=7 'table'
+0039 GETTABLE     A=8 B=8 C=258 Bx=4354 
+0040 MOVE         A=9 B=2 C=0 Bx=1024 
+0041 GETTABLE     A=10 B=0 C=6 Bx=6 
+0042 CALL         A=8 B=3 C=1 Bx=1537 
+0043 GETGLOBAL    A=8 B=0 C=7 Bx=7 'table'
+0044 GETTABLE     A=8 B=8 C=258 Bx=4354 
+0045 MOVE         A=9 B=3 C=0 Bx=1536 
+0046 GETTABLE     A=10 B=1 C=6 Bx=518 
+0047 CALL         A=8 B=3 C=1 Bx=1537 
+0048 TFORLOOP     A=4 B=0 C=1 Bx=1 
+0049 JMP          A=0 B=255 C=483 Bx=131043 jump 22
+0050 GETGLOBAL    A=4 B=0 C=9 Bx=9 'SetObjectArray'
+0051 GETGLOBAL    A=5 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0052 LOADK        A=6 B=0 C=2 Bx=2 0.0
+0053 CALL         A=5 B=2 C=2 Bx=1026 
+0054 GETGLOBAL    A=6 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0055 LOADK        A=7 B=0 C=3 Bx=3 1.0
+0056 CALL         A=6 B=2 C=2 Bx=1026 
+0057 MOVE         A=7 B=2 C=0 Bx=1024 
+0058 CALL         A=4 B=4 C=1 Bx=2049 
+0059 GETGLOBAL    A=4 B=0 C=9 Bx=9 'SetObjectArray'
+0060 GETGLOBAL    A=5 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0061 LOADK        A=6 B=0 C=2 Bx=2 0.0
+0062 CALL         A=5 B=2 C=2 Bx=1026 
+0063 GETGLOBAL    A=6 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0064 LOADK        A=7 B=0 C=3 Bx=3 1.0
+0065 CALL         A=6 B=2 C=2 Bx=1026 
+0066 ADD          A=6 B=6 C=253 Bx=3325 
+0067 MOVE         A=7 B=3 C=0 Bx=1536 
+0068 CALL         A=4 B=4 C=1 Bx=2049 
+0069 RETURN       A=0 B=1 C=0 Bx=512 
+
+## Business - Get Wholesale Discount Value
+Function args=0 stack=11 constants=16
+K0 = 'GetPrimitiveParameter'
+K1 = 0.0
+K2 = 1.0
+K3 = 10000.0
+K4 = 'GetSimulatorGlobal'
+K5 = 'SimulatorGlobal'
+K6 = 'Current House'
+K7 = 'nBusiness'
+K8 = 'LotHasBusiness'
+K9 = 'BusinessInfo'
+K10 = 'new'
+K11 = 'getWholesaleMultiplier'
+K12 = 'SetTemp'
+K13 = 'math'
+K14 = 'round'
+K15 = 'mod'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0001 LOADK        A=1 B=0 C=1 Bx=1 0.0
+0002 CALL         A=0 B=2 C=2 Bx=1026 
+0003 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetPrimitiveParameter'
+0004 LOADK        A=2 B=0 C=2 Bx=2 1.0
+0005 CALL         A=1 B=2 C=2 Bx=1026 
+0006 MUL          A=2 B=0 C=253 Bx=253 
+0007 ADD          A=2 B=2 C=1 Bx=1025 
+0008 GETGLOBAL    A=3 B=0 C=4 Bx=4 'GetSimulatorGlobal'
+0009 GETGLOBAL    A=4 B=0 C=5 Bx=5 'SimulatorGlobal'
+0010 GETTABLE     A=4 B=4 C=256 Bx=2304 
+0011 CALL         A=3 B=2 C=2 Bx=1026 
+0012 LOADK        A=4 B=0 C=2 Bx=2 1.0
+0013 GETGLOBAL    A=5 B=0 C=7 Bx=7 'nBusiness'
+0014 GETTABLE     A=5 B=5 C=258 Bx=2818 
+0015 MOVE         A=6 B=3 C=0 Bx=1536 
+0016 CALL         A=5 B=2 C=2 Bx=1026 
+0017 TEST         A=5 B=5 C=0 Bx=2560 
+0018 JMP          A=0 B=256 C=6 Bx=131078 jump 26
+0019 GETGLOBAL    A=5 B=0 C=9 Bx=9 'BusinessInfo'
+0020 GETTABLE     A=5 B=5 C=260 Bx=2820 
+0021 MOVE         A=6 B=3 C=0 Bx=1536 
+0022 CALL         A=5 B=2 C=2 Bx=1026 
+0023 SELF         A=6 B=5 C=261 Bx=2821 
+0024 CALL         A=6 B=2 C=2 Bx=1026 
+0025 MOVE         A=4 B=6 C=0 Bx=3072 
+0026 MUL          A=2 B=2 C=4 Bx=1028 
+0027 GETGLOBAL    A=5 B=0 C=12 Bx=12 'SetTemp'
+0028 LOADK        A=6 B=0 C=1 Bx=1 0.0
+0029 DIV          A=7 B=2 C=253 Bx=1277 
+0030 CALL         A=5 B=3 C=1 Bx=1537 
+0031 GETGLOBAL    A=5 B=0 C=12 Bx=12 'SetTemp'
+0032 LOADK        A=6 B=0 C=2 Bx=2 1.0
+0033 GETGLOBAL    A=7 B=0 C=13 Bx=13 'math'
+0034 GETTABLE     A=7 B=7 C=264 Bx=3848 
+0035 GETGLOBAL    A=8 B=0 C=13 Bx=13 'math'
+0036 GETTABLE     A=8 B=8 C=265 Bx=4361 
+0037 MOVE         A=9 B=2 C=0 Bx=1024 
+0038 LOADK        A=10 B=0 C=3 Bx=3 10000.0
+0039 CALL         A=8 B=3 C=0 Bx=1536 
+0040 CALL         A=7 B=0 C=0 Bx=0 
+0041 CALL         A=5 B=0 C=1 Bx=1 
+0042 RETURN       A=0 B=1 C=0 Bx=512 

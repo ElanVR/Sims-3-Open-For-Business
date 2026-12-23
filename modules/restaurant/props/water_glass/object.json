@@ -1,0 +1,62 @@
+{
+  "label": "RestaurantWaterGlass",
+  "folder": "modules/restaurant/props/water_glass",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:339C5C3AEBA98C71",
+      "category": "textures/diffuse",
+      "sha256": "53ef24d6dbbfd8411467e2d1b619224117bb5614cdbee8b8fa94755f40f0ab10",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.dds"
+    },
+    {
+      "tgi": "01661233:18000001:B9A6EF42FEAC4BF7",
+      "category": "models/render",
+      "sha256": "801236f8e11615779b1db4891167ecc65e2429efc558edd7465822e22620bb53",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantWaterGlass_B9A6EF42FEAC4BF7.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:B9A6EF42FEAC4BF7",
+      "category": "models/render",
+      "sha256": "85bb5afbc6062948b1a94138958ee0b693aa481388cb3dc5c7bb3eb8ecc8bdc9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantWaterGlass_B9A6EF42FEAC4BF7.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:8F7BD8574ABBCDB6",
+      "category": "catalog/bindings",
+      "sha256": "1269a2d0459b0f2843e0d62fee89b90874c6e9feb48f193b6a8c26745f461720",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:8F7BD8574ABBCDB9",
+      "category": "catalog/definitions",
+      "sha256": "b6584cb87592451095813492361089396d0bcbbd9da57090014c68f186eb9e8a",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:B9A6EF42FEAC4BF7",
+      "category": "models/references",
+      "sha256": "1803922094956e0ba6e86e1b9e9b29248b7d61886f08e693a18d31733b5d16ba",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:B9A6EF42FEAC4BF7",
+      "category": "models/rig",
+      "sha256": "a8d44d29a49bd0b8618c29d9e4ab2b68620cbeff5b15b7a2ffdee34fe834b96c",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:729F8C4728ED46E9",
+      "category": "models/placement",
+      "sha256": "45efb736228f1fe2e840a8932d7457f9f972e82205eb9a6f30f87c2276718243",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantWaterGlass.rslt"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_completion"
+}

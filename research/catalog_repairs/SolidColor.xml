@@ -1,0 +1,11 @@
+<complate category="Miscellaneous" name="solidColor_1" type="fabric" typeConverter="Medator.ComplateConverter, Medator" surfaceMaterial="cloth">
+    <variables>
+        <param default="0.9412,0.9412,0.9412,1" name="Color" type="color" uiCategory="Colors" uiEditor="Medator.Color4TypeEditor, Medator"/>
+    </variables>
+    <texturePart>
+        <destination>
+            <step color="($Color)" colorWrite="Color" type="ColorFill" uiVisible="true"/>
+            <step color="0.35,0.35,0.52,0.15" colorWrite="Alpha" type="ColorFill"/>
+        </destination>
+    </texturePart>
+</complate>

@@ -1,0 +1,244 @@
+{
+  "label": "SalonChair",
+  "folder": "modules/services/objects/salon_chair",
+  "business": "services",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair",
+  "scripts": [
+    "modules/services/objects/salon_chair/scripts/SalonChair.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:81138E6987AB90A3",
+      "category": "models/rig",
+      "sha256": "ec4b2906cbddc11c204d047d5ae461d6979f76114a0e9820b772063b180b07f5",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.rig"
+    },
+    {
+      "tgi": "00B2D882:00000000:CAFF3F9A060D771D",
+      "category": "textures/diffuse",
+      "sha256": "57bbd2d02eaca1472fd0a2bf7bb2257f2baf3e70472d47959358f406a121f182",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.dds"
+    },
+    {
+      "tgi": "01661233:18000001:81138E6987AB90A3",
+      "category": "models/render",
+      "sha256": "81775277445815722715382c41ba00bf3e7b5429a85511e2ebad9d5bc2ac79e0",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:81138E6987AB90A3",
+      "category": "models/render",
+      "sha256": "4b30eb3537821be13fe2b38693628640a7fff1762cf51117b6cc73df1e4a26d9",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.mlod"
+    },
+    {
+      "tgi": "D382BF57:00000000:C7466BFAF3CE872D",
+      "category": "models/placement",
+      "sha256": "ea14c74ad42bdc2aaf0feb8a0318b3821512f87c5368b4803c11db1a8c05df74",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.ftpt"
+    },
+    {
+      "tgi": "D3044521:00000000:89DF35633A5C5A53",
+      "category": "models/placement",
+      "sha256": "c3c050182eb9d84cad4e438bad219bc25fc7eedf2dd1b10711be7b96ed86c375",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.rslt"
+    },
+    {
+      "tgi": "736884F1:18000001:81138E6987AB90A3",
+      "category": "models/references",
+      "sha256": "9bafe36a12bf18d9329c51a88477c6fd6bcc99bf4ffe57edca84e93ff1f23ae9",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.vpxy"
+    },
+    {
+      "tgi": "319E4F1D:00000000:995D9FDEBD1690B5",
+      "category": "catalog/definitions",
+      "sha256": "35e70f70bb99e90d55709ec631c5e48de116c3741fca94f99211bed3a7e61301",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:995D9FDEBD1690BA",
+      "category": "catalog/bindings",
+      "sha256": "7979da0326fedde854a0334440b236bb0906310966f0522fb2819ed2b8b63e37",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.objk"
+    },
+    {
+      "tgi": "00B2D882:00000000:C70825D73C42DF62",
+      "category": "textures/diffuse",
+      "sha256": "02d6d5d4119a1c54c75940c734f3fe7d0171587ff36bc9b542c9e6eb32df1624",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:DA6F4B3414684FA1",
+      "category": "textures/diffuse",
+      "sha256": "a63d19412ec5d188417a04b8d714a5b9b0dca05054a2985377970b687cd5d2cd",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:4DC1ACE81AD89F6C",
+      "category": "textures/diffuse",
+      "sha256": "9ac295d176e6d5a80c5a0ef8ddcb0a3b17c85e85663cc580f1dd97a7cfc7b22c",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.swatch3.dds"
+    },
+    {
+      "tgi": "0333406C:00000000:DB9FF866809FE525",
+      "category": "materials/compositors",
+      "sha256": "f647f4eb855bfa5c1527e3f9e7d1626d3828fe6debaa584ee6bf65de020d026e",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.xml"
+    },
+    {
+      "tgi": "033A1435:87AB90A3:EC86617B8B509788",
+      "category": "materials/compositors",
+      "sha256": "12b9393a507eb92feb07ecb4b238af1433721dcac330c82b29f68abcf84a340c",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.0.txtc"
+    },
+    {
+      "tgi": "033A1435:87AB90A3:191ED0A5EADE197F",
+      "category": "materials/compositors",
+      "sha256": "12b9393a507eb92feb07ecb4b238af1433721dcac330c82b29f68abcf84a340c",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.1.txtc"
+    },
+    {
+      "tgi": "033A1435:87AB90A3:36B435ACDB1A06E6",
+      "category": "materials/compositors",
+      "sha256": "12b9393a507eb92feb07ecb4b238af1433721dcac330c82b29f68abcf84a340c",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.2.txtc"
+    },
+    {
+      "tgi": "0341ACC9:87AB90A3:6F89D3AC4CDA48ED",
+      "category": "materials/compositors",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonChair.pattern.txcp"
+    }
+  ],
+  "visible_in_catalog": true,
+  "price": 1200,
+  "source_manifest": "resources/generated/overlays/salon_0_28_0/objects/manifest.json",
+  "swatches": {
+    "variants": [
+      {
+        "id": 0,
+        "texture": "CAFF3F9A060D771D",
+        "file": "SalonChair.swatch0.dds",
+        "sha256": "57bbd2d02eaca1472fd0a2bf7bb2257f2baf3e70472d47959358f406a121f182",
+        "metal": "chrome",
+        "fabric": "blackleather"
+      },
+      {
+        "id": 1,
+        "texture": "C70825D73C42DF62",
+        "file": "SalonChair.swatch1.dds",
+        "sha256": "02d6d5d4119a1c54c75940c734f3fe7d0171587ff36bc9b542c9e6eb32df1624",
+        "metal": "chrome",
+        "fabric": "brownleather"
+      },
+      {
+        "id": 2,
+        "texture": "DA6F4B3414684FA1",
+        "file": "SalonChair.swatch2.dds",
+        "sha256": "a63d19412ec5d188417a04b8d714a5b9b0dca05054a2985377970b687cd5d2cd",
+        "metal": "brass",
+        "fabric": "blackleather"
+      },
+      {
+        "id": 3,
+        "texture": "4DC1ACE81AD89F6C",
+        "file": "SalonChair.swatch3.dds",
+        "sha256": "9ac295d176e6d5a80c5a0ef8ddcb0a3b17c85e85663cc580f1dd97a7cfc7b22c",
+        "metal": "brass",
+        "fabric": "brownleather"
+      }
+    ],
+    "xml": {
+      "type": 53690476,
+      "group": 0,
+      "instance": 15825640734731527461,
+      "file": "SalonChair.xml"
+    },
+    "exports": [
+      {
+        "type": 54137909,
+        "group": 2276167843,
+        "instance": 17043417023076407176,
+        "file": "SalonChair.0.txtc",
+        "map": "OFBOriginalAtlas_ofbPart.SalonChair.0_DiffuseMap",
+        "name": "ElanvrOFB_SalonChairOFBOriginalAtlas_ofbPart.SalonChair.0_DiffuseMap"
+      },
+      {
+        "type": 54137909,
+        "group": 2276167843,
+        "instance": 1810113511278123391,
+        "file": "SalonChair.1.txtc",
+        "map": "OFBOriginalAtlas_ofbPart.SalonChair.1_DiffuseMap",
+        "name": "ElanvrOFB_SalonChairOFBOriginalAtlas_ofbPart.SalonChair.1_DiffuseMap"
+      },
+      {
+        "type": 54137909,
+        "group": 2276167843,
+        "instance": 3941834590382589670,
+        "file": "SalonChair.2.txtc",
+        "map": "OFBOriginalAtlas_ofbPart.SalonChair.2_DiffuseMap",
+        "name": "ElanvrOFB_SalonChairOFBOriginalAtlas_ofbPart.SalonChair.2_DiffuseMap"
+      },
+      {
+        "type": 54635721,
+        "group": 2276167843,
+        "instance": 8037187746996570349,
+        "file": "SalonChair.pattern.txcp",
+        "map": "Pattern A"
+      }
+    ],
+    "bindings": [
+      {
+        "ext": "modl",
+        "part": "ofbPart.SalonChair.0",
+        "instance": 17043417023076407176,
+        "group": 2276167843,
+        "material_index": 12
+      },
+      {
+        "ext": "modl",
+        "part": "ofbPart.SalonChair.1",
+        "instance": 1810113511278123391,
+        "group": 2276167843,
+        "material_index": 18
+      },
+      {
+        "ext": "modl",
+        "part": "ofbPart.SalonChair.2",
+        "instance": 3941834590382589670,
+        "group": 2276167843,
+        "material_index": 24
+      },
+      {
+        "ext": "mlod",
+        "part": "ofbPart.SalonChair.0",
+        "instance": 17043417023076407176,
+        "group": 2276167843,
+        "material_index": 16
+      },
+      {
+        "ext": "mlod",
+        "part": "ofbPart.SalonChair.1",
+        "instance": 1810113511278123391,
+        "group": 2276167843,
+        "material_index": 22
+      },
+      {
+        "ext": "mlod",
+        "part": "ofbPart.SalonChair.2",
+        "instance": 3941834590382589670,
+        "group": 2276167843,
+        "material_index": 28
+      }
+    ],
+    "group": 2276167843,
+    "prefix": "ElanvrOFB_SalonChair"
+  },
+  "version": "0.28.0",
+  "animation_corrections": {
+    "version": "0.28.2",
+    "manifest": "resources/generated/overlays/salon_alignment_0_28_2/animations/manifest.json",
+    "library": "animations/corrections_0_28_2",
+    "scope": "Twenty body ROOT position tracks; original chair, props and graph unchanged"
+  }
+}

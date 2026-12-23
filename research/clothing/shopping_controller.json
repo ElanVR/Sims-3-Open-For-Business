@@ -1,0 +1,2578 @@
+[
+  {
+    "name": "Interaction - Browse",
+    "signature": "8009",
+    "args": 3,
+    "locals": 27,
+    "version": -32633,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "189",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000130000050a040000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "44",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "190000000005120a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "141",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 45,
+        "true": "151",
+        "false": "4",
+        "node_version": 0,
+        "operands": "3d000200010000000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 45,
+        "true": "152",
+        "false": "116",
+        "node_version": 0,
+        "operands": "04000200010000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 22,
+        "true": "154",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 390,
+        "true": "105",
+        "false": "10",
+        "node_version": 1,
+        "operands": "030b00121c00070b000a000001000000"
+      },
+      {
+        "index": 7,
+        "opcode": 391,
+        "true": "195",
+        "false": "195",
+        "node_version": 1,
+        "operands": "030b00121c000a00000a000001000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c000000000512080000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 281,
+        "true": "140",
+        "false": "140",
+        "node_version": 1,
+        "operands": "0700000701000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 332,
+        "true": "11",
+        "false": "11",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 390,
+        "true": "105",
+        "false": "105",
+        "node_version": 1,
+        "operands": "030b00073200070b000a000001000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508190000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000b00000508030000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 126,
+        "true": "8",
+        "false": "188",
+        "node_version": 0,
+        "operands": "30010100030000000000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "134",
+        "false": "32",
+        "node_version": 0,
+        "operands": "1c006300000e12070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c006300000512070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "47",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200ffff000508070000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 391,
+        "true": "50",
+        "false": "50",
+        "node_version": 1,
+        "operands": "030b00121c000a00000a000001000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "197",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 332,
+        "true": "89",
+        "false": "89",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 21,
+        "opcode": 258,
+        "true": "FALSE",
+        "false": "22",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 2,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000904070000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "170",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000a04070000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508190000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "31",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000b00000508030000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 2,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02001c00000508120000000000000000"
+      },
+      {
+        "index": 27,
+        "opcode": 126,
+        "true": "202",
+        "false": "202",
+        "node_version": 0,
+        "operands": "30010100030000000000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 2,
+        "true": "112",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c000000000512080000000000000000"
+      },
+      {
+        "index": 29,
+        "opcode": 8,
+        "true": "30",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03001900393007000100000000000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "51",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000c19070000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 2,
+        "true": "40",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000508190000000000000000"
+      },
+      {
+        "index": 32,
+        "opcode": 2,
+        "true": "33",
+        "false": "7",
+        "node_version": 0,
+        "operands": "1c000000000f12070000000000000000"
+      },
+      {
+        "index": 33,
+        "opcode": 2,
+        "true": "119",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c000000000512070000000000000000"
+      },
+      {
+        "index": 34,
+        "opcode": 2,
+        "true": "114",
+        "false": "111",
+        "node_version": 0,
+        "operands": "04000300000b191a0000000000000000"
+      },
+      {
+        "index": 35,
+        "opcode": 376,
+        "true": "87",
+        "false": "188",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 36,
+        "opcode": 332,
+        "true": "58",
+        "false": "58",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 37,
+        "opcode": 45,
+        "true": "38",
+        "false": "38",
+        "node_version": 0,
+        "operands": "04000200010000000000000000000000"
+      },
+      {
+        "index": 38,
+        "opcode": 22,
+        "true": "183",
+        "false": "183",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 39,
+        "opcode": 2,
+        "true": "82",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1b000000000512070000000000000000"
+      },
+      {
+        "index": 40,
+        "opcode": 2,
+        "true": "77",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000500000508190000000000000000"
+      },
+      {
+        "index": 41,
+        "opcode": 2,
+        "true": "43",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000a04070000000000000000"
+      },
+      {
+        "index": 42,
+        "opcode": 2,
+        "true": "135",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05001b00000319120000000000000000"
+      },
+      {
+        "index": 43,
+        "opcode": 2,
+        "true": "178",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "29000000000504070000000000000000"
+      },
+      {
+        "index": 44,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c000000000512070000000000000000"
+      },
+      {
+        "index": 45,
+        "opcode": 2,
+        "true": "70",
+        "false": "162",
+        "node_version": 0,
+        "operands": "00000100000209070000000000000000"
+      },
+      {
+        "index": 46,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001c00000508120000000000000000"
+      },
+      {
+        "index": 47,
+        "opcode": 2,
+        "true": "48",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000508190000000000000000"
+      },
+      {
+        "index": 48,
+        "opcode": 2,
+        "true": "75",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000500000508190000000000000000"
+      },
+      {
+        "index": 49,
+        "opcode": 28,
+        "true": "109",
+        "false": "199",
+        "node_version": 0,
+        "operands": "00001400010209020007000007000000"
+      },
+      {
+        "index": 50,
+        "opcode": 2,
+        "true": "59",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 51,
+        "opcode": 2,
+        "true": "72",
+        "false": "21",
+        "node_version": 0,
+        "operands": "01000100000209070000000000000000"
+      },
+      {
+        "index": 52,
+        "opcode": 2,
+        "true": "178",
+        "false": "54",
+        "node_version": 0,
+        "operands": "01000100000209070000000000000000"
+      },
+      {
+        "index": 53,
+        "opcode": 2,
+        "true": "170",
+        "false": "23",
+        "node_version": 0,
+        "operands": "01000100000209070000000000000000"
+      },
+      {
+        "index": 54,
+        "opcode": 2,
+        "true": "41",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 55,
+        "opcode": 4109,
+        "true": "162",
+        "false": "162",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 56,
+        "opcode": 4110,
+        "true": "78",
+        "false": "188",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 57,
+        "opcode": 4111,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 58,
+        "opcode": 4112,
+        "true": "67",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "190000190b000a00000a000001000000"
+      },
+      {
+        "index": 59,
+        "opcode": 4112,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "190000190b000a00000a000001000000"
+      },
+      {
+        "index": 60,
+        "opcode": 8,
+        "true": "61",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02001900393007000100000000000000"
+      },
+      {
+        "index": 61,
+        "opcode": 2,
+        "true": "62",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000200000c19070000000000000000"
+      },
+      {
+        "index": 62,
+        "opcode": 2,
+        "true": "63",
+        "false": "156",
+        "node_version": 0,
+        "operands": "0b000200000219190000000000000000"
+      },
+      {
+        "index": 63,
+        "opcode": 4113,
+        "true": "124",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a0000190b001900000a000001000000"
+      },
+      {
+        "index": 64,
+        "opcode": 2,
+        "true": "63",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0b000200000519190000000000000000"
+      },
+      {
+        "index": 65,
+        "opcode": 4114,
+        "true": "64",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "190000190b000a00000a000001000000"
+      },
+      {
+        "index": 66,
+        "opcode": 1243,
+        "true": "176",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 67,
+        "opcode": 2,
+        "true": "53",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100844c000a001a0000000000000000"
+      },
+      {
+        "index": 68,
+        "opcode": 2,
+        "true": "167",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100844c000a001a0000000000000000"
+      },
+      {
+        "index": 69,
+        "opcode": 2,
+        "true": "69",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100844c000a001a0000000000000000"
+      },
+      {
+        "index": 70,
+        "opcode": 4115,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a00000700001900000a000001000000"
+      },
+      {
+        "index": 71,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000d00000508190000000000000000"
+      },
+      {
+        "index": 72,
+        "opcode": 126,
+        "true": "73",
+        "false": "74",
+        "node_version": 0,
+        "operands": "30012800f9ff121f00060a0007000000"
+      },
+      {
+        "index": 73,
+        "opcode": 2,
+        "true": "168",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000000000519080000000000000000"
+      },
+      {
+        "index": 74,
+        "opcode": 2,
+        "true": "168",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000000000519070000000000000000"
+      },
+      {
+        "index": 75,
+        "opcode": 2,
+        "true": "71",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000c00000508190000000000000000"
+      },
+      {
+        "index": 76,
+        "opcode": 2,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000d00000508190000000000000000"
+      },
+      {
+        "index": 77,
+        "opcode": 2,
+        "true": "76",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000c00000508190000000000000000"
+      },
+      {
+        "index": 78,
+        "opcode": 126,
+        "true": "79",
+        "false": "80",
+        "node_version": 0,
+        "operands": "30012800f9ff121f00060a0007000000"
+      },
+      {
+        "index": 79,
+        "opcode": 2,
+        "true": "35",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000000000519080000000000000000"
+      },
+      {
+        "index": 80,
+        "opcode": 2,
+        "true": "35",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000000000519070000000000000000"
+      },
+      {
+        "index": 81,
+        "opcode": 4120,
+        "true": "100",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 82,
+        "opcode": 4123,
+        "true": "138",
+        "false": "42",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 83,
+        "opcode": 2,
+        "true": "84",
+        "false": "3",
+        "node_version": 0,
+        "operands": "3b0078430002041a0000000000000000"
+      },
+      {
+        "index": 84,
+        "opcode": 2,
+        "true": "86",
+        "false": "3",
+        "node_version": 0,
+        "operands": "6a000000000204070000000000000000"
+      },
+      {
+        "index": 85,
+        "opcode": 45,
+        "true": "90",
+        "false": "3",
+        "node_version": 0,
+        "operands": "3b000200010000000000000000000000"
+      },
+      {
+        "index": 86,
+        "opcode": 2,
+        "true": "85",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0d000100000519070000000000000000"
+      },
+      {
+        "index": 87,
+        "opcode": 2,
+        "true": "174",
+        "false": "144",
+        "node_version": 0,
+        "operands": "0e000000001019070000000000000000"
+      },
+      {
+        "index": 88,
+        "opcode": 4122,
+        "true": "107",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 89,
+        "opcode": 4122,
+        "true": "194",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 90,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0e000100000519070000000000000000"
+      },
+      {
+        "index": 91,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "21003100000512070000000000000000"
+      },
+      {
+        "index": 92,
+        "opcode": 1257,
+        "true": "93",
+        "false": "92",
+        "node_version": 1,
+        "operands": "121f0007000007000007000001000000"
+      },
+      {
+        "index": 93,
+        "opcode": 2,
+        "true": "93",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0f000100000519070000000000000000"
+      },
+      {
+        "index": 94,
+        "opcode": 4132,
+        "true": "94",
+        "false": "94",
+        "node_version": 1,
+        "operands": "150e00150f000a00000a000001000000"
+      },
+      {
+        "index": 95,
+        "opcode": 4127,
+        "true": "95",
+        "false": "95",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 96,
+        "opcode": 2,
+        "true": "95",
+        "false": "95",
+        "node_version": 0,
+        "operands": "00000000000201070000000000000000"
+      },
+      {
+        "index": 97,
+        "opcode": 4129,
+        "true": "97",
+        "false": "97",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 98,
+        "opcode": 4130,
+        "true": "98",
+        "false": "98",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 99,
+        "opcode": 4138,
+        "true": "56",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 100,
+        "opcode": 2,
+        "true": "99",
+        "false": "56",
+        "node_version": 0,
+        "operands": "0d000000001019070000000000000000"
+      },
+      {
+        "index": 101,
+        "opcode": 495,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "030b000800000801000a000001000000"
+      },
+      {
+        "index": 102,
+        "opcode": 4139,
+        "true": "101",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 103,
+        "opcode": 28,
+        "true": "104",
+        "false": "83",
+        "node_version": 0,
+        "operands": "00000400050200000000000000000000"
+      },
+      {
+        "index": 104,
+        "opcode": 2,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000000000208070000000000000000"
+      },
+      {
+        "index": 105,
+        "opcode": 126,
+        "true": "106",
+        "false": "106",
+        "node_version": 0,
+        "operands": "30010500fbff19000007010007000000"
+      },
+      {
+        "index": 106,
+        "opcode": 126,
+        "true": "81",
+        "false": "81",
+        "node_version": 0,
+        "operands": "30010600fbff19000007000007000000"
+      },
+      {
+        "index": 107,
+        "opcode": 126,
+        "true": "108",
+        "false": "108",
+        "node_version": 0,
+        "operands": "30010500fbff19000007010007000000"
+      },
+      {
+        "index": 108,
+        "opcode": 126,
+        "true": "36",
+        "false": "36",
+        "node_version": 0,
+        "operands": "30010600fbff19000007000007000000"
+      },
+      {
+        "index": 109,
+        "opcode": 2,
+        "true": "199",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000509080000000000000000"
+      },
+      {
+        "index": 110,
+        "opcode": 4151,
+        "true": "117",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a00000700000700000a000001000000"
+      },
+      {
+        "index": 111,
+        "opcode": 1231,
+        "true": "188",
+        "false": "188",
+        "node_version": 1,
+        "operands": "121f00060a001a06000a000001000000"
+      },
+      {
+        "index": 112,
+        "opcode": 2,
+        "true": "200",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "10000100000519080000000000000000"
+      },
+      {
+        "index": 113,
+        "opcode": 1231,
+        "true": "198",
+        "false": "198",
+        "node_version": 1,
+        "operands": "121f00060a000800000a000001000000"
+      },
+      {
+        "index": 114,
+        "opcode": 2,
+        "true": "56",
+        "false": "188",
+        "node_version": 0,
+        "operands": "200016420010121a0000000000000000"
+      },
+      {
+        "index": 115,
+        "opcode": 2,
+        "true": "16",
+        "false": "188",
+        "node_version": 0,
+        "operands": "200016420010121a0000000000000000"
+      },
+      {
+        "index": 116,
+        "opcode": 45,
+        "true": "153",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "07000200000000000000000000000000"
+      },
+      {
+        "index": 117,
+        "opcode": 28,
+        "true": "118",
+        "false": "55",
+        "node_version": 0,
+        "operands": "00000400070200000000000000000000"
+      },
+      {
+        "index": 118,
+        "opcode": 18,
+        "true": "162",
+        "false": "162",
+        "node_version": 0,
+        "operands": "01000000000000000000000000000000"
+      },
+      {
+        "index": 119,
+        "opcode": 2,
+        "true": "7",
+        "false": "188",
+        "node_version": 0,
+        "operands": "11000900000b191a0000000000000000"
+      },
+      {
+        "index": 120,
+        "opcode": 1131,
+        "true": "29",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a25c50a00000a00000a000001000000"
+      },
+      {
+        "index": 121,
+        "opcode": 126,
+        "true": "122",
+        "false": "122",
+        "node_version": 0,
+        "operands": "30011b00f9ff0a000007000007000000"
+      },
+      {
+        "index": 122,
+        "opcode": 2,
+        "true": "123",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "12000000000519080000000000000000"
+      },
+      {
+        "index": 123,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "13000100000519080000000000000000"
+      },
+      {
+        "index": 124,
+        "opcode": 126,
+        "true": "125",
+        "false": "125",
+        "node_version": 0,
+        "operands": "30011b00f9ff0a000007000007000000"
+      },
+      {
+        "index": 125,
+        "opcode": 2,
+        "true": "126",
+        "false": "127",
+        "node_version": 0,
+        "operands": "12000000000219080000000000000000"
+      },
+      {
+        "index": 126,
+        "opcode": 2,
+        "true": "26",
+        "false": "127",
+        "node_version": 0,
+        "operands": "13000100000219080000000000000000"
+      },
+      {
+        "index": 127,
+        "opcode": 2,
+        "true": "128",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "12000000000519080000000000000000"
+      },
+      {
+        "index": 128,
+        "opcode": 2,
+        "true": "129",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "13000100000519080000000000000000"
+      },
+      {
+        "index": 129,
+        "opcode": 2,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200ffff000508070000000000000000"
+      },
+      {
+        "index": 130,
+        "opcode": 2,
+        "true": "134",
+        "false": "39",
+        "node_version": 0,
+        "operands": "1c006300000e12070000000000000000"
+      },
+      {
+        "index": 131,
+        "opcode": 126,
+        "true": "163",
+        "false": "163",
+        "node_version": 0,
+        "operands": "30011b00f9ff0a000007000007000000"
+      },
+      {
+        "index": 132,
+        "opcode": 2,
+        "true": "133",
+        "false": "7",
+        "node_version": 0,
+        "operands": "12000000000219080000000000000000"
+      },
+      {
+        "index": 133,
+        "opcode": 2,
+        "true": "15",
+        "false": "7",
+        "node_version": 0,
+        "operands": "13000100000219080000000000000000"
+      },
+      {
+        "index": 134,
+        "opcode": 22,
+        "true": "115",
+        "false": "115",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 135,
+        "opcode": 2,
+        "true": "188",
+        "false": "131",
+        "node_version": 0,
+        "operands": "1c00ceff000f12070000000000000000"
+      },
+      {
+        "index": 136,
+        "opcode": 2,
+        "true": "121",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "14000300000519080000000000000000"
+      },
+      {
+        "index": 137,
+        "opcode": 2,
+        "true": "191",
+        "false": "201",
+        "node_version": 0,
+        "operands": "14000100000219070000000000000000"
+      },
+      {
+        "index": 138,
+        "opcode": 4112,
+        "true": "91",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "190000190b000a00000a000001000000"
+      },
+      {
+        "index": 139,
+        "opcode": 4111,
+        "true": "181",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 140,
+        "opcode": 22,
+        "true": "139",
+        "false": "139",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 141,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "142",
+        "node_version": 0,
+        "operands": "1d000000000103070000000000000000"
+      },
+      {
+        "index": 142,
+        "opcode": 2,
+        "true": "185",
+        "false": "103",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 143,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "16000100000519070000000000000000"
+      },
+      {
+        "index": 144,
+        "opcode": 2,
+        "true": "174",
+        "false": "179",
+        "node_version": 0,
+        "operands": "16000000001019070000000000000000"
+      },
+      {
+        "index": 145,
+        "opcode": 4160,
+        "true": "146",
+        "false": "158",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 146,
+        "opcode": 32,
+        "true": "148",
+        "false": "143",
+        "node_version": 0,
+        "operands": "16fd8df0020004000000000000000000"
+      },
+      {
+        "index": 147,
+        "opcode": 2,
+        "true": "150",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000501070000000000000000"
+      },
+      {
+        "index": 148,
+        "opcode": 2,
+        "true": "149",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "150000000005190a0000000000000000"
+      },
+      {
+        "index": 149,
+        "opcode": 2,
+        "true": "147",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a040000000000000000"
+      },
+      {
+        "index": 150,
+        "opcode": 2,
+        "true": "143",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000150000050a190000000000000000"
+      },
+      {
+        "index": 151,
+        "opcode": 1,
+        "true": "5",
+        "false": "4",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 152,
+        "opcode": 1,
+        "true": "5",
+        "false": "116",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 153,
+        "opcode": 1,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 154,
+        "opcode": 1,
+        "true": "120",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 155,
+        "opcode": 2,
+        "true": "63",
+        "false": "60",
+        "node_version": 0,
+        "operands": "17000400000b19070000000000000000"
+      },
+      {
+        "index": 156,
+        "opcode": 2,
+        "true": "65",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "17000000000519070000000000000000"
+      },
+      {
+        "index": 157,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "159",
+        "node_version": 0,
+        "operands": "3b007b430002041a0000000000000000"
+      },
+      {
+        "index": 158,
+        "opcode": 2,
+        "true": "186",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a040000000000000000"
+      },
+      {
+        "index": 159,
+        "opcode": 2,
+        "true": "103",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 160,
+        "opcode": 126,
+        "true": "161",
+        "false": "161",
+        "node_version": 0,
+        "operands": "30010500fbff19000007010007000000"
+      },
+      {
+        "index": 161,
+        "opcode": 126,
+        "true": "52",
+        "false": "52",
+        "node_version": 0,
+        "operands": "30010600fbff19000007000007000000"
+      },
+      {
+        "index": 162,
+        "opcode": 376,
+        "true": "160",
+        "false": "52",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 163,
+        "opcode": 2,
+        "true": "164",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "18000000000519080000000000000000"
+      },
+      {
+        "index": 164,
+        "opcode": 2,
+        "true": "132",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "19000100000519080000000000000000"
+      },
+      {
+        "index": 165,
+        "opcode": 2,
+        "true": "166",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01001800000508190000000000000000"
+      },
+      {
+        "index": 166,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02001900000508190000000000000000"
+      },
+      {
+        "index": 167,
+        "opcode": 2,
+        "true": "165",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001c00000508120000000000000000"
+      },
+      {
+        "index": 168,
+        "opcode": 2,
+        "true": "169",
+        "false": "66",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 169,
+        "opcode": 4164,
+        "true": "66",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 170,
+        "opcode": 2,
+        "true": "171",
+        "false": "46",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 171,
+        "opcode": 4165,
+        "true": "46",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 172,
+        "opcode": 2,
+        "true": "173",
+        "false": "110",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 173,
+        "opcode": 4165,
+        "true": "110",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 174,
+        "opcode": 2,
+        "true": "175",
+        "false": "155",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 175,
+        "opcode": 4164,
+        "true": "155",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 176,
+        "opcode": 2,
+        "true": "137",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1800944c0009021a0000000000000000"
+      },
+      {
+        "index": 177,
+        "opcode": 2,
+        "true": "88",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1800944c000a021a0000000000000000"
+      },
+      {
+        "index": 178,
+        "opcode": 2,
+        "true": "68",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1800944c000a021a0000000000000000"
+      },
+      {
+        "index": 179,
+        "opcode": 11,
+        "true": "180",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000001030b0000000000000000000000"
+      },
+      {
+        "index": 180,
+        "opcode": 2,
+        "true": "182",
+        "false": "174",
+        "node_version": 0,
+        "operands": "00000200000e08070000000000000000"
+      },
+      {
+        "index": 181,
+        "opcode": 2,
+        "true": "42",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0b000000000519070000000000000000"
+      },
+      {
+        "index": 182,
+        "opcode": 4112,
+        "true": "193",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "190000190b000a00000a000001000000"
+      },
+      {
+        "index": 183,
+        "opcode": 4111,
+        "true": "184",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 184,
+        "opcode": 2,
+        "true": "174",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0b000000000519070000000000000000"
+      },
+      {
+        "index": 185,
+        "opcode": 2,
+        "true": "145",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 186,
+        "opcode": 2,
+        "true": "159",
+        "false": "157",
+        "node_version": 0,
+        "operands": "00000000000208070000000000000000"
+      },
+      {
+        "index": 187,
+        "opcode": 2,
+        "true": "45",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000230000030e070000000000000000"
+      },
+      {
+        "index": 188,
+        "opcode": 2,
+        "true": "177",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000190000030e070000000000000000"
+      },
+      {
+        "index": 189,
+        "opcode": 28,
+        "true": "FALSE",
+        "false": "136",
+        "node_version": 0,
+        "operands": "00000400150200000000000000000000"
+      },
+      {
+        "index": 190,
+        "opcode": 1257,
+        "true": "194",
+        "false": "192",
+        "node_version": 1,
+        "operands": "121f0007000007000007010001000000"
+      },
+      {
+        "index": 191,
+        "opcode": 766,
+        "true": "190",
+        "false": "194",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 192,
+        "opcode": 36,
+        "true": "188",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "00000000000800000000140001010000"
+      },
+      {
+        "index": 193,
+        "opcode": 28,
+        "true": "38",
+        "false": "37",
+        "node_version": 0,
+        "operands": "00000400050200000000000000000000"
+      },
+      {
+        "index": 194,
+        "opcode": 126,
+        "true": "113",
+        "false": "113",
+        "node_version": 0,
+        "operands": "30010c00fbff19100007000007000000"
+      },
+      {
+        "index": 195,
+        "opcode": 2,
+        "true": "34",
+        "false": "196",
+        "node_version": 0,
+        "operands": "0d000000000219070000000000000000"
+      },
+      {
+        "index": 196,
+        "opcode": 2,
+        "true": "114",
+        "false": "111",
+        "node_version": 0,
+        "operands": "04000a00000b191a0000000000000000"
+      },
+      {
+        "index": 197,
+        "opcode": 2,
+        "true": "172",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000a04070000000000000000"
+      },
+      {
+        "index": 198,
+        "opcode": 2,
+        "true": "49",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000100000512070000000000000000"
+      },
+      {
+        "index": 199,
+        "opcode": 2,
+        "true": "187",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      },
+      {
+        "index": 200,
+        "opcode": 391,
+        "true": "130",
+        "false": "130",
+        "node_version": 1,
+        "operands": "030b00121c000a00000a000001000000"
+      },
+      {
+        "index": 201,
+        "opcode": 2,
+        "true": "188",
+        "false": "57",
+        "node_version": 0,
+        "operands": "1c00ceff000f12070000000000000000"
+      },
+      {
+        "index": 202,
+        "opcode": 2,
+        "true": "188",
+        "false": "28",
+        "node_version": 0,
+        "operands": "1c00ceff000f12070000000000000000"
+      }
+    ],
+    "instance": "1006"
+  },
+  {
+    "name": "Interaction - Browse TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 3,
+    "version": -32740,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000130000050a040000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 0,
+        "operands": "6a0081c80008041a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 766,
+        "true": "FALSE",
+        "false": "7",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 258,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 1214,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "01000000000008070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "8",
+        "node_version": 0,
+        "operands": "200016420002121a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "9",
+        "node_version": 0,
+        "operands": "200002420002121a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1245,
+        "true": "FALSE",
+        "false": "17",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 126,
+        "true": "12",
+        "false": "14",
+        "node_version": 0,
+        "operands": "30010900fbff1902001d00000c000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000051d080000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050c080000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000508070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "10",
+        "node_version": 0,
+        "operands": "1d000000000103070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 1296,
+        "true": "11",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "060a000a00000a00000a000001000000"
+      },
+      {
+        "index": 18,
+        "opcode": 1257,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "121f0007000007000007010001000000"
+      },
+      {
+        "index": 19,
+        "opcode": 28,
+        "true": "FALSE",
+        "false": "16",
+        "node_version": 0,
+        "operands": "00000400150200000000000000000000"
+      }
+    ],
+    "instance": "1007"
+  },
+  {
+    "name": "Query - Ok To Browse?",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "22000000000204070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 376,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "1d000000000e04070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 1296,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "060a000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "6",
+        "node_version": 0,
+        "operands": "22000200000212070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "200000420010121a0000000000000000"
+      }
+    ],
+    "instance": "100E"
+  },
+  {
+    "name": "Animate - Browse Start",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "000004000b0200000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4116,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0700402000008100000a000001ff0000"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1000402000008100000a000001ff0000"
+      },
+      {
+        "index": 4,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1900402000008100000a000001ff0000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000100000208070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "3",
+        "node_version": 0,
+        "operands": "00000200000208070000000000000000"
+      }
+    ],
+    "instance": "100F"
+  },
+  {
+    "name": "Animate - Browse End",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "000004000c0200000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4116,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0800802000008100010a000001ff0000"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1100802000008100010a000001ff0000"
+      },
+      {
+        "index": 4,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1a00802000008100010a000001ff0000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000100000208070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "3",
+        "node_version": 0,
+        "operands": "00000200000208070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000508090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100001308070000000000000000"
+      }
+    ],
+    "instance": "1010"
+  },
+  {
+    "name": "Animate - Browse",
+    "signature": "8009",
+    "args": 3,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000400040200000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 8,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000900393007000100000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0000c42000008100010a000001ff0000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000600000c09070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000309070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001300000309070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000309070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000508090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 4116,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0902000a00000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "4",
+        "false": "10",
+        "node_version": 0,
+        "operands": "00000100000208070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "5",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000200000208070000000000000000"
+      }
+    ],
+    "instance": "1011"
+  },
+  {
+    "name": "Verify - Browse Object",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 287,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "15",
+        "node_version": 0,
+        "operands": "6b000a00000804070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006b00000508040000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000ff00000d08070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "8",
+        "false": "15",
+        "node_version": 0,
+        "operands": "00000100000208070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "11",
+        "node_version": 0,
+        "operands": "6a000100000204070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 51,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 2,
+        "operands": "03131f000f00080000000702000a0000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005080a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 4136,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "8",
+        "false": "13",
+        "node_version": 0,
+        "operands": "3b0078430002041a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "14",
+        "false": "15",
+        "node_version": 0,
+        "operands": "6a000000000204070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "6b000000000204070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3b0074430002041a0000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 32,
+        "true": "8",
+        "false": "12",
+        "node_version": 0,
+        "operands": "9bbe88d000000a000000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "16",
+        "node_version": 0,
+        "operands": "6a0081c80008041a0000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 28,
+        "true": "18",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000400140000000000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000508080000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005080a0000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000508070000000000000000"
+      }
+    ],
+    "instance": "1033"
+  },
+  {
+    "name": "CT - Animate Browse Display",
+    "signature": "8009",
+    "args": 3,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000900393007000100000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0000042000008100010a000001ff0000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000309070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001300000309070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000309070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000508090000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "7",
+        "node_version": 0,
+        "operands": "02000100000209070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "3",
+        "false": "4",
+        "node_version": 0,
+        "operands": "02000200000209070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000600000c09070000000000000000"
+      }
+    ],
+    "instance": "103B"
+  },
+  {
+    "name": "CT - Animate Browse End Display",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "01000100000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0800002000008100000a000001ff0000"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1100002000008100000a000001ff0000"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1a00002000008100000a000001ff0000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "2",
+        "node_version": 0,
+        "operands": "01000200000209070000000000000000"
+      }
+    ],
+    "instance": "103C"
+  },
+  {
+    "name": "CT - Animate Browse Start Display",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "01000100000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0700002000008100000a000001ff0000"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1000002000008100000a000001ff0000"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1900002000008100000a000001ff0000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "2",
+        "node_version": 0,
+        "operands": "01000200000209070000000000000000"
+      }
+    ],
+    "instance": "103D"
+  },
+  {
+    "name": "Browse - Set Container in Use",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a040000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "0",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000904070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "0",
+        "node_version": 0,
+        "operands": "3b007a430002041a0000000000000000"
+      }
+    ],
+    "instance": "1044"
+  },
+  {
+    "name": "Browse - Unset Container In Use",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "02000000000004070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a040000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "0",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000a04070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "0",
+        "node_version": 0,
+        "operands": "3b007a430002041a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "2",
+        "node_version": 0,
+        "operands": "00000400100100000000000000000000"
+      }
+    ],
+    "instance": "1045"
+  }
+]

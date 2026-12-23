@@ -1,0 +1,32 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/quick_display/revisions/0.25.1",
+    "manifest": "modules/retail/objects/quick_display/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:60981950AEE7361B",
+      "file": "assets/QuickDisplay_0333406C_00000000_60981950AEE7361B.xml",
+      "sha256": "fa70845da647a94a728963505c2d2a27650604249c199670cc27d632e981974c"
+    },
+    {
+      "tgi": "319E4F1D:00000000:BC04B514DB92531F",
+      "file": "assets/QuickDisplay_319E4F1D_00000000_BC04B514DB92531F.objd",
+      "sha256": "0e0577e5f1f1f9dfabe5f1735f07a98f256254cf749cfad88cfd1c74a9df8248"
+    },
+    {
+      "tgi": "033A1435:FBD9D529:C64124E72D382382",
+      "file": "assets/QuickDisplay_033A1435_FBD9D529_C64124E72D382382.txtc",
+      "sha256": "a93303e942bbdb32364f018e89eb4d8e7174aca80ee7b058df1b2964d40185a3"
+    },
+    {
+      "tgi": "0341ACC9:FBD9D529:FD815EAC5F754BA8",
+      "file": "assets/QuickDisplay_0341ACC9_FBD9D529_FD815EAC5F754BA8.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

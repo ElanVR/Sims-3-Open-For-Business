@@ -1,0 +1,9 @@
+{
+  "checks": 61,
+  "status": "PASS",
+  "runtime_test": false,
+  "resources": 33,
+  "object_model_policy": "Original TS2 meshes and atlases, hybrid private rigs, native route/food slots; two-tile stove body",
+  "layout_policy": "Original selective TS2 artwork, exact source geometry; native TS3 controls",
+  "source_binding_note": "ABBA4750 is the native dual-list item selector with Add/Remove, selected object thumbnail and skill bar. Restaurant-menu BHAV supplies food GUID, inclusion and skill arrays. Exact C++ dialog-to-layout binding is inferred, not decompiled."
+}

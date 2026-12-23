@@ -1,0 +1,37 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/stock_stack_cube/revisions/0.21.7",
+    "manifest": "modules/retail/objects/stock_stack_cube/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:326BBF40198B9CB1",
+      "file": "assets/StockStackCube_01661233_18000001_326BBF40198B9CB1.modl",
+      "sha256": "15951f802c061adc526c07434e2a217b0dcba14e51b3951ea1df93384774f9f5"
+    },
+    {
+      "tgi": "01D10F34:18000000:326BBF40198B9CB1",
+      "file": "assets/StockStackCube_01D10F34_18000000_326BBF40198B9CB1.mlod",
+      "sha256": "d9de14e5a9d5192934786a1c047a6895771251aafb7474a8f724768af361f9ed"
+    },
+    {
+      "tgi": "319E4F1D:00000000:869450294DC4E167",
+      "file": "assets/StockStackCube_319E4F1D_00000000_869450294DC4E167.objd",
+      "sha256": "4aa2f8beb3d00d6d01b9acbec4aed143539add5270ed14d83ee661aff3b6948a"
+    },
+    {
+      "tgi": "033A1435:198B9CB1:921B2730A6882DC6",
+      "file": "assets/StockStackCube_033A1435_198B9CB1_921B2730A6882DC6.txtc",
+      "sha256": "580dc5f2f572918374e640949500aa0b94e515b740062b9c3852a0945cea2891"
+    },
+    {
+      "tgi": "033A1435:198B9CB1:93877E7EBE1C1BD7",
+      "file": "assets/StockStackCube_033A1435_198B9CB1_93877E7EBE1C1BD7.txtc",
+      "sha256": "5ce982ebc0be39262455051fdd1aaf5bdfed30ff8ea13a7c38ed6ab537ee06d6"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

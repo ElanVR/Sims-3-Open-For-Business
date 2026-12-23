@@ -1,0 +1,41 @@
+{
+  "name": "Schedule - Employee - Immediately",
+  "signature": "8009",
+  "args": 1,
+  "locals": 0,
+  "version": -32753,
+  "nodes": [
+    {
+      "index": 0,
+      "opcode": 42,
+      "true": "1",
+      "false": "TRUE",
+      "node_version": 0,
+      "operands": "9ae5276d060000000000000000000000"
+    },
+    {
+      "index": 1,
+      "opcode": 28,
+      "true": "3",
+      "false": "3",
+      "node_version": 0,
+      "operands": "00001500770209000007ffff07ffff00"
+    },
+    {
+      "index": 2,
+      "opcode": 2,
+      "true": "TRUE",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "000000000005080a0000000000000000"
+    },
+    {
+      "index": 3,
+      "opcode": 2,
+      "true": "2",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "0e0016420005011a0000000000000000"
+    }
+  ]
+}

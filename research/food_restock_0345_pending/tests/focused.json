@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "result": {
+    "exit_code": 0,
+    "stdout": "31 food supply/production Run/production Market assertions; native boundaries simulated.\n",
+    "stderr": ""
+  },
+  "negative_controls": [
+    {
+      "name": "catalog_only_match",
+      "rejected": true
+    },
+    {
+      "name": "spoiled_allowed",
+      "rejected": true
+    },
+    {
+      "name": "no_recipe_capture",
+      "rejected": true
+    },
+    {
+      "name": "no_preflight",
+      "rejected": true
+    }
+  ],
+  "inputs": {
+    "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\core\\business\\Market.cs": "e8f4135a1ae451e0d92c3de03cd8220839ed02751bd15ceb383c2c3c125f6dcc",
+    "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\core\\interactions\\Interactions.cs": "766b6073c89b8c46f8dc83675e6a5f37c0076d16b44d87f8239c5e3213caf823",
+    "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\logic\\displays\\FoodRestock.cs": "fafda854ca4658e8bc76e44fc46891e1915630ce65998def63afc981bdff2c38",
+    "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\tests\\FoodRestockTests0345.cs": "44f444fae5abc1ea4f0e345e518e8ed16d1a9dd2e2582761af4485e18eca7df2",
+    "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\tools\\verify_food_restock_0345.py": "c4e8560db91d88fa27c9de89a0316f756bbc798e260725fcb938fad356a70600"
+  },
+  "native_game_executed": false
+}

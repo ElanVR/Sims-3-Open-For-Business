@@ -1,0 +1,27 @@
+"""Record the installed ground-robot candidate and preserve its source checkpoint."""
+from pathlib import Path
+import sys,json,hashlib,shutil
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT));import project
+S=Path('D:/TS3_Modding_Build/OFB/robot_doors_0_35_25');R=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.35.25');C=S/'checkpoint'
+def read(p):return json.loads(p.read_text(encoding='utf8'))
+def write(p,d):p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ i=read(S/'installation.json');m=read(R/'Elanvr_OpenForBusiness_TS3.manifest.json');assert i['installed_sha256']==m['package_sha256']and i['game_was_closed']and not i['saves_changed']
+ for n,h in read(S/'frozen_inputs.json').items():assert sha(ROOT/n)==h,n
+ p=ROOT/'.project/current_release.json';d=read(p);d.update(version='0.35.25',candidate=True,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),sha256=m['package_sha256'],asset_manifest=str(R/'Elanvr_OpenForBusiness_TS3.manifest.json'),assembly_version='0.35.25.0',resources=7042,sources=278,installation=i,in_game_tested=False,robot_door_status='awaiting_native_test',robot_retry_status='awaiting_native_test',robot_door_report=str(S/'controller_verification.json'),robot_retry_report=str(S/'retry_verification.json'),robot_task_evidence=str(S/'controller_verification.json'),robot_recovery_report=str(S/'recovery_verification.json'),robot_regression_report=str(S/'regression.json'),hover_profiles_report=str(S/'profile_verification.json'),robot_presentation_status='Flight, discharge and tracking preserved; door traversal and timed retries 03525 await native testing',robot_rollback_package=m['base'],robot_rollback_sha256=m['base_sha256']);write(p,d)
+ p=ROOT/'README.md';lines=p.read_text(encoding='utf8').splitlines();index=next(n for n,line in enumerate(lines)if line.startswith('Entrega actual:'));lines[index]='Entrega actual: **0.35.25 candidata instalada**, [puertas y reintentos de robots](docs/PUERTAS_Y_REINTENTOS_ROBOTS_0_35_25.md). Añade rutas por puertas para limpieza/riego y reevalúa destinos fallidos tras cinco minutos simulados o cambios de posición/habitación. Conserva vuelo, descarga y persecución. Pasaron pruebas dirigidas y 59 suites; falta comprobar las puertas en TS3. Respaldo completo 0.35.24.';p.write_text('\n'.join(lines)+'\n',encoding='utf8')
+ p=ROOT/'AGENTS.md';text=p.read_text(encoding='utf8');rule='- 0.35.25: fallback CreateSubPaths=true SOLO 14/15 y solo tras fallar plan normal. Consumir y PopPath por segmento nativo. Aceptar SimPath y Door real desbloqueada del mismo solar/piso; rechazar escaleras/otros portales. DoorPass reserva/apertura por hoja e ignore de huella local a esa puerta, como GetPathThroughLane. Liberar en finally ante cancelación, bloqueo, destrucción, mundo/modo; no llamar acciones de portal que exigen Sim. Leer habitación actual de World, no caché heredada. No habilitar subrutas globales ni aumentar prioridad. Fallos de objetos/charcos esperan cinco minutos simulados, con invalidación anticipada por cambios del destino/habitación; lista local evita bucle de reintentos dentro de la misma salida. Traza 6F920D5B confirma NoPath interior y limpieza exterior tras retirar paredes. Fuentes exactas 24 reproducen ambos fallos. Pruebas dirigidas y 59 suites no prueban puertas nativas: candidata pendiente de TS3. Todos los 7041 recursos ajenos a DLL y fuentes de vuelo/descarga/persecución intactos; 278 fuentes; respaldo completo 0.35.24. Ver docs/PUERTAS_Y_REINTENTOS_ROBOTS_0_35_25.md.\n\n';assert rule not in text;p.write_text(text.replace('# Trabajo en este proyecto\n\n','# Trabajo en este proyecto\n\n'+rule,1),encoding='utf8')
+ sources={}
+ for row in project.current_sources():
+  n=row['new'];assert sha(ROOT/n)==m['production_source_hashes'][n]==sha(C/'sources'/n);sources[n]=sha(ROOT/n)
+ files=['AGENTS.md','README.md','.project/current_release.json','.project/current_sources.json','docs/PUERTAS_Y_REINTENTOS_ROBOTS_0_35_25.md','build/Elanvr_OpenForBusiness.dll','build/compile_manifest.json','build/ticket_0_21_2_stamp.json','build/ticket_0_21_2_tests.json','tests/WorkbenchRobotWork0350Tests.cs','tests/WorkbenchRobotPuddles0350Tests.cs','tests/WorkbenchRobotPuddles0350Boundary.cs','tools/verify_workbench_robot_puddles_0350.py',*[str(p.relative_to(ROOT))for folder in ['tools','tests']for p in(ROOT/folder).glob('*03525*')]];extra={}
+ for n in files:
+  dest=C/n;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(ROOT/n,dest);extra[n]=sha(dest)
+ for n in ['tracking_verification.json','retry_verification.json','shock_verification.json','profile_verification.json','recovery_verification.json','controller_verification.json','regression.json','native_trace_audit.json','installation.json','frozen_inputs.json']:
+  shutil.copy2(S/n,C/n);shutil.copy2(S/n,R/n)
+ shutil.copy2(ROOT/'docs/PUERTAS_Y_REINTENTOS_ROBOTS_0_35_25.md',R/'PRUEBA_Y_REVERSION.md')
+ write(C/'checkpoint.json',dict(version='0.35.25',sources=sources,files=extra,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),package_sha256=m['package_sha256'],native_game_executed=False))
+ write(Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/checkpoints/current_development.json'),dict(version='0.35.25',checkpoint=str(C),installed_package=i['installed_package'],sha256=i['installed_sha256']))
+ print('Installed 03525 candidate recorded; 278 canonical sources match frozen checkpoint.')
+if __name__=='__main__':main()

@@ -1,0 +1,31 @@
+{
+  "zip": "D:\\TS3_Modding_Diagnostics\\restaurant_0_12_7\\20261012_113311_008.zip",
+  "version": "0.12.7",
+  "evidence": [
+    "EVENT_RECENT; RESULT; party=2; verdict=NO_CASH_PURCHASE; party=2; stage=Leaving; originalState=1; bill=0; cashPaid=0; deferred=0; receipt=True; table=0xf1b500f444f174b0; host=29207; server=0; reception=True; hostReserved=True; escortStarted=True; escortArrived=True; hostReturned=False; released=True; diner{232,recipe=Hamburger,guid=1813000737,chair=0xf1b500f444f17580,slot=1208380895,plate=none,atPodium=True,menuReviewed=True,followed=False,seated=False,ordered=False,prepared=False,chef=0,served=False,eaten=False,paid=True,price=55,supply=0,burnt=False}",
+    "EVENT_RECENT; 11957.573; party=2; stage=Leaving; originalState=1; bill=0; cashPaid=0; deferred=0; receipt=True; table=0xf1b500f444f174b0; host=29207; server=0; reception=True; hostReserved=True; escortStarted=True; escortArrived=True; hostReturned=False; released=True; diner{232,recipe=Hamburger,guid=1813000737,chair=0xf1b500f444f17580,slot=1208380895,plate=none,atPodium=True,menuReviewed=True,followed=False,seated=False,ordered=False,prepared=False,chef=0,served=False,eaten=False,paid=True,price=55,supply=0,burnt=False}; step=RELEASE; member=group",
+    "EVENT_RECENT; RESULT; party=1; verdict=PAID_AND_CLEAN; party=1; stage=Leaving; originalState=5; bill=0; cashPaid=40; deferred=0; receipt=True; table=0xf1b500f444f174b0; host=29207; server=17416828182320412240; reception=True; hostReserved=False; escortStarted=True; escortArrived=True; hostReturned=True; released=True; diner{198,recipe=TriTipSteak,guid=210092127,chair=0xf1b500f444f17580,slot=1208380895,plate=0x0000000000000000,atPodium=True,menuReviewed=True,followed=True,seated=True,ordered=True,prepared=True,chef=1737,served=True,eaten=True,paid=True,price=40,supply=36,burnt=True}",
+    "EVENT_RECENT; 11869.547; party=1; stage=Leaving; originalState=5; bill=0; cashPaid=40; deferred=0; receipt=True; table=0xf1b500f444f174b0; host=29207; server=17416828182320412240; reception=True; hostReserved=False; escortStarted=True; escortArrived=True; hostReturned=True; released=True; diner{198,recipe=TriTipSteak,guid=210092127,chair=0xf1b500f444f17580,slot=1208380895,plate=0x0000000000000000,atPodium=True,menuReviewed=True,followed=True,seated=True,ordered=True,prepared=True,chef=1737,served=True,eaten=True,paid=True,price=40,supply=36,burnt=True}; step=RELEASE; member=group",
+    "EVENT_RECENT; NATIVE; party=1; step=ASSIGNED Clean; actorId=17416828182320412240; staffRole=Waiter; prepared=True; plate=0xf1b500f4495ef530",
+    "EVENT_RECENT; NATIVE; party=1; step=EAT_NATIVE_END returned=True; empty=True; seated=True; actorId=198; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f4495ef530",
+    "EVENT_RECENT; NATIVE; party=1; step=EAT_NATIVE_BEGIN; actorId=198; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f4495ef530",
+    "EVENT_RECENT; NATIVE; party=1; step=EAT_GATE seated=True; parent=True; slot=True; empty=False; actorId=198; staffRole=owner_or_customer; prepared=True; plate=0xf1b500f4495ef530"
+  ],
+  "follow_host_refusal_events": 12,
+  "crashes": [
+    {
+      "file": "20261012_113311_008/xcpt DESKTOP-IS2B3T7 26-10-12 08.14.34.txt",
+      "exception_and_stack": "[Exception info]\ndate: 2026-10-12\ntime: 08.14.34\ntype: ACCESS_VIOLATION reading address 0x00000084\naddress: 0x00e56a2b \"D:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\":0x0001:0x00a55a2b\n\n[Call stack]\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00e56a2b\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00e5a77e\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00e5a958\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00d699fa\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00d68968\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00d699fa\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x00d68e6a\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x0073fc23\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x0058991a\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x0044d2d0\n\n\n"
+    },
+    {
+      "file": "20261012_113311_008/xcpt DESKTOP-IS2B3T7 26-10-12 11.32.02.txt",
+      "exception_and_stack": "[Exception info]\ndate: 2026-10-12\ntime: 11.32.02\ntype: ACCESS_VIOLATION reading address 0x00000011\naddress: 0x6e1299d9 \"C:\\WINDOWS\\SYSTEM32\\d3d9.dll\":0x0001:0x001189d9\n\n[Call stack]\nC:\\WINDOWS\\SYSTEM32\\d3d9.dll\n0x6e1299d9\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\Sims3SettingsSetter.asi\n0x6cdd2211\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\ApexRadiance.asi\n0x5fe32bb4\n\nD:\\The Sims 3 Ultimate Collection\\The Sims 3\\Game\\Bin\\TS3W.exe\n0x0060f586\n\n\n"
+    }
+  ],
+  "inferences": [
+    "Native EatHeldFood privately schedules cleanup even with Autonomous=false; exact primary source inspected. Runtime old log does not identify this child by name.",
+    "Group 1: diner 198 consumed original served plate and paid 40. PAID_AND_CLEAN does not prove the waiter performed washing.",
+    "Group 2: diner 232 repeatedly failed FollowHost after escort arrived, never seated; exact route rejection not recorded.",
+    "New 11:32:02 crash stack is d3d9/Sims3SettingsSetter/ApexRadiance. Exact cause and link to restaurant mod not established."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "label": "Stove",
+  "folder": "modules/restaurant/objects/stove",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs",
+    "modules/restaurant/objects/stove/scripts/RestaurantChefDuty.cs",
+    "modules/restaurant/objects/stove/scripts/RestaurantStove.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:74790C32440AA41C",
+      "category": "textures/diffuse",
+      "sha256": "967cdf598d8fce30934470b5dc05f99e19cfae3f7a3f859b113e39e1c5494c8e",
+      "package_source": "resources/generated/restaurant/restaurant_models/Stove.dds"
+    },
+    {
+      "tgi": "01661233:18000001:C42CDB4490726DF9",
+      "category": "models/render",
+      "sha256": "d2067253b87e2672e97c3decf2470d881b9d56b1a97f81648f32189dccb3cede",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Stove_C42CDB4490726DF9.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C42CDB4490726DF9",
+      "category": "models/render",
+      "sha256": "6debfb98a1cf4e53422a424c13e7401dc5b2c4e1e60bb27d54314d09be16cf62",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Stove_C42CDB4490726DF9.mlod"
+    },
+    {
+      "tgi": "736884F1:18000001:C42CDB4490726DF9",
+      "category": "models/references",
+      "sha256": "1daf3c3d8e20adaeb6491be20ca9a6bfd459c739aa7c4d6adb1f69e24ee1290f",
+      "package_source": "resources/generated/restaurant/restaurant_pass/Stove.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:C42CDB4490726DF9",
+      "category": "models/rig",
+      "sha256": "f8f7f28dc2ab208a46c1a84b9ccc4bf561dc4937ea219ffc993595d68485af6a",
+      "package_source": "resources/generated/restaurant/restaurant_completion/Stove.rig"
+    },
+    {
+      "tgi": "D382BF57:00000000:B248A5283D7ABE04",
+      "category": "models/placement",
+      "sha256": "51e1c2e1a40f2b8e6ef3eec76c757acc16d2ef9ea1e0eb4e96c3eb17795506fc",
+      "package_source": "resources/generated/restaurant/restaurant_models/Stove.footprint0.ftpt"
+    },
+    {
+      "tgi": "D382BF57:00000000:B248A5283D7ABE05",
+      "category": "models/placement",
+      "sha256": "7f7389489a67fbfbdad3016f18beed2907fea7f795136e99a9c43f5d9a0eea5c",
+      "package_source": "resources/generated/restaurant/restaurant_models/Stove.footprint1.ftpt"
+    },
+    {
+      "tgi": "319E4F1D:00000000:47C8C3595105F71E",
+      "category": "catalog/definitions",
+      "sha256": "19c33355ee159c8c04ade76ff67969dd4958eb9e12f3fc388b3883d3c63b922d",
+      "package_source": "resources/generated/restaurant/restaurant/Stove.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:47C8C3595105F711",
+      "category": "catalog/bindings",
+      "sha256": "5000b040877233ff549a819c726accc6bcb146958788561552dafe818f025dd8",
+      "package_source": "resources/generated/restaurant/restaurant/Stove.objk"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_models"
+}

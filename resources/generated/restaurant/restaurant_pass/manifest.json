@@ -1,0 +1,44 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 14135914417936821753,
+      "file": "Stove.rig",
+      "sha256": "a4d3cc17bfa178c67869729edaf38d0411641961dc8a417fd8f184c713118dce",
+      "override": true
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 14135914417936821753,
+      "file": "Stove.vpxy",
+      "sha256": "1daf3c3d8e20adaeb6491be20ca9a6bfd459c739aa7c4d6adb1f69e24ee1290f",
+      "override": true
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 3562410170121661600,
+      "file": "Stove.rslt",
+      "sha256": "253cc7c4016bbebe36b5dd960f04bcf64d459428ebf9fc6324826d9b5dcb8331",
+      "override": false
+    }
+  ],
+  "pass_slot_hash": 1553787255,
+  "route_slot_hash": 1695711514,
+  "plate_position": [
+    1,
+    0.96,
+    0.04
+  ],
+  "route_position": [
+    1,
+    0,
+    0.75
+  ],
+  "placement_mask": 262168,
+  "native_slots_byte_preserved": true,
+  "native_bones_preserved": true,
+  "native_game_executed": false
+}

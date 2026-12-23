@@ -1,0 +1,37 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/gaze_ease/revisions/0.21.7",
+    "manifest": "modules/retail/objects/gaze_ease/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:D713EF4B76F1C001",
+      "file": "assets/GazeEase_01661233_18000001_D713EF4B76F1C001.modl",
+      "sha256": "00149cabf8b95592a59e33a2e08e404b2b8d0b42c673e6a605f87c0588230af5"
+    },
+    {
+      "tgi": "01D10F34:18000000:D713EF4B76F1C001",
+      "file": "assets/GazeEase_01D10F34_18000000_D713EF4B76F1C001.mlod",
+      "sha256": "a2f0008734cba1ec7bd2b04ba472b6c0c49858d0605975fb526d4d7969e9b076"
+    },
+    {
+      "tgi": "319E4F1D:00000000:D5776B613C30B617",
+      "file": "assets/GazeEase_319E4F1D_00000000_D5776B613C30B617.objd",
+      "sha256": "58d3ac11a365e8a8d9ebb01c2feb58139a4135b5e026882b7f6ba6365550cee4"
+    },
+    {
+      "tgi": "033A1435:76F1C001:33638D67B83B4D3A",
+      "file": "assets/GazeEase_033A1435_76F1C001_33638D67B83B4D3A.txtc",
+      "sha256": "c70ae567906f7d2dd170194c933ecec3d17588334fa551db5c03fa19fec4ab4b"
+    },
+    {
+      "tgi": "033A1435:76F1C001:CE54A5A3CC8A3823",
+      "file": "assets/GazeEase_033A1435_76F1C001_CE54A5A3CC8A3823.txtc",
+      "sha256": "ad573a8b474a52df234d725be1f8a1236147d866c2257e58d2b5ac6c2c331de0"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

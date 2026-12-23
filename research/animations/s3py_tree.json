@@ -1,0 +1,295 @@
+{
+  "sha": "b1fce8d7d941ea0448ed2e55ea9fcae725e42516",
+  "url": "https://api.github.com/repos/garthand/s3py/git/trees/b1fce8d7d941ea0448ed2e55ea9fcae725e42516",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "io_s3py_animation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "083aac14d1a61df04563ce7a12798bc0239c6477",
+      "size": 32411,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/083aac14d1a61df04563ce7a12798bc0239c6477"
+    },
+    {
+      "path": "s3py",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "530b957f0fe5d9b7dc44477b876d7b048ad556e4",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/530b957f0fe5d9b7dc44477b876d7b048ad556e4"
+    },
+    {
+      "path": "s3py/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b3d33253c8867676db32bd7508b65908aecb66c8",
+      "size": 305,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/b3d33253c8867676db32bd7508b65908aecb66c8"
+    },
+    {
+      "path": "s3py/animation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "841966c92494f7790bd08aa0b79cda2181d76db4",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/841966c92494f7790bd08aa0b79cda2181d76db4"
+    },
+    {
+      "path": "s3py/animation/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e51e043058211db0f7366aa53d1edf32e17276a4",
+      "size": 30491,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/e51e043058211db0f7366aa53d1edf32e17276a4"
+    },
+    {
+      "path": "s3py/animation/blender.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8507fee188316195297e661fe2e8d66d07fef096",
+      "size": 18951,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/8507fee188316195297e661fe2e8d66d07fef096"
+    },
+    {
+      "path": "s3py/animation/jazz.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "32dd4386828141556a47f13b208d689cba50c94b",
+      "size": 21316,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/32dd4386828141556a47f13b208d689cba50c94b"
+    },
+    {
+      "path": "s3py/animation/rig.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d7694305deed481acd1ce912b3bc83d330f9d3ad",
+      "size": 11728,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/d7694305deed481acd1ce912b3bc83d330f9d3ad"
+    },
+    {
+      "path": "s3py/blender",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "031238b3cd9ab374b6a975cfb6178d1c9214cd31",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/031238b3cd9ab374b6a975cfb6178d1c9214cd31"
+    },
+    {
+      "path": "s3py/blender/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "845468f3c2f86ddb8711d502e9ff3aeb9b9c1ac6",
+      "size": 1724,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/845468f3c2f86ddb8711d502e9ff3aeb9b9c1ac6"
+    },
+    {
+      "path": "s3py/buybuild",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "80f154b2d7708ec99ffe51fce9951cb6142b6e90",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/80f154b2d7708ec99ffe51fce9951cb6142b6e90"
+    },
+    {
+      "path": "s3py/buybuild/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "s3py/buybuild/blender.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fc3acab9d0b94bf912d9b5ce191ab516c70fdeac",
+      "size": 6107,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/fc3acab9d0b94bf912d9b5ce191ab516c70fdeac"
+    },
+    {
+      "path": "s3py/buybuild/catalog.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b1db80807f96f1128043d1451e21c3383052fe42",
+      "size": 7909,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/b1db80807f96f1128043d1451e21c3383052fe42"
+    },
+    {
+      "path": "s3py/buybuild/geometry.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5fbfda96fd992d234c0a7bc92c272ad8b9a0ae3e",
+      "size": 29772,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/5fbfda96fd992d234c0a7bc92c272ad8b9a0ae3e"
+    },
+    {
+      "path": "s3py/cas",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af0cc37d922d642a33ce971ac37644c20752f0de",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/af0cc37d922d642a33ce971ac37644c20752f0de"
+    },
+    {
+      "path": "s3py/cas/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "acdd196e56fb85a3b4c573ce3256284c32546bf5",
+      "size": 610,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/acdd196e56fb85a3b4c573ce3256284c32546bf5"
+    },
+    {
+      "path": "s3py/cas/blender.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d565f7dfc0d8728a3b3148d8e88bb74fe536afab",
+      "size": 11711,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/d565f7dfc0d8728a3b3148d8e88bb74fe536afab"
+    },
+    {
+      "path": "s3py/cas/catalog.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "60eb56e9fbb112935049394311f881fa3ac03c5e",
+      "size": 17157,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/60eb56e9fbb112935049394311f881fa3ac03c5e"
+    },
+    {
+      "path": "s3py/cas/geometry.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "739dee36d496884111c523114a14a7f8416c9c18",
+      "size": 16963,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/739dee36d496884111c523114a14a7f8416c9c18"
+    },
+    {
+      "path": "s3py/core.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c2a4feb09e7a594c8f9b46f90ad34743dec5b795",
+      "size": 3582,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/c2a4feb09e7a594c8f9b46f90ad34743dec5b795"
+    },
+    {
+      "path": "s3py/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c291f053a414306a1a06d764124b969acd600831",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/c291f053a414306a1a06d764124b969acd600831"
+    },
+    {
+      "path": "s3py/data/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "s3py/data/package.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "010b544881c11b7e7342287d137b7d3f3e662018",
+      "size": 18349,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/010b544881c11b7e7342287d137b7d3f3e662018"
+    },
+    {
+      "path": "s3py/data/products.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bc481f3805fa525a3fd91c0ff9ab10699ad4806a",
+      "size": 1985,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/bc481f3805fa525a3fd91c0ff9ab10699ad4806a"
+    },
+    {
+      "path": "s3py/helpers.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "765d2de0336d75aa7da385a22bb59a56a55ad800",
+      "size": 3830,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/765d2de0336d75aa7da385a22bb59a56a55ad800"
+    },
+    {
+      "path": "s3py/io.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0d47814db46f5c1c31c5952306dbde0b3d3fa058",
+      "size": 19738,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/0d47814db46f5c1c31c5952306dbde0b3d3fa058"
+    },
+    {
+      "path": "s3py/material",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a709ce83c0eda9377e1064841b27cc3b4cce3944",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/a709ce83c0eda9377e1064841b27cc3b4cce3944"
+    },
+    {
+      "path": "s3py/material/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8d223305077940ea5ccb31df5266b8ebf797df21",
+      "size": 4314,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/8d223305077940ea5ccb31df5266b8ebf797df21"
+    },
+    {
+      "path": "s3py/material/blender.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d014402f0f0695f330ec994d136ca46c9976e7db",
+      "size": 4146,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/d014402f0f0695f330ec994d136ca46c9976e7db"
+    },
+    {
+      "path": "s3py/model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2d6a8649121f9ac7c66b5c5ef41f05f0f53f0501",
+      "url": "https://api.github.com/repos/garthand/s3py/git/trees/2d6a8649121f9ac7c66b5c5ef41f05f0f53f0501"
+    },
+    {
+      "path": "s3py/model/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "411cad036880574faea5bfce69c62c84bca61a75",
+      "size": 16551,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/411cad036880574faea5bfce69c62c84bca61a75"
+    },
+    {
+      "path": "s3py/model/blender.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "edb871f2f9ca1fbe8cd7f5fe77b1d4ddcc1b9860",
+      "size": 3325,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/edb871f2f9ca1fbe8cd7f5fe77b1d4ddcc1b9860"
+    },
+    {
+      "path": "s3py/model/geometry.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ab1442520fdc204e9658f74d1d99c9a6d3ca8c60",
+      "size": 2502,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/ab1442520fdc204e9658f74d1d99c9a6d3ca8c60"
+    },
+    {
+      "path": "s3py/model/lights.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6e52f669cc5b94f43dfa5ceb1c8d5508541a3753",
+      "size": 8477,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/6e52f669cc5b94f43dfa5ceb1c8d5508541a3753"
+    },
+    {
+      "path": "s3py/model/material.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "668abc9f9335a87544203d81e501d3a2afc7521d",
+      "size": 23890,
+      "url": "https://api.github.com/repos/garthand/s3py/git/blobs/668abc9f9335a87544203d81e501d3a2afc7521d"
+    }
+  ],
+  "truncated": false
+}

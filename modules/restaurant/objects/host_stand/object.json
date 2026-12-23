@@ -1,0 +1,71 @@
+{
+  "label": "HostStand",
+  "folder": "modules/restaurant/objects/host_stand",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs",
+    "modules/restaurant/objects/host_stand/scripts/RestaurantHostDuty.cs",
+    "modules/restaurant/objects/host_stand/scripts/RestaurantHostStand.cs",
+    "modules/restaurant/objects/host_stand/scripts/RestaurantReception.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:EBEBAD3B43F2EE7D",
+      "category": "textures/diffuse",
+      "sha256": "d3d9f8ee7d0f64d94b36fd0b0cc29ac5ca46f4d7ff57d4518f0fc37635d282e6",
+      "package_source": "resources/generated/restaurant/restaurant_models/HostStand.dds"
+    },
+    {
+      "tgi": "01661233:18000001:C42B9AA6FEFC4903",
+      "category": "models/render",
+      "sha256": "cef3321450d69bc967fdd1dd03236721b9273748e0ee7d1040171db0d0c87c2c",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/HostStand_C42B9AA6FEFC4903.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C42B9AA6FEFC4903",
+      "category": "models/render",
+      "sha256": "80343b655859d81d0b833cc8751b2b11083170b6b41d525f89f89348c96406ba",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/HostStand_C42B9AA6FEFC4903.mlod"
+    },
+    {
+      "tgi": "736884F1:18000001:C42B9AA6FEFC4903",
+      "category": "models/references",
+      "sha256": "a9ed81f2891b581d2f804043ec778ab869c707b0e311ff1768251fd57ec9527b",
+      "package_source": "resources/generated/restaurant/restaurant_models/HostStand.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:C42B9AA6FEFC4903",
+      "category": "models/rig",
+      "sha256": "9d941e7238054280d33325f380f0e80a8bdd6d2e7e8b5a3ba54846b67251fe95",
+      "package_source": "resources/generated/restaurant/restaurant_models/HostStand.rig"
+    },
+    {
+      "tgi": "D382BF57:00000000:7802B78172D898A6",
+      "category": "models/placement",
+      "sha256": "bdf3376070490a84ff89d636555a3d8a1ee44b1c992024e991c3fe5d1ef57177",
+      "package_source": "resources/generated/restaurant/restaurant_models/HostStand.footprint1.ftpt"
+    },
+    {
+      "tgi": "D382BF57:00000000:7802B78172D898A7",
+      "category": "models/placement",
+      "sha256": "73046c664f063cb5ffc80993ff78e393f53c30b0f08ceb4c05893ada0657ea76",
+      "package_source": "resources/generated/restaurant/restaurant_models/HostStand.footprint0.ftpt"
+    },
+    {
+      "tgi": "319E4F1D:00000000:508CDBFFD6146595",
+      "category": "catalog/definitions",
+      "sha256": "b6030efb0798ee8d16f866a6e661875895bd31b86e2fc690e95df2b7b4346cdc",
+      "package_source": "resources/generated/restaurant/restaurant/HostStand.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:508CDBFFD614659A",
+      "category": "catalog/bindings",
+      "sha256": "a7a209afd28fe2b687ac06c39194e523cb01966bd603eb594e89d936d4220bc2",
+      "package_source": "resources/generated/restaurant/restaurant/HostStand.objk"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_models"
+}

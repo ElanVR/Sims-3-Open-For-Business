@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/decra_chill/revisions/0.25.1",
+    "manifest": "modules/retail/objects/decra_chill/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:75B2671C485BC1D9",
+      "file": "assets/DecraChill_0333406C_00000000_75B2671C485BC1D9.xml",
+      "sha256": "691362d616c0eff4828a5396fc7a16d30945f22677898cd003b70f59abc0f059"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E6B9B62C776E6C61",
+      "file": "assets/DecraChill_319E4F1D_00000000_E6B9B62C776E6C61.objd",
+      "sha256": "3b565d7ebc8279bbc8e992fd40086ef2db83cd524db6b1b6d73f4daf08736687"
+    },
+    {
+      "tgi": "033A1435:03F979FF:B3252484E028DD3A",
+      "file": "assets/DecraChill_033A1435_03F979FF_B3252484E028DD3A.txtc",
+      "sha256": "7a44d0f7c82730633097af8e0f341485411fc469cf8f9f949d4995534d91265f"
+    },
+    {
+      "tgi": "033A1435:03F979FF:B1738DCAF1E76491",
+      "file": "assets/DecraChill_033A1435_03F979FF_B1738DCAF1E76491.txtc",
+      "sha256": "7a44d0f7c82730633097af8e0f341485411fc469cf8f9f949d4995534d91265f"
+    },
+    {
+      "tgi": "0341ACC9:03F979FF:8F5963AB5263D306",
+      "file": "assets/DecraChill_0341ACC9_03F979FF_8F5963AB5263D306.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

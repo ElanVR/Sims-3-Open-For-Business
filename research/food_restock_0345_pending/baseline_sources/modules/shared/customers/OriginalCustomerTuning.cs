@@ -1,0 +1,45 @@
+// Numeric tuning extracted from local EP9 Lua; regenerate with reconstruct_customer_rules.py.
+namespace Elanvr.OpenForBusiness { public static class OriginalCustomerTuning {
+public static readonly double[] ProfitPercentages={-32000d,-100d,-50d,-30d,-10d,10d,25d,40d,55d,70d,85d,100d,200d,300d,1000000000d};
+public static readonly double[] BaseInterests={75d,75d,50d,45d,40d,35d,30d,20d,10d,2d,1d,1d,1d,1d,1d};
+public static readonly double[] InterestMod={9d,8d,6d,5d,4d,3d,2d,0d,-1d,-3d,-5d,-8d,-12d,-15d,-15d};
+public static readonly double[] PercentAdModifier={2d,1.8d,1.6000000000000001d,1.3999999999999999d,1.2d,1d,0.90000000000000002d,0.80000000000000004d,0.70000000000000007d,0.60000000000000009d,0.5d,0.40000000000000002d,0.30000000000000004d,0.20000000000000001d,0.10000000000000001d};
+public static readonly double[] SaleAmount={-32000d,0d,50d,200d,500d,1000d,1500d,2000d,5000d,10000d,20000d,100000d,1000000000d};
+public static readonly double[] InterestModify={0d,0d,0d,-5d,-5d,-10d,-20d,-35d,-60d,-90d,-120d,-200d,-500d};
+public static readonly double[] RandomInterestVals={10d,10d,10d,10d,10d,10d,10d,10d,10d,10d,10d,10d,10d};
+public static readonly double[] SocialModifier={120d,100d,100d,100d,100d,90d,85d,80d,75d,50d,30d,10d,10d};
+public static readonly double[] PriceAdModifier={1d,1d,1d,1d,1d,1d,1d,1d,1d,1d,1d,1d,1d};
+public static readonly double[] TimeSpent={0d,2d,5d,10d,20d,30d,40d,50d,60d};
+public static readonly double[] TimeModifier={0d,0d,0d,0d,0d,0d,0d,0d,0d};
+public static readonly double[] CustomerLoyalty={-32000d,-950d,-700d,-450d,-250d,-100d,0d,100d,250d,450d,700d,950d,1000d,10000d,32000d};
+public static readonly double[] CustomerLoyaltyBonus={-75d,-75d,-50d,-25d,-10d,-5d,0d,5d,10d,15d,20d,25d,25d,25d,25d};
+public static readonly double[] CustomerLoyaltyMod={-10d,-5d,-2d,-1d,-1d,-1d,0d,1d,2d,3d,4d,7d,12d,14d,16d};
+public static readonly double[] CurrentCrapScore={-32000d,0d,10d,50d,32000d};
+public static readonly double[] CurrentCrapScoreBonus={-50d,0d,-10d,-50d,-50d};
+public static readonly double[] CurrentCrapScoreMod={-5d,0d,-30d,-40d,-50d};
+public static readonly double[] ShoppingMotive={-32000d,-100d,-100d,-100d,-80d,-60d,-40d,-20d,0d,20d,40d,60d,80d,100d,32000d};
+public static readonly double[] ShoppingMotiveBonus={15d,15d,15d,15d,10d,7d,5d,2d,0d,-20d,-40d,-60d,-80d,-100d,-100d};
+public static readonly double[] ShoppingMotiveMod={3d,3d,2d,2d,2d,1d,0d,-2d,-4d,-8d,-10d,-15d,-20d,-25d,-25d};
+public static readonly double[] HungerMotive={-32000d,-100d,-100d,-100d,-80d,-60d,-40d,-20d,0d,20d,40d,60d,80d,100d,32000d};
+public static readonly double[] HungerMotiveBonus={15d,45d,45d,45d,40d,35d,30d,25d,15d,10d,5d,-10d,-30d,-50d,-100d};
+public static readonly double[] HungerMotiveMod={5d,5d,5d,5d,5d,4d,3d,2d,1d,0d,-1d,-2d,-4d,-5d,-25d};
+public const double ReviewModGood=15d;
+public const double ReviewModBad=-15d;
+public const double BestOfBestOfBest=15d;
+public static readonly double[] FullSaleAmount={-32000d,0d,50d,200d,500d,1000d,1500d,2000d,5000d,10000d,20000d,100000d,1000000000d};
+public static readonly double[] ShoppingFulfilled={0d,1d,15d,25d,40d,60d,70d,100d,120d,180d,200d,200d,200d};
+public static readonly double[] SocialSTRGains={-32000d,-10d,-5d,-2d,0d,2d,4d,6d,8d,10d,32000d};
+public static readonly double[] SocialBuyBarGains={-50d,-40d,-20d,-10d,0d,2d,4d,6d,8d,10d,10d};
+public static readonly double[] ProfitPercentForLoyalty={-32000d,-80d,-40d,-10d,15d,25d,35d,60d,110d,200d,32000d};
+public static readonly double[] ProfitPercentLoyaltyGain={50d,50d,40d,30d,25d,20d,5d,-5d,-20d,-40d,-50d};
+public static readonly double[] MotiveProfitPercentages={-32000d,-100d,-50d,-30d,-10d,10d,25d,40d,55d,70d,85d,100d,200d,300d,1000000000d};
+public static readonly double[] ShoppingMotiveTuningOnPurchase={0d,1d,15d,25d,40d,50d,55d,60d,70d,80d,90d,100d,120d,140d,150d};
+public static readonly double[] ShoppingMotiveTuningOnDecision={0d,1d,15d,25d,40d,50d,55d,60d,70d,80d,90d,100d,120d,140d,150d};
+public static readonly double[] ratingHygiene={0.010000000000000002d,0.010000000000000002d,0.010000000000000002d,0.030000000000000006d,0.040000000000000008d,0.060000000000000012d,0.080000000000000016d,0.10000000000000001d,0.30000000000000004d,0.5d};
+public static readonly double[] ratingComfort={0.010000000000000002d,0.040000000000000008d,0.05000000000000001d,0.070000000000000007d,0.10000000000000001d,0.20000000000000001d,0.30000000000000004d,0.5d,0.70000000000000007d,1d};
+public static readonly double[] ratingBladder={0.010000000000000002d,0.030000000000000006d,0.05000000000000001d,0.070000000000000007d,0.080000000000000016d,0.10000000000000001d,0.15000000000000002d,0.18000000000000002d,0.20000000000000001d,0.30000000000000004d};
+public static readonly double[] ratingEnergy={0.030000000000000006d,0.040000000000000008d,0.05000000000000001d,0.070000000000000007d,0.080000000000000016d,0.10000000000000001d,0.12000000000000001d,0.15000000000000002d,0.19000000000000003d,0.22000000000000003d};
+public static readonly double[] ratingRoom={0.030000000000000006d,0.060000000000000012d,0.090000000000000024d,0.12000000000000001d,0.15000000000000002d,0.19000000000000003d,0.20000000000000001d,0.25d,0.35000000000000003d,0.5d};
+public static readonly double[] ratingHunger={0.05000000000000001d,0.05000000000000001d,0.05000000000000001d,0.05000000000000001d,0.05000000000000001d,0.05000000000000001d,0.10000000000000001d,0.10000000000000001d,0.10000000000000001d,0.15000000000000002d};
+public static readonly double[] ratingFun={0.15000000000000002d,0.17000000000000001d,0.20000000000000001d,0.25d,0.5d,0.75000000000000011d,1d,2d,2.5d,3d};
+}}

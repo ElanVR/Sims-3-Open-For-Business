@@ -1,0 +1,135 @@
+{
+  "label": "TicketScreenstate3",
+  "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate3",
+  "business": "ticket_venues",
+  "script_class": "CommercialProp",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs",
+    "modules/ticket_venues/logic/TicketAdmission.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:016D842893392C1B",
+      "category": "textures/diffuse",
+      "sha256": "4254cf1463d688f6cf3afbfe7fada492e32bc4dfbee74aecbb7c23a293bece8b",
+      "package_source": "resources/generated/overlays/catalog_repairs/TicketScreenstate3.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:162796909694B9E9",
+      "category": "textures/diffuse",
+      "sha256": "839b71753efe0f4fd3350d0a43c7922647563b69dca020c738a40b3aa79e619d",
+      "package_source": "resources/generated/overlays/catalog_repairs/TicketScreenstate3.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:32EF009C03B5E734",
+      "category": "textures/diffuse",
+      "sha256": "826abbbcb025adbedc2b1405eefb8156cf8d05a47747e33f6b6ea517ab10ca81",
+      "package_source": "resources/generated/overlays/catalog_repairs/TicketScreenstate2.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:59BF0AB3D2AF67E1",
+      "category": "textures/specular",
+      "sha256": "e01b5bc242f048f29403a42bcfd19849844c54d74bf51ed8cfaa6c2c76fd1f13",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_59BF0AB3D2AF67E1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:A08CAECFF32A6FAA",
+      "category": "textures/diffuse",
+      "sha256": "8948453d95e422562be1835954ab14f5810fbbc19ee3e4725af266f93feab361",
+      "package_source": "resources/generated/overlays/catalog_repairs/TicketScreenstate3.swatch2.dds"
+    },
+    {
+      "tgi": "01661233:18000001:933EE29B34354296",
+      "category": "models/render",
+      "sha256": "54941ed61c32a19b7a8e0235412f81dac2ab4a44cae472b4cf10dbd744bcac24",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenstate3.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:933EE29B34354296",
+      "category": "models/render",
+      "sha256": "15b6330e641ac90e790e82f46f58d75a9569943872ffec9f02874b48c9ec0a27",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenstate3.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:1266DAE262273819",
+      "category": "catalog/bindings",
+      "sha256": "5db57275bb62b5864346118836c1dd551c73597b23acccdeca16dec4ca2364ed",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenstate3.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:11CD100D81A03C6E",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:1266DAE262273816",
+      "category": "catalog/definitions",
+      "sha256": "7429267ef7428fd3fae0c1e6d0bfba840764632d8e541e90d4ec55afa0d916ee",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/TicketScreenstate3.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:933EE29B34354296",
+      "category": "models/references",
+      "sha256": "9f0685e5f0a2ec2c69a8267dc506bd97207483486f7d62438d58167c325c556c",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenstate3.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:933EE29B34354296",
+      "category": "models/rig",
+      "sha256": "fc078561326a20236dbe4f6db44a875cc65664b3b8d735aa8dcfacc8dd2ca880",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenstate3.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:D9760D962C2D12EA",
+      "category": "models/placement",
+      "sha256": "8e0a04b9c947a192dc2dee6f98d0847fcebe00587830d12793e2cae297f9bff3",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenstate3.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:19A9543A43AF4264",
+      "category": "models/placement",
+      "sha256": "a1694a5d77cc0885fea3aaced3f86a0c6f1e01fb8fa7e60b9307a2edf0d675a4",
+      "package_source": "resources/generated/retail/commercial_objects/TicketScreenstate3.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "32EF009C03B5E734",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "bandatron_screen_off"
+      },
+      "diffuse_texture": "016D842893392C1B",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "bandatron_screen_state1"
+      },
+      "diffuse_texture": "A08CAECFF32A6FAA",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "bandatron_screen_state2"
+      },
+      "diffuse_texture": "162796909694B9E9",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate3/revisions/0.25.2",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate3/revisions/0.25.2/manifest.json"
+  }
+}

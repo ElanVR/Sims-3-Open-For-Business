@@ -1,0 +1,29 @@
+{
+  "component": "employees/hiring",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/employees/hiring/layouts/packaged/Elanvr.OpenForBusiness.Hire.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Hire.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "2ece576ddb6b099aac8264e7a169a3d7381f96a378822112b1768498d3fa27e1",
+      "tgi": "025C95B6:00000000:0A44DEAB6CD7ED1A",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/employees/hiring/layouts/source/Elanvr.OpenForBusiness.Hire.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Hire.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "employees/hiring"
+      ],
+      "sha256": "2ece576ddb6b099aac8264e7a169a3d7381f96a378822112b1768498d3fa27e1",
+      "legacy": "assets/Elanvr.OpenForBusiness.Hire.xml"
+    }
+  ]
+}

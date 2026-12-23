@@ -1,0 +1,47 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.rig",
+      "sha256": "d90874a49b88806677f83ebe0887a430c1fa141f486e409f7f2e2b6f10b8ca8f"
+    },
+    {
+      "tgi": "01661233:18000001:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.modl",
+      "sha256": "66095d813b10bf41e051a8b857cf22455d429bb4f87af33979a3c43faa6c6b73"
+    },
+    {
+      "tgi": "01D10F34:18000000:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.mlod",
+      "sha256": "d5e00787b56148eac28c33f580108d61dab00d7fe8d3a60b3a1bbb2801182941"
+    },
+    {
+      "tgi": "D382BF57:00000000:D3D9DF1E8C66CB95",
+      "file": "assets/FoodTemple.ftpt",
+      "sha256": "c257c21ea0a66641e8c0b1ceadee0f0ec0bc4bdbd520a59adadd1f1a05738635"
+    },
+    {
+      "tgi": "D3044521:00000000:1A62CB66E92C33FB",
+      "file": "assets/FoodTemple.rslt",
+      "sha256": "aad6ff1080f5e7ee12acba054e8fcb1667b914832d46053b3a1104641c219e28"
+    },
+    {
+      "tgi": "736884F1:18000001:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.vpxy",
+      "sha256": "d7362805c3e4db295ea8213f4eaa7b06687bb229f9262453c74a845819e48183"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1D588C733C41F9B3",
+      "file": "assets/o_elanvrOFB_food_freezer_a.clip",
+      "sha256": "f4aa5a8ac4d50b475712e474b1527befeb5037d572c60b29ba3b2a43d3edf47a"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1D588C733C41F9B1",
+      "file": "assets/o_elanvrOFB_food_freezer_c.clip",
+      "sha256": "8728f28d18bc2a37d0b0550b92033403f634e9eb771fb3455b579d6e2b489637"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

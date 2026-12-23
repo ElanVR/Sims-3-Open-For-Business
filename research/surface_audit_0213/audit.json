@@ -1,0 +1,2306 @@
+{
+  "package": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.21.2\\Elanvr_OpenForBusiness_TS3.package",
+  "package_sha256": "1921ccfba64566da28e1a287fce1ac1734f8e9e182bb91b57c2e01de64a6a5b2",
+  "all_subsets": [
+    {
+      "label": "JustShelves",
+      "subset": "surface",
+      "material": "displayshelfintl_surface_redgloss",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displayshelfintl-surface-redgloss",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "JustShelvesInside",
+      "subset": "surface",
+      "material": "displayshelfintl_surface_redgloss",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displayshelfintl-surface-redgloss",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "JustShelvesOutside",
+      "subset": "surface",
+      "material": "displayshelfintl_surface_redgloss",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displayshelfintl-surface-redgloss",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Roedisplay",
+      "subset": "surface",
+      "material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycaseshelvingflooreuro-1and1a",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "RoedisplayInside",
+      "subset": "surface",
+      "material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycaseshelvingflooreuro-1and1a",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "RoedisplayOutside",
+      "subset": "surface",
+      "material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycaseshelvingflooreuro-1and1a",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "DecraChill",
+      "subset": "surface",
+      "material": "displaycaserefrigerator_surface_medium",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "displaycaserefrigerator-medium",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "DecraChill",
+      "subset": "displaycaserefrigerator_metal",
+      "material": "displaycaserefrigerator_metal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "displaycaserefrigerator-metal-metal",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "DecraChill",
+      "subset": "displaycaserefrigerator_glass1",
+      "material": "displaycaserefrigerator_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.77,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "DecraChill",
+      "subset": "displaycaserefrigerator_glass",
+      "material": "displaycaserefrigerator_glass",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.45,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "SquatPedestal",
+      "subset": "pedestal",
+      "material": "displaypedestalintl_pedestal_redgloss",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaypedestalintl-pedestal-redgloss",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "QuickDisplay",
+      "subset": "colors",
+      "material": "displaypedestalshorteuro_colors_ep2darkred",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaypedestalshorteuro-ep2darkred",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "StockStackCube",
+      "subset": "surface",
+      "material": "displaycasecubestackable_surface_yellow",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycasecubestackable-yellow",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Magisplay",
+      "subset": "displaycasecounter_glass",
+      "material": "displaycasecounter_glass",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.53,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "material": "fooddisplayproduce_wood_yellowad",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayproduce-yellowad",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "material": "fooddisplayproduce_wood_yellowad",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayproduce-yellowad",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodShrine",
+      "subset": "frame",
+      "material": "fooddisplayfreezercase_frame_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-yellow",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodShrine",
+      "subset": "fooddisplayfreezercaseempty_glass",
+      "material": "fooddisplayfreezercaseempty_glass",
+      "blend": "blend",
+      "alpha_multiplier": 0.5,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-gray",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodShrine",
+      "subset": "body",
+      "material": "fooddisplayfreezercase_body_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodTemple",
+      "subset": "frame",
+      "material": "fooddisplayfreezercase_frame_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-yellow",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodTemple",
+      "subset": "fooddisplayfreezercasealternateempty_glass",
+      "material": "fooddisplayfreezercasealternateempty_glass",
+      "blend": "blend",
+      "alpha_multiplier": 0.5,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-gray",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "FoodTemple",
+      "subset": "body",
+      "material": "fooddisplayfreezercase_body_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezercase-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "PoleAir",
+      "subset": "fooddisplayfreezerbinempty_glass",
+      "material": "fooddisplayfreezerbinempty_glass",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezerbin-frame-tan",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "PoleAir",
+      "subset": "fooddisplayfreezerbinempty_metal",
+      "material": "fooddisplayfreezerbinempty_metal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezerbinempty-metal-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "PoleAir",
+      "subset": "frame",
+      "material": "fooddisplayfreezerbin_frame_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "fooddisplayfreezerbin-frame-orange",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "counterfinish",
+      "material": "counterclub_counterfinish_mahog_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-mahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "material": "counterclub_countertop_concrete_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-brwnmahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countercommercialloft_stuff",
+      "material": "countercommercialloft_stuff",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-accessories-stuff",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "counterfinish",
+      "material": "counterclub_counterfinish_mahog_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-mahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "material": "counterclub_countertop_concrete_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-brwnmahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countercommercialloft_stuff",
+      "material": "countercommercialloft_stuff",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-accessories-stuff",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "counterfinish",
+      "material": "counterclub_counterfinish_mahog_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-mahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "material": "counterclub_countertop_concrete_clean",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "counterclub-brwnmahog-clean",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounter",
+      "subset": "counterfinish",
+      "material": "countercommercialloft_counterfinish_green",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounter",
+      "subset": "countertop",
+      "material": "countercommercialloft_countertop_butcherblock",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounter",
+      "subset": "countercommercialloft_stuff",
+      "material": "countercommercialloft_stuff",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-accessories-stuff",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounterTop",
+      "subset": "counterfinish",
+      "material": "countercommercialloft_counterfinish_green",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounterTop",
+      "subset": "countertop",
+      "material": "countercommercialloft_countertop_butcherblock",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-green",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounterTop",
+      "subset": "countercommercialloft_stuff",
+      "material": "countercommercialloft_stuff",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-accessories-stuff",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounterCorner",
+      "subset": "counterfinish",
+      "material": "countercommercialloft_counterfinish_yellow",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-yellow",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "LoftCounterCorner",
+      "subset": "countertop",
+      "material": "countercommercialloft_countertop_orange",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "countercommercialloft-surfaces-yellow",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketMachine",
+      "subset": "glass",
+      "material": "bandatron_glass_lit",
+      "blend": "additive",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-glass-lit",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketMachine",
+      "subset": "surfacemetal",
+      "material": "bandatron_surfacemetal_charcoal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-surfacemetal-charcoal",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketMachine",
+      "subset": "surface",
+      "material": "bandatron_surface_charcoal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-surface-charcoal",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketScreenoff",
+      "subset": "screen",
+      "material": "bandatron_screen_off",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-display-off",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketScreenstate1",
+      "subset": "screen",
+      "material": "bandatron_screen_state1",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-display-state1",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketScreenstate2",
+      "subset": "screen",
+      "material": "bandatron_screen_state2",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-display-state2",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "TicketScreenstate3",
+      "subset": "screen",
+      "material": "bandatron_screen_state3",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "bandatron-display-state3",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Ticket",
+      "subset": "accessorybandatronticket_surface",
+      "material": "accessorybandatronticket_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "accessorybandatronticket-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "CarDisplay",
+      "subset": "displaycarrotating_onyx",
+      "material": "displaycarrotating_onyx",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycarrotating-metal",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "CarDisplay",
+      "subset": "glow",
+      "material": "displaycarrotating_glow_on",
+      "blend": "blend",
+      "alpha_multiplier": 0.2,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycarrotatinglights-lighton",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "CarDisplay",
+      "subset": "displaycarrotating_chrome",
+      "material": "displaycarrotating_chrome",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycarrotating-metal",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "CarDisplay",
+      "subset": "bulb",
+      "material": "displaycarrotating_bulb_off",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "displaycarrotatinglights-lightoff",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ProduceMarketSign",
+      "subset": "signgrocery_maintexture",
+      "material": "signgrocery_maintexture",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signgrocery-littexture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ProduceMarketSign",
+      "subset": "signilluminated",
+      "material": "signgrocery_maintexture",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signgrocery-littexture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ProduceMarketSignOff",
+      "subset": "signgrocery_maintexture",
+      "material": "signgrocery_maintexture",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signgrocery-littexture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ProduceMarketSignOff",
+      "subset": "signilluminated",
+      "material": "signgrocery_null",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.0,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "SynapseSign",
+      "subset": "controller",
+      "material": "signvideogame_controller_unlit",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signvideogame-signunlit",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "SynapseSign",
+      "subset": "controllerlight",
+      "material": "signvideogame_controller_pulsinglighton",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "pulsingredlight",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "SynapseSignOff",
+      "subset": "controller",
+      "material": "signvideogame_controller_unlit",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signvideogame-signunlit",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "SynapseSignOff",
+      "subset": "controllerlight",
+      "material": "signvideogame_controller_pulsinglightoff",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClothingSaleSign",
+      "subset": "signclothing_metal",
+      "material": "signclothing_metal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signclothing-texture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClothingSaleSign",
+      "subset": "shirt",
+      "material": "signclothing_shirt_unlit",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signclothing-texture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClothingSaleSignOff",
+      "subset": "signclothing_metal",
+      "material": "signclothing_metal",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signclothing-texture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "ClothingSaleSignOff",
+      "subset": "shirt",
+      "material": "signclothing_shirt_unlit",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "signclothing-texture",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning000",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning000",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning001",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning001",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning002",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning002",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning003",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning003",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning004",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning004",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning005",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning005",
+      "subset": "awningintlhcappole_glass1",
+      "material": "awningintlhcappole_glass1",
+      "blend": "blend",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 0.35,
+      "texture": null,
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning006",
+      "subset": "awningintlhcappole_awning",
+      "material": "awningintlhcappole_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningintl-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning007",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning008",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning009",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning010",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning011",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning012",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning013",
+      "subset": "awningroundbluestripeshcross_awning",
+      "material": "awningroundbluestripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbluestripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning014",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning015",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning016",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning017",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning018",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning019",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning020",
+      "subset": "awningroundbrassbluehcross_awning",
+      "material": "awningroundbrassbluehcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundbrassblue-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning021",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning022",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning023",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning024",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning025",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning026",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning027",
+      "subset": "awningroundcreamgreenhcross_awning",
+      "material": "awningroundcreamgreenhcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundcreamgreen-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning028",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning029",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning030",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning031",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning032",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning033",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning034",
+      "subset": "awningroundgreenstripeshcross_awning",
+      "material": "awningroundgreenstripeshcross_awning",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningroundgreenstripes-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning035",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning036",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning037",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning038",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning039",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning040",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning041",
+      "subset": "awningslantbluehcross_surface",
+      "material": "awningslantbluehcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantblue-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning042",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning043",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning044",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning045",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning046",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning047",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning048",
+      "subset": "awningslantbluestripeshcross_surface",
+      "material": "awningslantbluestripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantbluestripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning049",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning050",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning051",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning052",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning053",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning054",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning055",
+      "subset": "awningslantredhcross_surface",
+      "material": "awningslantredhcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantred-awning-surface",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning056",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning057",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning058",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning059",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning060",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning061",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning062",
+      "subset": "awningslantredstripeshcross_surface",
+      "material": "awningslantredstripeshcross_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "1",
+      "uniform_alpha": 1.0,
+      "texture": "awningslantredstripes-awning-stripes",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning063",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning064",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning065",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning066",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning067",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning068",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning069",
+      "subset": "awningstorybookmidashcap_surface",
+      "material": "awningstorybookmidashcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookmidas-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning070",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning071",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning072",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning073",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning074",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning075",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning076",
+      "subset": "awningstorybookpurplehcap_surface",
+      "material": "awningstorybookpurplehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookpurple-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning077",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning078",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning079",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning080",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning081",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning082",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning083",
+      "subset": "awningstorybookrosehcap_surface",
+      "material": "awningstorybookrosehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookrose-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning084",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning085",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning086",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning087",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning088",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning089",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    },
+    {
+      "label": "Awning090",
+      "subset": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "blend": "none",
+      "alpha_multiplier": 1.0,
+      "alpha_test": "0",
+      "uniform_alpha": 1.0,
+      "texture": "awningstorybookwhite-storybook",
+      "alpha_replicate": "0"
+    }
+  ],
+  "focused_sampling": [
+    {
+      "label": "JustShelves",
+      "groups": [
+        {
+          "subset": "surface",
+          "material": "displayshelfintl_surface_redgloss",
+          "original_shape_assignments": [
+            {
+              "resource": "displayshelfintl_root_rot_shpe",
+              "material": "displayshelfintl_surface_redgloss"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5259279403712078e-05,
+          "samples": 1284,
+          "sample_rgb_abs_mean": 1.3382658359293873,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            512,
+            512
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "JustShelvesInside",
+      "groups": [
+        {
+          "subset": "surface",
+          "material": "displayshelfintl_surface_redgloss",
+          "original_shape_assignments": [
+            {
+              "resource": "displayshelfintlcorner_root_rot_shpe",
+              "material": "displayshelfintl_surface_redgloss"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5258531555151222e-05,
+          "samples": 1480,
+          "sample_rgb_abs_mean": 1.3677927927927929,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            512,
+            512
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "JustShelvesOutside",
+      "groups": [
+        {
+          "subset": "surface",
+          "material": "displayshelfintl_surface_redgloss",
+          "original_shape_assignments": [
+            {
+              "resource": "displayshelfintlconvexcorner_root_rot_shpe",
+              "material": "displayshelfintl_surface_redgloss"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5093436126711879e-05,
+          "samples": 1228,
+          "sample_rgb_abs_mean": 1.3545059717698154,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            512,
+            512
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "DecraChill",
+      "groups": [
+        {
+          "subset": "surface",
+          "material": "displaycaserefrigerator_surface_medium",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycaserefrigerator_root_rot_shpe",
+              "material": "displaycaserefrigerator_surface_medium"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5227152544976252e-05,
+          "samples": 166,
+          "sample_rgb_abs_mean": 0.24497991967871485,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "displaycaserefrigerator_metal",
+          "material": "displaycaserefrigerator_metal",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycaserefrigerator_root_rot_shpe",
+              "material": "displaycaserefrigerator_metal"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5259170013437462e-05,
+          "samples": 426,
+          "sample_rgb_abs_mean": 0.9773082942097027,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "displaycaserefrigerator_glass1",
+          "material": "displaycaserefrigerator_glass1",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycaserefrigerator_root_rot_shpe",
+              "material": "displaycaserefrigerator_glass1"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.4650000000004937e-05,
+          "samples": 72,
+          "sample_rgb_abs_mean": 0.3333333333333333,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 196,
+          "original_alpha_max": 196,
+          "texture_size": [
+            16,
+            16
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "displaycaserefrigerator_glass",
+          "material": "displaycaserefrigerator_glass",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycaserefrigerator_root_rot_shpe",
+              "material": "displaycaserefrigerator_glass"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.3950000000040319e-05,
+          "samples": 50,
+          "sample_rgb_abs_mean": 2.3333333333333335,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 115,
+          "original_alpha_max": 115,
+          "texture_size": [
+            16,
+            16
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "SquatPedestal",
+      "groups": [
+        {
+          "subset": "pedestal",
+          "material": "displaypedestalintl_pedestal_redgloss",
+          "original_shape_assignments": [
+            {
+              "resource": "displaypedestalintl_root_rot_shpe",
+              "material": "displaypedestalintl_pedestal_redgloss"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.4680520820598009e-05,
+          "samples": 560,
+          "sample_rgb_abs_mean": 1.8095238095238095,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            128,
+            128
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "QuickDisplay",
+      "groups": [
+        {
+          "subset": "colors",
+          "material": "displaypedestalshorteuro_colors_ep2darkred",
+          "original_shape_assignments": [
+            {
+              "resource": "displaypedestalshorteuro_root_rot_shpe",
+              "material": "displaypedestalshorteuro_colors_ep2darkred"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5243431396486096e-05,
+          "samples": 998,
+          "sample_rgb_abs_mean": 0.5871743486973948,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "StockStackCube",
+      "groups": [
+        {
+          "subset": "surface",
+          "material": "displaycasecubestackable_surface_yellow",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycasecubestackable_root_rot_shpe",
+              "material": "displaycasecubestackable_surface_yellow"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5229873779297465e-05,
+          "samples": 554,
+          "sample_rgb_abs_mean": 2.3080625752105894,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 255,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            512
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "Magisplay",
+      "groups": [
+        {
+          "subset": "displaycasecounter_glass",
+          "material": "displaycasecounter_glass",
+          "original_shape_assignments": [
+            {
+              "resource": "displaycasecountercommercial_root_rot_shpe",
+              "material": "displaycasecounter_glass"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5027373912818165e-05,
+          "samples": 548,
+          "sample_rgb_abs_mean": 1.3333333333333333,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 135,
+          "original_alpha_max": 135,
+          "texture_size": [
+            16,
+            16
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "FoodShrine",
+      "groups": [
+        {
+          "subset": "frame",
+          "material": "fooddisplayfreezercase_frame_orange",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercaseempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercase_frame_orange"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5154161293023938e-05,
+          "samples": 158,
+          "sample_rgb_abs_mean": 2.428270042194093,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 34,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "fooddisplayfreezercaseempty_glass",
+          "material": "fooddisplayfreezercaseempty_glass",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercaseempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercaseempty_glass"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.3522756326295182e-05,
+          "samples": 16,
+          "sample_rgb_abs_mean": 0.25,
+          "sample_alpha_abs_mean": 1.5,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 0.5
+        },
+        {
+          "subset": "body",
+          "material": "fooddisplayfreezercase_body_orange",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercaseempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercase_body_orange"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5229642486569439e-05,
+          "samples": 210,
+          "sample_rgb_abs_mean": 1.692063492063492,
+          "sample_alpha_abs_mean": 0.02857142857142857,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "FoodTemple",
+      "groups": [
+        {
+          "subset": "frame",
+          "material": "fooddisplayfreezercase_frame_orange",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercasealternateempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercase_frame_orange"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5154161293023938e-05,
+          "samples": 158,
+          "sample_rgb_abs_mean": 2.428270042194093,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 34,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "fooddisplayfreezercasealternateempty_glass",
+          "material": "fooddisplayfreezercasealternateempty_glass",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercasealternateempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercasealternateempty_glass"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.3522756326295182e-05,
+          "samples": 16,
+          "sample_rgb_abs_mean": 0.25,
+          "sample_alpha_abs_mean": 1.5,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 0.5
+        },
+        {
+          "subset": "body",
+          "material": "fooddisplayfreezercase_body_orange",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezercasealternateempty_fooddisplayfridge_shpe",
+              "material": "fooddisplayfreezercase_body_orange"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5229642486569439e-05,
+          "samples": 210,
+          "sample_rgb_abs_mean": 1.692063492063492,
+          "sample_alpha_abs_mean": 0.02857142857142857,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            256,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "label": "PoleAir",
+      "groups": [
+        {
+          "subset": "fooddisplayfreezerbinempty_glass",
+          "material": "fooddisplayfreezerbinempty_glass",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezerbinempty_fooddisplaylow_shpe",
+              "material": "fooddisplayfreezerbinempty_glass"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 9.035667584228468e-06,
+          "samples": 32,
+          "sample_rgb_abs_mean": 2.6979166666666665,
+          "sample_alpha_abs_mean": 1.3125,
+          "original_alpha_min": 68,
+          "original_alpha_max": 255,
+          "texture_size": [
+            512,
+            128
+          ],
+          "blend": "blend",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "fooddisplayfreezerbinempty_metal",
+          "material": "fooddisplayfreezerbinempty_metal",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezerbinempty_fooddisplaylow_shpe",
+              "material": "fooddisplayfreezerbinempty_metal"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5164368228910707e-05,
+          "samples": 104,
+          "sample_rgb_abs_mean": 0.21153846153846154,
+          "sample_alpha_abs_mean": 0.38461538461538464,
+          "original_alpha_min": 0,
+          "original_alpha_max": 255,
+          "texture_size": [
+            128,
+            256
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        },
+        {
+          "subset": "frame",
+          "material": "fooddisplayfreezerbin_frame_orange",
+          "original_shape_assignments": [
+            {
+              "resource": "fooddisplayfreezerbinempty_fooddisplaylow_shpe",
+              "material": "fooddisplayfreezerbin_frame_orange"
+            }
+          ],
+          "original_uv_error": 0.0,
+          "serialized_atlas_uv_error": 1.5259921951296662e-05,
+          "samples": 936,
+          "sample_rgb_abs_mean": 0.05128205128205128,
+          "sample_alpha_abs_mean": 0.0,
+          "original_alpha_min": 68,
+          "original_alpha_max": 255,
+          "texture_size": [
+            512,
+            128
+          ],
+          "blend": "none",
+          "alpha_multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "native_game_executed": false
+}

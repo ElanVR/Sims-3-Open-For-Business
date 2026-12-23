@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.dds binary
+*.png binary
+*.jpg binary
+*.psd binary
+*.clip binary
+*.bin binary
+*.dll binary
+*.exe binary
+*.nupkg binary
+*.mlod binary
+*.modl binary
+*.rcol binary
+*.geom binary
+*.ttf binary

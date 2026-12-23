@@ -1,0 +1,518 @@
+{
+  "objects": [
+    {
+      "tgi": "4F424A44:7F45A2F4:00000000000041A7",
+      "group": "7F45A2F4",
+      "instance": "41A7",
+      "package_offset": 74249101,
+      "packed_size": 127,
+      "size": 330,
+      "sha256": "2c5b7327b81acd4b913e9a67ef53aaa9e6ea7ce4a43d57dee5bbc872922f1456",
+      "name": "Token - Shopping - Clothing - Fake for Townies",
+      "guid": "70989E6C",
+      "price": 0
+    },
+    {
+      "tgi": "4F424A44:7FD70E5F:00000000000041A7",
+      "group": "7FD70E5F",
+      "instance": "41A7",
+      "package_offset": 74237705,
+      "packed_size": 105,
+      "size": 311,
+      "sha256": "d016b446992e534ed9c4187572121f1f50756fb49373955bb9eebdccf60b1ee1",
+      "name": "Token - Shopping - Clothing",
+      "guid": "1085F757",
+      "price": 0
+    },
+    {
+      "tgi": "4F424A44:7F66753A:00000000000041A7",
+      "group": "7F66753A",
+      "instance": "41A7",
+      "package_offset": 5489124,
+      "packed_size": 150,
+      "size": 317,
+      "sha256": "667765c5b18f1ec0e305c789b28b112b7ac42ffbd80d523f0fc8c4341e39a185",
+      "name": "Rack - Clothing - Value - Dresses",
+      "guid": "0CDB971A",
+      "price": 2500
+    },
+    {
+      "tgi": "4F424A44:7F78DB89:00000000000041A7",
+      "group": "7F78DB89",
+      "instance": "41A7",
+      "package_offset": 5479133,
+      "packed_size": 138,
+      "size": 307,
+      "sha256": "7e540e4b75858ef9634cb9e6a7655f91d905d20dbb6c97a0830f0dee8d03c471",
+      "name": "Rack - Clothing - Value",
+      "guid": "EC48333E",
+      "price": 2500
+    },
+    {
+      "tgi": "4F424A44:7FAB1298:00000000000041A7",
+      "group": "7FAB1298",
+      "instance": "41A7",
+      "package_offset": 5469354,
+      "packed_size": 152,
+      "size": 321,
+      "sha256": "258de5143b0da48862a1e6b8bdd65a150ed6361835c3ddd4d4d5a1cf05b9fbc2",
+      "name": "Rack - Clothing - Expensive - Dresses",
+      "guid": "0CAD684B",
+      "price": 5000
+    },
+    {
+      "tgi": "4F424A44:7F8157FB:00000000000041A7",
+      "group": "7F8157FB",
+      "instance": "41A7",
+      "package_offset": 5458185,
+      "packed_size": 142,
+      "size": 311,
+      "sha256": "4d9b02bb0405919ec4976278d936387ce0e993a27ff07b2ff4ee2fc7bbad4685",
+      "name": "Rack - Clothing - Expensive",
+      "guid": "4CA1C5CA",
+      "price": 5000
+    },
+    {
+      "tgi": "4F424A44:7FA267EF:00000000000041A7",
+      "group": "7FA267EF",
+      "instance": "41A7",
+      "package_offset": 5448101,
+      "packed_size": 135,
+      "size": 311,
+      "sha256": "86a2fce9ef894fa0f4cb50d9cd473e66c979c2748312e42ceaa01e43c68257f1",
+      "name": "Booth - Clothing - Designer",
+      "guid": "6C47BBD4",
+      "price": 370
+    },
+    {
+      "tgi": "4F424A44:7FA739E2:00000000000041A7",
+      "group": "7FA739E2",
+      "instance": "41A7",
+      "package_offset": 5437212,
+      "packed_size": 136,
+      "size": 311,
+      "sha256": "87d8afbbdb1746c87112f52bee8da432e78a2d8214a8a477cc5e3a22445d9fcd",
+      "name": "Booth - Clothing - Colonial",
+      "guid": "CCAD64D1",
+      "price": 690
+    },
+    {
+      "tgi": "4F424A44:7F865E77:00000000000041A7",
+      "group": "7F865E77",
+      "instance": "41A7",
+      "package_offset": 1149275,
+      "packed_size": 105,
+      "size": 303,
+      "sha256": "29e07edf3f86d213eb67eb10fb32655aef7a95602b7e26a09889fc5187dd2afd",
+      "name": "Accessory - Clothes",
+      "guid": "CC6633B5",
+      "price": 0
+    },
+    {
+      "tgi": "4F424A44:7F66753A:00000000000041A8",
+      "group": "7F66753A",
+      "instance": "41A8",
+      "package_offset": 5488313,
+      "packed_size": 144,
+      "size": 321,
+      "sha256": "1988dc34935a7c8ce7fdee1e12d35af48621d3fc1099aadccfb3ceeb4548899d",
+      "name": "Rack - Clothing - Value - Dresses 0,0",
+      "guid": "0DCB61BB",
+      "price": 4000
+    },
+    {
+      "tgi": "4F424A44:7F78DB89:00000000000041A8",
+      "group": "7F78DB89",
+      "instance": "41A8",
+      "package_offset": 5478477,
+      "packed_size": 133,
+      "size": 311,
+      "sha256": "7e7a88af9d5015e4bf040c44deef5e14da34edb52a77abce4e1e04bc646c1494",
+      "name": "Rack - Clothing - Value 0,0",
+      "guid": "0DCB6112",
+      "price": 3800
+    },
+    {
+      "tgi": "4F424A44:7FAB1298:00000000000041A8",
+      "group": "7FAB1298",
+      "instance": "41A8",
+      "package_offset": 5468570,
+      "packed_size": 148,
+      "size": 325,
+      "sha256": "f1c868b98948b16f9db3dccc376dc671ab706a89d069d199c318ef062d52352a",
+      "name": "Rack - Clothing - Expensive - Dresses 0,0",
+      "guid": "0DCB6007",
+      "price": 6000
+    },
+    {
+      "tgi": "4F424A44:7F8157FB:00000000000041A8",
+      "group": "7F8157FB",
+      "instance": "41A8",
+      "package_offset": 5458012,
+      "packed_size": 145,
+      "size": 322,
+      "sha256": "aadac3e24bc1fae2a61de24fe6b34805762e729c2370f325e3f2eee3a7b1684c",
+      "name": "Rack - Clothing - Expensive 0,0 - Lead",
+      "guid": "0DCB5AF2",
+      "price": 5800
+    },
+    {
+      "tgi": "4F424A44:7F66753A:00000000000041A9",
+      "group": "7F66753A",
+      "instance": "41A9",
+      "package_offset": 5488488,
+      "packed_size": 142,
+      "size": 321,
+      "sha256": "3877f20a60e552314ed39ce787a2b8f026a4b96347281378c59b239eb748610c",
+      "name": "Rack - Clothing - Value - Dresses 0,1",
+      "guid": "4DCB6205",
+      "price": 4000
+    },
+    {
+      "tgi": "4F424A44:7F78DB89:00000000000041A9",
+      "group": "7F78DB89",
+      "instance": "41A9",
+      "package_offset": 5478634,
+      "packed_size": 132,
+      "size": 311,
+      "sha256": "19eba33ff6f3e0e711adca6109e7008198e3969497ac63d7a8e77ed6d1d28927",
+      "name": "Rack - Clothing - Value 0,1",
+      "guid": "6DCB6116",
+      "price": 3800
+    },
+    {
+      "tgi": "4F424A44:7FAB1298:00000000000041A9",
+      "group": "7FAB1298",
+      "instance": "41A9",
+      "package_offset": 5468753,
+      "packed_size": 147,
+      "size": 325,
+      "sha256": "dfaf14d60d99b569d580f791c9412bbb8afefefdb98403a211b28c43ff577a4f",
+      "name": "Rack - Clothing - Expensive - Dresses 0,1",
+      "guid": "EDCB600E",
+      "price": 6000
+    },
+    {
+      "tgi": "4F424A44:7F8157FB:00000000000041A9",
+      "group": "7F8157FB",
+      "instance": "41A9",
+      "package_offset": 5457670,
+      "packed_size": 135,
+      "size": 315,
+      "sha256": "0e599aa0aae7ae24ef3ffad76159d4e762978f637f72d1ba2d198c7228cda232",
+      "name": "Rack - Clothing - Expensive 0,1",
+      "guid": "0DCB5AFA",
+      "price": 5800
+    }
+  ],
+  "functions": [
+    {
+      "tgi": "42484156:7F45A2F4:0000000000001000",
+      "name": "CT - Handle Shopping Inventory",
+      "package_offset": 74249613,
+      "resource_size": 100,
+      "sha256": "8595ff3c31f22b4920f55b10e8e0d12100258fa47767d8ebbb7582f70096348e",
+      "node_count": 1,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FD70E5F:0000000000001000",
+      "name": "CT - Handle Shopping Inventory",
+      "package_offset": 74242793,
+      "resource_size": 629,
+      "sha256": "8f51e51adfe9e52dfde934cdeeada733f4ad8e458e61f1d034ebeec64591920b",
+      "node_count": 24,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002001",
+      "name": "Sub - Clothing Rack - Get In Temp1 - Price",
+      "package_offset": 104744451,
+      "resource_size": 422,
+      "sha256": "134a3f09796a6c2066a68cc61033aa74a6032f4c332b6141242ae163ffef9c53",
+      "node_count": 15,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002001",
+      "name": "Interaction - Try On",
+      "package_offset": 100526364,
+      "resource_size": 1825,
+      "sha256": "0eccfb9e7a1d28f3b30db6baf5bb91b412b6ca3f4cc6d40fd0fc4d94368165b4",
+      "node_count": 76,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002003",
+      "name": "Event - Get In",
+      "package_offset": 100524802,
+      "resource_size": 261,
+      "sha256": "c0408f5466ffb40f3f477933ee2a4007fc92b27cd9b0b047515f50c1ce718e16",
+      "node_count": 8,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002004",
+      "name": "Interaction - Play In",
+      "package_offset": 100535410,
+      "resource_size": 2239,
+      "sha256": "f62f115ce84d385b444dc64ca4b73b1f455282ae5237add49bc93390d360e69e",
+      "node_count": 94,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002005",
+      "name": "Interaction - Play In TEST",
+      "package_offset": 100533612,
+      "resource_size": 468,
+      "sha256": "d1fe3516340c8927b59584bf2cde5afb414bfdafb8b6080382b9321c95e528b0",
+      "node_count": 17,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002007",
+      "name": "Sub - Play In Decision",
+      "package_offset": 100523506,
+      "resource_size": 421,
+      "sha256": "5916f826914effb7e2b8ff4d3e7d89ceb696c8b25a05e59d18b063dc9fb3a4ba",
+      "node_count": 15,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002009",
+      "name": "Event - Change Outfit",
+      "package_offset": 100525763,
+      "resource_size": 215,
+      "sha256": "18e4cf837b09fa0d4327b2d4124caaae96830ff815e221f1107e4ed207bad65f",
+      "node_count": 6,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:000000000000200A",
+      "name": "Interaction - Try On End",
+      "package_offset": 100524108,
+      "resource_size": 1595,
+      "sha256": "d1ce6ae0ae6236dc7d813d9dfd66c828791a2331aa7fa75a17879cd9e47bbd4c",
+      "node_count": 66,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:000000000000200B",
+      "name": "Interaction - Attempt To Get Pregnant",
+      "package_offset": 100523157,
+      "resource_size": 122,
+      "sha256": "7c44a82e279823c01ba72a2d61ec324f77cb23423eb826c3fcea83ba244847ce",
+      "node_count": 2,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:000000000000200C",
+      "name": "Interaction - Attempt To Get Pregnant TEST",
+      "package_offset": 100532717,
+      "resource_size": 123,
+      "sha256": "f156dcbfd407c63bcd3210bb8c54c52b6e91f0e0cd92f39cd078477565617e87",
+      "node_count": 2,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:000000000000200D",
+      "name": "Event - Get Clothes",
+      "package_offset": 104728570,
+      "resource_size": 169,
+      "sha256": "eb0914571cb41570dddb8077eeb59b3b2d67266880ecf2bc22ca2a91577aee76",
+      "node_count": 4,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:000000000000200E",
+      "name": "Event - Put Clothes Back",
+      "package_offset": 104715051,
+      "resource_size": 214,
+      "sha256": "cec156c5a6bd635574a397b79fb820c7fd1dcedf4c4037790097534c19293866",
+      "node_count": 6,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002010",
+      "name": "Interaction - Try On",
+      "package_offset": 104717441,
+      "resource_size": 1756,
+      "sha256": "e0acc801968ebe2d927088bfaea162605469e853d7e20f43bf5614d63b820098",
+      "node_count": 73,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002012",
+      "name": "Interaction - Try On TEST",
+      "package_offset": 104739555,
+      "resource_size": 721,
+      "sha256": "696f0565bf86759ce1ec19c2d0bb48b387974e6aa9575160bb3288959637a4e8",
+      "node_count": 28,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002015",
+      "name": "Push - React To Play-In",
+      "package_offset": 100535080,
+      "resource_size": 422,
+      "sha256": "1f983357018dc649edab7f3f9671aa5a674530dcc67671f3545eee017530600c",
+      "node_count": 15,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002016",
+      "name": "Memory - Public Play-In",
+      "package_offset": 100523279,
+      "resource_size": 421,
+      "sha256": "c81f96cbb159f49c030333aebb338e075f86db302c0c9f802b0471ef3a716917",
+      "node_count": 15,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002017",
+      "name": "Sub - Adjust Motives",
+      "package_offset": 100524935,
+      "resource_size": 974,
+      "sha256": "b2c5c218e84b32723d9b6eff807c27974e607e07bfb324b3d7736a4ff894afc7",
+      "node_count": 39,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7F48AF7A:0000000000002018",
+      "name": "Try On - Skip Actual Clothes Change?",
+      "package_offset": 100525409,
+      "resource_size": 123,
+      "sha256": "05e1e5624e679572995b7444f08ad4e442acc186f2b1998f6fb6a3bcdecd15b0",
+      "node_count": 2,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002020",
+      "name": "Get in Temp 0 - Best Booth",
+      "package_offset": 104712731,
+      "resource_size": 329,
+      "sha256": "9faf58bdc8bff986e1795e710dd65373a26840084d5bf35dc74581abcddb345f",
+      "node_count": 11,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002041",
+      "name": "Try On - Skip Actual Clothes Change?",
+      "package_offset": 104717348,
+      "resource_size": 123,
+      "sha256": "2a46896768e84b4bcf0831ebb268bbadf3d0438c7e556ddf9db99da516b6eb21",
+      "node_count": 2,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:000000000000204A",
+      "name": "EP3 - Restock - Bill Shop Owner",
+      "package_offset": 104738222,
+      "resource_size": 330,
+      "sha256": "a55ba56626c53d5fa28ab624b67a5ae5a875596faafbb2432493156edf942c2f",
+      "node_count": 11,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:000000000000204D",
+      "name": "EP3 - Interaction - Restock - TEST",
+      "package_offset": 104749236,
+      "resource_size": 192,
+      "sha256": "322f3c198bc40cc4b7704afd529317dc7c01176313349b2fde690cdb0c1a7573",
+      "node_count": 5,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002050",
+      "name": "EP3 - Init Price",
+      "package_offset": 104743198,
+      "resource_size": 284,
+      "sha256": "648afa88c7f87fd55dabc44cf098a9038df1b32af55f9f03a42782e222e13e2c",
+      "node_count": 9,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002052",
+      "name": "EP3 - Interaction - Restock",
+      "package_offset": 104745603,
+      "resource_size": 1158,
+      "sha256": "d41515d09cab8b4330f2cf1c2f10588b315649740f5a433cb1d7d2cc8a4af475",
+      "node_count": 47,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002053",
+      "name": "EP3 - Purchase Object",
+      "package_offset": 104742367,
+      "resource_size": 491,
+      "sha256": "54a33df39adff7d259df6ec7163ad2acf7a750e2874484866953ac1b585a7e78",
+      "node_count": 18,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002057",
+      "name": "EP3 - Clothing Rack - Handle Purchase",
+      "package_offset": 104728009,
+      "resource_size": 1250,
+      "sha256": "76676dc24cec0c1e6de3397146afd23857a1bf5a1cdb70b7f713e1534a289c74",
+      "node_count": 51,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002062",
+      "name": "EP3 - Generate - Fake Shopping Token",
+      "package_offset": 104723633,
+      "resource_size": 215,
+      "sha256": "e2b2574a5d123bdfac79da602b0556bd70a717bc08183d5020bcd231ca6a48bd",
+      "node_count": 6,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002063",
+      "name": "EP3 - Interaction - Suggest Outfit - TEST",
+      "package_offset": 104730748,
+      "resource_size": 353,
+      "sha256": "c0ce4c0e60cd9ccfe44b816f16ac884cbf3741b11abdb42e55f6f2aefa74317e",
+      "node_count": 12,
+      "same_as_EP3": false
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002069",
+      "name": "EP3 - Suggest Outfit Dialog",
+      "package_offset": 104727883,
+      "resource_size": 215,
+      "sha256": "b6652c2167ac3acacb62a66c84c50d9a820fd45a89325b46da4d4d858af418bd",
+      "node_count": 6,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002077",
+      "name": "EP3 - Set Current Value",
+      "package_offset": 104741838,
+      "resource_size": 284,
+      "sha256": "51c8af7a9c618130f89a411a49f850ae1f34e5c21e67c06505f79b5f4d5d67c5",
+      "node_count": 9,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002078",
+      "name": "EP3 - Function - Start Live Mode",
+      "package_offset": 104731485,
+      "resource_size": 146,
+      "sha256": "431c81123e531689bc6abfa8c436bb4665e143ce9bb8315686e067ed6f3c11c8",
+      "node_count": 3,
+      "same_as_EP3": true
+    },
+    {
+      "tgi": "42484156:7FE10572:0000000000002079",
+      "name": "EP3 - Function - Stop Live Mode",
+      "package_offset": 104724958,
+      "resource_size": 169,
+      "sha256": "77e3879516708b0e2836dfdf16bb81d7c262c9ba1bc59b4da6959a8811315a43",
+      "node_count": 4,
+      "same_as_EP3": true
+    }
+  ],
+  "scope_evidence": "Semi-attribute labels are STR#7FE10572:0100. Scope05 is Stack Object semi-attribute, scope02 is My semi-attribute.",
+  "native_shader_irrelevant": true
+}

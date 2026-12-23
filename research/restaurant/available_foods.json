@@ -1,0 +1,428 @@
+[
+  {
+    "guid": "6C32DB05",
+    "group": "7FC9C905",
+    "name": "Food - Cereal - Menu",
+    "requiredSkill": 0,
+    "wholesale": 12,
+    "availableInEP3": true
+  },
+  {
+    "guid": "2C32A068",
+    "group": "7FE0F450",
+    "name": "Food - Chef Salad - Menu",
+    "requiredSkill": 3,
+    "wholesale": 22,
+    "availableInEP3": true
+  },
+  {
+    "guid": "AC85C0F1",
+    "group": "7FBA0F53",
+    "name": "Food - Chili Con Carne - Menu",
+    "requiredSkill": 4,
+    "wholesale": 44,
+    "availableInEP3": true
+  },
+  {
+    "guid": "6E9E1EFE",
+    "group": "7F9E5414",
+    "name": "Food - Cup O Ramen - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": true
+  },
+  {
+    "guid": "4C342851",
+    "group": "7F5B68D2",
+    "name": "Food - Dessert - Baked Alaska - Menu",
+    "requiredSkill": 8,
+    "wholesale": 44,
+    "availableInEP3": true
+  },
+  {
+    "guid": "B06CEBC3",
+    "group": "7FDAC389",
+    "name": "Food - Dessert - Cheesecake - Menu",
+    "requiredSkill": 7,
+    "wholesale": 47,
+    "availableInEP3": true
+  },
+  {
+    "guid": "6F97E8BF",
+    "group": "7FDF18F7",
+    "name": "Food - Dessert - Crepe Suzette - Menu",
+    "requiredSkill": 4,
+    "wholesale": 44,
+    "availableInEP3": true
+  },
+  {
+    "guid": "EC8D6E44",
+    "group": "7F124034",
+    "name": "Food - Dessert - Gelatin - Menu",
+    "requiredSkill": 0,
+    "wholesale": 12,
+    "availableInEP3": true
+  },
+  {
+    "guid": "4C85D430",
+    "group": "7F3CC93E",
+    "name": "Food - Dessert - Layer Cake - Menu",
+    "requiredSkill": 6,
+    "wholesale": 39,
+    "availableInEP3": true
+  },
+  {
+    "guid": "10775938",
+    "group": "7F999323",
+    "name": "Food - Dessert - Pie - Menu",
+    "requiredSkill": 5,
+    "wholesale": 39,
+    "availableInEP3": true
+  },
+  {
+    "guid": "0F713F70",
+    "group": "7F80B38F",
+    "name": "Food - Dining - Filet Mignon - Menu",
+    "requiredSkill": 10,
+    "wholesale": 71,
+    "availableInEP3": true
+  },
+  {
+    "guid": "EF714C63",
+    "group": "7FBED768",
+    "name": "Food - Dining - Fried Chicken - Menu",
+    "requiredSkill": 10,
+    "wholesale": 59,
+    "availableInEP3": true
+  },
+  {
+    "guid": "4F71440F",
+    "group": "7F534528",
+    "name": "Food - Dining - Lime Seared Prawns - Menu",
+    "requiredSkill": 10,
+    "wholesale": 52,
+    "availableInEP3": true
+  },
+  {
+    "guid": "AF71439C",
+    "group": "7F1F722D",
+    "name": "Food - Dining - Nectarine Tartlette - Menu",
+    "requiredSkill": 10,
+    "wholesale": 62,
+    "availableInEP3": true
+  },
+  {
+    "guid": "B407E6CB",
+    "group": "7F61E069",
+    "name": "Food - Family Comfort Soup - Menu",
+    "requiredSkill": 0,
+    "wholesale": 44,
+    "availableInEP3": false
+  },
+  {
+    "guid": "D24A678D",
+    "group": "7F62E871",
+    "name": "Food - Fish - Bass - Menu",
+    "requiredSkill": 0,
+    "wholesale": 41,
+    "availableInEP3": false
+  },
+  {
+    "guid": "724B680D",
+    "group": "7F34F7ED",
+    "name": "Food - Fish - Catfish - Menu",
+    "requiredSkill": 2,
+    "wholesale": 47,
+    "availableInEP3": false
+  },
+  {
+    "guid": "5251FF08",
+    "group": "7F077A91",
+    "name": "Food - Fish - Golden Trout - Menu",
+    "requiredSkill": 6,
+    "wholesale": 82,
+    "availableInEP3": false
+  },
+  {
+    "guid": "324B74D5",
+    "group": "7F12A9EC",
+    "name": "Food - Fish - Rainbow Trout - Menu",
+    "requiredSkill": 4,
+    "wholesale": 60,
+    "availableInEP3": false
+  },
+  {
+    "guid": "B3683958",
+    "group": "7FA32B37",
+    "name": "Food - Food Stand Charbroiled Catfish - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "936834FC",
+    "group": "7FC1B05D",
+    "name": "Food - Food Stand Chicken Pot Pie - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "336832DC",
+    "group": "7FA82EB0",
+    "name": "Food - Food Stand Chirashi - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "536839FD",
+    "group": "7FF8CA8B",
+    "name": "Food - Food Stand Flapjacks - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "F51B52D9",
+    "group": "7FCEB70D",
+    "name": "Food - Food Stand Gyro - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "53685206",
+    "group": "7F1044B0",
+    "name": "Food - Food Stand Mahi-Mahi - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "D36855F5",
+    "group": "7FF115D5",
+    "name": "Food - Food Stand Pineapple Surprise - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "B3476AC0",
+    "group": "7F2122BC",
+    "name": "Food - Food Stand Ramen - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "B36856ED",
+    "group": "7FD5EF1A",
+    "name": "Food - Food Stand Rice Bowl - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "93685675",
+    "group": "7F442E60",
+    "name": "Food - Food Stand Tropical Ribs - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": false
+  },
+  {
+    "guid": "6C103221",
+    "group": "7FE6CB82",
+    "name": "Food - Grill - Hamburger - Menu",
+    "requiredSkill": 3,
+    "wholesale": 55,
+    "availableInEP3": true
+  },
+  {
+    "guid": "0C15DF0D",
+    "group": "7FDF3C50",
+    "name": "Food - Grill - Hotdog - Menu",
+    "requiredSkill": 0,
+    "wholesale": 25,
+    "availableInEP3": true
+  },
+  {
+    "guid": "0C85C05F",
+    "group": "7F1BE29A",
+    "name": "Food - Grill - Ribs - Menu",
+    "requiredSkill": 7,
+    "wholesale": 40,
+    "availableInEP3": true
+  },
+  {
+    "guid": "4C8D9E5C",
+    "group": "7F3997B1",
+    "name": "Food - Lobster Thermador - Menu",
+    "requiredSkill": 10,
+    "wholesale": 62,
+    "availableInEP3": true
+  },
+  {
+    "guid": "6C85C27D",
+    "group": "7F7F4C33",
+    "name": "Food - Mac & Cheese - Menu",
+    "requiredSkill": 0,
+    "wholesale": 24,
+    "availableInEP3": true
+  },
+  {
+    "guid": "CC033F16",
+    "group": "7FC041E1",
+    "name": "Food - Omelette - Menu",
+    "requiredSkill": 4,
+    "wholesale": 39,
+    "availableInEP3": true
+  },
+  {
+    "guid": "8C85C155",
+    "group": "7FDB8500",
+    "name": "Food - Pancakes - Menu",
+    "requiredSkill": 3,
+    "wholesale": 40,
+    "availableInEP3": true
+  },
+  {
+    "guid": "2C85C0B7",
+    "group": "7FD05408",
+    "name": "Food - Pork Chop - Menu",
+    "requiredSkill": 5,
+    "wholesale": 49,
+    "availableInEP3": true
+  },
+  {
+    "guid": "CC326EAE",
+    "group": "7FC64C1D",
+    "name": "Food - Salmon - Menu",
+    "requiredSkill": 6,
+    "wholesale": 50,
+    "availableInEP3": true
+  },
+  {
+    "guid": "4C315735",
+    "group": "7FD02096",
+    "name": "Food - Sandwich - Grilled Cheese - Menu",
+    "requiredSkill": 2,
+    "wholesale": 26,
+    "availableInEP3": true
+  },
+  {
+    "guid": "AC8D6CAE",
+    "group": "7FE61F80",
+    "name": "Food - Sandwich - Lunch Meat - Menu",
+    "requiredSkill": 0,
+    "wholesale": 20,
+    "availableInEP3": true
+  },
+  {
+    "guid": "8C85BFD8",
+    "group": "7FE4E986",
+    "name": "Food - Spaghetti - Menu",
+    "requiredSkill": 1,
+    "wholesale": 37,
+    "availableInEP3": true
+  },
+  {
+    "guid": "2C60E397",
+    "group": "7F9C7D76",
+    "name": "Food - TV Dinner - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": true,
+    "excludedByDiningValidation": true
+  },
+  {
+    "guid": "0C15CAF1",
+    "group": "7F3BE469",
+    "name": "Food - Toaster Pastry - Menu",
+    "requiredSkill": 0,
+    "wholesale": 11,
+    "availableInEP3": true
+  },
+  {
+    "guid": "CC342B12",
+    "group": "7F412166",
+    "name": "Food - Turkey - Menu",
+    "requiredSkill": 6,
+    "wholesale": 51,
+    "availableInEP3": true
+  },
+  {
+    "guid": "B4EEE654",
+    "group": "7F4779D7",
+    "name": "Food - Vending Machine - Blue Drink - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "14E4519E",
+    "group": "7FE92C22",
+    "name": "Food - Vending Machine - Candy - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "34DECAAA",
+    "group": "7FF0647A",
+    "name": "Food - Vending Machine - Chips - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "B4DEF2F1",
+    "group": "7F1D9603",
+    "name": "Food - Vending Machine - Cookies - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "F4EEF292",
+    "group": "7F6BD016",
+    "name": "Food - Vending Machine - Green Drink - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "34E451E2",
+    "group": "7F92EEBE",
+    "name": "Food - Vending Machine - Nuts - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "74EEF2DD",
+    "group": "7FDBF79B",
+    "name": "Food - Vending Machine - Pink Drink - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "D4EEF2F9",
+    "group": "7FD3B97F",
+    "name": "Food - Vending Machine - Yellow Drink - Menu",
+    "requiredSkill": 0,
+    "wholesale": 7,
+    "availableInEP3": false
+  },
+  {
+    "guid": "4D47A47E",
+    "group": "7F54E39B",
+    "name": "Food - _Test Food - Menu",
+    "requiredSkill": 0,
+    "wholesale": 15,
+    "availableInEP3": true,
+    "debugObject": true
+  }
+]

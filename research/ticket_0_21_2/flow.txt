@@ -1,0 +1,595 @@
+
+### 7FE4C91E:1000 Function - Init
+ 0 Gosub[010F]                                                                                  T:11 F:ERROR raw:ffffffffffffffff0000000000000000
+ 1 Lua ['LotValue']                                                                             T:2 F:2 raw:30010100030000000000000000000000
+ 2 Attribute[0002] := Temp[0000]                                                                T:3 F:ERROR raw:02000000000500080000000000000000
+ 3 Lua []                                                                                       T:4 F:4 raw:30011a00f9ff030b0008000007000000
+ 4 StackID[0000] := 0                                                                           T:5 F:ERROR raw:0000000000050a070000000000000000
+ 5 Set to Next                                                                                  T:10 F:19 raw:60445950840a00000000000000000000
+ 6 Lua []                                                                                       T:7 F:7 raw:30011b00f9ff0a000007000007000000
+ 7 Lua []                                                                                       T:TRUE F:TRUE raw:30011d00f9ff030b0008000008010000
+ 8 My[003B] := Const(Category:0106:116=116)                                                     T:1 F:ERROR raw:3b0074430005031a0000000000000000
+ 9 My[001C] := 3                                                                                T:8 F:ERROR raw:1c000300000503070000000000000000
+10 StackID[0000] != My[000B]                                                                    T:6 F:5 raw:00000b0000100a030000000000000000
+11 Attribute[0000] := 0                                                                         T:9 F:ERROR raw:00000000000500070000000000000000
+12 Lua []                                                                                       T:TRUE F:TRUE raw:30013900f9ff030b0007000000020000
+13 Temp[0001] := 100                                                                            T:12 F:ERROR raw:01006400000508070000000000000000
+14 Temp[0000] >= 0                                                                              T:16 F:17 raw:00000000000e08070000000000000000
+15 Temp[0001] := 100                                                                            T:12 F:ERROR raw:01006400000508070000000000000000
+16 Temp[0000] += 100                                                                            T:13 F:ERROR raw:00006400000308070000000000000000
+17 Temp[0000] := 100                                                                            T:18 F:ERROR raw:00006400000508070000000000000000
+18 Temp[0000] += Local[0001]                                                                    T:15 F:ERROR raw:00000100000308190000000000000000
+19 Temp[0000] := Const(Shops - Markups:0158:3=15)                                               T:14 F:ERROR raw:000003cc0005081a0000000000000000
+
+### 7FE4C91E:1001 Function - Main
+ 0 Set to Next                                                                                  T:1 F:2 raw:37445930840a00000000000000000000
+ 1 Attribute[0001] := StackID[0000]                                                             T:6 F:ERROR raw:010000000005000a0000000000000000
+ 2 New Object                                                                                   T:7 F:7 raw:37445930060000000000000000000000
+ 3 Breakpoint                                                                                   T:4 F:ERROR raw:ffffffffffffffff0000000000000000
+ 4 Gosub[0118]                                                                                  T:4 F:ERROR raw:204e0000000000000000000000000000
+ 5 Run Tree by Name                                                                             T:1 F:3 raw:00001400020208000000000007000000
+ 6 Attribute[0000] := SO.Attribute[0002]                                                        T:4 F:ERROR raw:00000200000500010000000000000000
+ 7 Lua []                                                                                       T:5 F:8 raw:30011600f9ff060a0007000007000000
+ 8 Temp[0000] := 0                                                                              T:5 F:ERROR raw:00000000000508070000000000000000
+ 9 New Object                                                                                   T:10 F:11 raw:5ee8740f060000000000000000000000
+10 Snap Into                                                                                    T:4 F:12 raw:0a0000030b0001891104000000000000
+11 Breakpoint                                                                                   T:4 F:ERROR raw:01000700010000000000000000000000
+12 Breakpoint                                                                                   T:4 F:ERROR raw:01000700010000000000000000000000
+13 Animate Object                                                                               T:4 F:ERROR raw:0000202000000a000000200000000000
+14 Temp[0001] := -1                                                                             T:13 F:ERROR raw:0100ffff000508070000000000000000
+
+### 7FE4C91E:1002 Interaction - Sign Up
+ 0 Sub - Already Subscribed?                                                                    T:FALSE F:2 raw:121f000101000a00000a000001000000
+ 1 Sub - Subscribe                                                                              T:TRUE F:ERROR raw:0a00000a00000a00000a000001000000
+ 2 Route to Slot                                                                                T:1 F:1 raw:00000100004311000000000000000000
+
+### 7FE4C91E:1003 Sub - Subscribe
+ 0 Temp[0000] := StackID[0000]                                                                  T:1 F:ERROR raw:000000000005080a0000000000000000
+ 1 StackID[0000] := SO.Attribute[0001]                                                          T:2 F:ERROR raw:0000010000050a010000000000000000
+ 2 Run Tree by Name                                                                             T:TRUE F:TRUE raw:000014000102121f000a000007010000
+
+### 7FE4C91E:1004 Interaction - Turn Off/On
+ 0 Local[0000] := StackID[0000]                                                                 T:1 F:ERROR raw:000000000005190a0000000000000000
+ 1 StackID[0000] := SO.Attribute[0001]                                                          T:2 F:ERROR raw:0000010000050a010000000000000000
+ 2 Run Tree by Name                                                                             T:TRUE F:TRUE raw:00001400030209000019000007000000
+
+### 7FE4C91E:1005 Interaction - Turn Off/On - Test
+ 0 Local[0000] := StackID[0000]                                                                 T:1 F:ERROR raw:000000000005190a0000000000000000
+ 1 Lua []                                                                                       T:8 F:7 raw:30011600f9ff060a0007000007000000
+ 2 SO.Attribute[0000] == 0                                                                      T:5 F:6 raw:00000000000201070000000000000000
+ 3 Action String                                                                                T:TRUE F:ERROR raw:0000000000198de62f00010a00000100
+ 4 Action String                                                                                T:TRUE F:ERROR raw:0000000000198de62f00010a00000200
+ 5 StackID[0000] := 1                                                                           T:3 F:ERROR raw:0000010000050a070000000000000000
+ 6 StackID[0000] := 0                                                                           T:4 F:ERROR raw:0000000000050a070000000000000000
+ 7 Gosub[03DE]                                                                                  T:12 F:FALSE raw:ffffffffffffffff0000000000000000
+ 8 StackID[0000] := Temp[0000]                                                                  T:9 F:ERROR raw:0000000000050a080000000000000000
+ 9 Person[001F] == StackID[0000]                                                                T:12 F:10 raw:1f0000000002120a0000000000000000
+10 Person[003D] == Neighbor.Person[003D]                                                        T:12 F:11 raw:3d003d00000212200000000000000000
+11 Lua []                                                                                       T:12 F:FALSE raw:30012600f9ff121f00060a0007000000
+12 StackID[0000] := Local[0000]                                                                 T:2 F:ERROR raw:0000000000050a190000000000000000
+
+### 7FE4C91E:1006 Sub - Turn On
+ 0 StackID[0000] := SO.Attribute[0001]                                                          T:1 F:ERROR raw:0000010000050a010000000000000000
+ 1 Run Tree by Name                                                                             T:TRUE F:TRUE raw:00001400030200000007000007000000
+
+### 7FE4C91E:1007 Sub - Already Subscribed?
+ 0 StackID[0000] := Param[0001]                                                                 T:1 F:ERROR raw:0000010000050a090000000000000000
+ 1 Run Tree by Name                                                                             T:TRUE F:FALSE raw:0000140005020900000a000007000000
+
+### 7FE4C91E:1008 Interaction - Sign Up - Test
+ 0 Lua []                                                                                       T:3 F:FALSE raw:30011600f9ff060a0007000007000000
+ 1 SO.Attribute[0000] == 1                                                                      T:2 F:FALSE raw:00000100000201070000000000000000
+ 2 Sub - Already Subscribed?                                                                    T:FALSE F:TRUE raw:121f000101000a00000a000001000000
+ 3 Gosub[04DD]                                                                                  T:FALSE F:4 raw:121f000a00000a00000a000001000000
+ 4 Lua []                                                                                       T:FALSE F:1 raw:30012600f9ff121f00060a0007000000
+
+### 7FE4C91E:1009 Interaction - UnSubscribe
+ 0 StackID[0000] := SO.Attribute[0001]                                                          T:1 F:ERROR raw:0000010000050a010000000000000000
+ 1 Run Tree by Name                                                                             T:TRUE F:TRUE raw:000014000602121f000a000007000000
+
+### 7FE4C91E:100A Interaction - UnSubscribe - Test
+ 0 Sub - Already Subscribed?                                                                    T:TRUE F:FALSE raw:121f000101000a00000a000001000000
+
+### 7FE4C91E:100B Interaction - Add To List
+ 0 Local[0000] := StackID[0000]                                                                 T:3 F:ERROR raw:000000000005190a0000000000000000
+ 1 StackID[0000] := SO.Attribute[0001]                                                          T:2 F:ERROR raw:0000010000050a010000000000000000
+ 2 Run Tree by Name                                                                             T:TRUE F:FALSE raw:0000140007021901000a000007000000
+ 3 StackID[0000] := Param[0000]                                                                 T:6 F:ERROR raw:0000000000050a090000000000000000
+ 4 Local[0001] := SO.Person[001F]                                                               T:5 F:ERROR raw:01001f00000519130000000000000000
+ 5 StackID[0000] := Local[0000]                                                                 T:1 F:ERROR raw:0000000000050a190000000000000000
+ 6 Gosub[014B]                                                                                  T:4 F:FALSE raw:0a00000a00000a00000a000001000000
+
+### 7FE4C91E:100C Interaction - Add To List - Test
+ 0 Lua []                                                                                       T:10 F:FALSE raw:30011600f9ff060a0007000007000000
+ 1 SO.Attribute[0000] == 1                                                                      T:2 F:FALSE raw:00000100000201070000000000000000
+ 2 Local[0001] := SO.Attribute[0001]                                                            T:3 F:ERROR raw:01000100000519010000000000000000
+ 3 StackID[0000] := 0                                                                           T:4 F:ERROR raw:0000000000050a070000000000000000
+ 4 Set to Next                                                                                  T:5 F:8 raw:00000000810a00000000000000000000
+ 5 Sub - Already Subscribed?                                                                    T:4 F:11 raw:131f001901000a00000a000001000000
+ 6 Action String                                                                                T:7 F:ERROR raw:0000000000198de62f00010a00000300
+ 7 Local[0000] += 1                                                                             T:4 F:ERROR raw:00000100000319070000000000000000
+ 8 Local[0000] >= 1                                                                             T:TRUE F:FALSE raw:00000100000e19070000000000000000
+ 9 StackID[0000] == My[000B]                                                                    T:4 F:13 raw:00000b0000020a030000000000000000
+10 Gosub[04DD]                                                                                  T:1 F:FALSE raw:121f000a00000a00000a000001000000
+11 Gosub[04DD]                                                                                  T:4 F:12 raw:131f000a00000a00000a000001000000
+12 Lua []                                                                                       T:4 F:9 raw:30012600f9ff131f00060a0007000000
+13 Gosub[0301]                                                                                  T:4 F:14 raw:131f000a00000a00000a000001000000
+14 Gosub[03B3]                                                                                  T:6 F:4 raw:0a00000a00000a00000a000001000000
+
+### 7FE4C91E:100D CT - Allow Free Usage?
+ 0 Temp[0000] > 0                                                                               T:TRUE F:TRUE raw:00000000000008070000000000000000
+
+### 7FE4C91E:100E Function - Enter Live Mode
+ 0 Lua ['LotValue']                                                                             T:2 F:2 raw:30010100030000000000000000000000
+ 1 Temp[0000] > 0                                                                               T:TRUE F:TRUE raw:00000000000008070000000000000000
+ 2 Attribute[0002] := Temp[0000]                                                                T:13 F:ERROR raw:02000000000500080000000000000000
+ 3 Lua []                                                                                       T:12 F:8 raw:30011600f9ff060a0007000007000000
+ 4 New Object                                                                                   T:5 F:6 raw:5ee8740f060000000000000000000000
+ 5 Snap Into                                                                                    T:TRUE F:7 raw:0a0000030b0001891104000000000000
+ 6 Breakpoint                                                                                   T:TRUE F:ERROR raw:01000700010000000000000000000000
+ 7 Breakpoint                                                                                   T:TRUE F:ERROR raw:01000700010000000000000000000000
+ 8 20[0001] > 0                                                                                 T:9 F:4 raw:01000000000014070000000000000000
+ 9 Object Type Test                                                                             T:TRUE F:10 raw:5ee8740f00000a000000000000000000
+10 StackID[0000] := 20[0001]                                                                    T:11 F:ERROR raw:0000010000050a140000000000000000
+11 Remove Object Instance                                                                       T:4 F:4 raw:01000300000000000000000000000000
+12 Lua []                                                                                       T:TRUE F:8 raw:30012400f9ff060a0007000007000000
+13 Lua []                                                                                       T:3 F:3 raw:30011e00f9ff030b0007000008000000
+
+### 7FE4C91E:100F Interaction - Set Price
+ 0 My[001D] == SO[001D]                                                                         T:10 F:8 raw:1d001d00000203040000000000000000
+ 1 Temp[0000] := 1                                                                              T:6 F:ERROR raw:00000100000508070000000000000000
+ 2 Dialog                                                                                       T:3 F:FALSE raw:00000000002800000000140000010000
+ 3 StackID[0000] := 0                                                                           T:5 F:ERROR raw:0000000000050a070000000000000000
+ 4 Lua []                                                                                       T:5 F:5 raw:30011d00f9ff0a000008000008010000
+ 5 Set to Next                                                                                  T:4 F:TRUE raw:60445950840a00000000000000000000
+ 6 Temp[0001] := 1                                                                              T:2 F:ERROR raw:01000100000508070000000000000000
+ 7 Turn Towards                                                                                 T:9 F:9 raw:02000a00000000000000000000000000
+ 8 Route to Slot                                                                                T:10 F:10 raw:0d000200000000000000000000000000
+ 9 Animate Sim                                                                                  T:1 F:1 raw:0000002014108100000a000001ff0000
+10 Gosub[017E]                                                                                  T:7 F:FALSE raw:ffffffffffffffff0000000000000000
+
+### 7FE4C91E:1010 Interaction - Set Price - Test
+ 0 Lua []                                                                                       T:1 F:FALSE raw:30011600f9ff060a0007000007000000
+ 1 Gosub[04DD]                                                                                  T:TRUE F:FALSE raw:121f000a00000a00000a000001000000
+
+### 7FE4C91E:1011 Function - On Delete
+ 0 StackID[0000] := 0                                                                           T:1 F:ERROR raw:0000000000050a070000000000000000
+ 1 Set to Next                                                                                  T:2 F:3 raw:60445950840a00000000000000000000
+ 2 StackID[0000] != My[000B]                                                                    T:TRUE F:1 raw:00000b0000100a030000000000000000
+ 3 StackID[0000] := Attribute[0001]                                                             T:4 F:ERROR raw:0000010000050a000000000000000000
+ 4 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000300000000000000000000000000
+
+### 7FE4C91E:1012 Function - Load
+ 0 Lua []                                                                                       T:TRUE F:1 raw:30011600f9ff060a0007000007000000
+ 1 New Object                                                                                   T:2 F:3 raw:5ee8740f060000000000000000000000
+ 2 Snap Into                                                                                    T:TRUE F:4 raw:0a0000030b0001891104000000000000
+ 3 Breakpoint                                                                                   T:TRUE F:ERROR raw:01000700010000000000000000000000
+ 4 Breakpoint                                                                                   T:TRUE F:ERROR raw:01000700010000000000000000000000
+
+### 7FE4C91E:1013 CT - Is Sellable?
+ 0 SO.Attribute[0000] == 1                                                                      T:TRUE F:FALSE raw:00000100000201070000000000000000
+
+### 7FE4C91E:1014 Event - Use Remote
+ 0 Param[0000] == 101                                                                           T:2 F:1 raw:00006500000209070000000000000000
+ 1 Param[0000] == 102                                                                           T:5 F:TRUE raw:00006600000209070000000000000000
+ 2 New Object                                                                                   T:3 F:FALSE raw:3c0f886a060000000000000000000000
+ 3 Snap Into                                                                                    T:4 F:FALSE raw:0a0000030b0001991400000000000000
+ 4 Animate Object                                                                               T:TRUE F:ERROR raw:0100002000000a000000200000000000
+ 5 20[0000] > 0                                                                                 T:6 F:TRUE raw:00000000000014070000000000000000
+ 6 StackID[0000] := 20[0000]                                                                    T:7 F:ERROR raw:0000000000050a140000000000000000
+ 7 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000000000000000000000000000000
+
+### 7FE4C91E:1015 Function - Pick Up
+ 0 Global[0013] == 2                                                                            T:2 F:3 raw:13000200000206070000000000000000
+ 1 Gosub[046B]                                                                                  T:TRUE F:ERROR raw:1a27c50a00000a00000a000001000000
+ 2 Gosub[020B]                                                                                  T:1 F:TRUE raw:ffffffffffffffff0000000000000000
+ 3 Global[0013] == 1                                                                            T:2 F:TRUE raw:13000100000206070000000000000000
+
+### 7FE4C91E:1016 Function - User Delete
+ 0 20[0001] > 0                                                                                 T:1 F:TRUE raw:01000000000014070000000000000000
+ 1 Object Type Test                                                                             T:2 F:TRUE raw:5ee8740f00000a000000000000000000
+ 2 StackID[0000] := 20[0001]                                                                    T:3 F:ERROR raw:0000010000050a140000000000000000
+ 3 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000300000000000000000000000000
+
+### 7FE4C91E:1017 Function - User Delete - TEST
+ 0 StackID[0000] := My[000B]                                                                    T:1 F:ERROR raw:00000b0000050a030000000000000000
+ 1 Gosub[0102]                                                                                  T:FALSE F:2 raw:ffffffffffffffff0000000000000000
+ 2 My[003E] > 0                                                                                 T:FALSE F:TRUE raw:3e000000000003070000000000000000
+
+### 7FE4C91E:1018 CT - Custom Route
+ 0 Person[0067] > 0                                                                             T:1 F:13 raw:67000000000012070000000000000000
+ 1 Route to Slot                                                                                T:4 F:2 raw:3d000200010000000000000000000000
+ 2 Route to Slot                                                                                T:5 F:3 raw:04000200010000000000000000000000
+ 3 Route to Slot                                                                                T:6 F:8 raw:07000200010000000000000000000000
+ 4 Generic Sims Call                                                                            T:7 F:2 raw:2b000000000000000000000000000000
+ 5 Generic Sims Call                                                                            T:7 F:3 raw:2b000000000000000000000000000000
+ 6 Generic Sims Call                                                                            T:7 F:8 raw:2b000000000000000000000000000000
+ 7 Sub - Already Subscribed?                                                                    T:9 F:11 raw:121f000101000a00000a000001000000
+ 8 Sub - Already Subscribed?                                                                    T:10 F:17 raw:121f000101000a00000a000001000000
+ 9 Temp[0000] := 1                                                                              T:14 F:ERROR raw:00000100000508070000000000000000
+10 Temp[0000] := 1                                                                              T:15 F:ERROR raw:00000100000508070000000000000000
+11 Temp[0000] := 0                                                                              T:14 F:ERROR raw:00000000000508070000000000000000
+12 Temp[0000] := 0                                                                              T:16 F:ERROR raw:00000000000508070000000000000000
+13 Person[0047] := 1                                                                            T:1 F:ERROR raw:47000100000512070000000000000000
+14 Person[0047] := 0                                                                            T:TRUE F:ERROR raw:47000000000512070000000000000000
+15 Person[0047] := 0                                                                            T:TRUE F:ERROR raw:47000000000512070000000000000000
+16 Person[0047] := 0                                                                            T:FALSE F:ERROR raw:47000000000512070000000000000000
+17 Person[0047] := 0                                                                            T:FALSE F:ERROR raw:47000000000512070000000000000000
+
+### 7FFA8BDF:1000 Cost - Tuning
+[60, 0, 60]
+
+### 7FFA8BDF:1000 Function - Init
+ 0 Gosub[010F]                                                                                  T:TRUE F:ERROR raw:ffffffffffffffff0000000000000000
+
+### 7FFA8BDF:1001 Tuning - Customer Loyalty
+[20, 10, -50]
+
+### 7FFA8BDF:1001 Function - Main
+ 0 Gosub[0118]                                                                                  T:0 F:ERROR raw:204e0000000000000000000000000000
+
+### 7FFA8BDF:1002 CT - Subscribe
+ 0 SO.Attribute[0002] == 0                                                                      T:FALSE F:1 raw:02000000000201070000000000000000
+ 1 Array - Find                                                                                 T:FALSE F:12 raw:0900000901000a00000a000001000000
+ 2 Gosub[04BE]                                                                                  T:16 F:ERROR raw:1900000a00000a00000a000001000000
+ 3 Array - Add                                                                                  T:8 F:ERROR raw:0900000901000a00000a000001000000
+ 4 Timer                                                                                        T:13 F:ERROR raw:6400000a100809000009010007000000
+ 5 Temp[0001] := Const(Cost - Tuning:1000:0=60)                                                 T:6 F:ERROR raw:010000000005081a0000000000000000
+ 6 Temp[0001] *= 30                                                                             T:4 F:ERROR raw:01001e00000608070000000000000000
+ 7 Param[0002] == 1                                                                             T:9 F:TRUE raw:02000100000209070000000000000000
+ 8 Lua ['CreateBandatronCustomerTable']                                                         T:7 F:7 raw:30010200fbff030b0019010019020000
+ 9 Budget - Charge Customer                                                                     T:5 F:5 raw:09000009010019010019020001000000
+10 Gosub[0274]                                                                                  T:15 F:FALSE raw:1a7443030b000a00000a000001000000
+11 Animate - Use Bandatron                                                                      T:3 F:TRUE raw:1900000a00000a00000a000001000000
+12 Temp[0000] > 0                                                                               T:15 F:10 raw:00000000000008070000000000000000
+13 Gosub[04CF]                                                                                  T:14 F:14 raw:090000060a001a80000a000001000000
+14 Lua ['Shop2ShoppingMoitve']                                                                  T:18 F:18 raw:30010400fbff030b0019000007000000
+15 Local[0000] := Temp[0000]                                                                    T:2 F:ERROR raw:00000000000519080000000000000000
+16 Local[0001] := Temp[0000]                                                                    T:17 F:ERROR raw:01000000000519080000000000000000
+17 Local[0002] := Temp[0001]                                                                    T:11 F:ERROR raw:02000100000519080000000000000000
+18 Sub - Make Date Purchase                                                                     T:TRUE F:TRUE raw:ffffffffffffffff0000000000000000
+
+### 7FFA8BDF:1002 Tuning - Shopping Motive
+[0, 30, 25, 25, 20, 20, 15, 15, 10, 10, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 30, 40, 50, 60, 70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30, 25, 25, 20, 20, 15, 15, 10, 10, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 30, 40, 50, 60, 70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+### 7FFA8BDF:1003 Array - Add
+ 0 StackID[0000] := Param[0001]                                                                 T:1 F:ERROR raw:0000010000050a090000000000000000
+ 1 Array                                                                                        T:TRUE F:ERROR raw:00050100000900000800000000000000
+
+### 7FFA8BDF:1004 CT - Already Subscribed?
+ 0 Array - Find                                                                                 T:TRUE F:FALSE raw:0900000901000a00000a000001000000
+
+### 7FFA8BDF:1005 Array - Remove
+ 0 Array - Find                                                                                 T:2 F:FALSE raw:0900000901000a00000a000001000000
+ 1 Array                                                                                        T:TRUE F:ERROR raw:00090100001900000800000000000000
+ 2 StackID[0000] := Param[0001]                                                                 T:1 F:ERROR raw:0000010000050a090000000000000000
+
+### 7FFA8BDF:1006 Array - Find
+ 0 StackID[0000] := Param[0001]                                                                 T:2 F:ERROR raw:0000010000050a090000000000000000
+ 1 42[0000] := 0                                                                                T:3 F:ERROR raw:0000000000052a070000000000000000
+ 2 Array                                                                                        T:6 F:ERROR raw:00010100001900000800000000000000
+ 3 44[0000] == Param[0000]                                                                      T:5 F:4 raw:0000000000022c090000000000000000
+ 4 42[0000] ++ < Local[0000]                                                                    T:3 F:FALSE raw:00000000000b2a190000000000000000
+ 5 Temp[0000] := 42[0000]                                                                       T:TRUE F:ERROR raw:000000000005082a0000000000000000
+ 6 Local[0000] > 0                                                                              T:1 F:FALSE raw:00000000000019070000000000000000
+
+### 7FFA8BDF:1007 CT - Unsubscribe
+ 0 Array - Remove                                                                               T:TRUE F:TRUE raw:0900000901000a00000a000001000000
+
+### 7FFA8BDF:1008 CT - Init Controller
+ 0 Local[0001] := StackID[0000]                                                                 T:1 F:ERROR raw:010000000005190a0000000000000000
+ 1 SO.Attribute[0000] := Param[0000]                                                            T:2 F:ERROR raw:00000000000501090000000000000000
+ 2 Param[0000] > 0                                                                              T:9 F:TRUE raw:00000000000009070000000000000000
+ 3 24[0000] > 0                                                                                 T:4 F:6 raw:00000000000018070000000000000000
+ 4 StackID[0000] := 24[0000]                                                                    T:5 F:ERROR raw:0000000000050a180000000000000000
+ 5 Local[0000] := SO.Person[003D]                                                               T:7 F:ERROR raw:00003d00000519130000000000000000
+ 6 Local[0000] := Neighbor.Person[003D]                                                         T:7 F:ERROR raw:00003d00000519200000000000000000
+ 7 StackID[0000] := Local[0001]                                                                 T:8 F:ERROR raw:0000010000050a190000000000000000
+ 8 SO.Attribute[0001] := Local[0000]                                                            T:TRUE F:ERROR raw:01000000000501190000000000000000
+ 9 StackID[0000] := Param[0000]                                                                 T:3 F:ERROR raw:0000000000050a090000000000000000
+
+### 7FFA8BDF:1009 CT - Turn Off/On
+ 0 Param[0000] == 1                                                                             T:3 F:1 raw:00000100000209070000000000000000
+ 1 Local[0000] := StackID[0000]                                                                 T:2 F:ERROR raw:000000000005190a0000000000000000
+ 2 SO.Attribute[0002] := Param[0000]                                                            T:5 F:ERROR raw:02000000000501090000000000000000
+ 3 Lua []                                                                                       T:1 F:4 raw:30012400f9ff060a0007000007000000
+ 4 Dialog                                                                                       T:TRUE F:ERROR raw:00000000000800000000140001010000
+ 5 Gosub[0274]                                                                                  T:7 F:FALSE raw:1a7443030b000a00000a000001000000
+ 6 My[001D] == SO[001D]                                                                         T:11 F:9 raw:1d001d00000203040000000000000000
+ 7 StackID[0000] := Temp[0000]                                                                  T:6 F:ERROR raw:0000000000050a080000000000000000
+ 8 Turn Towards                                                                                 T:10 F:10 raw:02000a00000000000000000000000000
+ 9 Route to Slot                                                                                T:11 F:11 raw:0d000200000000000000000000000000
+10 Animate Sim                                                                                  T:TRUE F:TRUE raw:0100002017108100000a000001ff0000
+11 Gosub[017E]                                                                                  T:8 F:TRUE raw:ffffffffffffffff0000000000000000
+
+### 7FFA8BDF:100A Timer - Charge Customer
+ 0 StackID[0000] := 0                                                                           T:20 F:ERROR raw:0000000000050a070000000000000000
+ 1 Array - Find                                                                                 T:15 F:FALSE raw:0900000901000a00000a000001000000
+ 2 Timer                                                                                        T:14 F:ERROR raw:6400000a100809000009010018000000
+ 3 Temp[0001] := Const(Cost - Tuning:1000:0=60)                                                 T:4 F:ERROR raw:010000000005081a0000000000000000
+ 4 Temp[0001] *= 30                                                                             T:7 F:ERROR raw:01001e00000608070000000000000000
+ 5 StackID[0000] := Param[0000]                                                                 T:6 F:ERROR raw:0000000000050a090000000000000000
+ 6 24[0000] > 0                                                                                 T:23 F:21 raw:00000000000018070000000000000000
+ 7 StackID[0000] := Param[0001]                                                                 T:2 F:ERROR raw:0000010000050a090000000000000000
+ 8 Lua ['UpdateBandatronCustomer']                                                              T:24 F:9 raw:30010300fbff18000007000007000000
+ 9 Array - Remove                                                                               T:12 F:12 raw:0900000901000a00000a000001000000
+10 Push Interaction                                                                             T:TRUE F:TRUE raw:00010105000a00000a00000a00000001
+11 StackID[0000] := 24[0000]                                                                    T:26 F:ERROR raw:0000000000050a180000000000000000
+12 Gosub[02FE]                                                                                  T:TRUE F:11 raw:1800000a00000a00000a000001000000
+13 Budget - Charge Customer                                                                     T:18 F:18 raw:09000009010008000008010001000000
+14 Gosub[04CF]                                                                                  T:TRUE F:TRUE raw:090000060a001a81000a000001000000
+15 StackID[0000] := Param[0001]                                                                 T:16 F:ERROR raw:0000010000050a090000000000000000
+16 SO.Attribute[0002] == 0                                                                      T:17 F:5 raw:02000000000201070000000000000000
+17 Array - Remove                                                                               T:TRUE F:TRUE raw:0900000901000a00000a000001000000
+18 Lua ['Shop2ShoppingMoitve']                                                                  T:3 F:3 raw:30010400fbff18000019010007010000
+19 Set to Next                                                                                  T:22 F:21 raw:000000008c0a00000000000000000000
+20 Temp[0000] := Const(Category:0106:116=116)                                                   T:19 F:ERROR raw:000074430005081a0000000000000000
+21 Array - Remove                                                                               T:FALSE F:FALSE raw:0900000901000a00000a000001000000
+22 Local[0001] := StackID[0000]                                                                 T:1 F:ERROR raw:010000000005190a0000000000000000
+23 Gosub[02FE]                                                                                  T:24 F:25 raw:1800000a00000a00000a000001000000
+24 Lua ['GetSubscriptionPrice']                                                                 T:13 F:13 raw:30010500fbff18000007000007000000
+25 Lua ['VerifyBandatronCustomer']                                                              T:8 F:21 raw:30010600fbff18000007000007000000
+26 Sub - Browsing?                                                                              T:27 F:10 raw:0a00000a00000a00000a000001000000
+27 SO.Person[001C] := -50                                                                       T:28 F:ERROR raw:1c00ceff000513070000000000000000
+28 SO.Person[0022] := 2                                                                         T:10 F:ERROR raw:22000200000513070000000000000000
+
+### 7FFA8BDF:100B Timer - Charge Owner
+ 0 StackID[0000] := Param[0000]                                                                 T:3 F:ERROR raw:0000000000050a090000000000000000
+ 1 Gosub[0294]                                                                                  T:4 F:4 raw:1a01000700001a805f0a000001000000
+ 2 Timer                                                                                        T:TRUE F:ERROR raw:6400000b100809000007000007000000
+ 3 SO.Attribute[0000] == 1                                                                      T:7 F:TRUE raw:00000100000201070000000000000000
+ 4 StackID[0000] := My[000B]                                                                    T:5 F:ERROR raw:00000b0000050a030000000000000000
+ 5 Temp[0001] := Const(Cost - Tuning:1000:2=60)                                                 T:6 F:ERROR raw:010002000005081a0000000000000000
+ 6 Temp[0001] *= 60                                                                             T:2 F:ERROR raw:01003c00000608070000000000000000
+ 7 Const(Cost - Tuning:1000:1=0) > 0                                                            T:1 F:TRUE raw:0100000000001a070000000000000000
+
+### 7FFA8BDF:100C CT - Alternate Visitor Controller
+ 0 Gosub[04DD]                                                                                  T:TRUE F:18 raw:121f000a00000a00000a000001000000
+ 1 Local[0000] := StackID[0000]                                                                 T:9 F:ERROR raw:000000000005190a0000000000000000
+ 2 Temp[0000] := -17265                                                                         T:4 F:ERROR raw:00008fbc000508070000000000000000
+ 3 Run Tree by Name                                                                             T:5 F:19 raw:00001500bb0307000007010007000000
+ 4 Temp[0001] := 28684                                                                          T:14 F:ERROR raw:01000c70000508070000000000000000
+ 5 Temp[0000] == 99                                                                             T:22 F:19 raw:00006300000208070000000000000000
+ 6 Gosub[012F]                                                                                  T:TRUE F:ERROR raw:0700000700000a00000a000001000000
+ 7 CT - Subscribe                                                                               T:21 F:21 raw:121f001900000701000a000001000000
+ 8 StackID[0000] := Local[0000]                                                                 T:12 F:ERROR raw:0000000000050a190000000000000000
+ 9 Gosub[0274]                                                                                  T:10 F:FALSE raw:1a7443030b000a00000a000001000000
+10 StackID[0000] := Temp[0000]                                                                  T:11 F:ERROR raw:0000000000050a080000000000000000
+11 Local[0001] := StackID[0000]                                                                 T:2 F:ERROR raw:010000000005190a0000000000000000
+12 Temp[0000] := Local[0001]                                                                    T:20 F:ERROR raw:00000100000508190000000000000000
+13 Gosub[04CF]                                                                                  T:6 F:6 raw:121f00060a001a82000a000001000000
+14 Temp[0003] := 0                                                                              T:3 F:ERROR raw:03000000000508070000000000000000
+15 Array - Find                                                                                 T:TRUE F:17 raw:121f001900000a00000a000001000000
+16 Array - Find                                                                                 T:TRUE F:8 raw:121f001900000a00000a000001000000
+17 Lua []                                                                                       T:TRUE F:13 raw:30012600f9ff121f00060a0007000000
+18 Lua []                                                                                       T:TRUE F:1 raw:30012600f9ff121f00060a0007000000
+19 SO.Attribute[0000] == 0                                                                      T:TRUE F:15 raw:00000000000201070000000000000000
+20 Person[0047] := 1                                                                            T:7 F:ERROR raw:47000100000512070000000000000000
+21 Person[0047] := 0                                                                            T:25 F:ERROR raw:47000000000512070000000000000000
+22 StackID[0000] := Local[0001]                                                                 T:23 F:ERROR raw:0000010000050a190000000000000000
+23 Gosub[0110]                                                                                  T:16 F:ERROR raw:ffffffffffffffff0000000000000000
+24 Gosub[0111]                                                                                  T:TRUE F:ERROR raw:0700000a00000a00000a000001000000
+25 StackID[0000] := Local[0001]                                                                 T:24 F:ERROR raw:0000010000050a190000000000000000
+
+### 7FFA8BDF:100D CT - Allowed Access?
+ 0 Gosub[0301]                                                                                  T:TRUE F:1 raw:0900000a00000a00000a000001000000
+ 1 CT - Already Subscribed?                                                                     T:TRUE F:2 raw:0900000901000a00000a000001000000
+ 2 Allowed Access - NPC?                                                                        T:TRUE F:4 raw:0900000a00000a00000a000001000000
+ 3 Allowed Access - Employee?                                                                   T:TRUE F:5 raw:0900000a00000a00000a000001000000
+ 4 Gosub[04DD]                                                                                  T:TRUE F:3 raw:0900000a00000a00000a000001000000
+ 5 Gosub[04AD]                                                                                  T:FALSE F:TRUE raw:0900000a00000a00000a000001000000
+
+### 7FFA8BDF:100E Function - Enter Live Mode
+ 0 StackID[0000] := 0                                                                           T:3 F:ERROR raw:0000000000050a070000000000000000
+ 1 Set to Next                                                                                  T:TRUE F:2 raw:604459508c0a00000000000000000000
+ 2 Remove Object Instance                                                                       T:TRUE F:TRUE raw:00000100000000000000000000000000
+ 3 Temp[0000] := Const(Category:0106:116=116)                                                   T:1 F:ERROR raw:000074430005081a0000000000000000
+
+### 7FFA8BDF:100F Allowed Access - NPC?
+ 0 StackID[0000] := Param[0000]                                                                 T:3 F:ERROR raw:0000000000050a090000000000000000
+ 1 SO.Person[003D] == Const(Reserved Family IDs:013A:0=32767)                                   T:2 F:FALSE raw:3d00005d0002131a0000000000000000
+ 2 SO.Attribute[002A] == 1                                                                      T:TRUE F:FALSE raw:2a000100000201070000000000000000
+ 3 24[0000] > 0                                                                                 T:4 F:FALSE raw:00000000000018070000000000000000
+ 4 StackID[0000] := 24[0000]                                                                    T:1 F:ERROR raw:0000000000050a180000000000000000
+
+### 7FFA8BDF:1010 Allowed Access - Owner or Family Member?
+ 0 Lua []                                                                                       T:6 F:FALSE raw:30011600f9ff060a0007000007000000
+ 1 StackID[0000] := Temp[0000]                                                                  T:2 F:ERROR raw:0000000000050a080000000000000000
+ 2 24[0000] > 0                                                                                 T:3 F:5 raw:00000000000018070000000000000000
+ 3 StackID[0000] := 24[0000]                                                                    T:4 F:ERROR raw:0000000000050a180000000000000000
+ 4 Local[0000] := SO.Person[003D]                                                               T:7 F:ERROR raw:00003d00000519130000000000000000
+ 5 Local[0000] := Neighbor.Person[003D]                                                         T:7 F:ERROR raw:00003d00000519200000000000000000
+ 6 Param[0000] == Temp[0000]                                                                    T:TRUE F:1 raw:00000000000209080000000000000000
+ 7 StackID[0000] := Param[0000]                                                                 T:8 F:ERROR raw:0000000000050a090000000000000000
+ 8 24[0000] > 0                                                                                 T:9 F:11 raw:00000000000018070000000000000000
+ 9 StackID[0000] := 24[0000]                                                                    T:10 F:ERROR raw:0000000000050a180000000000000000
+10 Local[0000] == SO.Person[003D]                                                               T:TRUE F:FALSE raw:00003d00000219130000000000000000
+11 Local[0000] == Neighbor.Person[003D]                                                         T:TRUE F:FALSE raw:00003d00000219200000000000000000
+
+### 7FFA8BDF:1011 Allowed Access - Employee?
+ 0 Lua []                                                                                       T:TRUE F:FALSE raw:30012600f9ff090000060a0007000000
+
+### 7FFA8BDF:1012 Interaction - Leave Lot
+ 0 Person[0021] := 49                                                                           T:1 F:ERROR raw:21003100000512070000000000000000
+ 1 Gosub[012F]                                                                                  T:TRUE F:ERROR raw:0700000700000a00000a000001000000
+
+### 7FFA8BDF:1013 Budget - Charge Customer
+ 0 StackID[0000] := 0                                                                           T:12 F:ERROR raw:0000000000050a070000000000000000
+ 1 StackID[0000] := Param[0000]                                                                 T:4 F:ERROR raw:0000000000050a090000000000000000
+ 2 Generic Sims Call                                                                            T:35 F:ERROR raw:48000000000000000000000000000000
+ 3 Temp[0002] := 24[0000]                                                                       T:2 F:ERROR raw:02000000000508180000000000000000
+ 4 Gosub[0178]                                                                                  T:14 F:FALSE raw:1800000a00000a00000a000001000000
+ 5 Temp[0000] *= -1                                                                             T:7 F:ERROR raw:0000ffff000608070000000000000000
+ 6 Alter Budget                                                                                 T:13 F:FALSE raw:030900000e0009000000000000000000
+ 7 Temp[0001] *= -1                                                                             T:3 F:ERROR raw:0100ffff000608070000000000000000
+ 8 Temp[0003] := Param[0003]                                                                    T:9 F:ERROR raw:03000300000508090000000000000000
+ 9 Temp[0002] := Param[0002]                                                                    T:6 F:ERROR raw:02000200000508090000000000000000
+10 Set to Next                                                                                  T:11 F:FALSE raw:604459508c0a00000000000000000000
+11 Local[0001] := StackID[0000]                                                                 T:1 F:ERROR raw:010000000005190a0000000000000000
+12 Temp[0000] := Const(Category:0106:116=116)                                                   T:10 F:ERROR raw:000074430005081a0000000000000000
+13 Gosub[04FE]                                                                                  T:33 F:ERROR raw:ffffffffffffffff0000000000000000
+14 Param[0002] != 0                                                                             T:26 F:15 raw:02000000001009070000000000000000
+15 Param[0003] != 0                                                                             T:26 F:24 raw:03000000001009070000000000000000
+16 Generic Sims Call                                                                            T:TRUE F:ERROR raw:48000000000000000000000000000000
+17 Temp[0002] := 24[0000]                                                                       T:16 F:ERROR raw:02000000000508180000000000000000
+18 Temp[0000] *= -1                                                                             T:19 F:ERROR raw:0000ffff000608070000000000000000
+19 Temp[0001] *= -1                                                                             T:17 F:ERROR raw:0100ffff000608070000000000000000
+20 Temp[0000] := Param[0002]                                                                    T:21 F:ERROR raw:00000200000508090000000000000000
+21 Temp[0001] := Param[0003]                                                                    T:23 F:ERROR raw:01000300000508090000000000000000
+22 Generic Sims Call                                                                            T:5 F:ERROR raw:48000000000000000000000000000000
+23 Temp[0002] := Local[0001]                                                                    T:22 F:ERROR raw:02000100000508190000000000000000
+24 Temp[0000] := Param[0002]                                                                    T:25 F:ERROR raw:00000200000508090000000000000000
+25 Temp[0001] := Param[0003]                                                                    T:18 F:ERROR raw:01000300000508090000000000000000
+26 Sub - Owner Family is Current Family?                                                        T:8 F:32 raw:ffffffffffffffff0000000000000000
+27 Temp[0003] := Param[0003]                                                                    T:28 F:ERROR raw:03000300000508090000000000000000
+28 Temp[0003] *= -1                                                                             T:29 F:ERROR raw:0300ffff000608070000000000000000
+29 Temp[0002] := Param[0002]                                                                    T:30 F:ERROR raw:02000200000508090000000000000000
+30 Temp[0002] *= -1                                                                             T:31 F:ERROR raw:0200ffff000608070000000000000000
+31 Alter Budget                                                                                 T:20 F:20 raw:030900000e0000000000000000000000
+32 Gosub[02FE]                                                                                  T:27 F:20 raw:1800000a00000a00000a000001000000
+33 Sub - Update Personal Wealth                                                                 T:20 F:ERROR raw:0902000903000a00000a000001000000
+34 Sound Event                                                                                  T:TRUE F:ERROR raw:01000000020000000000000000000000
+35 StackID[0000] := Local[0001]                                                                 T:34 F:ERROR raw:0000010000050a190000000000000000
+
+### 7FFA8BDF:1014 Sub - Nearest Bandatron
+
+### 7FFA8BDF:1015 Animate - Use Bandatron
+ 0 Local[0001] := StackID[0000]                                                                 T:1 F:ERROR raw:010000000005190a0000000000000000
+ 1 StackID[0000] := Param[0000]                                                                 T:9 F:ERROR raw:0000000000050a090000000000000000
+ 2 Route to Slot                                                                                T:11 F:3 raw:00000100004311000000000000000000
+ 3 Gosub[0119]                                                                                  T:FALSE F:10 raw:071e000700000a00000a000001000000
+ 4 Animate Object                                                                               T:6 F:ERROR raw:0000002000000a000000220000000000
+ 5 Temp[0005] := My[000B]                                                                       T:4 F:ERROR raw:05000b00000508030000000000000000
+ 6 Animate Sim                                                                                  T:7 F:7 raw:0000002016108100000a000001ff0000
+ 7 Route to Slot                                                                                T:TRUE F:TRUE raw:08000200000000000000000000000000
+ 8 SO.Attribute[0000] == 0                                                                      T:FALSE F:5 raw:00000000000201070000000000000000
+ 9 Local[0000] := 0                                                                             T:2 F:ERROR raw:00000000000519070000000000000000
+10 Local[0000] ++ < 5                                                                           T:2 F:FALSE raw:00000500000b19070000000000000000
+11 Array - Find                                                                                 T:FALSE F:8 raw:121f001901000a00000a000001000000
+
+### 7FFA8BDF:1016 Event - Use Bandatron
+ 0 Param[0000] == 120                                                                           T:3 F:14 raw:00007800000209070000000000000000
+ 1 New Object                                                                                   T:2 F:TRUE raw:18346ed0060000000000000000000000
+ 2 Snap Into                                                                                    T:8 F:18 raw:0a000019000000441100000000000000
+ 3 Local[0000] := StackID[0000]                                                                 T:13 F:ERROR raw:000000000005190a0000000000000000
+ 4 Animate Object                                                                               T:TRUE F:ERROR raw:0100002000000a000000220000000000
+ 5 Param[0000] == 110                                                                           T:6 F:10 raw:00006e00000209070000000000000000
+ 6 Snap Into                                                                                    T:9 F:TRUE raw:100000030b0000261400000000000000
+ 7 Animate Object                                                                               T:TRUE F:ERROR raw:0200002000000a000000220000000000
+ 8 Temp[0005] := My[000B]                                                                       T:4 F:ERROR raw:05000b00000508030000000000000000
+ 9 Temp[0005] := My[000B]                                                                       T:7 F:ERROR raw:05000b00000508030000000000000000
+10 Param[0000] == 111                                                                           T:11 F:TRUE raw:00006f00000209070000000000000000
+11 StackID[0000] := 20[0000]                                                                    T:12 F:ERROR raw:0000000000050a140000000000000000
+12 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000200000000000000000000000000
+13 Material                                                                                     T:1 F:ERROR raw:01000900000a00000a00004411000000
+14 Param[0000] == 121                                                                           T:15 F:16 raw:00007900000209070000000000000000
+15 Material                                                                                     T:TRUE F:ERROR raw:02000900000a00000a00004411000000
+16 Param[0000] == 131                                                                           T:17 F:5 raw:00008300000209070000000000000000
+17 Material                                                                                     T:TRUE F:ERROR raw:03000900000a00000a00004411000000
+18 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000300000000000000000000000000
+
+### 7FFA8BDF:1017 Event - Use Remote
+ 0 Param[0000] == 101                                                                           T:2 F:1 raw:00006500000209070000000000000000
+ 1 Param[0000] == 102                                                                           T:5 F:8 raw:00006600000209070000000000000000
+ 2 New Object                                                                                   T:3 F:FALSE raw:3c0f886a060000000000000000000000
+ 3 Snap Into                                                                                    T:4 F:FALSE raw:0a0000030b0001991400000000000000
+ 4 Animate Object                                                                               T:TRUE F:ERROR raw:0300002000000a000000200000000000
+ 5 20[0000] > 0                                                                                 T:6 F:TRUE raw:00000000000014070000000000000000
+ 6 StackID[0000] := 20[0000]                                                                    T:7 F:ERROR raw:0000000000050a140000000000000000
+ 7 Remove Object Instance                                                                       T:TRUE F:TRUE raw:01000000000000000000000000000000
+ 8 Param[0000] == 200                                                                           T:11 F:TRUE raw:0000c800000209070000000000000000
+ 9 Sub - Turn On/Off Machines                                                                   T:TRUE F:ERROR raw:0102001901000a00000a000001000000
+10 StackID[0000] := SO.Attribute[0001]                                                          T:12 F:ERROR raw:0000010000050a010000000000000000
+11 Local[0001] := StackID[0000]                                                                 T:10 F:ERROR raw:010000000005190a0000000000000000
+12 Gosub[0178]                                                                                  T:9 F:13 raw:0a00000a00000a00000a000001000000
+13 Sub - Turn On/Off Machines                                                                   T:TRUE F:ERROR raw:0700001901000a00000a000001000000
+
+### 7FFA8BDF:1018 Sub - Turn On/Off Machines
+ 0 Local[0000] := StackID[0000]                                                                 T:1 F:ERROR raw:000000000005190a0000000000000000
+ 1 StackID[0000] := 0                                                                           T:5 F:ERROR raw:0000000000050a070000000000000000
+ 2 Set to Next                                                                                  T:3 F:4 raw:604459508c0a00000000000000000000
+ 3 SO.Attribute[0000] := Param[0000]                                                            T:7 F:ERROR raw:00000000000501090000000000000000
+ 4 Param[0000] == 0                                                                             T:14 F:15 raw:00000000000209070000000000000000
+ 5 Temp[0000] := Const(Category:0106:116=116)                                                   T:2 F:ERROR raw:000074430005081a0000000000000000
+ 6 Material                                                                                     T:5 F:ERROR raw:00000900000a00000a00004411000000
+ 7 Param[0000] == 0                                                                             T:6 F:8 raw:00000000000209070000000000000000
+ 8 Material                                                                                     T:5 F:ERROR raw:01000900000a00000a00004411000000
+ 9 Gosub[0294]                                                                                  T:11 F:11 raw:1a01000700001a805f12500001000000
+10 Timer                                                                                        T:TRUE F:ERROR raw:6400000b100809010007000007000000
+11 StackID[0000] := Local[0000]                                                                 T:12 F:ERROR raw:0000000000050a190000000000000000
+12 Temp[0001] := Const(Cost - Tuning:1000:2=60)                                                 T:13 F:ERROR raw:010002000005081a0000000000000000
+13 Temp[0001] *= 60                                                                             T:10 F:ERROR raw:01003c00000608070000000000000000
+14 Sub - Stop People From Browsing                                                              T:TRUE F:ERROR raw:ffffffffffffffff0000000000000000
+15 Const(Cost - Tuning:1000:1=0) > 0                                                            T:9 F:TRUE raw:0100000000001a070000000000000000
+
+### 7FFA8BDF:1019 CT - Add/Remove Construction Signs
+ 0 Temp[0000] := Const(Category:0106:116=116)                                                   T:2 F:ERROR raw:000074430005081a0000000000000000
+ 1 Param[0000] == 0                                                                             T:3 F:7 raw:00000000000209070000000000000000
+ 2 Set to Next                                                                                  T:4 F:TRUE raw:000000008c1900000000000000000000
+ 3 16[0001] > 0                                                                                 T:5 F:0 raw:01000000000010070000000000000000
+ 4 StackID[0000] := Local[0000]                                                                 T:1 F:ERROR raw:0000000000050a190000000000000000
+ 5 StackID[0000] := 16[0001]                                                                    T:6 F:ERROR raw:0000010000050a100000000000000000
+ 6 Remove Object Instance                                                                       T:0 F:0 raw:01000200000000000000000000000000
+ 7 16[0001] > 0                                                                                 T:0 F:8 raw:01000000000010070000000000000000
+ 8 New Object                                                                                   T:9 F:10 raw:5ee8740f060000000000000000000000
+ 9 Snap Into                                                                                    T:0 F:11 raw:0a000019000001d91104000000000000
+10 Breakpoint                                                                                   T:0 F:ERROR raw:01000700010000000000000000000000
+11 Breakpoint                                                                                   T:0 F:ERROR raw:01000700010000000000000000000000
+
+### 7FFA8BDF:101A Sub - Owner Family is Current Family?
+ 0 Lua []                                                                                       T:1 F:FALSE raw:30011600f9ff060a0007000007000000
+ 1 StackID[0000] := Temp[0000]                                                                  T:2 F:ERROR raw:0000000000050a080000000000000000
+ 2 Neighbor.Person[003D] == Global[0009]                                                        T:TRUE F:FALSE raw:3d000900000220060000000000000000
+
+### 7FFA8BDF:101B Sub - Stop People From Browsing
+ 0 StackID[0000] := 0                                                                           T:1 F:ERROR raw:0000000000050a070000000000000000
+ 1 Set to Next                                                                                  T:2 F:TRUE raw:00000000810a00000000000000000000
+ 2 Inventory                                                                                    T:3 F:1 raw:03131f000377ee841000190100000000
+ 3 Inventory                                                                                    T:4 F:1 raw:03131f000f7719010000070200190000
+ 4 Object Type Test                                                                             T:5 F:6 raw:60445950000019000000000000000000
+ 5 SO.Person[001C] := -50                                                                       T:6 F:ERROR raw:1c00ceff000513070000000000000000
+ 6 Local[0001] := 0                                                                             T:1 F:ERROR raw:01000000000519070000000000000000
+
+### 7FFA8BDF:101C Sub - Update Personal Wealth
+ 0 StackID[0000] := 0                                                                           T:8 F:ERROR raw:0000000000050a070000000000000000
+ 1 Set to Next                                                                                  T:7 F:TRUE raw:00000000910a00000000000000000000
+ 2 Temp[0000] := Global[0009]                                                                   T:1 F:ERROR raw:00000900000508060000000000000000
+ 3 Gosub[02B4]                                                                                  T:5 F:ERROR raw:0710270a00000700000a000001000000
+ 4 Local[0000] > 0                                                                              T:3 F:6 raw:00000000000019070000000000000000
+ 5 Local[0000] -- > 0                                                                           T:3 F:6 raw:00000000001119070000000000000000
+ 6 Gosub[02B4]                                                                                  T:8 F:ERROR raw:0901000a00000700000a000001000000
+ 7 24[0000] > 0                                                                                 T:4 F:8 raw:00000000000018070000000000000000
+ 8 Local[0000] := Param[0000]                                                                   T:2 F:ERROR raw:00000000000519090000000000000000
+
+### 7FFA8BDF:101D Sub - Browsing?
+ 0 StackID[0000] := Param[0000]                                                                 T:1 F:ERROR raw:0000000000050a090000000000000000
+ 1 Inventory                                                                                    T:2 F:FALSE raw:03131f000377ee841000190000000000
+ 2 Inventory                                                                                    T:3 F:4 raw:03131f000f7719000000070500080000
+ 3 Temp[0000] == Global[000A]                                                                   T:5 F:1 raw:00000a00000208060000000000000000
+ 4 Breakpoint                                                                                   T:FALSE F:ERROR raw:01000700010000000000000000000000
+ 5 Temp[0000] := Local[0000]                                                                    T:TRUE F:ERROR raw:00000000000508190000000000000000
+
+### 7FFA8BDF:101E Function - Load
+ 0 Lua []                                                                                       T:TRUE F:3 raw:30012400f9ff060a0007000007000000
+ 1 Sub - Turn On/Off Machines                                                                   T:4 F:ERROR raw:0700000a00000a00000a000001000000
+ 2 Set to Next                                                                                  T:1 F:TRUE raw:000000008c0a00000000000000000000
+ 3 Temp[0000] := Const(Category:0106:116=116)                                                   T:2 F:ERROR raw:000074430005081a0000000000000000
+ 4 CT - Add/Remove Construction Signs                                                           T:TRUE F:ERROR raw:0701000a00000a00000a000001000000
+
+### 7FFA8BDF:101F Sub - Make Date Pruchase
+ 0 Local[0000] := StackID[0000]                                                                 T:15 F:ERROR raw:000000000005190a0000000000000000
+ 1 Gosub[044F]                                                                                  T:6 F:TRUE raw:030b000a00000a00000a000001000000
+ 2 Inventory                                                                                    T:3 F:14 raw:03131f000377ee841000190100000000
+ 3 Inventory                                                                                    T:4 F:TRUE raw:03131f000f7719010000070200190300
+ 4 Object Type Test                                                                             T:5 F:TRUE raw:60445950030019000000000000000000
+ 5 SO.Person[001C] := -50                                                                       T:7 F:ERROR raw:1c00ceff000513070000000000000000
+ 6 StackID[0000] := Temp[0000]                                                                  T:2 F:ERROR raw:0000000000050a080000000000000000
+ 7 Array - Add                                                                                  T:11 F:ERROR raw:131f001900000a00000a000001000000
+ 8 Budget - Charge Customer                                                                     T:9 F:9 raw:131f0019000019010019020001000000
+ 9 Gosub[04CF]                                                                                  T:10 F:10 raw:131f00060a001a80000a000001000000
+10 Lua ['Shop2ShoppingMoitve']                                                                  T:TRUE F:TRUE raw:30010400fbff0a000019030007000000
+11 Gosub[04BE]                                                                                  T:12 F:ERROR raw:1903000a00000a00000a000001000000
+12 Local[0001] := Temp[0000]                                                                    T:13 F:ERROR raw:01000000000519080000000000000000
+13 Local[0002] := Temp[0001]                                                                    T:8 F:ERROR raw:02000100000519080000000000000000
+14 Set to Next                                                                                  T:7 F:TRUE raw:60445950841900030000000000000000
+15 Gosub[02FE]                                                                                  T:1 F:TRUE raw:030b000a00000a00000a000001000000

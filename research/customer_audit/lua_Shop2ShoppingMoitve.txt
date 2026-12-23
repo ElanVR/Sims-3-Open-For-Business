@@ -1,0 +1,102 @@
+Function args=0 stack=15 constants=24
+K0 = 'CachedPerson'
+K1 = 'new'
+K2 = 'GetPrimitiveParameter'
+K3 = 0.0
+K4 = 'getMotive'
+K5 = 'MotiveIndex'
+K6 = 'Shopping'
+K7 = 1.0
+K8 = 'GenericDataTable'
+K9 = 'gObjectDataTableID'
+K10 = 'Sales Info'
+K11 = 'GetProperty'
+K12 = 'SalesTable'
+K13 = 'For-Sale Price'
+K14 = 'Object Value'
+K15 = None
+K16 = 100.0
+K17 = 'pairs'
+K18 = 'Shop2Tuning'
+K19 = 'ProfitPercentages'
+K20 = 2.0
+K21 = 'ShoppingMotiveTuningOnPurchase'
+K22 = 'ShoppingMotiveTuningOnDecision'
+K23 = 'setMotive'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'CachedPerson'
+0001 GETTABLE     A=0 B=0 C=251 Bx=251 
+0002 GETGLOBAL    A=1 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0003 LOADK        A=2 B=0 C=3 Bx=3 0.0
+0004 CALL         A=1 B=2 C=0 Bx=1024 
+0005 CALL         A=0 B=0 C=2 Bx=2 
+0006 SELF         A=1 B=0 C=254 Bx=254 
+0007 GETGLOBAL    A=3 B=0 C=5 Bx=5 'MotiveIndex'
+0008 GETTABLE     A=3 B=3 C=256 Bx=1792 
+0009 CALL         A=1 B=3 C=2 Bx=1538 
+0010 GETGLOBAL    A=2 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0011 LOADK        A=3 B=0 C=7 Bx=7 1.0
+0012 CALL         A=2 B=2 C=2 Bx=1026 
+0013 GETGLOBAL    A=3 B=0 C=8 Bx=8 'GenericDataTable'
+0014 GETTABLE     A=3 B=3 C=251 Bx=1787 
+0015 MOVE         A=4 B=2 C=0 Bx=1024 
+0016 GETGLOBAL    A=5 B=0 C=9 Bx=9 'gObjectDataTableID'
+0017 GETTABLE     A=5 B=5 C=260 Bx=2820 
+0018 LOADK        A=6 B=0 C=10 Bx=10 'Sales Info'
+0019 CALL         A=3 B=4 C=2 Bx=2050 
+0020 SELF         A=4 B=3 C=261 Bx=1797 
+0021 GETGLOBAL    A=6 B=0 C=8 Bx=8 'GenericDataTable'
+0022 GETTABLE     A=6 B=6 C=262 Bx=3334 
+0023 GETTABLE     A=6 B=6 C=263 Bx=3335 
+0024 CALL         A=4 B=3 C=2 Bx=1538 
+0025 SELF         A=5 B=3 C=261 Bx=1797 
+0026 GETGLOBAL    A=7 B=0 C=8 Bx=8 'GenericDataTable'
+0027 GETTABLE     A=7 B=7 C=262 Bx=3846 
+0028 GETTABLE     A=7 B=7 C=264 Bx=3848 
+0029 CALL         A=5 B=3 C=2 Bx=1538 
+0030 EQ           A=0 B=4 C=265 Bx=2313 
+0031 JMP          A=0 B=256 C=0 Bx=131072 jump 33
+0032 LOADK        A=4 B=0 C=3 Bx=3 0.0
+0033 EQ           A=0 B=5 C=265 Bx=2825 
+0034 JMP          A=0 B=256 C=0 Bx=131072 jump 36
+0035 LOADK        A=5 B=0 C=3 Bx=3 0.0
+0036 DIV          A=6 B=4 C=5 Bx=2053 
+0037 SUB          A=6 B=6 C=257 Bx=3329 
+0038 MUL          A=6 B=6 C=266 Bx=3338 
+0039 LOADK        A=7 B=0 C=3 Bx=3 0.0
+0040 GETGLOBAL    A=8 B=0 C=17 Bx=17 'pairs'
+0041 GETGLOBAL    A=9 B=0 C=18 Bx=18 'Shop2Tuning'
+0042 GETTABLE     A=9 B=9 C=269 Bx=4877 
+0043 CALL         A=8 B=2 C=5 Bx=1029 
+0044 TFORPREP     A=8 B=256 C=3 Bx=131075 jump 49
+0045 LT           A=0 B=6 C=11 Bx=3083 
+0046 JMP          A=0 B=256 C=1 Bx=131073 jump 49
+0047 SUB          A=7 B=10 C=257 Bx=5377 
+0048 JMP          A=0 B=256 C=1 Bx=131073 jump 51
+0049 TFORLOOP     A=8 B=0 C=1 Bx=1 
+0050 JMP          A=0 B=255 C=505 Bx=131065 jump 45
+0051 EQ           A=0 B=7 C=253 Bx=3837 
+0052 JMP          A=0 B=256 C=0 Bx=131072 jump 54
+0053 LOADK        A=7 B=0 C=7 Bx=7 1.0
+0054 GETGLOBAL    A=8 B=0 C=2 Bx=2 'GetPrimitiveParameter'
+0055 LOADK        A=9 B=0 C=20 Bx=20 2.0
+0056 CALL         A=8 B=2 C=2 Bx=1026 
+0057 EQ           A=0 B=8 C=253 Bx=4349 
+0058 JMP          A=0 B=256 C=4 Bx=131076 jump 64
+0059 GETGLOBAL    A=8 B=0 C=18 Bx=18 'Shop2Tuning'
+0060 GETTABLE     A=8 B=8 C=271 Bx=4367 
+0061 GETTABLE     A=8 B=8 C=7 Bx=4103 
+0062 ADD          A=1 B=1 C=8 Bx=520 
+0063 JMP          A=0 B=256 C=3 Bx=131075 jump 68
+0064 GETGLOBAL    A=8 B=0 C=18 Bx=18 'Shop2Tuning'
+0065 GETTABLE     A=8 B=8 C=272 Bx=4368 
+0066 GETTABLE     A=8 B=8 C=7 Bx=4103 
+0067 ADD          A=1 B=1 C=8 Bx=520 
+0068 LE           A=0 B=266 C=1 Bx=136193 
+0069 JMP          A=0 B=256 C=0 Bx=131072 jump 71
+0070 LOADK        A=1 B=0 C=16 Bx=16 100.0
+0071 SELF         A=8 B=0 C=273 Bx=273 
+0072 GETGLOBAL    A=10 B=0 C=5 Bx=5 'MotiveIndex'
+0073 GETTABLE     A=10 B=10 C=256 Bx=5376 
+0074 MOVE         A=11 B=1 C=0 Bx=512 
+0075 CALL         A=8 B=4 C=1 Bx=2049 
+0076 RETURN       A=0 B=1 C=0 Bx=512 

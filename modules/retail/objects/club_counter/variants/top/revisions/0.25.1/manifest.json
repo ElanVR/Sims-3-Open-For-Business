@@ -1,0 +1,57 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/club_counter/variants/top/revisions/0.21.7",
+    "manifest": "modules/retail/objects/club_counter/variants/top/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:E6B3DB06CE30E9E1",
+      "file": "assets/ClubCounterTop_01661233_18000001_E6B3DB06CE30E9E1.modl",
+      "sha256": "f8dac6f0f9ea3e7dbcca6c0d24e5e1ade8707f2982529a9332d4d03c8d743009"
+    },
+    {
+      "tgi": "01D10F34:18000000:E6B3DB06CE30E9E1",
+      "file": "assets/ClubCounterTop_01D10F34_18000000_E6B3DB06CE30E9E1.mlod",
+      "sha256": "b31d2e633cc7726778889c27fcb32d238a404f4b54e988c9fc4bb5fda78a4b02"
+    },
+    {
+      "tgi": "319E4F1D:00000000:3E3CB5DA4F391977",
+      "file": "assets/ClubCounterTop_319E4F1D_00000000_3E3CB5DA4F391977.objd",
+      "sha256": "e067161fca3373dd362c3c7af9b1f599bb0b5c2a5ae7c1e3900dd2b92e8a6eba"
+    },
+    {
+      "tgi": "033A1435:886E4E32:59CF820D711DEAD1",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_59CF820D711DEAD1.txtc",
+      "sha256": "8804f308e30789d86b58e0ca6c03a36d5b139f79b216fe3e68a13797fafdaa4e"
+    },
+    {
+      "tgi": "033A1435:886E4E32:F8FD71FEC5BEFAAE",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_F8FD71FEC5BEFAAE.txtc",
+      "sha256": "edf565076b98ba7ab26367f3d133bce7eac21cc31a1fd5269a02c10e284a196c"
+    },
+    {
+      "tgi": "033A1435:886E4E32:2B417BC929FAE07A",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_2B417BC929FAE07A.txtc",
+      "sha256": "8804f308e30789d86b58e0ca6c03a36d5b139f79b216fe3e68a13797fafdaa4e"
+    },
+    {
+      "tgi": "033A1435:886E4E32:A465E71DA201DE63",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_A465E71DA201DE63.txtc",
+      "sha256": "edf565076b98ba7ab26367f3d133bce7eac21cc31a1fd5269a02c10e284a196c"
+    },
+    {
+      "tgi": "033A1435:886E4E32:80E1D2317A606053",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_80E1D2317A606053.txtc",
+      "sha256": "8804f308e30789d86b58e0ca6c03a36d5b139f79b216fe3e68a13797fafdaa4e"
+    },
+    {
+      "tgi": "033A1435:886E4E32:527A218084A63488",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_527A218084A63488.txtc",
+      "sha256": "edf565076b98ba7ab26367f3d133bce7eac21cc31a1fd5269a02c10e284a196c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,92 @@
+{
+  "label": "SynapseSignOff",
+  "folder": "modules/shared/objects/synapse_sign/variants/off",
+  "business": "shared",
+  "script_class": "CommercialProp",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:C1A892A73C07C8DF",
+      "category": "textures/diffuse",
+      "sha256": "4b11456368dfae29462e53109ec66e28e56496f6841fbe5f83b58d7f22128e5b",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C454C0876187F600",
+      "category": "textures/specular",
+      "sha256": "8212b62eb31862a4433bf96c61ba4647eec8d0876ce7827649dd4912efcc50bb",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_C454C0876187F600.dds"
+    },
+    {
+      "tgi": "01661233:18000001:A5BFC74F2B03DA6D",
+      "category": "models/render",
+      "sha256": "044bb9d9a7a5e45b351136f132668e854857787dac91d1f549935ab6a5a2307d",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSignOff.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:A5BFC74F2B03DA6D",
+      "category": "models/render",
+      "sha256": "7f801753123e53ea919ab04f90dd25caf8d6e6bac359bca90fe089c4ab79885c",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSignOff.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:3161FF240A15660C",
+      "category": "catalog/bindings",
+      "sha256": "218616df84e1180b6120f075d3a2127316a0a1fabd87ab2d30b483b152643925",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:F50198A425F42FC3",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:3161FF240A156603",
+      "category": "catalog/definitions",
+      "sha256": "ed015263f189fb3702860b33b7e17060b3f7d6d7bde6ac79045e5885712861ec",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSignOff.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:A5BFC74F2B03DA6D",
+      "category": "models/references",
+      "sha256": "7aa9be3ce65f79767f0b319eb6a3a711f9a5630c81b4f91aa6149aa6beda12b2",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:A5BFC74F2B03DA6D",
+      "category": "models/rig",
+      "sha256": "023732068e90a64d592f711be6990cd432f549379e949d50402b154d301ebf18",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:ECF110DCBC04CB6D",
+      "category": "models/placement",
+      "sha256": "f50b10c540c0db0546eca7615af30324a5b4119fb4ca64b0f213d4c5a198a702",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:F8346F62EEC5372F",
+      "category": "models/placement",
+      "sha256": "bc853243700f30bcb04fae4cf067b8b80e649911876f8a849a4da4e65f8c994e",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSignOff.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "C1A892A73C07C8DF",
+      "specular_texture": "C454C0876187F600"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/shared/objects/synapse_sign/variants/off/revisions/0.25.2",
+    "manifest": "modules/shared/objects/synapse_sign/variants/off/revisions/0.25.2/manifest.json"
+  }
+}

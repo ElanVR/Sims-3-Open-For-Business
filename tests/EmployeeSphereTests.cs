@@ -1,0 +1,47 @@
+using System;using System.Collections.Generic;using System.Reflection;using Elanvr.OpenForBusiness;using Sims3.Gameplay.Actors;using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.CAS;using Sims3.Gameplay.Objects.ElanvrBusiness;using Sims3.SimIFace;
+namespace Sims3.SimIFace{
+ public class PersistableAttribute:Attribute{public PersistableAttribute(bool b){}}public class ResetException:Exception{}public enum HiddenFlags{Nothing,Everything}public enum ProductVersion{BaseGame}public enum TransformParentingReturnCode{Success,Failure}
+ public struct ResourceKey{public ulong Instance;public ResourceKey(ulong i,uint t,uint g){Instance=i;}}
+ public struct Vector3{public float x,y,z;public Vector3(float a,float b,float c){x=a;y=b;z=c;}public static Vector3 UnitY{get{return new Vector3(0,1,0);}}}
+ public static class ResourceUtils{public static uint HashString32(string s){return 1;}}
+ public interface ISlots{TransformParentingReturnCode AttachToSlot(ulong obj,ulong parent,uint bone,bool occupy,bool force,ref Vector3 offset,ref Vector3 axis,float angle);}
+ public static class Slots{public static bool IsSuccess(TransformParentingReturnCode r){return r==TransformParentingReturnCode.Success;}}
+ public static class Objects{public static void EnableDropShadow(ulong id,bool enabled){if(enabled)throw new Exception("indicator shadow enabled");}}
+ public static class Animation{public static List<ulong> Controllers=new List<ulong>();public static void CreateTransformController(ulong id){Controllers.Add(id);}public static void DisableForceDiscontinuousOnParenting(ulong id){}}
+}
+namespace Sims3.Gameplay{
+ public delegate void Function();public static class GameStates{public static bool IsLiveState=true;}
+ public static class Queries{public static List<GameObject> All=new List<GameObject>();public static T[] GetObjects<T>()where T:class{List<T> r=new List<T>();foreach(var o in All)if(!o.HasBeenDestroyed&&o is T)r.Add(o as T);return r.ToArray();}}
+ public static class GlobalFunctions{public static int Created;public static bool Wrong;public static object CreateObjectOutOfWorld(string name,ProductVersion v){if(name!="ElanvrOFBEmployeeStatus")throw new Exception("wrong private factory");Created++;GameObject o=Wrong?new GameObject():new EmployeeStatusSphere();o.OnStartup();Queries.All.Add(o);return o;}}
+}
+namespace Sims3.Gameplay.Abstracts{public class GameObject{static ulong Next;public ulong ObjectId=++Next;public bool HasBeenDestroyed;public object LotCurrent;public GameObject Parent;public HiddenFlags Hidden;public ulong Model;public int ModelChanges;public virtual void OnStartup(){}public uint[] GetFootprintNameHashes(){return new uint[0];}public void DisableFootprint(uint h){}public void SetModel(ResourceKey k){Model=k.Instance;ModelChanges++;}public void SetHiddenFlags(HiddenFlags f){Hidden=f;}public void AddToWorld(){}public void UnParent(){Parent=null;}public void Destroy(){HasBeenDestroyed=true;}public virtual string GetLocalizedName(){return "Native";}}}
+namespace Sims3.Gameplay.Actors{public class Mood{public int MoodValue=80;}public class Sim:GameObject{public static class ContainmentSlots{public const uint RightCarry=646490825;}public Mood MoodManager=new Mood();}}
+namespace Sims3.Gameplay.CAS{public class SimDescription{public Sim CreatedSim;public static SimDescription Current;public static SimDescription Find(ulong id){return Current;}}}
+namespace Sims3.UI{public class UIEventArgs{}public delegate void TickCallback(WindowBase w,UIEventArgs e);public class WindowBase{public bool Disposed;}public class Window:WindowBase{public event TickCallback Tick;public void Fire(){if(Tick!=null)Tick(this,new UIEventArgs());}}public class Scene{public bool MapViewModeEnabled;}public static class UIManager{public static Window Main=new Window();public static Scene Current=new Scene();public static bool Modal;public static Window GetMainWindow(){return Main;}public static bool IsModal(){return Modal;}public static Scene GetSceneWindow(){return Current;}}}
+namespace Elanvr.OpenForBusiness{
+ public class StaffData{public ulong SimId=1;public bool Quit,SentHome;}
+ public class BusinessData{public bool PublicCommunity,StaffOnDuty=true;public object Lot=new object();public List<StaffData> Employees=new List<StaffData>();}
+ public static class Registry{public static BusinessData Business;public static BusinessData At(object lot){return Business;}public static object Lot(BusinessData b){return b.Lot;}}
+ public static class Bootstrap{public static bool Ready=true;public static int Generation;public static void Trace(string s){}public static void Error(string s,Exception e){throw new Exception(s,e);}}
+ public static class BusinessContext{public static object ViewedLot;}
+ public static class BusinessBuildTools{public static List<Sims3.Gameplay.Function> Tasks=new List<Sims3.Gameplay.Function>();public static void Defer(Sims3.Gameplay.Function f){Tasks.Add(f);}public static void Drain(){var copy=new List<Sims3.Gameplay.Function>(Tasks);Tasks.Clear();foreach(var f in copy)f();}}
+ public static class EmployeeNeedsRules{public static int MoodPercent(int n){return n;}}
+ public static class OFBLocalization{public static string Text(string s){return s;}}
+}
+class EmployeeSphereTests{
+ class NativeSlots:ISlots{public int Calls;public bool Fail;public TransformParentingReturnCode AttachToSlot(ulong obj,ulong parent,uint bone,bool occupy,bool force,ref Vector3 offset,ref Vector3 axis,float angle){if(occupy||force)throw new Exception("native actor bind pose or occupied slot requested");if(bone!=Sim.ContainmentSlots.RightCarry||Math.Abs(offset.x-.097f)>1e-6||Math.Abs(offset.y-1.58f)>1e-6||Math.Abs(offset.z+.113f)>1e-6)throw new Exception("marker does not use native human plumbob slot and offset");Calls++;return Fail?TransformParentingReturnCode.Failure:TransformParentingReturnCode.Success;}}
+ static int Checks;static void Check(bool b,string why){if(!b)throw new Exception(why);Checks++;}
+ static void Update(){typeof(EmployeeMarkers).GetMethod("Update",BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,null);}
+ static EmployeeStatusSphere Marker(){var all=Sims3.Gameplay.Queries.GetObjects<EmployeeStatusSphere>();return all.Length==0?null:all[0];}
+ static void Main(){
+  NativeSlots native=new NativeSlots();AppDomain.CurrentDomain.SetData("Slots",native);BusinessData b=Registry.Business=new BusinessData();StaffData staff=new StaffData();b.Employees.Add(staff);Sim sim=new Sim{LotCurrent=b.Lot};SimDescription.Current=new SimDescription{CreatedSim=sim};
+  EmployeeMarkers.Start();Sims3.UI.UIManager.Main.Fire();Check(Sims3.Gameplay.GlobalFunctions.Created==0&&BusinessBuildTools.Tasks.Count==1,"UI tick only queues simulator work");BusinessBuildTools.Drain();EmployeeStatusSphere marker=Marker();Check(marker!=null&&native.Calls==1&&marker.Subject==sim,"3D private object created and attached to live Sim");Check(Animation.Controllers.Count==1&&Animation.Controllers[0]==marker.ObjectId,"transform controller created only on marker, never on actor");Check(marker.Hidden==HiddenFlags.Nothing,"attached model revealed");ulong green=marker.Model;Update();Check(marker==Marker()&&marker.ModelChanges==1,"repeated update reuses model without swapping");
+  HashSet<ulong> colors=new HashSet<ulong>{green};foreach(int mood in new[]{60,30,0}){sim.MoodManager.MoodValue=mood;Update();colors.Add(marker.Model);}Check(colors.Count==4,"all four morale states use distinct 3D model resources");
+  b.PublicCommunity=true;Update();Check(Marker()==null&&marker.HasBeenDestroyed,"public service NPC has no status sphere");int created=Sims3.Gameplay.GlobalFunctions.Created;Update();Check(Sims3.Gameplay.GlobalFunctions.Created==created,"public sphere never recreated");b.PublicCommunity=false;Update();Check(Marker()!=null,"private employee sphere restored");
+  staff.SentHome=true;Update();Check(Marker()==null,"dismissed employee marker removed");staff.SentHome=false;Update();staff.Quit=true;Update();Check(Marker()==null,"quit employee marker removed");staff.Quit=false;Update();b.StaffOnDuty=false;Update();Check(Marker()==null,"off-duty business removes sphere");b.StaffOnDuty=true;Update();
+  Sims3.UI.UIManager.Modal=true;Update();Check(Marker()==null,"modal hides status geometry");Sims3.UI.UIManager.Modal=false;Update();Sims3.UI.UIManager.Current.MapViewModeEnabled=true;Update();Check(Marker()==null,"map view removes sphere");Sims3.UI.UIManager.Current.MapViewModeEnabled=false;Update();Sims3.Gameplay.GameStates.IsLiveState=false;Update();Check(Marker()==null,"build mode removes sphere");Sims3.Gameplay.GameStates.IsLiveState=true;
+  native.Fail=true;Update();Check(Marker()==null,"failed native parenting destroys marker");native.Fail=false;Sims3.Gameplay.GlobalFunctions.Wrong=true;Update();Check(Sims3.Gameplay.Queries.GetObjects<GameObject>().Length==0,"wrong factory result also destroyed");Sims3.Gameplay.GlobalFunctions.Wrong=false;Update();EmployeeMarkers.Stop();Check(Marker()==null,"stop destroys all owned geometry");
+  EmployeeMarkers.Start();typeof(EmployeeMarkers).GetField("sNext",BindingFlags.Static|BindingFlags.NonPublic).SetValue(null,DateTime.MinValue);Sims3.UI.UIManager.Main.Fire();Bootstrap.Generation++;EmployeeMarkers.Stop();BusinessBuildTools.Drain();Check(Marker()==null,"stale UI task cannot resurrect a sphere after shutdown");
+  Console.WriteLine("Employee sphere lifecycle: "+Checks+" checks; native factory/render/slots doubled");
+ }
+}

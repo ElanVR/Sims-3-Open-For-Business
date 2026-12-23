@@ -1,0 +1,312 @@
+[
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "a2o-bandATron-use_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "3215F5EAFF8BCCA4"
+    ],
+    "size": 18790,
+    "sha256": "3f4f078576aac1bb1e809bead76c92ae0631b1176e194184e4a9502fce5e5bb4",
+    "file": "a2o-bandATron-use_anim.bin",
+    "duration_ms": 5300,
+    "events": [
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 184,
+        "text": "event=120\nevent=120\ncomment=bandatron:state1 on\nsnapObjectRoot=ticket1:__accessoryBandatronTicket__\nsnapTargetSlot=bandatron:__slot_ticket_0__\nsnapObjectPose=o2a-bandATron-ticket-pose\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 138,
+        "text": "event=111\nevent=111\ncomment=ticket in hand off\nsnapObjectRoot=ticket:__accessoryBandatronTicket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 433,
+        "type": 1014,
+        "length": 61,
+        "text": "sound_name=foot_step\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 766,
+        "type": 1014,
+        "length": 66,
+        "text": "sound_name=bandatron_usea\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 866,
+        "type": 1005,
+        "length": 97,
+        "text": "event=121\nevent=121\ncomment=bandatron:state1 off\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 866,
+        "type": 1005,
+        "length": 96,
+        "text": "event=130\nevent=130\ncomment=bandatron:state2 on\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 1533,
+        "type": 1005,
+        "length": 97,
+        "text": "event=131\nevent=131\ncomment=bandatron:state2 off\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 1566,
+        "type": 1005,
+        "length": 96,
+        "text": "event=140\nevent=140\ncomment=bandatron:state3 on\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 2466,
+        "type": 1005,
+        "length": 182,
+        "text": "event=110\nevent=110\ncomment=ticket in hand on\nsnapObjectRoot=ticket:__accessoryBandatronTicket__\nsnapTargetSlot=auSkel1:__R_Hand_grip__\nsnapObjectPose=o2a-bandATron-ticket-hand-pose\n"
+      },
+      {
+        "time_ms": 2833,
+        "type": 1005,
+        "length": 97,
+        "text": "event=141\nevent=141\ncomment=bandatron:state3 off\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 2833,
+        "type": 1005,
+        "length": 96,
+        "text": "event=120\nevent=120\ncomment=bandatron:state1 on\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 4066,
+        "type": 1005,
+        "length": 138,
+        "text": "event=111\nevent=111\ncomment=ticket in hand off\nsnapObjectRoot=ticket:__accessoryBandatronTicket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 4933,
+        "type": 1014,
+        "length": 61,
+        "text": "sound_name=foot_step\nsound_source=center_of_object\nbone_tag=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "c2o-bandATron-use_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "D1D187B9FF69D63D"
+    ],
+    "size": 21480,
+    "sha256": "58016a1973f26c145f832436d044663788eb0681fbb0220179713375ee33db28",
+    "file": "c2o-bandATron-use_anim.bin",
+    "duration_ms": 5766,
+    "events": [
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 97,
+        "text": "event=120\nevent=120\ncomment=bandatron:state1 on\t\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 139,
+        "text": "event=111\nevent=111\ncomment=ticket in hand off\nsnapObjectRoot=ticket1:__accessoryBandatronTicket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 0,
+        "type": 1005,
+        "length": 182,
+        "text": "event=100\nevent=100\ncomment=ticket in bandatron on \nsnapObjectRoot=ticket:__accessoryBandatronTicket__\nsnapTargetSlot=bandatron:__slot_ticket_0__\nsnapObjectPose=o2c-bandATron-ticket\n"
+      },
+      {
+        "time_ms": 466,
+        "type": 1014,
+        "length": 61,
+        "text": "sound_name=foot_step\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 766,
+        "type": 1014,
+        "length": 66,
+        "text": "sound_name=bandatron_usec\nsound_source=center_of_object\nbone_tag=\n"
+      },
+      {
+        "time_ms": 800,
+        "type": 1005,
+        "length": 98,
+        "text": "event=121\nevent=121\ncomment=bandatron:state1 o.ff\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 800,
+        "type": 1005,
+        "length": 96,
+        "text": "event=130\nevent=130\ncomment=bandatron:stat2 on\t\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 1366,
+        "type": 1005,
+        "length": 97,
+        "text": "event=131\nevent=131\ncomment=bandatron:state2 off\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 1366,
+        "type": 1005,
+        "length": 97,
+        "text": "event=140\nevent=140\ncomment=bandatron:state3 on\t\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 1566,
+        "type": 8,
+        "length": 77,
+        "text": "effectName=EP3_funBandATron\nboneName=hat_grip\nop=softStart\npreroll=\ncomment=\n"
+      },
+      {
+        "time_ms": 2366,
+        "type": 1005,
+        "length": 177,
+        "text": "event=110\nevent=110\ncomment=ticket in hand on\nsnapObjectRoot=ticket1:__accessoryBandatronTicket__\nsnapTargetSlot=cuSkel:__R_Hand_grip__\nsnapObjectPose=o2c-bandATron-ticket-hand\n"
+      },
+      {
+        "time_ms": 2600,
+        "type": 1005,
+        "length": 97,
+        "text": "event=141\nevent=141\ncomment=bandatron:state3 off\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 2600,
+        "type": 1005,
+        "length": 97,
+        "text": "event=120\nevent=120\ncomment=bandatron:state1 on\t\nsnapObjectRoot=\nsnapTargetSlot=\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 5000,
+        "type": 1005,
+        "length": 139,
+        "text": "event=111\nevent=111\ncomment=ticket in hand off\nsnapObjectRoot=ticket1:__accessoryBandatronTicket__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+      },
+      {
+        "time_ms": 5466,
+        "type": 1014,
+        "length": 61,
+        "text": "sound_name=foot_step\nsound_source=center_of_object\nbone_tag=\n"
+      }
+    ]
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2a-bandATron-use_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "8C10D2CEFF46549D"
+    ],
+    "size": 460,
+    "sha256": "77447006cccd5f4146eb4b3fcc5a629f38055edd5a485fe5d4f33d195411a17a",
+    "file": "o2a-bandATron-use_anim.bin",
+    "duration_ms": 5300,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2c-bandATron-use_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "E415CD62FFD164F2"
+    ],
+    "size": 472,
+    "sha256": "7445bc939741463a66997d4848a3e0508a1ec831853580a738138f3de588141c",
+    "file": "o2c-bandATron-use_anim.bin",
+    "duration_ms": 5766,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2a-bandATron-ticket-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "E9689E71FFBBFBA4"
+    ],
+    "size": 372,
+    "sha256": "60d9759601a4879ce329fbde96d29b3778dfc5e7fda0011121a56e6c44d712f1",
+    "file": "o2a-bandATron-ticket-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2a-bandATron-ticket-hand-pose_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "D0564901FF4FCF75"
+    ],
+    "size": 377,
+    "sha256": "d333e01361474ca5da3c4a1999196d7accdaea90f9a39e4029e8c61f6c0bcd62",
+    "file": "o2a-bandATron-ticket-hand-pose_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2c-bandATron-ticket_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "62FE030FFFAF113B"
+    ],
+    "size": 367,
+    "sha256": "bdd9516be523ddeec534ac33a0235dba73c21d6bdab92cb41c22b8503f3c7983",
+    "file": "o2c-bandATron-ticket_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o2c-bandATron-ticket-hand_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "8CAC26AAFFDB3E27"
+    ],
+    "size": 372,
+    "sha256": "f65f4b8624b07134c6c25943a6dda9ecbafe9a2c459152fcef31d570ef017255",
+    "file": "o2c-bandATron-ticket-hand_anim.bin",
+    "duration_ms": 0,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o-dislplayCarRotating-rotate180_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "5557ADBEFF2B742A"
+    ],
+    "size": 452,
+    "sha256": "2638fc6bd8e16d7c02fc544665ed0ecc214a524ae33b0282d050b3c499f6efcb",
+    "file": "o-dislplayCarRotating-rotate180_anim.bin",
+    "duration_ms": 32766,
+    "events": []
+  },
+  {
+    "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects00.package",
+    "name": "o-displayCarRotating-rotate360_anim",
+    "tgi": [
+      "FB00791E",
+      "1C0532FA",
+      "F0AF7F92FFCBF50F"
+    ],
+    "size": 451,
+    "sha256": "dd8adf2a91881208ab794bf4c2ac18b68d31ea6cd09cdeafbf0b857c30f87b7d",
+    "file": "o-displayCarRotating-rotate360_anim.bin",
+    "duration_ms": 32733,
+    "events": []
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/car_display/revisions/0.25.1",
+    "manifest": "modules/retail/objects/car_display/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:E72463CF7BF96C78",
+      "file": "assets/CarDisplay_0333406C_00000000_E72463CF7BF96C78.xml",
+      "sha256": "926b44bfb1b0f3cd651fd219a820dedf1e1abdb15d1bf1457b972edb1a7e7110"
+    },
+    {
+      "tgi": "319E4F1D:00000000:76D39540C420C868",
+      "file": "assets/CarDisplay_319E4F1D_00000000_76D39540C420C868.objd",
+      "sha256": "25d8b2a4bf9e996016c353bd8342718bde8f29085d1740f7f33e87a820ca3d16"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:4EDCA5B94B6243AC",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_4EDCA5B94B6243AC.txtc",
+      "sha256": "dfe2ee712e5aecdd414e7f1b57e6885d72965bc8006d2daaba6c8f5fa85813db"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:722B673211F587EA",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_722B673211F587EA.txtc",
+      "sha256": "dfe2ee712e5aecdd414e7f1b57e6885d72965bc8006d2daaba6c8f5fa85813db"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:6C2A8BA4311C3041",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_6C2A8BA4311C3041.txtc",
+      "sha256": "dfe2ee712e5aecdd414e7f1b57e6885d72965bc8006d2daaba6c8f5fa85813db"
+    },
+    {
+      "tgi": "0341ACC9:DFF6870C:305C5CD8D8387DAF",
+      "file": "assets/CarDisplay_0341ACC9_DFF6870C_305C5CD8D8387DAF.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

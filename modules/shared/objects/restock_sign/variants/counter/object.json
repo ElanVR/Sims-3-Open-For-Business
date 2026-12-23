@@ -1,0 +1,42 @@
+{
+  "label": "Counter",
+  "folder": "modules/shared/objects/restock_sign/variants/counter",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/restock_sign/scripts/RestockSign.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:2A0609F507BDB302",
+      "category": "models/render",
+      "sha256": "ff139234a76fba221e972a16ac3406a9b3aa409a0315260639629547a6b66fa2",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Counter_2A0609F507BDB302.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:2A0609F507BDB302",
+      "category": "models/render",
+      "sha256": "e52321cde691c1b450edb275935ed483e75217c57d003409be2b5a2c70a53788",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Counter_2A0609F507BDB302.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:E01BF76C334D865E",
+      "category": "catalog/bindings",
+      "sha256": "b2116e0ef6faa74386566062364b54142ac198bf44458d823a8c37b1b2c9d442",
+      "package_source": "resources/generated/shared/restock_signs/Counter.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E01BF76C334D8651",
+      "category": "catalog/definitions",
+      "sha256": "15dcebdf6fc96ef0b959230a606436be0a45f1ac62ea30563445b1a7c6608442",
+      "package_source": "resources/generated/shared/restock_signs/Counter.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:2A0609F507BDB302",
+      "category": "models/references",
+      "sha256": "2727abb9cd2c67d1632e893e69b087a00cec9ba52d843c61d8d02ab18d25c7d0",
+      "package_source": "resources/generated/shared/restock_signs/Counter.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/restock_signs"
+}

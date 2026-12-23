@@ -1,0 +1,19 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:C09FB330D1D8F274",
+      "file": "assets/Ticket.modl",
+      "sha256": "35808f631355cb797c693497de6593f14f14e16b4902278299a7a6db6e62d8b1"
+    },
+    {
+      "tgi": "01D10F34:18000000:C09FB330D1D8F274",
+      "file": "assets/Ticket.mlod",
+      "sha256": "57d1c796146319f55495556cf9effff5177debe4b8f49fb7fd7de9ee2055455a"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

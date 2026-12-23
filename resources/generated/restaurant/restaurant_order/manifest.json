@@ -1,0 +1,821 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 8441882299716714249,
+      "file": "RestaurantNotepad.rig",
+      "sha256": "59a658cc61ea1a7343e1b27d8cecfaee8b60d9eb162cb2f89289b1a9191c4fb2"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 4393992663522706331,
+      "file": "RestaurantNotepad.dds",
+      "sha256": "e2efe243dd75809de04ca46cfffe403bb49f9d27468fc0e7b6c75608dd3b90d8"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 8441882299716714249,
+      "file": "RestaurantNotepad.vpxy",
+      "sha256": "deb357c91a0c4b1684226e301bf13ebc9fd827efdd21609f8b1d6c3bea6d8cf7"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 8441882299716714249,
+      "file": "RestaurantNotepad.modl",
+      "sha256": "4de79c2f877c2734f953d66751fc9dfc26797631aade06338b11f2541208f924"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 8441882299716714249,
+      "file": "RestaurantNotepad.mlod",
+      "sha256": "fd23fd7ebbc0c532f960066d537ae8670bdd789d45b02d35e8356c65ed8d20c2"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 154372863559869567,
+      "file": "RestaurantNotepad.objd",
+      "sha256": "ccedbcaf68efdaefe460ac5162bff29e26fb311a43ba05e5a2a521efc248aade"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 154372863559869552,
+      "file": "RestaurantNotepad.objk",
+      "sha256": "9d4b3b5492b4b5f968974ecbaef69ccd5c7e8f85ec0a3318cee2f7715175a785"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 16156124997812821919,
+      "file": "RestaurantPen.rig",
+      "sha256": "2df4b3854fbfef662e0d60522508c5d85eb4ec0d47794ec7214dd5b647d345d0"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 9569185720383788441,
+      "file": "RestaurantPen.dds",
+      "sha256": "ebdd4c5b77277ae8524fd3f83943c318d3004aca968336cf1d0cf6a387eef061"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 16156124997812821919,
+      "file": "RestaurantPen.vpxy",
+      "sha256": "02e7a867fdcc6587d7f5ed0d6a6527f0035f1bc0f22b7676f8792f8ec79c085f"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 16156124997812821919,
+      "file": "RestaurantPen.modl",
+      "sha256": "e6f3e07deb822cb6d2351a807e09b0bec970f8c38d758a9c0171180dea5bcc22"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 16156124997812821919,
+      "file": "RestaurantPen.mlod",
+      "sha256": "aa87117106c041d6143a6c32f094d45485a2a804e55aee3ff459fe98817d422e"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 1582589283225536641,
+      "file": "RestaurantPen.objd",
+      "sha256": "848ed16be050a84d294c268821ea1b57ed9247b5aea498502ba20c7b739073c4"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 1582589283225536654,
+      "file": "RestaurantPen.objk",
+      "sha256": "d81b61f7e805afba1237df6f29293a4e8538bf8ddd5a09d8267a17e213dcaba0"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 4702131280064605999,
+      "file": "RestaurantOrderProps.ngmp",
+      "sha256": "b725dec9e438d11dc7b90e5e4cfab87bd28fb3be5254d3c7c7c9ae3cc6253115"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1954787786497915638,
+      "file": "a_elanvrOFB_takeOrder_lowScale_x.clip",
+      "name": "a_elanvrOFB_takeOrder_lowScale_x",
+      "sha256": "d2f6b8d7a232fe82b3cc71222b37d3ec7c0dbbadc322d3476b30d0ecd6d2959b"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9027543749529769013,
+      "file": "a2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard.clip",
+      "name": "a2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard",
+      "sha256": "e16bc0108a34b9d0d94e9a8cd86537d65a6a400d097cc235074619511dda47ef"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18322973380422472757,
+      "file": "c2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard.clip",
+      "name": "c2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard",
+      "sha256": "a7e25521b60c317097150b6a293e88a251fbfc380abce3f5f2e6b2a81e78b4c3"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2959964371373106152,
+      "file": "a2o_elanvrOFB_takeOrder_lowScale_pen_pen.clip",
+      "name": "a2o_elanvrOFB_takeOrder_lowScale_pen_pen",
+      "sha256": "62d697ee0e5f035784a3045bfd267bf20c65289b4d800923f486d366aa5d5387"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12255394002265809896,
+      "file": "c2o_elanvrOFB_takeOrder_lowScale_pen_pen.clip",
+      "name": "c2o_elanvrOFB_takeOrder_lowScale_pen_pen",
+      "sha256": "95579440ea02c1474c638115c2297d1cf6c3aa977381685ee4fb7f7bb674a51c"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 2614615983358563685,
+      "file": "ElanvrOFBRestaurantOrderLow.jazz",
+      "name": "ElanvrOFBRestaurantOrderLow",
+      "sha256": "8f635b4cffe64e913fc80e729da40d4c191e3e9b604e4d4778c20a6fc1a8d6e7"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1153757990080299471,
+      "file": "a_elanvrOFB_takeOrder_upScale_x.clip",
+      "name": "a_elanvrOFB_takeOrder_upScale_x",
+      "sha256": "b86dd3c055cbb46fa78c506fd66a7bd4759e93fd78b766de74241d80ee48388c"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2446496561979051098,
+      "file": "a2o_elanvrOFB_takeOrder_upScale_notepad_clipboard.clip",
+      "name": "a2o_elanvrOFB_takeOrder_upScale_notepad_clipboard",
+      "sha256": "f3baa7954d26f713bfb687e44835cd541104da204b0874b0d5889944d6c12ddb"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11741926192871754842,
+      "file": "c2o_elanvrOFB_takeOrder_upScale_notepad_clipboard.clip",
+      "name": "c2o_elanvrOFB_takeOrder_upScale_notepad_clipboard",
+      "sha256": "6fea7e5058d7281d5fb98aa4a65d27e61c57f1623eba373fe727e895b3b70b2a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 173010513585681203,
+      "file": "a2o_elanvrOFB_takeOrder_upScale_pen_pen.clip",
+      "name": "a2o_elanvrOFB_takeOrder_upScale_pen_pen",
+      "sha256": "a98470f5e755572ebe5a7dbb8d65d1fbd903c26c5ca459c80bd5dbdfa4ea1353"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9324324956402529075,
+      "file": "c2o_elanvrOFB_takeOrder_upScale_pen_pen.clip",
+      "name": "c2o_elanvrOFB_takeOrder_upScale_pen_pen",
+      "sha256": "268d3e92feb6bb323f0f438dff6aecc72a56afbf68c7175c38d46e6a018731ef"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 17425342912763146593,
+      "file": "ElanvrOFBRestaurantOrderHigh.jazz",
+      "name": "ElanvrOFBRestaurantOrderHigh",
+      "sha256": "56551129a8acddf6ecf88cc21dbea1d244eb2d9a3321646d03a5cf73d763c630"
+    }
+  ],
+  "objects": [
+    {
+      "label": "RestaurantNotepad",
+      "model": 8441882299716714249,
+      "texture": 4393992663522706331,
+      "axes_rotation": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "bones": [
+        "b__ROOT__",
+        "offsetBone",
+        "transformBone",
+        "_slot_0",
+        "OFB_attachment",
+        "accessory",
+        "root_trans",
+        "root_rot"
+      ],
+      "bone_policy": {
+        "flags": 35,
+        "opposite": "own index",
+        "reference": "native non-mirrored TS3 object bones"
+      },
+      "palette": [
+        {
+          "name": "accessory",
+          "hash": 1682203237,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_trans",
+          "hash": 1552940978,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0002920027473010123,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_rot",
+          "hash": 4169709139,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0002920027473010123,
+            9.860761315262648e-32,
+            6.603051163672412e-16
+          ]
+        }
+      ],
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_native\\order_assets\\E519C933_1C0532FA_F28D73E9FF625631.bin",
+      "source_cres_sha256": "73b8a840a89075913275b0b96a7b19c048f7205b8327f420121b31bd04f0a9f2",
+      "source_gmdc_sha256": "c619834c4784de815b6101fc19fe4a2880c30fcea46612e287a1653a7acf85af",
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 8441882299716714249,
+          "file": "RestaurantNotepad.rig",
+          "sha256": "59a658cc61ea1a7343e1b27d8cecfaee8b60d9eb162cb2f89289b1a9191c4fb2"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 4393992663522706331,
+          "file": "RestaurantNotepad.dds",
+          "sha256": "e2efe243dd75809de04ca46cfffe403bb49f9d27468fc0e7b6c75608dd3b90d8"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 8441882299716714249,
+          "file": "RestaurantNotepad.vpxy",
+          "sha256": "deb357c91a0c4b1684226e301bf13ebc9fd827efdd21609f8b1d6c3bea6d8cf7"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 8441882299716714249,
+          "file": "RestaurantNotepad.modl",
+          "sha256": "4de79c2f877c2734f953d66751fc9dfc26797631aade06338b11f2541208f924"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 8441882299716714249,
+          "file": "RestaurantNotepad.mlod",
+          "sha256": "fd23fd7ebbc0c532f960066d537ae8670bdd789d45b02d35e8356c65ed8d20c2"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 154372863559869567,
+          "file": "RestaurantNotepad.objd",
+          "sha256": "ccedbcaf68efdaefe460ac5162bff29e26fb311a43ba05e5a2a521efc248aade"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 154372863559869552,
+          "file": "RestaurantNotepad.objk",
+          "sha256": "9d4b3b5492b4b5f968974ecbaef69ccd5c7e8f85ec0a3318cee2f7715175a785"
+        }
+      ],
+      "name": "ElanvrOFBPropRestaurantNotepad",
+      "keys": {
+        "OBJD": 154372863559869567,
+        "OBJK": 154372863559869552
+      }
+    },
+    {
+      "label": "RestaurantPen",
+      "model": 16156124997812821919,
+      "texture": 9569185720383788441,
+      "axes_rotation": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "bones": [
+        "b__ROOT__",
+        "offsetBone",
+        "transformBone",
+        "_slot_0",
+        "OFB_attachment",
+        "accessorypen",
+        "root_trans",
+        "root_rot"
+      ],
+      "bone_policy": {
+        "flags": 35,
+        "opposite": "own index",
+        "reference": "native non-mirrored TS3 object bones"
+      },
+      "palette": [
+        {
+          "name": "accessorypen",
+          "hash": 3346953094,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_trans",
+          "hash": 1552940978,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_rot",
+          "hash": 4169709139,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_native\\order_assets\\E519C933_1C0532FA_37214127FFD03CBE.bin",
+      "source_cres_sha256": "df424b6935a14c5b37c857f172c8c8b1839eb13e866da9ffdf655e2322ed2a9f",
+      "source_gmdc_sha256": "e8c3097ae0d8becad3c1f4b011043ecf03fd19c7783c1f4d19357ec4824e81d6",
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 16156124997812821919,
+          "file": "RestaurantPen.rig",
+          "sha256": "2df4b3854fbfef662e0d60522508c5d85eb4ec0d47794ec7214dd5b647d345d0"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 9569185720383788441,
+          "file": "RestaurantPen.dds",
+          "sha256": "ebdd4c5b77277ae8524fd3f83943c318d3004aca968336cf1d0cf6a387eef061"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 16156124997812821919,
+          "file": "RestaurantPen.vpxy",
+          "sha256": "02e7a867fdcc6587d7f5ed0d6a6527f0035f1bc0f22b7676f8792f8ec79c085f"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 16156124997812821919,
+          "file": "RestaurantPen.modl",
+          "sha256": "e6f3e07deb822cb6d2351a807e09b0bec970f8c38d758a9c0171180dea5bcc22"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 16156124997812821919,
+          "file": "RestaurantPen.mlod",
+          "sha256": "aa87117106c041d6143a6c32f094d45485a2a804e55aee3ff459fe98817d422e"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 1582589283225536641,
+          "file": "RestaurantPen.objd",
+          "sha256": "848ed16be050a84d294c268821ea1b57ed9247b5aea498502ba20c7b739073c4"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 1582589283225536654,
+          "file": "RestaurantPen.objk",
+          "sha256": "d81b61f7e805afba1237df6f29293a4e8538bf8ddd5a09d8267a17e213dcaba0"
+        }
+      ],
+      "name": "ElanvrOFBPropRestaurantPen",
+      "keys": {
+        "OBJD": 1582589283225536641,
+        "OBJK": 1582589283225536654
+      }
+    }
+  ],
+  "clips": [
+    {
+      "source": "a-takeOrder-lowScale",
+      "duration_ms": 4733,
+      "frames": 143,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.84217813806505e-16,
+      "max_hand_error_m": 5.928593550334434e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 78,
+          "text": "sound_name=vox_server_slop_takeorderA\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 132,
+          "text": "event=100\nevent=100\ncomment=pen disappear <viewer only>\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 137,
+          "text": "event=100\nevent=100\ncomment=notepad disappear <viewer only>\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 766,
+          "type": 1005,
+          "length": 143,
+          "text": "event=101\nevent=101\ncomment=pen appear in right hand\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 933,
+          "type": 1005,
+          "length": 147,
+          "text": "event=111\nevent=111\ncomment=notepad appear in left hand\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=auSkel:__L_Hand_grip__\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 1433,
+          "type": 1014,
+          "length": 73,
+          "text": "sound_name=server_slop_takeorder\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 4100,
+          "type": 1005,
+          "length": 123,
+          "text": "event=112\nevent=112\ncomment=notepad disappear\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 4166,
+          "type": 1005,
+          "length": 118,
+          "text": "event=102\nevent=102\ncomment=pen disappear\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1954787786497915638,
+      "file": "a_elanvrOFB_takeOrder_lowScale_x.clip",
+      "name": "a_elanvrOFB_takeOrder_lowScale_x",
+      "sha256": "d2f6b8d7a232fe82b3cc71222b37d3ec7c0dbbadc322d3476b30d0ecd6d2959b"
+    },
+    {
+      "source": "o2a-takeOrder-lowScale-notepad",
+      "frames": 143,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9027543749529769013,
+      "file": "a2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard.clip",
+      "name": "a2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard",
+      "sha256": "e16bc0108a34b9d0d94e9a8cd86537d65a6a400d097cc235074619511dda47ef"
+    },
+    {
+      "source": "o2a-takeOrder-lowScale-notepad",
+      "frames": 143,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18322973380422472757,
+      "file": "c2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard.clip",
+      "name": "c2o_elanvrOFB_takeOrder_lowScale_notepad_clipboard",
+      "sha256": "a7e25521b60c317097150b6a293e88a251fbfc380abce3f5f2e6b2a81e78b4c3"
+    },
+    {
+      "source": "o2a-takeOrder-lowScale-pen",
+      "frames": 143,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2959964371373106152,
+      "file": "a2o_elanvrOFB_takeOrder_lowScale_pen_pen.clip",
+      "name": "a2o_elanvrOFB_takeOrder_lowScale_pen_pen",
+      "sha256": "62d697ee0e5f035784a3045bfd267bf20c65289b4d800923f486d366aa5d5387"
+    },
+    {
+      "source": "o2a-takeOrder-lowScale-pen",
+      "frames": 143,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_takeOrder_lowScale_pen_pen",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12255394002265809896,
+      "file": "c2o_elanvrOFB_takeOrder_lowScale_pen_pen.clip",
+      "name": "c2o_elanvrOFB_takeOrder_lowScale_pen_pen",
+      "sha256": "95579440ea02c1474c638115c2297d1cf6c3aa977381685ee4fb7f7bb674a51c"
+    },
+    {
+      "source": "a-takeOrder-upScale",
+      "duration_ms": 5366,
+      "frames": 162,
+      "deferred_ik": [],
+      "max_foot_error_m": 8.810209508500157e-16,
+      "max_hand_error_m": 0.0016105150125142404,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "7cdb63aefe0070f1215be9280eb34bf2d0afc4ab3ca576678cd7ba87cd77bc4a",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 77,
+          "text": "sound_name=vox_server_fan_takeorderA\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 132,
+          "text": "event=100\nevent=100\ncomment=pen disappear <viewer only>\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 137,
+          "text": "event=100\nevent=100\ncomment=notepad disappear <viewer only>\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 766,
+          "type": 1005,
+          "length": 143,
+          "text": "event=101\nevent=101\ncomment=pen appear in right hand\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 1300,
+          "type": 1005,
+          "length": 148,
+          "text": "event=111\nevent=111\ncomment=notepad appears in left hand\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=auSkel:__L_Hand_grip__\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 2066,
+          "type": 1014,
+          "length": 72,
+          "text": "sound_name=server_fan_takeorder\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 4800,
+          "type": 1005,
+          "length": 118,
+          "text": "event=102\nevent=102\ncomment=pen disappear\nsnapObjectRoot=pen:__accessoryPen__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 4866,
+          "type": 1005,
+          "length": 137,
+          "text": "event=112\nevent=112\ncomment=notepad disappear <viewer only>\nsnapObjectRoot=notepad:__accessory__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1153757990080299471,
+      "file": "a_elanvrOFB_takeOrder_upScale_x.clip",
+      "name": "a_elanvrOFB_takeOrder_upScale_x",
+      "sha256": "b86dd3c055cbb46fa78c506fd66a7bd4759e93fd78b766de74241d80ee48388c"
+    },
+    {
+      "source": "o2a-takeOrder-upScale-notepad",
+      "frames": 162,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2446496561979051098,
+      "file": "a2o_elanvrOFB_takeOrder_upScale_notepad_clipboard.clip",
+      "name": "a2o_elanvrOFB_takeOrder_upScale_notepad_clipboard",
+      "sha256": "f3baa7954d26f713bfb687e44835cd541104da204b0874b0d5889944d6c12ddb"
+    },
+    {
+      "source": "o2a-takeOrder-upScale-notepad",
+      "frames": 162,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_takeOrder_upScale_notepad_clipboard",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11741926192871754842,
+      "file": "c2o_elanvrOFB_takeOrder_upScale_notepad_clipboard.clip",
+      "name": "c2o_elanvrOFB_takeOrder_upScale_notepad_clipboard",
+      "sha256": "6fea7e5058d7281d5fb98aa4a65d27e61c57f1623eba373fe727e895b3b70b2a"
+    },
+    {
+      "source": "o2a-takeOrder-upScale-pen",
+      "frames": 162,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 173010513585681203,
+      "file": "a2o_elanvrOFB_takeOrder_upScale_pen_pen.clip",
+      "name": "a2o_elanvrOFB_takeOrder_upScale_pen_pen",
+      "sha256": "a98470f5e755572ebe5a7dbb8d65d1fbd903c26c5ca459c80bd5dbdfa4ea1353"
+    },
+    {
+      "source": "o2a-takeOrder-upScale-pen",
+      "frames": 162,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_takeOrder_upScale_pen_pen",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9324324956402529075,
+      "file": "c2o_elanvrOFB_takeOrder_upScale_pen_pen.clip",
+      "name": "c2o_elanvrOFB_takeOrder_upScale_pen_pen",
+      "sha256": "268d3e92feb6bb323f0f438dff6aecc72a56afbf68c7175c38d46e6a018731ef"
+    }
+  ],
+  "graphs": [
+    {
+      "name": "ElanvrOFBRestaurantOrderLow",
+      "duration_ms": 4733,
+      "phase": "Start",
+      "events": [
+        101,
+        111,
+        102,
+        112
+      ]
+    },
+    {
+      "name": "ElanvrOFBRestaurantOrderHigh",
+      "duration_ms": 5366,
+      "phase": "Start",
+      "events": [
+        101,
+        111,
+        102,
+        112
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "o2a-takeOrder-upScale-notepad_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B6510DC0FFDAFDE7"
+      ],
+      "size": 348,
+      "sha256": "a4ee9cf2eccc966988dbfc42f5ea47ebe375ed355de2824c470aad2e4b8db9ab"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "o2a-takeOrder-lowScale-notepad_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8A40A778FF46198E"
+      ],
+      "size": 349,
+      "sha256": "97160e2c7d6316fca59bb5f8ab9b259aa9c6e4f3ae4e28af187879e419f55431"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "o2a-takeOrder-upScale-pen_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A9FF9D42FFD309A7"
+      ],
+      "size": 348,
+      "sha256": "6fa6740dc92c563ecb85db0bf28bdddc732a80050c1a00869fc9ef07b9a08ec1"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "a-takeOrder-upScale_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "30BDD0B6FFA4125F"
+      ],
+      "size": 24688,
+      "sha256": "8da154c611ffc94b0d77bc4483c49daf7749829887143b98a28ec4a04fc8eeb1"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "o2a-takeOrder-lowScale-pen_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "AF4B458EFF0269E0"
+      ],
+      "size": 349,
+      "sha256": "ba675612e4451e8ac2b1e067c8c0bb967c4081cf711e243a628ae708ac48dfd6"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Sims00.package",
+      "name": "a-takeOrder-lowScale_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "BC4BFD15FF93E175"
+      ],
+      "size": 24012,
+      "sha256": "fb375c11407620139f1401a16d5530af2b600fbb3e73280d94701b026d862755"
+    }
+  ],
+  "in_game_tested": false,
+  "object_reuse": "Original TS2 accessoryRestaurantCheck and shared accessoryPen; private restaurant instances, original take-order object clips and grip transforms.",
+  "limitations": [
+    "Original facial/sound channels not converted",
+    "Retarget interpolation remains the validated trade converter reconstruction; this take-order animation needs game comparison"
+  ]
+}

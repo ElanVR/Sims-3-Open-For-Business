@@ -1,0 +1,57 @@
+{
+  "project": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port",
+  "external_store": "D:\\TS3_Modding_Build\\OFB\\project_organization_0_21_4",
+  "junctions": [],
+  "files": [
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\objects\\cash_register\\catalog\\definitions\\BusinessRegister.objd",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\retail\\register\\BusinessRegister.objd",
+      "sha256": "e712770dd9fc48557260456ef1fe32ef57c0b6551b27267099e201505d47caa3"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\objects\\cash_register\\catalog\\bindings\\BusinessRegister.objk",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\retail\\register\\BusinessRegister.objk",
+      "sha256": "89c047184d7274acdf7a9e738c49f62df03f57037535dc676fbccf07d705e8ce"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\objects\\host_stand\\catalog\\definitions\\HostStand.objd",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\HostStand.objd",
+      "sha256": "b6030efb0798ee8d16f866a6e661875895bd31b86e2fc690e95df2b7b4346cdc"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\objects\\host_stand\\catalog\\bindings\\HostStand.objk",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\HostStand.objk",
+      "sha256": "a7a209afd28fe2b687ac06c39194e523cb01966bd603eb594e89d936d4220bc2"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\objects\\stove\\catalog\\definitions\\Stove.objd",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\Stove.objd",
+      "sha256": "19c33355ee159c8c04ade76ff67969dd4958eb9e12f3fc388b3883d3c63b922d"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\objects\\stove\\catalog\\bindings\\Stove.objk",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\Stove.objk",
+      "sha256": "5000b040877233ff549a819c726accc6bcb146958788561552dafe818f025dd8"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\shared\\objects\\open_closed_sign\\variants\\open\\catalog\\definitions\\OpenClosedSign.objd",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\shared\\open_closed\\OpenClosedSign.objd",
+      "sha256": "b1338fc562d90c9bc6283074f6444bd2593631e5cb3cf80fc2e845edd4b90acd"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\shared\\objects\\open_closed_sign\\variants\\open\\catalog\\bindings\\OpenClosedSign.objk",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\shared\\open_closed\\OpenClosedSign.objk",
+      "sha256": "e34ed143e3abc89830ee98f6d4fbae3061f34fc6994af30e26a10d8257dd5a20"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\shared\\objects\\open_closed_sign\\variants\\closed\\catalog\\definitions\\OpenClosedSign.objd",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\shared\\open_closed\\OpenClosedSign.objd",
+      "sha256": "b1338fc562d90c9bc6283074f6444bd2593631e5cb3cf80fc2e845edd4b90acd"
+    },
+    {
+      "path": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\shared\\objects\\open_closed_sign\\variants\\closed\\catalog\\bindings\\OpenClosedSign.objk",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\shared\\open_closed\\OpenClosedSign.objk",
+      "sha256": "e34ed143e3abc89830ee98f6d4fbae3061f34fc6994af30e26a10d8257dd5a20"
+    }
+  ]
+}

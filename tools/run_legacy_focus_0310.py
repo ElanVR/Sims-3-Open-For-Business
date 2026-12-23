@@ -1,0 +1,3 @@
+from pathlib import Path
+import sys
+B=Path(__file__).resolve().parents[1];sys.path.insert(0,str(B/'tests'));s=(B/'tests/run_tests.py').read_text(encoding='utf8');s=s[:s.index("p=subprocess.run([sys.executable,str(BASE/'tests/verify_native_sacs_request_contract.py')")];s=s.replace('parser.parse_args()','parser.parse_args([])').replace('for name,models in cases:', 'cases=[c for c in cases if c[0]in '+repr(sys.argv[1:])+'];\nfor name,models in cases:');s+='\nassert reports and all(r["exit_code"]==0 for r in reports)\n';exec(compile(s,str(B/'tests/run_tests.py'),'exec'),dict(__file__=str(B/'tests/run_tests.py'),__name__='legacy_focus'))

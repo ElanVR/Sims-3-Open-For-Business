@@ -1,0 +1,58 @@
+{
+  "created_at_utc": "2026-12-01T13:58:33.087949+00:00",
+  "purpose": "Handoff requested by user, 2026-12-01 America/Guatemala",
+  "partial_working_tree": true,
+  "installed_version": "0.36.2",
+  "target_version": "0.36.3",
+  "baseline": "D:\\TS3_Modding_Build\\OFB\\restaurant_parity_0_36_3\\baseline_sources.json",
+  "changed_sources": [
+    {
+      "path": "modules/restaurant/logic/RestaurantAccounting.cs",
+      "baseline_sha256": "4aa81697447ad977fb1e2ea46c7b2a57df061a292d3157de8487e43673254915",
+      "current_sha256": "2c3d2223075835609460c2e13efd5804f32b1732d13adf757543d8e78d66d152"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantCourses.cs",
+      "baseline_sha256": "6f5143d701d789b05534722cb07669c6bc719c87f40652020d159b7521b2296e",
+      "current_sha256": "2a752bccf10ef2de7713e2efec6a2cdcebbc7459eff94db13449a72804ae8857"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantFlow.cs",
+      "baseline_sha256": "320d685e235d499b05c5db1a8cb32a1600a8db01f728665a027d471aed5f47a2",
+      "current_sha256": "70dfb75f9e2cb3517158fab94cd734b05768da57e2631117b30dcbf534cb04e1"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantInteractions.cs",
+      "baseline_sha256": "23d84817cdb944d8f8595f7971772cd701875afc59b144b019ff9a45b62dc0c5",
+      "current_sha256": "429d24aa9445454501f3685ab2347f1f94f0e86d482b164da2f7b3df1aab816f"
+    },
+    {
+      "path": "modules/restaurant/objects/menu/scripts/RestaurantMenu.cs",
+      "baseline_sha256": "f314bb90d1a3118295246332de0f7d97d3336c132abddf08ac547151e9824a1e",
+      "current_sha256": "54185d8d31eded84d778d560dde62f6792ff3affda819c060336448a09ea38d7"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantModel.cs",
+      "baseline_sha256": "740cb6aebe43ca7cf31f89504d8cbce2b47fb5956e41274d577aea268224c265",
+      "current_sha256": "f5862a493ab4c5574831f467fe42f6c9d55a69f771e8121de961a10d4915b874"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantPeers.cs",
+      "baseline_sha256": "5f9308930b7650a3a12f6bcb10d5b33207bd7469c6b6d2af52ad6b7266ea8ed3",
+      "current_sha256": "93e252c8d66e84383261a1664bf07d169a80171a647189604dd3176f2e026e5b"
+    },
+    {
+      "path": "modules/restaurant/objects/host_stand/scripts/RestaurantReception.cs",
+      "baseline_sha256": "82f5eafeb413766e3c640ae05e908567aa7dad29ade4a0107bcfdaaf3ef08894",
+      "current_sha256": "1509d429c06f004f48cb40b2f54454c3fe1015e9a5fc952d1d11d98e81189cac"
+    },
+    {
+      "path": "modules/restaurant/logic/RestaurantCoupons.cs",
+      "baseline_sha256": "f3464356cf174fd7e268fa2b1556d6d2b1a9756a34a3ade91a63ddaf57211ab7",
+      "current_sha256": "7eaa8d60ff8a278f86ecdbcb3dcb8a266010e527514e14f18fe0f4a62565c54d"
+    }
+  ],
+  "new_module_sources": [],
+  "agents_status": "Three agents interrupted; no running agent work",
+  "last_compile_version": "0.36.2.0"
+}

@@ -1,0 +1,11 @@
+# Servo: recarga y errores de descontrol — 0.35.29
+
+La sesión 5024A912 confirma dos regresiones de 0.35.28. El Servo 17633000970790619264 entró al agua, bajó de −39 a −100, salió y empezó Recharge. Ya tenía MalfunctionPending: esa rama continuaba antes del cálculo de energía, y quedó en −100 pese a Recharging=True durante toda la sesión. Se elimina esa salida temprana; la fisiología se actualiza antes de consultar el descontrol. No se admiten nuevos descontrolados detrás de una orden de energía en curso o pendiente. Las partidas que ya traen un episodio pendiente pueden terminar su recarga.
+
+El otro Servo, 17633000970790619968, no tiene WATER_DAMAGE en esta traza. Registró 15 NotSupportedException: Attempting to yield in a non-yielding context, siempre desde WorkbenchSecondaryScene.Dispose → BusinessAnimationHandoff.Idle → RequestState. Su identificador de personaje se conserva y el objeto cambia al reiniciarse: las desapariciones/reapariciones corresponden a los resets. Hay una rama original por ánimo negativo sin agua; 028 no registraba el ánimo exacto del sorteo, por lo que esta sesión no prueba su valor. Se añaden ánimo, pending, malfunctioning y POWER_TICK a las trazas.
+
+Dispose queda limitado a liberar recursos sin ceder ejecución. Finish realiza el relevo de posturas y Exit explícitamente desde Run. Se actualizan sus tres consumidores: fases de descontrol, reparación de Servo y espectadores. Cancelación, cambio de mundo o fallos solo disponen sus recursos; nunca solicitan otra animación desde finally.
+
+Pruebas: se reproducen ambos errores contra fuentes exactas y hashes del paquete publicado 028. La frontera nueva rechaza Idle/RequestState dentro de la limpieza. Se comprueba recarga pendiente a −100, avance cada diez minutos e idempotencia, además de las colas de energía antes de marcar descontrol. Se conserva el resto de reglas originales, incluyendo descontrol por ánimo bajo, descarga no mortal directa, excepción comunitaria y tarifas del técnico autorizadas.
+
+No se modifican modelos, CAS, rigs, clips, JAZZ ni idiomas. Un reemplazo completo cambia solo la DLL. Las pruebas y 59 suites no sustituyen el motor: falta comprobar la nueva sesión real. Respaldo inmediato 028, alternativa anterior a la avería por agua 027. No se modifican saves.

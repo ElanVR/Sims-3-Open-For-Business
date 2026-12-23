@@ -1,0 +1,152 @@
+{
+  "role": "documentation_index_only",
+  "model_tgi": "01661233:18000001:F44CEE8B03DDA790",
+  "model_sha256": "22ad27dea652d1f8fb2af035ba97390e23d3793aa0e93df20a8072f24c41523b",
+  "source_model": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning079.modl",
+  "embedded_materials": [
+    {
+      "mesh": 1480062903,
+      "vertices": 555,
+      "material": "0x0000000A (0x01 (Private))",
+      "body": {
+        "name": 1581576765,
+        "shader": "Phong",
+        "fields": [
+          {
+            "field": "SpecStyle",
+            "value": [
+              2
+            ]
+          },
+          {
+            "field": "TextureSpeedScale",
+            "value": [
+              1
+            ]
+          },
+          {
+            "field": "UVScrollSpeed",
+            "value": [
+              0,
+              0
+            ]
+          },
+          {
+            "field": "DiffuseUVScale",
+            "value": [
+              1,
+              1
+            ]
+          },
+          {
+            "field": "NormalUVScale",
+            "value": [
+              1,
+              1
+            ]
+          },
+          {
+            "field": "Diffuse",
+            "value": [
+              0.8,
+              0.8,
+              0.8,
+              1
+            ]
+          },
+          {
+            "field": "Shininess",
+            "value": [
+              20
+            ]
+          },
+          {
+            "field": "FresnelOffset",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "NormalMapScale",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "Transparency",
+            "value": [
+              1
+            ]
+          },
+          {
+            "field": "UVScales",
+            "value": [
+              3.051851e-05,
+              0,
+              0
+            ]
+          },
+          {
+            "field": "DiffuseMap",
+            "value": {
+              "reference": "0x00000007 (0x03 (Delayed))",
+              "key": {
+                "type": 11720834,
+                "group": 0,
+                "instance": 13738619720377645174
+              }
+            }
+          },
+          {
+            "field": "DiffuseUVSelector",
+            "value": [
+              3.051851e-05,
+              0,
+              0
+            ]
+          },
+          {
+            "field": "AlphaMaskThreshold",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "Specular",
+            "value": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "field": "SpecularUVSelector",
+            "value": [
+              3.051851e-05,
+              0,
+              0
+            ]
+          },
+          {
+            "field": "SpecularUVScale",
+            "value": [
+              1,
+              1
+            ]
+          },
+          {
+            "field": "SpecularMap",
+            "value": {
+              "reference": "0x00000008 (0x03 (Delayed))",
+              "key": {
+                "type": 11720834,
+                "group": 0,
+                "instance": 6466899357377456097
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": "0.36.8",
+  "purpose": "Cook v1-3 and tray pick-up without per-frame IK noise; object contact kept on the accepted legacy hand path.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2715100536102631417,
+      "name": "a_elanvrOFB_industrialStove_cook_version1_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version1_x.clip",
+      "sha256": "b879e6c59b8b260e8a01cd7641eba0e24d159bc5d863823916b406a01f03d960",
+      "replaces_sha256": "177d1eec4c32c87e4a39d7b76061ea3e247a695ff9db902e103f541de3d27f10",
+      "jitter_before": {
+        "jerk_p95_mm": 111.38,
+        "ang_p95_deg": 17.07
+      },
+      "jitter_after": {
+        "jerk_p95_mm": 45.92,
+        "ang_p95_deg": 7.79
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2717915285870283902,
+      "name": "a_elanvrOFB_industrialStove_cook_version2_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version2_x.clip",
+      "sha256": "abeee355f19e9f9413b4f5a11adbb796b7fc9c8b81f2826f1962a117bbeeff20",
+      "replaces_sha256": "dd6cedc60b87529a5024fddada49400f66872c4a80640da347adb48a3ec42bb6",
+      "jitter_before": {
+        "jerk_p95_mm": 103.07,
+        "ang_p95_deg": 14.84
+      },
+      "jitter_after": {
+        "jerk_p95_mm": 57.41,
+        "ang_p95_deg": 4.34
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2717000492195801367,
+      "name": "a_elanvrOFB_industrialStove_cook_version3_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version3_x.clip",
+      "sha256": "14cc017074787971d31d795810c830009a902e37c40db43dbbb51b83db5f5f9a",
+      "replaces_sha256": "2f36208b83e4098d9926b09f635b2a1e872a2e20da63220b4009a9048abe7b8f",
+      "jitter_before": {
+        "jerk_p95_mm": 139.64,
+        "ang_p95_deg": 16.98
+      },
+      "jitter_after": {
+        "jerk_p95_mm": 51.18,
+        "ang_p95_deg": 3.99
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1325267869814115343,
+      "name": "a_elanvrOFB_servingTray_pickUp_x",
+      "file": "a_elanvrOFB_servingTray_pickUp_x.clip",
+      "sha256": "5deced6bbb204d60d621f3928523d6a966204fba8d6c0e515d9e80564321a83e",
+      "replaces_sha256": "e99b8291551727bf44c91b57a2dc7e8cd10492309efa1c3a4c3e657c2a053684",
+      "jitter_before": {
+        "jerk_p95_mm": 9.65,
+        "ang_p95_deg": 1.64
+      },
+      "jitter_after": {
+        "jerk_p95_mm": 14.98,
+        "ang_p95_deg": 2.46
+      }
+    }
+  ],
+  "builder": [
+    "tools/reconvert_restaurant_scenes_0367.py",
+    "tools/fix_cook_contact_0367.py"
+  ],
+  "in_game_tested": false
+}

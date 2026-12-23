@@ -1,0 +1,29 @@
+{
+  "component": "pricing",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/pricing/layouts/packaged/Elanvr.OpenForBusiness.Price.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Price.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "pricing"
+      ],
+      "sha256": "5de780fa0f6941a5ba6d0e7f2be1170a21de79f9f19c088ebf5794b6738e451c",
+      "tgi": "025C95B6:00000000:8567728C354FB4EB",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/pricing/layouts/source/Elanvr.OpenForBusiness.Price.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Price.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "pricing"
+      ],
+      "sha256": "5de780fa0f6941a5ba6d0e7f2be1170a21de79f9f19c088ebf5794b6738e451c",
+      "legacy": "assets/Elanvr.OpenForBusiness.Price.xml"
+    }
+  ]
+}

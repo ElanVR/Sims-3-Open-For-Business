@@ -1,0 +1,55 @@
+"""Add the restaurant candidate to the exact approved 0.11.7 resource table."""
+import hashlib,json,shutil,struct,sys
+from pathlib import Path
+B=Path(__file__).resolve().parents[1];sys.path.insert(0,str(B))
+from package_mod import script_resource,string_table,fnv,write_dbpf
+from dbpf import read_index,read_resource
+BASELINE=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.11.7/Elanvr_OpenForBusiness_TS3.package')
+SHA='bdbf56e00faf4602e1442a0ca6667cf1d0b5c2e116a4aeed72f9a3c4945615ad'
+OUT=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.12.3')
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ if digest(BASELINE)!=SHA:raise ValueError('Approved baseline changed')
+ dll=B/'build/Elanvr_OpenForBusiness.dll';compile=json.loads((B/'build/compile_manifest.json').read_text());tests=json.loads((B/'build/verification_stamp.json').read_text());reports=json.loads((B/'build/test_report.json').read_text())
+ sources={str(p.relative_to(B)):digest(p)for p in sorted((B/'src').glob('*.cs'))}
+ testfiles={str(p.relative_to(B)):digest(p)for p in sorted((B/'tests').glob('*'))if p.suffix in('.cs','.py','.tsv')}
+ if compile['version']!='0.12.3.0' or compile['sources']!=sources or compile['assembly_sha256']!=digest(dll) or tests['assembly_sha256']!=digest(dll) or tests['tests']!=testfiles or tests['report_sha256']!=digest(B/'build/test_report.json') or any(r['exit_code']for r in reports):raise ValueError('Changed or unverified production build')
+ old={e[:3]:read_resource(BASELINE,e)for e in read_index(BASELINE)}
+ if len(old)!=434:raise ValueError('Unexpected baseline table')
+ script=next(k for k in old if k[0]==0x073faa07);new=dict(old);new[script]=script_resource(dll.read_bytes());added=[]
+ for directory in(B/'local_ts3_restaurant',B/'local_ts3_restaurant/ui',B/'local_ts3_restaurant_order',B/'local_ts3_restaurant_models'):
+  manifest=json.loads((directory/'manifest.json').read_text(encoding='utf8'))
+  for r in manifest['resources']:
+   key=r['type'],r['group'],r['instance'];raw=(directory/r['file']).read_bytes()
+   if key in new or hashlib.sha256(raw).hexdigest()!=r['sha256']:raise ValueError('Resource conflict or checksum: '+r['file'])
+   new[key]=raw;added.append(dict(tgi=list(key),file=r['file'],sha256=r['sha256']))
+ strings=json.loads((B/'local_ts3_restaurant/manifest.json').read_text(encoding='utf8'))['strings'];table=fnv('Elanvr.OpenForBusiness.Restaurant.Strings')&0x00ffffffffffffff
+ for language in(0,0x13,0x14):
+  key=0x220557da,0,(language<<56)|table
+  if key in new:raise ValueError('STBL collision')
+  new[key]=string_table(strings);added.append(dict(tgi=list(key),file='Restaurant strings '+str(language),sha256=hashlib.sha256(new[key]).hexdigest()))
+ OUT.mkdir(exist_ok=True,parents=True);package=OUT/'Elanvr_OpenForBusiness_TS3.package';write_dbpf(package,[(*key,value)for key,value in new.items()])
+ actual={e[:3]:read_resource(package,e)for e in read_index(package)}
+ if actual!=new or {k for k in old if old[k]!=actual[k]}!={script}:raise ValueError('Packaged resources differ from verified inputs')
+ previous=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.12.2/Elanvr_OpenForBusiness_TS3.package')
+ if digest(previous)!='1c81f03b1a138dbde5f68cbaa9bf7f4b6ac40f4e17c15555f4c37603b88d3b52':raise ValueError('Previous restaurant package changed')
+ prior={e[:3]:read_resource(previous,e)for e in read_index(previous)}
+ if prior.keys()!=actual.keys() or {k for k in prior if prior[k]!=actual[k]}!={script}:raise ValueError('0.12.3 must replace only the script from 0.12.2')
+
+ payload=actual[script];blocks=struct.unpack_from('<H',payload,69)[0];offset=71+blocks*8
+ if payload[offset:offset+dll.stat().st_size]!=dll.read_bytes() or any(payload[offset+dll.stat().st_size:]):raise ValueError('Script wrapper mismatch')
+ if len(new)!=496:raise ValueError('Unexpected resource count')
+ manifest=dict(version='0.12.3',candidate=True,in_game_tested=False,runtime_pass=False,complete_one_to_one=False,baseline_sha256=SHA,sha256=digest(package),assembly_sha256=digest(dll),resources=len(new),baseline_assets_byte_identical=433,new_resources=len(added),test_suites=len(reports),previous_restaurant_assets_byte_identical=495,added=added,
+  features=['Host station idle at native podium route, yielding and returning for service','Exclusive effective employee/owner roles prevent chefs inheriting waiter duty','Prepared food survives a failed pass placement; retry same plate with original chef, never recook it','Waiter alone collects confirmed pass food and places it in the reserved customer slot','Running native child interactions retain the dining task owner; dining waits end normally before eating','Per-stage actor/role/plate/parent/hand/exit diagnostics','Separate persisted dining groups and exact native table/chair/plate identities','TS2 menu GUIDs, tariff/skill/cook-failure/wait/comp/tip/bill rules reconstructed from installed EP9 routines','Original TS2 host podium and commercial stove meshes/textures, private hybrid rigs and two-tile stove footprint','Original menu-planner artwork and low/upscale take-order body/prop scenes','Native seated eating, physical pass, service, plate cleanup and mailbox invoices','Native dining chairs/stools detected through SittingHelpers and exact table slot pairs','Structural restaurant setup separated from free-seat availability','Diagnostics identify unattached, occupied, unsupported or food-blocked seats','Home creation chooses the business kind, existing retail businesses can convert without losing staff/accounts','Podium registration is available before creating a business; staff can be summoned from the podium','Spanish ES/MX catalog strings use native TS3 language ids','Passive ofbdine diagnostics include registered kind, setup and employee availability'],
+  limitations=['Corrected candidate has not been executed in TS3: restaurant routes/service/new model placement still require a user test','Original model skin/rest pose verified from packed resources; original object animations and TS2 reflection cube are pending','Kitchen prepares and waiter serves individual native plates; original TS2 group serving tray/dome and batch choreography remain pending','Physical water glasses, held menus, tipping and tray-drop choreography are not yet ported; drop gameplay uses native floor placement','Dine-and-dash score/memory integration and host catch scene remain pending','Customer dish picker adapts the menu-planner layout, not certified identical to the original customer chooser','TS3 food models are explicit installed native equivalents; TS2 Comfort is mapped to current TS3 mood'],
+  game_controlled=False,automatic_fixture_driver=False,commands=['ofbdine start 3','ofbdine status','ofbdine dump','ofbdine stop','ofbdine help','ofbtest start 3'])
+ shutil.copyfile(B/'build/restaurant_models_preview.png',OUT/'modelos_restaurante.png')
+ (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8')
+ for name in('compile_manifest.json','verification_stamp.json','test_report.json','restaurant_native_audit.json','restaurant_models_audit.json'):shutil.copyfile(B/'build'/name,OUT/name)
+ shutil.copyfile(B/'research/restaurant_objects/asset_verification.json',OUT/'restaurant_assets_audit.json')
+ for name,target in[('RESTAURANTE_0_12_3.md','LEEME_RESTAURANTE.md'),('COBERTURA_RESTAURANTE_0_12_3.md','COBERTURA_Y_PENDIENTES.md')]:shutil.copyfile(B/'docs'/name,OUT/target)
+ for name in('Recoger_diagnostico.cmd','Recoger_diagnostico.ps1'):
+  text=(B/'diagnostics'/name).read_text(encoding='utf-8-sig').replace('manual_0_11_7','restaurant_0_12_3').replace("candidate='0.11.7'","candidate='0.12.3'").replace('ofbtest dump','ofbdine dump')
+  (OUT/name).write_text(text,encoding='utf-8-sig'if name.endswith('.ps1')else'utf8')
+ print(json.dumps({k:v for k,v in manifest.items()if k not in('added','features','limitations')},indent=2))
+if __name__=='__main__':main()

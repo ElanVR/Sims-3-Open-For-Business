@@ -1,0 +1,108 @@
+{
+  "version": "0.27.0",
+  "scripts": [
+    "scripts/AwningToolUI.cs",
+    "scripts/AwningSceneInput.cs",
+    "scripts/AwningMarker.cs"
+  ],
+  "layouts": "layouts/",
+  "textures": "textures/ported/",
+  "resources": [
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 8629301484606774717,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Icon.0.png",
+      "label": "AwningToolIcon",
+      "source_tgi": [
+        2238569388,
+        1235072882,
+        1342984451
+      ],
+      "source_sha256": "eb8eb14f7a15f2c2a80556941bc184f3d6379140857de89e800cba5ef75aa4ab",
+      "sha256": "669525e8468fffa0ee2be5b165e3d777c701fbfefbfe903ed3e53cdc25e3c2b6"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 8629301484606774716,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Icon.1.png",
+      "label": "AwningToolIcon",
+      "source_tgi": [
+        2238569388,
+        1235072882,
+        1342984451
+      ],
+      "source_sha256": "eb8eb14f7a15f2c2a80556941bc184f3d6379140857de89e800cba5ef75aa4ab",
+      "sha256": "90aaec01f700ba8e06e3360729effab11702c0e118a1bc0163fb708213ee644a"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 8629301484606774719,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Icon.2.png",
+      "label": "AwningToolIcon",
+      "source_tgi": [
+        2238569388,
+        1235072882,
+        1342984451
+      ],
+      "source_sha256": "eb8eb14f7a15f2c2a80556941bc184f3d6379140857de89e800cba5ef75aa4ab",
+      "sha256": "44bbdd247fcf7c0a5506591136f58d4992c601248d3a99a06682d49105c8e9e0"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 8629301484606774718,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Icon.3.png",
+      "label": "AwningToolIcon",
+      "source_tgi": [
+        2238569388,
+        1235072882,
+        1342984451
+      ],
+      "source_sha256": "eb8eb14f7a15f2c2a80556941bc184f3d6379140857de89e800cba5ef75aa4ab",
+      "sha256": "98ba1b8ea69e5badda65b9e63658cfdb0db5cd3c33d1c6a224cbd3881c0b3165"
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 16576916308059113740,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Button.xml",
+      "label": "Elanvr.OpenForBusiness.Awning.Button",
+      "sha256": "f77f2dcc6fc1960a5295e84836d418165c67436f53b5840506dd729ac79a18a8"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 6358806992809972865,
+      "file": "ui/Elanvr.OpenForBusiness.Awning.FoundationPost.png",
+      "label": "Elanvr.OpenForBusiness.Awning.FoundationPost",
+      "sha256": "28004f6a763ea576faaca9c8a17c62e687e792b53a5b3397288abb60e68b598e"
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 2158631291060779637,
+      "label": "Elanvr.OpenForBusiness.Awning.Catalog",
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Catalog.xml",
+      "sha256": "aed5e4dec3057c3f9c35abdff09f7fc40b0ec54d1461eaaf8823382022defb42"
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 12358896406850887182,
+      "label": "Elanvr.OpenForBusiness.Awning.Marker",
+      "file": "ui/Elanvr.OpenForBusiness.Awning.Marker.xml",
+      "sha256": "4b98f4468d1c42ea7b5c0c14c169f9d738adac632ae4a103eddd3e5f2d5ec28c"
+    }
+  ],
+  "active_catalog": "layouts/Elanvr.OpenForBusiness.Awning.Catalog.xml",
+  "historical_palette": "layouts/Elanvr.OpenForBusiness.Awning.Palette.xml",
+  "packaged_catalog": "layouts/revisions/0.22.1/packaged/",
+  "notes": "The previous palette is retained as a historical source file; it is absent from the current package.",
+  "marker_layout": "layouts/Elanvr.OpenForBusiness.Awning.Marker.xml",
+  "marker_resources": "textures/revisions/0.22.2/ported/",
+  "documentation": "../../docs/TOLDOS_0_27_0.md",
+  "current_layouts": "layouts/revisions/0.27.0/packaged/"
+}

@@ -1,0 +1,29 @@
+{
+  "component": "clothing/buy",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/clothing/buy/layouts/packaged/Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_5\\Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "bc18775e8cc54335394a2470b366d7020ec3a6f20af91d4cac42cb173779f1a1",
+      "tgi": "025C95B6:00000000:56525849922CA1E8",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/layouts/source/Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "bc18775e8cc54335394a2470b366d7020ec3a6f20af91d4cac42cb173779f1a1",
+      "legacy": "assets/Elanvr.OpenForBusiness.ClothingBuy.xml"
+    }
+  ]
+}

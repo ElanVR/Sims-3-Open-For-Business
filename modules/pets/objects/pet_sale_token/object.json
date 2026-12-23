@@ -1,0 +1,41 @@
+{
+  "label": "PetSaleToken",
+  "folder": "modules/pets/objects/pet_sale_token",
+  "business": "pets",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.PetSaleToken",
+  "scripts": [
+    "modules/pets/objects/PetShopDisplay.cs",
+    "modules/pets/logic/PetShop.cs",
+    "modules/pets/logic/PetShopModel.cs",
+    "modules/pets/logic/PetOwnership.cs",
+    "modules/pets/logic/PetShopInteraction.cs",
+    "modules/pets/logic/PetShopCheckout.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "319E4F1D:00000000:21BD67A241F9FD2B",
+      "category": "catalog/definitions",
+      "sha256": "ba46c5b36e1932dda92cab7bcbcc210700b85eac74f59e4a91ffc02a7bee2ed4",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetSaleToken.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:21BD67A241F9FD24",
+      "category": "catalog/bindings",
+      "sha256": "8fabf9d6917f6a601068760cc30bbb2d2ae19bc3b2cbd0ee4003f2c920e9d40c",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetSaleToken.objk"
+    }
+  ],
+  "visible_in_catalog": false,
+  "source_manifest": "resources/generated/overlays/pet_shops_0_32_0/assets/manifest.json",
+  "version": "0.32.0",
+  "requires_expansion": "EP5",
+  "native_game_tested": false,
+  "keys": {
+    "OBJD": 2431213320439201067,
+    "OBJK": 2431213320439201060,
+    "Name": 1687472868979969763,
+    "Description": 10541641836910732940,
+    "Model": 5698439716420418277
+  },
+  "reuses_accepted_parcel_model": true
+}

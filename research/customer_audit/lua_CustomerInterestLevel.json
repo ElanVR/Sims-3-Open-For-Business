@@ -1,0 +1,3998 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 32,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "GetTemp",
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    30.0,
+    5.0,
+    6.0,
+    "GetPersonMotive",
+    "MotiveIndex",
+    "Shopping",
+    "Hunger",
+    "GenericDataTable",
+    "new",
+    "gObjectDataTableID",
+    "Sales Info",
+    "GetObjectData",
+    "ObjData",
+    "Crapness Score",
+    "GetProperty",
+    "SalesTable",
+    "For-Sale Price",
+    "Object Value",
+    "Force Good Deal",
+    null,
+    "GlobalObjManager",
+    "getObjectGUIDFromObjectId",
+    100.0,
+    50.0,
+    -50.0,
+    "SetTemp",
+    -1.0,
+    "pairs",
+    "gShopsProfitPercentages",
+    "gShopsBaseInterests",
+    "gShopsSaleAmount",
+    "gShopsInterestModify",
+    "gShopsRandomInterestVals",
+    "gShopsCustomerLoyalty",
+    "gShopsCustomerLoyaltyBonus",
+    "gShopsCurrentCrapScore",
+    "gShopsCurrentCrapScoreBonus",
+    "gShopsShoppingMotive",
+    "gShopsShoppingMotiveBonus",
+    "gShopsMotiveInterestModes",
+    "Dining",
+    "gShopsHungerMotive",
+    "gShopsHungerMotiveBonus",
+    "nDataTable",
+    "GetObjectTableValue",
+    "GetRunningObjectId",
+    "Customer Info",
+    "CustomerInfo",
+    "Best Award Boost",
+    "gShopsBestOfBestOfBest",
+    "math",
+    "random",
+    0.5,
+    99.0,
+    "gShopsInterestMod",
+    "table",
+    "getn",
+    "gShopsTimeSpent",
+    "gShopsTimeModifier",
+    "gShopsCurrentCrapScoreMod",
+    "gShopsShoppingMotiveMod",
+    "gShopsHungerMotiveMod",
+    "gShopsCustomerLoyaltyMod",
+    "getObjectIdFromGUID",
+    214574139.0,
+    "GetObjectAttribute",
+    16.0,
+    "gShopsReviewModGood",
+    "gShopsReviewModBad"
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 1,
+      "op": "LOADK",
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 2,
+      "op": "CALL",
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 3,
+      "op": "GETGLOBAL",
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 4,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 1.0
+    },
+    {
+      "pc": 5,
+      "op": "CALL",
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 6,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 7,
+      "op": "LOADK",
+      "A": 3,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": 2.0
+    },
+    {
+      "pc": 8,
+      "op": "CALL",
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 9,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 10,
+      "op": "LOADK",
+      "A": 4,
+      "B": 0,
+      "C": 4,
+      "Bx": 4,
+      "sBx": -131067,
+      "constant": 3.0
+    },
+    {
+      "pc": 11,
+      "op": "CALL",
+      "A": 3,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 12,
+      "op": "GETGLOBAL",
+      "A": 4,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 13,
+      "op": "LOADK",
+      "A": 5,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": 4.0
+    },
+    {
+      "pc": 14,
+      "op": "CALL",
+      "A": 4,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 15,
+      "op": "DIV",
+      "A": 4,
+      "B": 4,
+      "C": 256,
+      "Bx": 2304,
+      "sBx": -128767
+    },
+    {
+      "pc": 16,
+      "op": "GETGLOBAL",
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 17,
+      "op": "LOADK",
+      "A": 6,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": 5.0
+    },
+    {
+      "pc": 18,
+      "op": "CALL",
+      "A": 5,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 19,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetTemp"
+    },
+    {
+      "pc": 20,
+      "op": "LOADK",
+      "A": 7,
+      "B": 0,
+      "C": 8,
+      "Bx": 8,
+      "sBx": -131063,
+      "constant": 6.0
+    },
+    {
+      "pc": 21,
+      "op": "CALL",
+      "A": 6,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 22,
+      "op": "GETGLOBAL",
+      "A": 7,
+      "B": 0,
+      "C": 9,
+      "Bx": 9,
+      "sBx": -131062,
+      "constant": "GetPersonMotive"
+    },
+    {
+      "pc": 23,
+      "op": "MOVE",
+      "A": 8,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 24,
+      "op": "GETGLOBAL",
+      "A": 9,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 25,
+      "op": "GETTABLE",
+      "A": 9,
+      "B": 9,
+      "C": 261,
+      "Bx": 4869,
+      "sBx": -126202
+    },
+    {
+      "pc": 26,
+      "op": "CALL",
+      "A": 7,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 27,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 9,
+      "Bx": 9,
+      "sBx": -131062,
+      "constant": "GetPersonMotive"
+    },
+    {
+      "pc": 28,
+      "op": "MOVE",
+      "A": 9,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 29,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 30,
+      "op": "GETTABLE",
+      "A": 10,
+      "B": 10,
+      "C": 262,
+      "Bx": 5382,
+      "sBx": -125689
+    },
+    {
+      "pc": 31,
+      "op": "CALL",
+      "A": 8,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 32,
+      "op": "GETGLOBAL",
+      "A": 9,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 33,
+      "op": "GETTABLE",
+      "A": 9,
+      "B": 9,
+      "C": 264,
+      "Bx": 4872,
+      "sBx": -126199
+    },
+    {
+      "pc": 34,
+      "op": "MOVE",
+      "A": 10,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 35,
+      "op": "GETGLOBAL",
+      "A": 11,
+      "B": 0,
+      "C": 15,
+      "Bx": 15,
+      "sBx": -131056,
+      "constant": "gObjectDataTableID"
+    },
+    {
+      "pc": 36,
+      "op": "GETTABLE",
+      "A": 11,
+      "B": 11,
+      "C": 266,
+      "Bx": 5898,
+      "sBx": -125173
+    },
+    {
+      "pc": 37,
+      "op": "LOADK",
+      "A": 12,
+      "B": 0,
+      "C": 16,
+      "Bx": 16,
+      "sBx": -131055,
+      "constant": "Sales Info"
+    },
+    {
+      "pc": 38,
+      "op": "CALL",
+      "A": 9,
+      "B": 4,
+      "C": 2,
+      "Bx": 2050,
+      "sBx": -129021
+    },
+    {
+      "pc": 39,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 17,
+      "Bx": 17,
+      "sBx": -131054,
+      "constant": "GetObjectData"
+    },
+    {
+      "pc": 40,
+      "op": "MOVE",
+      "A": 11,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 41,
+      "op": "GETGLOBAL",
+      "A": 12,
+      "B": 0,
+      "C": 18,
+      "Bx": 18,
+      "sBx": -131053,
+      "constant": "ObjData"
+    },
+    {
+      "pc": 42,
+      "op": "GETTABLE",
+      "A": 12,
+      "B": 12,
+      "C": 269,
+      "Bx": 6413,
+      "sBx": -124658
+    },
+    {
+      "pc": 43,
+      "op": "CALL",
+      "A": 10,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 44,
+      "op": "LOADK",
+      "A": 11,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 45,
+      "op": "LOADK",
+      "A": 12,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 46,
+      "op": "LOADK",
+      "A": 13,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 47,
+      "op": "SELF",
+      "A": 14,
+      "B": 9,
+      "C": 270,
+      "Bx": 4878,
+      "sBx": -126193
+    },
+    {
+      "pc": 48,
+      "op": "GETGLOBAL",
+      "A": 16,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 49,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 271,
+      "Bx": 8463,
+      "sBx": -122608
+    },
+    {
+      "pc": 50,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 272,
+      "Bx": 8464,
+      "sBx": -122607
+    },
+    {
+      "pc": 51,
+      "op": "CALL",
+      "A": 14,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 52,
+      "op": "MOVE",
+      "A": 11,
+      "B": 14,
+      "C": 0,
+      "Bx": 7168,
+      "sBx": -123903
+    },
+    {
+      "pc": 53,
+      "op": "SELF",
+      "A": 14,
+      "B": 9,
+      "C": 270,
+      "Bx": 4878,
+      "sBx": -126193
+    },
+    {
+      "pc": 54,
+      "op": "GETGLOBAL",
+      "A": 16,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 55,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 271,
+      "Bx": 8463,
+      "sBx": -122608
+    },
+    {
+      "pc": 56,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 273,
+      "Bx": 8465,
+      "sBx": -122606
+    },
+    {
+      "pc": 57,
+      "op": "CALL",
+      "A": 14,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 58,
+      "op": "MOVE",
+      "A": 12,
+      "B": 14,
+      "C": 0,
+      "Bx": 7168,
+      "sBx": -123903
+    },
+    {
+      "pc": 59,
+      "op": "SELF",
+      "A": 14,
+      "B": 9,
+      "C": 270,
+      "Bx": 4878,
+      "sBx": -126193
+    },
+    {
+      "pc": 60,
+      "op": "GETGLOBAL",
+      "A": 16,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 61,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 271,
+      "Bx": 8463,
+      "sBx": -122608
+    },
+    {
+      "pc": 62,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 16,
+      "C": 274,
+      "Bx": 8466,
+      "sBx": -122605
+    },
+    {
+      "pc": 63,
+      "op": "CALL",
+      "A": 14,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 64,
+      "op": "MOVE",
+      "A": 13,
+      "B": 14,
+      "C": 0,
+      "Bx": 7168,
+      "sBx": -123903
+    },
+    {
+      "pc": 65,
+      "op": "EQ",
+      "A": 0,
+      "B": 11,
+      "C": 275,
+      "Bx": 5907,
+      "sBx": -125164
+    },
+    {
+      "pc": 66,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 68
+    },
+    {
+      "pc": 67,
+      "op": "LOADK",
+      "A": 11,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 68,
+      "op": "EQ",
+      "A": 0,
+      "B": 12,
+      "C": 275,
+      "Bx": 6419,
+      "sBx": -124652
+    },
+    {
+      "pc": 69,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 71
+    },
+    {
+      "pc": 70,
+      "op": "LOADK",
+      "A": 12,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 71,
+      "op": "LOADNIL",
+      "A": 14,
+      "B": 16,
+      "C": 0,
+      "Bx": 8192,
+      "sBx": -122879
+    },
+    {
+      "pc": 72,
+      "op": "GETGLOBAL",
+      "A": 17,
+      "B": 0,
+      "C": 26,
+      "Bx": 26,
+      "sBx": -131045,
+      "constant": "GlobalObjManager"
+    },
+    {
+      "pc": 73,
+      "op": "SELF",
+      "A": 17,
+      "B": 17,
+      "C": 277,
+      "Bx": 8981,
+      "sBx": -122090
+    },
+    {
+      "pc": 74,
+      "op": "MOVE",
+      "A": 19,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 75,
+      "op": "CALL",
+      "A": 17,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 76,
+      "op": "MOVE",
+      "A": 14,
+      "B": 17,
+      "C": 0,
+      "Bx": 8704,
+      "sBx": -122367
+    },
+    {
+      "pc": 77,
+      "op": "EQ",
+      "A": 0,
+      "B": 12,
+      "C": 251,
+      "Bx": 6395,
+      "sBx": -124676
+    },
+    {
+      "pc": 78,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 80
+    },
+    {
+      "pc": 79,
+      "op": "LOADK",
+      "A": 12,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 1.0
+    },
+    {
+      "pc": 80,
+      "op": "DIV",
+      "A": 17,
+      "B": 11,
+      "C": 12,
+      "Bx": 5644,
+      "sBx": -125427
+    },
+    {
+      "pc": 81,
+      "op": "SUB",
+      "A": 17,
+      "B": 17,
+      "C": 252,
+      "Bx": 8956,
+      "sBx": -122115
+    },
+    {
+      "pc": 82,
+      "op": "MUL",
+      "A": 17,
+      "B": 17,
+      "C": 278,
+      "Bx": 8982,
+      "sBx": -122089
+    },
+    {
+      "pc": 83,
+      "op": "EQ",
+      "A": 0,
+      "B": 2,
+      "C": 280,
+      "Bx": 1304,
+      "sBx": -129767
+    },
+    {
+      "pc": 84,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 4,
+      "Bx": 131076,
+      "sBx": 5,
+      "jump": 90
+    },
+    {
+      "pc": 85,
+      "op": "GETGLOBAL",
+      "A": 18,
+      "B": 0,
+      "C": 31,
+      "Bx": 31,
+      "sBx": -131040,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 86,
+      "op": "LOADK",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 87,
+      "op": "LOADK",
+      "A": 20,
+      "B": 0,
+      "C": 30,
+      "Bx": 30,
+      "sBx": -131041,
+      "constant": -50.0
+    },
+    {
+      "pc": 88,
+      "op": "CALL",
+      "A": 18,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 89,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 90,
+      "op": "EQ",
+      "A": 0,
+      "B": 2,
+      "C": 282,
+      "Bx": 1306,
+      "sBx": -129765
+    },
+    {
+      "pc": 91,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 150,
+      "Bx": 131222,
+      "sBx": 151,
+      "jump": 243
+    },
+    {
+      "pc": 92,
+      "op": "LOADK",
+      "A": 18,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 93,
+      "op": "GETGLOBAL",
+      "A": 19,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 94,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 34,
+      "Bx": 34,
+      "sBx": -131037,
+      "constant": "gShopsProfitPercentages"
+    },
+    {
+      "pc": 95,
+      "op": "CALL",
+      "A": 19,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 96,
+      "op": "TFORPREP",
+      "A": 19,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 107
+    },
+    {
+      "pc": 97,
+      "op": "LE",
+      "A": 0,
+      "B": 22,
+      "C": 17,
+      "Bx": 11281,
+      "sBx": -119790
+    },
+    {
+      "pc": 98,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 107
+    },
+    {
+      "pc": 99,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 34,
+      "Bx": 34,
+      "sBx": -131037,
+      "constant": "gShopsProfitPercentages"
+    },
+    {
+      "pc": 100,
+      "op": "ADD",
+      "A": 24,
+      "B": 21,
+      "C": 252,
+      "Bx": 11004,
+      "sBx": -120067
+    },
+    {
+      "pc": 101,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 24,
+      "Bx": 11800,
+      "sBx": -119271
+    },
+    {
+      "pc": 102,
+      "op": "LT",
+      "A": 0,
+      "B": 17,
+      "C": 23,
+      "Bx": 8727,
+      "sBx": -122344
+    },
+    {
+      "pc": 103,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 107
+    },
+    {
+      "pc": 104,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 35,
+      "Bx": 35,
+      "sBx": -131036,
+      "constant": "gShopsBaseInterests"
+    },
+    {
+      "pc": 105,
+      "op": "GETTABLE",
+      "A": 18,
+      "B": 23,
+      "C": 21,
+      "Bx": 11797,
+      "sBx": -119274
+    },
+    {
+      "pc": 106,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 109
+    },
+    {
+      "pc": 107,
+      "op": "TFORLOOP",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 108,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 97
+    },
+    {
+      "pc": 109,
+      "op": "GETGLOBAL",
+      "A": 19,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 110,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 36,
+      "Bx": 36,
+      "sBx": -131035,
+      "constant": "gShopsSaleAmount"
+    },
+    {
+      "pc": 111,
+      "op": "CALL",
+      "A": 19,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 112,
+      "op": "TFORPREP",
+      "A": 19,
+      "B": 256,
+      "C": 12,
+      "Bx": 131084,
+      "sBx": 13,
+      "jump": 126
+    },
+    {
+      "pc": 113,
+      "op": "LE",
+      "A": 0,
+      "B": 22,
+      "C": 11,
+      "Bx": 11275,
+      "sBx": -119796
+    },
+    {
+      "pc": 114,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 10,
+      "Bx": 131082,
+      "sBx": 11,
+      "jump": 126
+    },
+    {
+      "pc": 115,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 36,
+      "Bx": 36,
+      "sBx": -131035,
+      "constant": "gShopsSaleAmount"
+    },
+    {
+      "pc": 116,
+      "op": "ADD",
+      "A": 24,
+      "B": 21,
+      "C": 252,
+      "Bx": 11004,
+      "sBx": -120067
+    },
+    {
+      "pc": 117,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 24,
+      "Bx": 11800,
+      "sBx": -119271
+    },
+    {
+      "pc": 118,
+      "op": "LT",
+      "A": 0,
+      "B": 11,
+      "C": 23,
+      "Bx": 5655,
+      "sBx": -125416
+    },
+    {
+      "pc": 119,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 5,
+      "Bx": 131077,
+      "sBx": 6,
+      "jump": 126
+    },
+    {
+      "pc": 120,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 37,
+      "Bx": 37,
+      "sBx": -131034,
+      "constant": "gShopsInterestModify"
+    },
+    {
+      "pc": 121,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 21,
+      "Bx": 11797,
+      "sBx": -119274
+    },
+    {
+      "pc": 122,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 23,
+      "Bx": 9239,
+      "sBx": -121832
+    },
+    {
+      "pc": 123,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 38,
+      "Bx": 38,
+      "sBx": -131033,
+      "constant": "gShopsRandomInterestVals"
+    },
+    {
+      "pc": 124,
+      "op": "GETTABLE",
+      "A": 16,
+      "B": 23,
+      "C": 21,
+      "Bx": 11797,
+      "sBx": -119274
+    },
+    {
+      "pc": 125,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 128
+    },
+    {
+      "pc": 126,
+      "op": "TFORLOOP",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 127,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 496,
+      "Bx": 131056,
+      "sBx": -15,
+      "jump": 113
+    },
+    {
+      "pc": 128,
+      "op": "GETGLOBAL",
+      "A": 19,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 129,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 39,
+      "Bx": 39,
+      "sBx": -131032,
+      "constant": "gShopsCustomerLoyalty"
+    },
+    {
+      "pc": 130,
+      "op": "CALL",
+      "A": 19,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 131,
+      "op": "TFORPREP",
+      "A": 19,
+      "B": 256,
+      "C": 10,
+      "Bx": 131082,
+      "sBx": 11,
+      "jump": 143
+    },
+    {
+      "pc": 132,
+      "op": "LE",
+      "A": 0,
+      "B": 22,
+      "C": 5,
+      "Bx": 11269,
+      "sBx": -119802
+    },
+    {
+      "pc": 133,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 8,
+      "Bx": 131080,
+      "sBx": 9,
+      "jump": 143
+    },
+    {
+      "pc": 134,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 39,
+      "Bx": 39,
+      "sBx": -131032,
+      "constant": "gShopsCustomerLoyalty"
+    },
+    {
+      "pc": 135,
+      "op": "ADD",
+      "A": 24,
+      "B": 21,
+      "C": 252,
+      "Bx": 11004,
+      "sBx": -120067
+    },
+    {
+      "pc": 136,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 24,
+      "Bx": 11800,
+      "sBx": -119271
+    },
+    {
+      "pc": 137,
+      "op": "LT",
+      "A": 0,
+      "B": 5,
+      "C": 23,
+      "Bx": 2583,
+      "sBx": -128488
+    },
+    {
+      "pc": 138,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 143
+    },
+    {
+      "pc": 139,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 40,
+      "Bx": 40,
+      "sBx": -131031,
+      "constant": "gShopsCustomerLoyaltyBonus"
+    },
+    {
+      "pc": 140,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 21,
+      "Bx": 11797,
+      "sBx": -119274
+    },
+    {
+      "pc": 141,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 23,
+      "Bx": 9239,
+      "sBx": -121832
+    },
+    {
+      "pc": 142,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 145
+    },
+    {
+      "pc": 143,
+      "op": "TFORLOOP",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 144,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 498,
+      "Bx": 131058,
+      "sBx": -13,
+      "jump": 132
+    },
+    {
+      "pc": 145,
+      "op": "GETGLOBAL",
+      "A": 19,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 146,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 41,
+      "Bx": 41,
+      "sBx": -131030,
+      "constant": "gShopsCurrentCrapScore"
+    },
+    {
+      "pc": 147,
+      "op": "CALL",
+      "A": 19,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 148,
+      "op": "TFORPREP",
+      "A": 19,
+      "B": 256,
+      "C": 10,
+      "Bx": 131082,
+      "sBx": 11,
+      "jump": 160
+    },
+    {
+      "pc": 149,
+      "op": "LE",
+      "A": 0,
+      "B": 22,
+      "C": 10,
+      "Bx": 11274,
+      "sBx": -119797
+    },
+    {
+      "pc": 150,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 8,
+      "Bx": 131080,
+      "sBx": 9,
+      "jump": 160
+    },
+    {
+      "pc": 151,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 41,
+      "Bx": 41,
+      "sBx": -131030,
+      "constant": "gShopsCurrentCrapScore"
+    },
+    {
+      "pc": 152,
+      "op": "ADD",
+      "A": 24,
+      "B": 21,
+      "C": 252,
+      "Bx": 11004,
+      "sBx": -120067
+    },
+    {
+      "pc": 153,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 24,
+      "Bx": 11800,
+      "sBx": -119271
+    },
+    {
+      "pc": 154,
+      "op": "LT",
+      "A": 0,
+      "B": 10,
+      "C": 23,
+      "Bx": 5143,
+      "sBx": -125928
+    },
+    {
+      "pc": 155,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 160
+    },
+    {
+      "pc": 156,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 42,
+      "Bx": 42,
+      "sBx": -131029,
+      "constant": "gShopsCurrentCrapScoreBonus"
+    },
+    {
+      "pc": 157,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 21,
+      "Bx": 11797,
+      "sBx": -119274
+    },
+    {
+      "pc": 158,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 23,
+      "Bx": 9239,
+      "sBx": -121832
+    },
+    {
+      "pc": 159,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 162
+    },
+    {
+      "pc": 160,
+      "op": "TFORLOOP",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 161,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 498,
+      "Bx": 131058,
+      "sBx": -13,
+      "jump": 149
+    },
+    {
+      "pc": 162,
+      "op": "LOADNIL",
+      "A": 19,
+      "B": 19,
+      "C": 0,
+      "Bx": 9728,
+      "sBx": -121343
+    },
+    {
+      "pc": 163,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 164,
+      "op": "GETGLOBAL",
+      "A": 21,
+      "B": 0,
+      "C": 43,
+      "Bx": 43,
+      "sBx": -131028,
+      "constant": "gShopsShoppingMotive"
+    },
+    {
+      "pc": 165,
+      "op": "CALL",
+      "A": 20,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 166,
+      "op": "TFORPREP",
+      "A": 20,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 177
+    },
+    {
+      "pc": 167,
+      "op": "LE",
+      "A": 0,
+      "B": 23,
+      "C": 7,
+      "Bx": 11783,
+      "sBx": -119288
+    },
+    {
+      "pc": 168,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 177
+    },
+    {
+      "pc": 169,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 43,
+      "Bx": 43,
+      "sBx": -131028,
+      "constant": "gShopsShoppingMotive"
+    },
+    {
+      "pc": 170,
+      "op": "ADD",
+      "A": 25,
+      "B": 22,
+      "C": 252,
+      "Bx": 11516,
+      "sBx": -119555
+    },
+    {
+      "pc": 171,
+      "op": "GETTABLE",
+      "A": 24,
+      "B": 24,
+      "C": 25,
+      "Bx": 12313,
+      "sBx": -118758
+    },
+    {
+      "pc": 172,
+      "op": "LT",
+      "A": 0,
+      "B": 7,
+      "C": 24,
+      "Bx": 3608,
+      "sBx": -127463
+    },
+    {
+      "pc": 173,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 177
+    },
+    {
+      "pc": 174,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 44,
+      "Bx": 44,
+      "sBx": -131027,
+      "constant": "gShopsShoppingMotiveBonus"
+    },
+    {
+      "pc": 175,
+      "op": "GETTABLE",
+      "A": 19,
+      "B": 24,
+      "C": 22,
+      "Bx": 12310,
+      "sBx": -118761
+    },
+    {
+      "pc": 176,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 179
+    },
+    {
+      "pc": 177,
+      "op": "TFORLOOP",
+      "A": 20,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 178,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 167
+    },
+    {
+      "pc": 179,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 45,
+      "Bx": 45,
+      "sBx": -131026,
+      "constant": "gShopsMotiveInterestModes"
+    },
+    {
+      "pc": 180,
+      "op": "GETTABLE",
+      "A": 20,
+      "B": 20,
+      "C": 296,
+      "Bx": 10536,
+      "sBx": -120535
+    },
+    {
+      "pc": 181,
+      "op": "EQ",
+      "A": 0,
+      "B": 6,
+      "C": 20,
+      "Bx": 3092,
+      "sBx": -127979
+    },
+    {
+      "pc": 182,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 17,
+      "Bx": 131089,
+      "sBx": 18,
+      "jump": 201
+    },
+    {
+      "pc": 183,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 184,
+      "op": "GETGLOBAL",
+      "A": 21,
+      "B": 0,
+      "C": 47,
+      "Bx": 47,
+      "sBx": -131024,
+      "constant": "gShopsHungerMotive"
+    },
+    {
+      "pc": 185,
+      "op": "CALL",
+      "A": 20,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 186,
+      "op": "TFORPREP",
+      "A": 20,
+      "B": 256,
+      "C": 11,
+      "Bx": 131083,
+      "sBx": 12,
+      "jump": 199
+    },
+    {
+      "pc": 187,
+      "op": "LE",
+      "A": 0,
+      "B": 23,
+      "C": 8,
+      "Bx": 11784,
+      "sBx": -119287
+    },
+    {
+      "pc": 188,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 199
+    },
+    {
+      "pc": 189,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 47,
+      "Bx": 47,
+      "sBx": -131024,
+      "constant": "gShopsHungerMotive"
+    },
+    {
+      "pc": 190,
+      "op": "ADD",
+      "A": 25,
+      "B": 22,
+      "C": 252,
+      "Bx": 11516,
+      "sBx": -119555
+    },
+    {
+      "pc": 191,
+      "op": "GETTABLE",
+      "A": 24,
+      "B": 24,
+      "C": 25,
+      "Bx": 12313,
+      "sBx": -118758
+    },
+    {
+      "pc": 192,
+      "op": "LT",
+      "A": 0,
+      "B": 8,
+      "C": 24,
+      "Bx": 4120,
+      "sBx": -126951
+    },
+    {
+      "pc": 193,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 4,
+      "Bx": 131076,
+      "sBx": 5,
+      "jump": 199
+    },
+    {
+      "pc": 194,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 48,
+      "Bx": 48,
+      "sBx": -131023,
+      "constant": "gShopsHungerMotiveBonus"
+    },
+    {
+      "pc": 195,
+      "op": "GETTABLE",
+      "A": 24,
+      "B": 24,
+      "C": 22,
+      "Bx": 12310,
+      "sBx": -118761
+    },
+    {
+      "pc": 196,
+      "op": "ADD",
+      "A": 19,
+      "B": 19,
+      "C": 24,
+      "Bx": 9752,
+      "sBx": -121319
+    },
+    {
+      "pc": 197,
+      "op": "DIV",
+      "A": 19,
+      "B": 19,
+      "C": 253,
+      "Bx": 9981,
+      "sBx": -121090
+    },
+    {
+      "pc": 198,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 201
+    },
+    {
+      "pc": 199,
+      "op": "TFORLOOP",
+      "A": 20,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 200,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 497,
+      "Bx": 131057,
+      "sBx": -14,
+      "jump": 187
+    },
+    {
+      "pc": 201,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 19,
+      "Bx": 9235,
+      "sBx": -121836
+    },
+    {
+      "pc": 202,
+      "op": "GETGLOBAL",
+      "A": 20,
+      "B": 0,
+      "C": 49,
+      "Bx": 49,
+      "sBx": -131022,
+      "constant": "nDataTable"
+    },
+    {
+      "pc": 203,
+      "op": "GETTABLE",
+      "A": 20,
+      "B": 20,
+      "C": 300,
+      "Bx": 10540,
+      "sBx": -120531
+    },
+    {
+      "pc": 204,
+      "op": "GETGLOBAL",
+      "A": 21,
+      "B": 0,
+      "C": 51,
+      "Bx": 51,
+      "sBx": -131020,
+      "constant": "GetRunningObjectId"
+    },
+    {
+      "pc": 205,
+      "op": "CALL",
+      "A": 21,
+      "B": 1,
+      "C": 2,
+      "Bx": 514,
+      "sBx": -130557
+    },
+    {
+      "pc": 206,
+      "op": "GETGLOBAL",
+      "A": 22,
+      "B": 0,
+      "C": 15,
+      "Bx": 15,
+      "sBx": -131056,
+      "constant": "gObjectDataTableID"
+    },
+    {
+      "pc": 207,
+      "op": "GETTABLE",
+      "A": 22,
+      "B": 22,
+      "C": 302,
+      "Bx": 11566,
+      "sBx": -119505
+    },
+    {
+      "pc": 208,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 209,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 303,
+      "Bx": 12079,
+      "sBx": -118992
+    },
+    {
+      "pc": 210,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 23,
+      "C": 304,
+      "Bx": 12080,
+      "sBx": -118991
+    },
+    {
+      "pc": 211,
+      "op": "CALL",
+      "A": 20,
+      "B": 4,
+      "C": 2,
+      "Bx": 2050,
+      "sBx": -129021
+    },
+    {
+      "pc": 212,
+      "op": "TEST",
+      "A": 20,
+      "B": 20,
+      "C": 0,
+      "Bx": 10240,
+      "sBx": -120831
+    },
+    {
+      "pc": 213,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 216
+    },
+    {
+      "pc": 214,
+      "op": "GETGLOBAL",
+      "A": 21,
+      "B": 0,
+      "C": 55,
+      "Bx": 55,
+      "sBx": -131016,
+      "constant": "gShopsBestOfBestOfBest"
+    },
+    {
+      "pc": 215,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 21,
+      "Bx": 9237,
+      "sBx": -121834
+    },
+    {
+      "pc": 216,
+      "op": "GETGLOBAL",
+      "A": 21,
+      "B": 0,
+      "C": 56,
+      "Bx": 56,
+      "sBx": -131015,
+      "constant": "math"
+    },
+    {
+      "pc": 217,
+      "op": "GETTABLE",
+      "A": 21,
+      "B": 21,
+      "C": 307,
+      "Bx": 11059,
+      "sBx": -120012
+    },
+    {
+      "pc": 218,
+      "op": "MOVE",
+      "A": 22,
+      "B": 16,
+      "C": 0,
+      "Bx": 8192,
+      "sBx": -122879
+    },
+    {
+      "pc": 219,
+      "op": "CALL",
+      "A": 21,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 220,
+      "op": "GETGLOBAL",
+      "A": 22,
+      "B": 0,
+      "C": 56,
+      "Bx": 56,
+      "sBx": -131015,
+      "constant": "math"
+    },
+    {
+      "pc": 221,
+      "op": "GETTABLE",
+      "A": 22,
+      "B": 22,
+      "C": 307,
+      "Bx": 11571,
+      "sBx": -119500
+    },
+    {
+      "pc": 222,
+      "op": "CALL",
+      "A": 22,
+      "B": 1,
+      "C": 2,
+      "Bx": 514,
+      "sBx": -130557
+    },
+    {
+      "pc": 223,
+      "op": "LT",
+      "A": 0,
+      "B": 308,
+      "C": 22,
+      "Bx": 157718,
+      "sBx": 26647
+    },
+    {
+      "pc": 224,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 227
+    },
+    {
+      "pc": 225,
+      "op": "ADD",
+      "A": 18,
+      "B": 18,
+      "C": 21,
+      "Bx": 9237,
+      "sBx": -121834
+    },
+    {
+      "pc": 226,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 228
+    },
+    {
+      "pc": 227,
+      "op": "SUB",
+      "A": 18,
+      "B": 18,
+      "C": 21,
+      "Bx": 9237,
+      "sBx": -121834
+    },
+    {
+      "pc": 228,
+      "op": "LE",
+      "A": 0,
+      "B": 278,
+      "C": 18,
+      "Bx": 142354,
+      "sBx": 11283
+    },
+    {
+      "pc": 229,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 231
+    },
+    {
+      "pc": 230,
+      "op": "LOADK",
+      "A": 18,
+      "B": 0,
+      "C": 59,
+      "Bx": 59,
+      "sBx": -131012,
+      "constant": 99.0
+    },
+    {
+      "pc": 231,
+      "op": "LT",
+      "A": 0,
+      "B": 18,
+      "C": 251,
+      "Bx": 9467,
+      "sBx": -121604
+    },
+    {
+      "pc": 232,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 234
+    },
+    {
+      "pc": 233,
+      "op": "LOADK",
+      "A": 18,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 234,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 31,
+      "Bx": 31,
+      "sBx": -131040,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 235,
+      "op": "LOADK",
+      "A": 24,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 236,
+      "op": "MOVE",
+      "A": 25,
+      "B": 18,
+      "C": 0,
+      "Bx": 9216,
+      "sBx": -121855
+    },
+    {
+      "pc": 237,
+      "op": "CALL",
+      "A": 23,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 238,
+      "op": "GETGLOBAL",
+      "A": 23,
+      "B": 0,
+      "C": 31,
+      "Bx": 31,
+      "sBx": -131040,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 239,
+      "op": "LOADK",
+      "A": 24,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 1.0
+    },
+    {
+      "pc": 240,
+      "op": "MOVE",
+      "A": 25,
+      "B": 17,
+      "C": 0,
+      "Bx": 8704,
+      "sBx": -122367
+    },
+    {
+      "pc": 241,
+      "op": "CALL",
+      "A": 23,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 242,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 166,
+      "Bx": 131238,
+      "sBx": 167,
+      "jump": 410
+    },
+    {
+      "pc": 243,
+      "op": "LOADK",
+      "A": 18,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 244,
+      "op": "LOADK",
+      "A": 19,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 245,
+      "op": "LOADK",
+      "A": 20,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 246,
+      "op": "LOADK",
+      "A": 21,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 247,
+      "op": "LOADK",
+      "A": 22,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 248,
+      "op": "LOADK",
+      "A": 23,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 249,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 250,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 34,
+      "Bx": 34,
+      "sBx": -131037,
+      "constant": "gShopsProfitPercentages"
+    },
+    {
+      "pc": 251,
+      "op": "CALL",
+      "A": 24,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 252,
+      "op": "TFORPREP",
+      "A": 24,
+      "B": 256,
+      "C": 8,
+      "Bx": 131080,
+      "sBx": 9,
+      "jump": 262
+    },
+    {
+      "pc": 253,
+      "op": "LE",
+      "A": 0,
+      "B": 27,
+      "C": 17,
+      "Bx": 13841,
+      "sBx": -117230
+    },
+    {
+      "pc": 254,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 6,
+      "Bx": 131078,
+      "sBx": 7,
+      "jump": 262
+    },
+    {
+      "pc": 255,
+      "op": "GETGLOBAL",
+      "A": 28,
+      "B": 0,
+      "C": 34,
+      "Bx": 34,
+      "sBx": -131037,
+      "constant": "gShopsProfitPercentages"
+    },
+    {
+      "pc": 256,
+      "op": "ADD",
+      "A": 29,
+      "B": 26,
+      "C": 252,
+      "Bx": 13564,
+      "sBx": -117507
+    },
+    {
+      "pc": 257,
+      "op": "GETTABLE",
+      "A": 28,
+      "B": 28,
+      "C": 29,
+      "Bx": 14365,
+      "sBx": -116706
+    },
+    {
+      "pc": 258,
+      "op": "LT",
+      "A": 0,
+      "B": 17,
+      "C": 28,
+      "Bx": 8732,
+      "sBx": -122339
+    },
+    {
+      "pc": 259,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 262
+    },
+    {
+      "pc": 260,
+      "op": "MOVE",
+      "A": 22,
+      "B": 26,
+      "C": 0,
+      "Bx": 13312,
+      "sBx": -117759
+    },
+    {
+      "pc": 261,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 264
+    },
+    {
+      "pc": 262,
+      "op": "TFORLOOP",
+      "A": 24,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 263,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 500,
+      "Bx": 131060,
+      "sBx": -11,
+      "jump": 253
+    },
+    {
+      "pc": 264,
+      "op": "LT",
+      "A": 0,
+      "B": 251,
+      "C": 22,
+      "Bx": 128534,
+      "sBx": -2537
+    },
+    {
+      "pc": 265,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 276
+    },
+    {
+      "pc": 266,
+      "op": "EQ",
+      "A": 1,
+      "B": 13,
+      "C": 275,
+      "Bx": 6931,
+      "sBx": -124140
+    },
+    {
+      "pc": 267,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 5,
+      "Bx": 131077,
+      "sBx": 6,
+      "jump": 274
+    },
+    {
+      "pc": 268,
+      "op": "LT",
+      "A": 0,
+      "B": 251,
+      "C": 13,
+      "Bx": 128525,
+      "sBx": -2546
+    },
+    {
+      "pc": 269,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 274
+    },
+    {
+      "pc": 270,
+      "op": "SUB",
+      "A": 22,
+      "B": 22,
+      "C": 13,
+      "Bx": 11277,
+      "sBx": -119794
+    },
+    {
+      "pc": 271,
+      "op": "LT",
+      "A": 0,
+      "B": 22,
+      "C": 252,
+      "Bx": 11516,
+      "sBx": -119555
+    },
+    {
+      "pc": 272,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 274
+    },
+    {
+      "pc": 273,
+      "op": "LOADK",
+      "A": 22,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 1.0
+    },
+    {
+      "pc": 274,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 60,
+      "Bx": 60,
+      "sBx": -131011,
+      "constant": "gShopsInterestMod"
+    },
+    {
+      "pc": 275,
+      "op": "GETTABLE",
+      "A": 18,
+      "B": 24,
+      "C": 22,
+      "Bx": 12310,
+      "sBx": -118761
+    },
+    {
+      "pc": 276,
+      "op": "GETGLOBAL",
+      "A": 24,
+      "B": 0,
+      "C": 61,
+      "Bx": 61,
+      "sBx": -131010,
+      "constant": "table"
+    },
+    {
+      "pc": 277,
+      "op": "GETTABLE",
+      "A": 24,
+      "B": 24,
+      "C": 312,
+      "Bx": 12600,
+      "sBx": -118471
+    },
+    {
+      "pc": 278,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 63,
+      "Bx": 63,
+      "sBx": -131008,
+      "constant": "gShopsTimeSpent"
+    },
+    {
+      "pc": 279,
+      "op": "CALL",
+      "A": 24,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 280,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 281,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 63,
+      "Bx": 63,
+      "sBx": -131008,
+      "constant": "gShopsTimeSpent"
+    },
+    {
+      "pc": 282,
+      "op": "CALL",
+      "A": 25,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 283,
+      "op": "TFORPREP",
+      "A": 25,
+      "B": 256,
+      "C": 14,
+      "Bx": 131086,
+      "sBx": 15,
+      "jump": 299
+    },
+    {
+      "pc": 284,
+      "op": "LE",
+      "A": 0,
+      "B": 24,
+      "C": 27,
+      "Bx": 12315,
+      "sBx": -118756
+    },
+    {
+      "pc": 285,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 289
+    },
+    {
+      "pc": 286,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 64,
+      "Bx": 64,
+      "sBx": -131007,
+      "constant": "gShopsTimeModifier"
+    },
+    {
+      "pc": 287,
+      "op": "GETTABLE",
+      "A": 19,
+      "B": 29,
+      "C": 24,
+      "Bx": 14872,
+      "sBx": -116199
+    },
+    {
+      "pc": 288,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 11,
+      "Bx": 131083,
+      "sBx": 12,
+      "jump": 301
+    },
+    {
+      "pc": 289,
+      "op": "LE",
+      "A": 0,
+      "B": 28,
+      "C": 4,
+      "Bx": 14340,
+      "sBx": -116731
+    },
+    {
+      "pc": 290,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 299
+    },
+    {
+      "pc": 291,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 63,
+      "Bx": 63,
+      "sBx": -131008,
+      "constant": "gShopsTimeSpent"
+    },
+    {
+      "pc": 292,
+      "op": "ADD",
+      "A": 30,
+      "B": 27,
+      "C": 252,
+      "Bx": 14076,
+      "sBx": -116995
+    },
+    {
+      "pc": 293,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 30,
+      "Bx": 14878,
+      "sBx": -116193
+    },
+    {
+      "pc": 294,
+      "op": "LT",
+      "A": 0,
+      "B": 4,
+      "C": 29,
+      "Bx": 2077,
+      "sBx": -128994
+    },
+    {
+      "pc": 295,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 299
+    },
+    {
+      "pc": 296,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 64,
+      "Bx": 64,
+      "sBx": -131007,
+      "constant": "gShopsTimeModifier"
+    },
+    {
+      "pc": 297,
+      "op": "GETTABLE",
+      "A": 19,
+      "B": 29,
+      "C": 27,
+      "Bx": 14875,
+      "sBx": -116196
+    },
+    {
+      "pc": 298,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 301
+    },
+    {
+      "pc": 299,
+      "op": "TFORLOOP",
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 300,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 494,
+      "Bx": 131054,
+      "sBx": -17,
+      "jump": 284
+    },
+    {
+      "pc": 301,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 302,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 41,
+      "Bx": 41,
+      "sBx": -131030,
+      "constant": "gShopsCurrentCrapScore"
+    },
+    {
+      "pc": 303,
+      "op": "CALL",
+      "A": 25,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 304,
+      "op": "TFORPREP",
+      "A": 25,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 315
+    },
+    {
+      "pc": 305,
+      "op": "LE",
+      "A": 0,
+      "B": 28,
+      "C": 10,
+      "Bx": 14346,
+      "sBx": -116725
+    },
+    {
+      "pc": 306,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 315
+    },
+    {
+      "pc": 307,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 41,
+      "Bx": 41,
+      "sBx": -131030,
+      "constant": "gShopsCurrentCrapScore"
+    },
+    {
+      "pc": 308,
+      "op": "ADD",
+      "A": 30,
+      "B": 27,
+      "C": 252,
+      "Bx": 14076,
+      "sBx": -116995
+    },
+    {
+      "pc": 309,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 30,
+      "Bx": 14878,
+      "sBx": -116193
+    },
+    {
+      "pc": 310,
+      "op": "LT",
+      "A": 0,
+      "B": 10,
+      "C": 29,
+      "Bx": 5149,
+      "sBx": -125922
+    },
+    {
+      "pc": 311,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 315
+    },
+    {
+      "pc": 312,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 65,
+      "Bx": 65,
+      "sBx": -131006,
+      "constant": "gShopsCurrentCrapScoreMod"
+    },
+    {
+      "pc": 313,
+      "op": "GETTABLE",
+      "A": 23,
+      "B": 29,
+      "C": 27,
+      "Bx": 14875,
+      "sBx": -116196
+    },
+    {
+      "pc": 314,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 317
+    },
+    {
+      "pc": 315,
+      "op": "TFORLOOP",
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 316,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 305
+    },
+    {
+      "pc": 317,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 318,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 43,
+      "Bx": 43,
+      "sBx": -131028,
+      "constant": "gShopsShoppingMotive"
+    },
+    {
+      "pc": 319,
+      "op": "CALL",
+      "A": 25,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 320,
+      "op": "TFORPREP",
+      "A": 25,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 331
+    },
+    {
+      "pc": 321,
+      "op": "LE",
+      "A": 0,
+      "B": 28,
+      "C": 7,
+      "Bx": 14343,
+      "sBx": -116728
+    },
+    {
+      "pc": 322,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 331
+    },
+    {
+      "pc": 323,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 43,
+      "Bx": 43,
+      "sBx": -131028,
+      "constant": "gShopsShoppingMotive"
+    },
+    {
+      "pc": 324,
+      "op": "ADD",
+      "A": 30,
+      "B": 27,
+      "C": 252,
+      "Bx": 14076,
+      "sBx": -116995
+    },
+    {
+      "pc": 325,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 30,
+      "Bx": 14878,
+      "sBx": -116193
+    },
+    {
+      "pc": 326,
+      "op": "LT",
+      "A": 0,
+      "B": 7,
+      "C": 29,
+      "Bx": 3613,
+      "sBx": -127458
+    },
+    {
+      "pc": 327,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 331
+    },
+    {
+      "pc": 328,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 66,
+      "Bx": 66,
+      "sBx": -131005,
+      "constant": "gShopsShoppingMotiveMod"
+    },
+    {
+      "pc": 329,
+      "op": "GETTABLE",
+      "A": 20,
+      "B": 29,
+      "C": 27,
+      "Bx": 14875,
+      "sBx": -116196
+    },
+    {
+      "pc": 330,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 333
+    },
+    {
+      "pc": 331,
+      "op": "TFORLOOP",
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 332,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 321
+    },
+    {
+      "pc": 333,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 45,
+      "Bx": 45,
+      "sBx": -131026,
+      "constant": "gShopsMotiveInterestModes"
+    },
+    {
+      "pc": 334,
+      "op": "GETTABLE",
+      "A": 25,
+      "B": 25,
+      "C": 296,
+      "Bx": 13096,
+      "sBx": -117975
+    },
+    {
+      "pc": 335,
+      "op": "EQ",
+      "A": 0,
+      "B": 6,
+      "C": 25,
+      "Bx": 3097,
+      "sBx": -127974
+    },
+    {
+      "pc": 336,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 17,
+      "Bx": 131089,
+      "sBx": 18,
+      "jump": 355
+    },
+    {
+      "pc": 337,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 338,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 47,
+      "Bx": 47,
+      "sBx": -131024,
+      "constant": "gShopsHungerMotive"
+    },
+    {
+      "pc": 339,
+      "op": "CALL",
+      "A": 25,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 340,
+      "op": "TFORPREP",
+      "A": 25,
+      "B": 256,
+      "C": 11,
+      "Bx": 131083,
+      "sBx": 12,
+      "jump": 353
+    },
+    {
+      "pc": 341,
+      "op": "LE",
+      "A": 0,
+      "B": 28,
+      "C": 8,
+      "Bx": 14344,
+      "sBx": -116727
+    },
+    {
+      "pc": 342,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 353
+    },
+    {
+      "pc": 343,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 47,
+      "Bx": 47,
+      "sBx": -131024,
+      "constant": "gShopsHungerMotive"
+    },
+    {
+      "pc": 344,
+      "op": "ADD",
+      "A": 30,
+      "B": 27,
+      "C": 252,
+      "Bx": 14076,
+      "sBx": -116995
+    },
+    {
+      "pc": 345,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 30,
+      "Bx": 14878,
+      "sBx": -116193
+    },
+    {
+      "pc": 346,
+      "op": "LT",
+      "A": 0,
+      "B": 8,
+      "C": 29,
+      "Bx": 4125,
+      "sBx": -126946
+    },
+    {
+      "pc": 347,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 4,
+      "Bx": 131076,
+      "sBx": 5,
+      "jump": 353
+    },
+    {
+      "pc": 348,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 67,
+      "Bx": 67,
+      "sBx": -131004,
+      "constant": "gShopsHungerMotiveMod"
+    },
+    {
+      "pc": 349,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 27,
+      "Bx": 14875,
+      "sBx": -116196
+    },
+    {
+      "pc": 350,
+      "op": "ADD",
+      "A": 20,
+      "B": 20,
+      "C": 29,
+      "Bx": 10269,
+      "sBx": -120802
+    },
+    {
+      "pc": 351,
+      "op": "DIV",
+      "A": 20,
+      "B": 20,
+      "C": 253,
+      "Bx": 10493,
+      "sBx": -120578
+    },
+    {
+      "pc": 352,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 355
+    },
+    {
+      "pc": 353,
+      "op": "TFORLOOP",
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 354,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 497,
+      "Bx": 131057,
+      "sBx": -14,
+      "jump": 341
+    },
+    {
+      "pc": 355,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 33,
+      "Bx": 33,
+      "sBx": -131038,
+      "constant": "pairs"
+    },
+    {
+      "pc": 356,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 39,
+      "Bx": 39,
+      "sBx": -131032,
+      "constant": "gShopsCustomerLoyalty"
+    },
+    {
+      "pc": 357,
+      "op": "CALL",
+      "A": 25,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 358,
+      "op": "TFORPREP",
+      "A": 25,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 369
+    },
+    {
+      "pc": 359,
+      "op": "LE",
+      "A": 0,
+      "B": 28,
+      "C": 5,
+      "Bx": 14341,
+      "sBx": -116730
+    },
+    {
+      "pc": 360,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 369
+    },
+    {
+      "pc": 361,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 39,
+      "Bx": 39,
+      "sBx": -131032,
+      "constant": "gShopsCustomerLoyalty"
+    },
+    {
+      "pc": 362,
+      "op": "ADD",
+      "A": 30,
+      "B": 27,
+      "C": 252,
+      "Bx": 14076,
+      "sBx": -116995
+    },
+    {
+      "pc": 363,
+      "op": "GETTABLE",
+      "A": 29,
+      "B": 29,
+      "C": 30,
+      "Bx": 14878,
+      "sBx": -116193
+    },
+    {
+      "pc": 364,
+      "op": "LT",
+      "A": 0,
+      "B": 5,
+      "C": 29,
+      "Bx": 2589,
+      "sBx": -128482
+    },
+    {
+      "pc": 365,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 369
+    },
+    {
+      "pc": 366,
+      "op": "GETGLOBAL",
+      "A": 29,
+      "B": 0,
+      "C": 68,
+      "Bx": 68,
+      "sBx": -131003,
+      "constant": "gShopsCustomerLoyaltyMod"
+    },
+    {
+      "pc": 367,
+      "op": "GETTABLE",
+      "A": 21,
+      "B": 29,
+      "C": 27,
+      "Bx": 14875,
+      "sBx": -116196
+    },
+    {
+      "pc": 368,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 371
+    },
+    {
+      "pc": 369,
+      "op": "TFORLOOP",
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 370,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 359
+    },
+    {
+      "pc": 371,
+      "op": "ADD",
+      "A": 25,
+      "B": 2,
+      "C": 18,
+      "Bx": 1042,
+      "sBx": -130029
+    },
+    {
+      "pc": 372,
+      "op": "ADD",
+      "A": 25,
+      "B": 25,
+      "C": 19,
+      "Bx": 12819,
+      "sBx": -118252
+    },
+    {
+      "pc": 373,
+      "op": "ADD",
+      "A": 25,
+      "B": 25,
+      "C": 20,
+      "Bx": 12820,
+      "sBx": -118251
+    },
+    {
+      "pc": 374,
+      "op": "ADD",
+      "A": 25,
+      "B": 25,
+      "C": 21,
+      "Bx": 12821,
+      "sBx": -118250
+    },
+    {
+      "pc": 375,
+      "op": "ADD",
+      "A": 2,
+      "B": 25,
+      "C": 23,
+      "Bx": 12823,
+      "sBx": -118248
+    },
+    {
+      "pc": 376,
+      "op": "GETGLOBAL",
+      "A": 25,
+      "B": 0,
+      "C": 26,
+      "Bx": 26,
+      "sBx": -131045,
+      "constant": "GlobalObjManager"
+    },
+    {
+      "pc": 377,
+      "op": "SELF",
+      "A": 25,
+      "B": 25,
+      "C": 319,
+      "Bx": 13119,
+      "sBx": -117952
+    },
+    {
+      "pc": 378,
+      "op": "LOADK",
+      "A": 27,
+      "B": 0,
+      "C": 70,
+      "Bx": 70,
+      "sBx": -131001,
+      "constant": 214574139.0
+    },
+    {
+      "pc": 379,
+      "op": "CALL",
+      "A": 25,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 380,
+      "op": "LT",
+      "A": 0,
+      "B": 251,
+      "C": 25,
+      "Bx": 128537,
+      "sBx": -2534
+    },
+    {
+      "pc": 381,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 13,
+      "Bx": 131085,
+      "sBx": 14,
+      "jump": 396
+    },
+    {
+      "pc": 382,
+      "op": "LOADNIL",
+      "A": 26,
+      "B": 26,
+      "C": 0,
+      "Bx": 13312,
+      "sBx": -117759
+    },
+    {
+      "pc": 383,
+      "op": "GETGLOBAL",
+      "A": 27,
+      "B": 0,
+      "C": 71,
+      "Bx": 71,
+      "sBx": -131000,
+      "constant": "GetObjectAttribute"
+    },
+    {
+      "pc": 384,
+      "op": "MOVE",
+      "A": 28,
+      "B": 25,
+      "C": 0,
+      "Bx": 12800,
+      "sBx": -118271
+    },
+    {
+      "pc": 385,
+      "op": "LOADK",
+      "A": 29,
+      "B": 0,
+      "C": 72,
+      "Bx": 72,
+      "sBx": -130999,
+      "constant": 16.0
+    },
+    {
+      "pc": 386,
+      "op": "CALL",
+      "A": 27,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 387,
+      "op": "EQ",
+      "A": 0,
+      "B": 26,
+      "C": 252,
+      "Bx": 13564,
+      "sBx": -117507
+    },
+    {
+      "pc": 388,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 392
+    },
+    {
+      "pc": 389,
+      "op": "GETGLOBAL",
+      "A": 27,
+      "B": 0,
+      "C": 73,
+      "Bx": 73,
+      "sBx": -130998,
+      "constant": "gShopsReviewModGood"
+    },
+    {
+      "pc": 390,
+      "op": "ADD",
+      "A": 2,
+      "B": 2,
+      "C": 27,
+      "Bx": 1051,
+      "sBx": -130020
+    },
+    {
+      "pc": 391,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 396
+    },
+    {
+      "pc": 392,
+      "op": "EQ",
+      "A": 0,
+      "B": 26,
+      "C": 253,
+      "Bx": 13565,
+      "sBx": -117506
+    },
+    {
+      "pc": 393,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 396
+    },
+    {
+      "pc": 394,
+      "op": "GETGLOBAL",
+      "A": 27,
+      "B": 0,
+      "C": 74,
+      "Bx": 74,
+      "sBx": -130997,
+      "constant": "gShopsReviewModBad"
+    },
+    {
+      "pc": 395,
+      "op": "ADD",
+      "A": 2,
+      "B": 2,
+      "C": 27,
+      "Bx": 1051,
+      "sBx": -130020
+    },
+    {
+      "pc": 396,
+      "op": "LE",
+      "A": 0,
+      "B": 278,
+      "C": 2,
+      "Bx": 142338,
+      "sBx": 11267
+    },
+    {
+      "pc": 397,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 399
+    },
+    {
+      "pc": 398,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 59,
+      "Bx": 59,
+      "sBx": -131012,
+      "constant": 99.0
+    },
+    {
+      "pc": 399,
+      "op": "LT",
+      "A": 0,
+      "B": 2,
+      "C": 251,
+      "Bx": 1275,
+      "sBx": -129796
+    },
+    {
+      "pc": 400,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 402
+    },
+    {
+      "pc": 401,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 402,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 31,
+      "Bx": 31,
+      "sBx": -131040,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 403,
+      "op": "LOADK",
+      "A": 27,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 404,
+      "op": "MOVE",
+      "A": 28,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 405,
+      "op": "CALL",
+      "A": 26,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 406,
+      "op": "GETGLOBAL",
+      "A": 26,
+      "B": 0,
+      "C": 31,
+      "Bx": 31,
+      "sBx": -131040,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 407,
+      "op": "LOADK",
+      "A": 27,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 1.0
+    },
+    {
+      "pc": 408,
+      "op": "MOVE",
+      "A": 28,
+      "B": 17,
+      "C": 0,
+      "Bx": 8704,
+      "sBx": -122367
+    },
+    {
+      "pc": 409,
+      "op": "CALL",
+      "A": 26,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 410,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

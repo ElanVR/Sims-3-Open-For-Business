@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:7990BCE322036446",
+      "file": "assets/ClothingSaleSign.modl",
+      "sha256": "bcbaaa4d1f10dde7efb651cff869c425284b9b88f1ea351e78447878fe97167e"
+    },
+    {
+      "tgi": "01D10F34:18000000:7990BCE322036446",
+      "file": "assets/ClothingSaleSign.mlod",
+      "sha256": "de07f8976abda45886b01ea9b83594f0ea904b88265ce93c1a73296727513a44"
+    },
+    {
+      "tgi": "0333406C:00000000:A9BCD686DA70CEEE",
+      "file": "assets/ClothingSaleSign.xml",
+      "sha256": "cd1befe904a3368a076dd73786c3ed9194d156e4a129e8f290f6aea84aded12d"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

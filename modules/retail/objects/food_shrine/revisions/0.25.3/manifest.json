@@ -1,0 +1,22 @@
+{
+  "version": "0.25.3",
+  "role": "motion_and_bulbs",
+  "inherits": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/food_shrine/revisions/0.25.2",
+    "manifest": "modules/retail/objects/food_shrine/revisions/0.25.2/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "6B20C4F3:00000000:4F47BC53166AB119",
+      "file": "assets/a2o-foodDisplayCase-get_6B20C4F3_00000000_4F47BC53166AB119.clip",
+      "sha256": "8f56ce3807b743757cefb541b0e9dfef23b787626404cbb7eab4095dce3ae8a2"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CC47BC53166AB119",
+      "file": "assets/c2o-foodDisplayCase-get_6B20C4F3_00000000_CC47BC53166AB119.clip",
+      "sha256": "f9795fb2d11f84e06556727b442e625ebe110a3aa562967474f98e9c4c43d589"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

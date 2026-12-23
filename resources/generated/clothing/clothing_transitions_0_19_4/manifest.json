@@ -1,0 +1,41 @@
+{
+  "version": "0.19.4",
+  "baseline_sha256": "67e39b6cda49de0d69d0d06e741b77d9a6e4793b9943e5afe6bb92eeb830fa8b",
+  "resources": [
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 15810047236202984508,
+      "file": "ElanvrOFBClothingReturn.jazz",
+      "name": "ElanvrOFBClothingReturn",
+      "sha256": "e1dc756644010390c3182c0c701594213bea41588c2b9685633e4fde3b534d13",
+      "previous_sha256": "6dbcbf90bd161cd217dc93efba3bd37e14e10fc2d4614dcd3967067d4fabbbde",
+      "play_nodes": 2,
+      "sim_stops": 1
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 4567121191354796534,
+      "file": "ElanvrOFBClothingReturnChild.jazz",
+      "name": "ElanvrOFBClothingReturnChild",
+      "sha256": "3c40008595e8cf3a0835220537248afd96a5476de6377ce18dbe01105ebcbc6c",
+      "previous_sha256": "8bdc82ab15c69f193d85c7928e877042da3ff115f8fc6aef17cac0af0398b726",
+      "play_nodes": 2,
+      "sim_stops": 1
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 11941253443459040463,
+      "file": "ElanvrOFBClothingMirror.jazz",
+      "name": "ElanvrOFBClothingMirror",
+      "sha256": "655612b472abc546e8d645b521cf96a0e7679108fa80b79261965bfbdd4030ef",
+      "previous_sha256": "cdaa259b8ca5041ca2fd0bc06ffd2f41b01589912d89bfd89d8d42188043c98f",
+      "play_nodes": 3,
+      "sim_stops": 1
+    }
+  ],
+  "clips_changed": 0,
+  "native_game_executed": false
+}

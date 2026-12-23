@@ -1,0 +1,14 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:E72463CF7BF96C78",
+      "file": "assets/CarDisplay.xml",
+      "sha256": "f4659ec52c5ddd31080d19bd10702e992e7a5235a3d9aa7ee0daebc8a3a2207c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

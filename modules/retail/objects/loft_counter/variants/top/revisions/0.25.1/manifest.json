@@ -1,0 +1,57 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/loft_counter/variants/top/revisions/0.21.7",
+    "manifest": "modules/retail/objects/loft_counter/variants/top/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop_01661233_18000001_DC6E4CB8E59870E4.modl",
+      "sha256": "87e808a055b4c6a29cbff1411f78d9b5dcdd1dd307285496bbd3907cd7fdae1b"
+    },
+    {
+      "tgi": "01D10F34:18000000:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop_01D10F34_18000000_DC6E4CB8E59870E4.mlod",
+      "sha256": "507eb7b86945449ae906f6a9694c37cd5417618d38112c8a57676ec4272379f0"
+    },
+    {
+      "tgi": "319E4F1D:00000000:31BEB41919E0B800",
+      "file": "assets/LoftCounterTop_319E4F1D_00000000_31BEB41919E0B800.objd",
+      "sha256": "bcda82b3efde630097a51c302afe43d65ff946a8ecc0e6d6a5d9be9ca158d27d"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:496975C945FAC951",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_496975C945FAC951.txtc",
+      "sha256": "558aed7ffb3cde37f6828c33caebde938bc0cc0816a10214f93325a9d51d46ef"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:BDF88C9592C3962E",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_BDF88C9592C3962E.txtc",
+      "sha256": "017fc28111fb68ddba847b0655e25e09440d1b9c8c041f13beca5e4918682304"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:1ADB6F84FED7BEFA",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_1ADB6F84FED7BEFA.txtc",
+      "sha256": "558aed7ffb3cde37f6828c33caebde938bc0cc0816a10214f93325a9d51d46ef"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:696101B46F0679E3",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_696101B46F0679E3.txtc",
+      "sha256": "017fc28111fb68ddba847b0655e25e09440d1b9c8c041f13beca5e4918682304"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:707BC5ED4F3D3ED3",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_707BC5ED4F3D3ED3.txtc",
+      "sha256": "558aed7ffb3cde37f6828c33caebde938bc0cc0816a10214f93325a9d51d46ef"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:17753C1751AAD008",
+      "file": "assets/LoftCounterTop_033A1435_46C78F7D_17753C1751AAD008.txtc",
+      "sha256": "017fc28111fb68ddba847b0655e25e09440d1b9c8c041f13beca5e4918682304"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

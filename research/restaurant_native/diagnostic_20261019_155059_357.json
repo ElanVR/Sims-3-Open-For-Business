@@ -1,0 +1,29 @@
+{
+  "source": "D:\\TS3_Modding_Diagnostics\\restaurant_0_19_7\\20261019_155059_357.zip",
+  "sha256": "83f6a08dfcb26e8986641df12026dd16ffbeb4256ba45350b076ff8c8450af57",
+  "version": "0.19.7",
+  "summary": "OFB restaurant: INCONCLUSIVE; released=5; paidAndClean=2; otherOutcomes=3; nativeRefusals=33; failures=0; target=3",
+  "current": [
+    "CURRENT; party=2; businessWorld=140106556; businessLot=7787005369662497152; stage=ReadyToServe; originalState=3; bill=0; cashPaid=0; deferred=0; receipt=False; table=0x33f400f484669b60; host=3743618240445078208; server=3743618240445073280; reception=True; hostReserved=False; escortStarted=True; escortArrived=True; hostReturned=True; released=False; diner{231,recipe=AutumnSalad,guid=741515368,chair=0x33f400f484669c70,slot=1208380895,plate=none,atPodium=True,decision=0,offerPercent=0,menuReviewed=True,followed=True,seated=True,ordered=True,prepared=False,chef=0,served=False,eaten=False,paid=False,price=22,supply=0,burnt=False}; serviceVersion=1; tray=0x33f400f484687340; batchReady=True; batchDelivered=False; dropChosen=True; dropApplied=False; chefSkill=7; cookVariant=3; helpers=2",
+    "CURRENT; party=7; businessWorld=140106556; businessLot=7787005369662497152; stage=WaitingFood; originalState=3; bill=0; cashPaid=0; deferred=0; receipt=False; table=0x33f400f484669b40; host=3743618240445078208; server=3743618240445073280; reception=True; hostReserved=False; escortStarted=True; escortArrived=True; hostReturned=True; released=False; diner{244,recipe=Spaghetti,guid=2357575640,chair=0x33f400f484669bd0,slot=1208380895,plate=none,atPodium=True,decision=2,offerPercent=100,menuReviewed=True,followed=True,seated=True,ordered=True,prepared=False,chef=0,served=False,eaten=False,paid=False,price=37,supply=0,burnt=False}; serviceVersion=1; tray=none; batchReady=False; batchDelivered=False; dropChosen=False; dropApplied=False; chefSkill=0; cookVariant=0; helpers=0",
+    "CURRENT; party=8; businessWorld=140106556; businessLot=7787005369662497152; stage=WaitingFood; originalState=3; bill=0; cashPaid=0; deferred=0; receipt=False; table=0x33f400f484669b50; host=3743618240445078208; server=3743618240445073280; reception=True; hostReserved=False; escortStarted=True; escortArrived=True; hostReturned=True; released=False; diner{185,recipe=TriTipSteak,guid=259080048,chair=0x33f400f484669c90,slot=1208380895,plate=none,atPodium=True,decision=2,offerPercent=100,menuReviewed=True,followed=True,seated=True,ordered=True,prepared=False,chef=0,served=False,eaten=False,paid=False,price=71,supply=0,burnt=False}; serviceVersion=1; tray=none; batchReady=False; batchDelivered=False; dropChosen=False; dropApplied=False; chefSkill=0; cookVariant=0; helpers=0"
+  ],
+  "drop_failure_timestamps": [
+    "12986.721",
+    "12935.04",
+    "12905.761",
+    "12886.427",
+    "12842.134",
+    "12792.347"
+  ],
+  "observations": [
+    "33 native refusals; party 2 repeatedly fails DropTray after successful pickup events",
+    "Party 2 retains batchReady=true, batchDelivered=false, DropEffectApplied=false and same tray",
+    "Snapshot reports physical occupancy but no ownership information for the occupied chairs; outsider identity cannot be established from this dump"
+  ],
+  "code_findings": [
+    "RestaurantFlow.Reserve only prevents allocation by other restaurant groups; it did not reserve native chair use lists",
+    "RestaurantPeerAction.RunPair routes the server .9m along the seated diner forward vector, into the table footprint",
+    "Failed DropTray always retries same chosen outcome with no attempt limit"
+  ]
+}

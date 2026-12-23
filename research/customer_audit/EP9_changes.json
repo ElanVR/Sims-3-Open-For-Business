@@ -1,0 +1,622 @@
+[
+  {
+    "tgi": "42484156:7FD46CD0:4CF",
+    "name": "Business - Adjust Customer Loyalty"
+  },
+  {
+    "tgi": "42484156:7FD46CD0:51F",
+    "name": "Motives - Init Motive"
+  },
+  {
+    "tgi": "42484156:7F53EAC7:1000",
+    "name": "Interaction - Ask - Person A"
+  },
+  {
+    "tgi": "42484156:7FAFBCC0:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7F862133:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7FF1DF47:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7FC25194:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7F582072:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7FBCBEED:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7FE986F2:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7F416494:1000",
+    "name": "Interaction - Person A"
+  },
+  {
+    "tgi": "42484156:7F8FA832:1001",
+    "name": "Function - Main"
+  },
+  {
+    "tgi": "42484156:7F028F29:1001",
+    "name": "Function - Main"
+  },
+  {
+    "tgi": "42484156:7FF1DF47:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7FC25194:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7F582072:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7FBCBEED:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7FE986F2:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7F416494:1002",
+    "name": "Set Result"
+  },
+  {
+    "tgi": "42484156:7FED29A2:1002",
+    "name": "Report - Main"
+  },
+  {
+    "tgi": "42484156:7F028F29:1002",
+    "name": "Generate - Sequenced?"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1003",
+    "name": "Sub - Transport"
+  },
+  {
+    "tgi": "42484156:7F028F29:1003",
+    "name": "Community Lot - Set Up"
+  },
+  {
+    "tgi": "42484156:7FED29A2:1004",
+    "name": "Report - Need Help"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1004",
+    "name": "Sub - Kill All - Transport Tokens - Global"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1005",
+    "name": "Sub - Kill All - Transport Tokens - Lot"
+  },
+  {
+    "tgi": "42484156:7F028F29:1005",
+    "name": "Community Lot - Process"
+  },
+  {
+    "tgi": "42484156:7F4A60B2:1006",
+    "name": "Interaction - Browse"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1006",
+    "name": "Sub - Create Taxi"
+  },
+  {
+    "tgi": "42484156:7F028F29:1006",
+    "name": "Population - Get Lot Population - T[0]"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1007",
+    "name": "Sub - Kill Everyone"
+  },
+  {
+    "tgi": "42484156:7F028F29:1007",
+    "name": "New Neighborhood - Make All DownTownies"
+  },
+  {
+    "tgi": "42484156:7F7C9489:1008",
+    "name": "Interaction - Transfer Ownership TEST"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1008",
+    "name": "Interaction - Dump Shopping Stuff"
+  },
+  {
+    "tgi": "42484156:7F028F29:1008",
+    "name": "Townie - Make New Townie - NID in T[0]"
+  },
+  {
+    "tgi": "42484156:7F7C9489:1009",
+    "name": "Transfer - Sim Eligible?"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:1009",
+    "name": "Function - Global to Lot Tokens"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:100A",
+    "name": "Sub - Create Passengers"
+  },
+  {
+    "tgi": "42484156:7F028F29:100A",
+    "name": "Set Up - Populate Pool"
+  },
+  {
+    "tgi": "42484156:7F7BD09B:100B",
+    "name": "Sub - Dump Date Reward Objects"
+  },
+  {
+    "tgi": "42484156:7F028F29:100B",
+    "name": "Set Up - Populate Lot"
+  },
+  {
+    "tgi": "42484156:7F028F29:100C",
+    "name": "Lot - Get in T[0] - Target Pop. This Hour"
+  },
+  {
+    "tgi": "42484156:7F4A60B2:100D",
+    "name": "Restock Sign"
+  },
+  {
+    "tgi": "42484156:7F7C9489:100D",
+    "name": "Interaction - Sell Back To Public TEST"
+  },
+  {
+    "tgi": "42484156:7F028F29:100D",
+    "name": "Sim - Find Location for on Lot"
+  },
+  {
+    "tgi": "42484156:7F028F29:100E",
+    "name": "Population Manage - Bring Sim(s)"
+  },
+  {
+    "tgi": "42484156:7F028F29:100F",
+    "name": "Population Manage - Leave Sim(s)"
+  },
+  {
+    "tgi": "42484156:7F028F29:1010",
+    "name": "Bring Sim - By Taxi"
+  },
+  {
+    "tgi": "42484156:7F028F29:1011",
+    "name": "Bring Sim - By Portal"
+  },
+  {
+    "tgi": "42484156:7F028F29:1013",
+    "name": "Leave Sim - Process"
+  },
+  {
+    "tgi": "42484156:7F028F29:1014",
+    "name": "Leave Sim - By Portal"
+  },
+  {
+    "tgi": "42484156:7F028F29:1015",
+    "name": "Leave Sim - By Taxi"
+  },
+  {
+    "tgi": "42484156:7F028F29:101A",
+    "name": "Non-Family Array - Fill with Eligible Sims"
+  },
+  {
+    "tgi": "42484156:7F028F29:101C",
+    "name": "Get in T[0] - Number of Living Townies"
+  },
+  {
+    "tgi": "42484156:7F028F29:101D",
+    "name": "Pool - Fill Townie Pool if Needed"
+  },
+  {
+    "tgi": "42484156:7F028F29:101E",
+    "name": "Get in T[0] - Eligible Visitor out of array"
+  },
+  {
+    "tgi": "42484156:7F028F29:1020",
+    "name": "Init - Sim for Community Lot"
+  },
+  {
+    "tgi": "42484156:7F028F29:1021",
+    "name": "Interaction - Walk Away from Portal"
+  },
+  {
+    "tgi": "42484156:7F7C9489:1022",
+    "name": "CT - Is Sellable?"
+  },
+  {
+    "tgi": "42484156:7F028F29:1022",
+    "name": "Leave Sim - Can I Leave?"
+  },
+  {
+    "tgi": "42484156:7F028F29:1024",
+    "name": "CT - Register Person Leaving"
+  },
+  {
+    "tgi": "42484156:7F028F29:1025",
+    "name": "Function - Load"
+  },
+  {
+    "tgi": "42484156:7F028F29:1027",
+    "name": "Townie - Get in T[0] - Age to Make"
+  },
+  {
+    "tgi": "42484156:7F028F29:1028",
+    "name": "Townie - Get in T[0] - Gender to Make"
+  },
+  {
+    "tgi": "42484156:7F028F29:1029",
+    "name": "Init - Set Population Cap"
+  },
+  {
+    "tgi": "42484156:7F4A60B2:102C",
+    "name": "Interaction - Close Store"
+  },
+  {
+    "tgi": "42484156:7F028F29:102C",
+    "name": "Function - Init - Generator"
+  },
+  {
+    "tgi": "42484156:7F028F29:102E",
+    "name": "Game Speed"
+  },
+  {
+    "tgi": "42484156:7F028F29:1033",
+    "name": "Set Up - Place Sim Away From Portal"
+  },
+  {
+    "tgi": "42484156:7F028F29:1035",
+    "name": "Get in T[0] - Random Route Object"
+  },
+  {
+    "tgi": "42484156:7F4A60B2:1037",
+    "name": "Copy Object to Shop Inv"
+  },
+  {
+    "tgi": "42484156:7F028F29:1037",
+    "name": "CT - Alternate Visitor Controller"
+  },
+  {
+    "tgi": "42484156:7F028F29:1038",
+    "name": "Walkby - Main"
+  },
+  {
+    "tgi": "42484156:7F028F29:103A",
+    "name": "Walkby - Event - Exit Route Callback"
+  },
+  {
+    "tgi": "42484156:7F028F29:103C",
+    "name": "Setup - Spawn Specific Visitors"
+  },
+  {
+    "tgi": "42484156:7F4A60B2:103F",
+    "name": "Interaction - Sell At Wholesale Cost"
+  },
+  {
+    "tgi": "42484156:7F028F29:1041",
+    "name": "New Neighborhood - Make All Townies"
+  },
+  {
+    "tgi": "42484156:7F028F29:1042",
+    "name": "Downtown Lot - Process"
+  },
+  {
+    "tgi": "42484156:7F028F29:1044",
+    "name": "New Neighborhood - Idle"
+  },
+  {
+    "tgi": "42484156:7F028F29:1045",
+    "name": "Update Visitor Count"
+  },
+  {
+    "tgi": "42484156:7F028F29:104B",
+    "name": "Shopping - Window - Try To WS"
+  },
+  {
+    "tgi": "42484156:7F028F29:1056",
+    "name": "Business Lot - Delay"
+  },
+  {
+    "tgi": "42484156:7F028F29:105E",
+    "name": "Get in T[0] - Population Cap by Hour"
+  },
+  {
+    "tgi": "42484156:7F028F29:1061",
+    "name": "Badges - Set Random Badge"
+  },
+  {
+    "tgi": "42434F4E:7FD90EDB:2000",
+    "name": "SG - Commands"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:2000",
+    "name": "Interaction - Buy"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2001",
+    "name": "Function - Main - SG"
+  },
+  {
+    "tgi": "42434F4E:7FD90EDB:2002",
+    "name": "SG - Routing Type"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:2003",
+    "name": "Function - Get Clerk"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2004",
+    "name": "Sub - Update Stack Obj's Person Count"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2005",
+    "name": "Common Entry - Person A"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2006",
+    "name": "Common Entry - Person B"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:2006",
+    "name": "Want Satisfy - Buy Item"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2007",
+    "name": "Route to Person X - Room"
+  },
+  {
+    "tgi": "42434F4E:7FD90EDB:2007",
+    "name": "SG - Routing End Facings"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:2007",
+    "name": "Interaction - Patron Buy"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2008",
+    "name": "Test - Am I in Person X's Room?"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:200A",
+    "name": "Verify Person X"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:200A",
+    "name": "Remove Shopping Tokens"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:200B",
+    "name": "Get - Random in Range - Inclusive"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:200C",
+    "name": "Greet - First Meet - STR/LTR Boost"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:200D",
+    "name": "Get in Temp 0 - Other Sim's Personality"
+  },
+  {
+    "tgi": "42434F4E:7FD90EDB:200D",
+    "name": "SG - Social Type"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:200E",
+    "name": "Wait - Person X Command"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2012",
+    "name": "Wait - No Cancel - State Test Y"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2015",
+    "name": "Command - Process My Command"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:2015",
+    "name": "Bag - Remove"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2016",
+    "name": "Greet - Open Arms"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2019",
+    "name": "Turn toward incoming Sim's target slot"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:201A",
+    "name": "Function - Reaction Handler"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:201B",
+    "name": "Common Entry - Post Entry Calls"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:201C",
+    "name": "Common Exit"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:201E",
+    "name": "Interaction - Set Price - Everything TEST"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:201F",
+    "name": "Sim - Face Other Person"
+  },
+  {
+    "tgi": "42484156:7FDE81DC:201F",
+    "name": "Want Satisfy - Buy Craftable"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2021",
+    "name": "Get in Temp 0 - Other Sim's STR to Me"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2024",
+    "name": "Message - Handle Standard Entry"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2029",
+    "name": "Route End - Play Lead In"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:202A",
+    "name": "Route to Person X"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:202F",
+    "name": "Command - Reposition"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2030",
+    "name": "Get in Temp 0 - Distance to Other Sim"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2033",
+    "name": "Common Entry - Set Lead In"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:203B",
+    "name": "Send Command"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:203C",
+    "name": "Greet - Romantic"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:203E",
+    "name": "Wait - Person X State Test Y"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2040",
+    "name": "Respond to Greet"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2041",
+    "name": "Function - Goal Check"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2042",
+    "name": "Greet - Positive"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2045",
+    "name": "CT - Still Emitting?"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2047",
+    "name": "Common Exit - Response"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2049",
+    "name": "Sim - Face Route End Direction"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:204A",
+    "name": "Adjust Gender Preference"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:204B",
+    "name": "Message - Handle Mean Social"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:204E",
+    "name": "Event - Renew Look At"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2052",
+    "name": "Get in Temp 0 - Other Sim's LTR to Me"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2053",
+    "name": "Get in Temp 0 - Other Sim's Mood"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2054",
+    "name": "Route - Set Person's Room"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2059",
+    "name": "Common Entry - Stand if Needed"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2065",
+    "name": "Walk Style - Aspiration - Begin"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2066",
+    "name": "Route - Refresh route"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2068",
+    "name": "Common Entry - Push Social?"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:206D",
+    "name": "Toddler Social - In Arm Accept"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2070",
+    "name": "Common Entry - Okay to Stand Here?"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2072",
+    "name": "Toddler Social - Accept/Reject Mood Check"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2074",
+    "name": "Want Satisfy - Talk"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:207B",
+    "name": "Function - Cleanup - SG"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2080",
+    "name": "Prank - Set Relationship Changes"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2081",
+    "name": "Route - Marker"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2082",
+    "name": "Route - Marker - Init"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2086",
+    "name": "Route - Marker - Try"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2088",
+    "name": "CT - Get Social Type"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:208D",
+    "name": "Common Entry - Router"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:208E",
+    "name": "Common Entry - Routee"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:2097",
+    "name": "Social - Push Social as Continuation - B"
+  },
+  {
+    "tgi": "42484156:7FD90EDB:209A",
+    "name": "Sim - Social Eligible?"
+  }
+]

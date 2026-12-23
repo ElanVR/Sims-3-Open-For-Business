@@ -1,0 +1,520 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 11,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "GlobalObjManager",
+    "GetPrimitiveParameter",
+    0.0,
+    "getObjectIds",
+    "kQuery_ByAccessableRooms",
+    "GetObjectData",
+    "ObjData",
+    "For Sale Flags",
+    1.0,
+    "Hidden Flags",
+    "table",
+    "insert",
+    "getn",
+    "math",
+    "random",
+    "SetTemp",
+    "SetScriptReturnValue"
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GlobalObjManager"
+    },
+    {
+      "pc": 1,
+      "op": "GETGLOBAL",
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 2,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 0.0
+    },
+    {
+      "pc": 3,
+      "op": "CALL",
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 4,
+      "op": "SELF",
+      "A": 2,
+      "B": 0,
+      "C": 253,
+      "Bx": 253,
+      "sBx": -130818
+    },
+    {
+      "pc": 5,
+      "op": "GETTABLE",
+      "A": 4,
+      "B": 0,
+      "C": 254,
+      "Bx": 254,
+      "sBx": -130817
+    },
+    {
+      "pc": 6,
+      "op": "MOVE",
+      "A": 5,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 7,
+      "op": "CALL",
+      "A": 2,
+      "B": 4,
+      "C": 2,
+      "Bx": 2050,
+      "sBx": -129021
+    },
+    {
+      "pc": 8,
+      "op": "NEWTABLE",
+      "A": 3,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 9,
+      "op": "MOVE",
+      "A": 4,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 10,
+      "op": "LOADNIL",
+      "A": 5,
+      "B": 7,
+      "C": 0,
+      "Bx": 3584,
+      "sBx": -127487
+    },
+    {
+      "pc": 11,
+      "op": "TFORPREP",
+      "A": 4,
+      "B": 256,
+      "C": 18,
+      "Bx": 131090,
+      "sBx": 19,
+      "jump": 31
+    },
+    {
+      "pc": 12,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": "GetObjectData"
+    },
+    {
+      "pc": 13,
+      "op": "MOVE",
+      "A": 9,
+      "B": 7,
+      "C": 0,
+      "Bx": 3584,
+      "sBx": -127487
+    },
+    {
+      "pc": 14,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 6,
+      "Bx": 6,
+      "sBx": -131065,
+      "constant": "ObjData"
+    },
+    {
+      "pc": 15,
+      "op": "GETTABLE",
+      "A": 10,
+      "B": 10,
+      "C": 257,
+      "Bx": 5377,
+      "sBx": -125694
+    },
+    {
+      "pc": 16,
+      "op": "CALL",
+      "A": 8,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 17,
+      "op": "EQ",
+      "A": 0,
+      "B": 8,
+      "C": 258,
+      "Bx": 4354,
+      "sBx": -126717
+    },
+    {
+      "pc": 18,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 11,
+      "Bx": 131083,
+      "sBx": 12,
+      "jump": 31
+    },
+    {
+      "pc": 19,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": "GetObjectData"
+    },
+    {
+      "pc": 20,
+      "op": "MOVE",
+      "A": 9,
+      "B": 7,
+      "C": 0,
+      "Bx": 3584,
+      "sBx": -127487
+    },
+    {
+      "pc": 21,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 6,
+      "Bx": 6,
+      "sBx": -131065,
+      "constant": "ObjData"
+    },
+    {
+      "pc": 22,
+      "op": "GETTABLE",
+      "A": 10,
+      "B": 10,
+      "C": 259,
+      "Bx": 5379,
+      "sBx": -125692
+    },
+    {
+      "pc": 23,
+      "op": "CALL",
+      "A": 8,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 24,
+      "op": "EQ",
+      "A": 0,
+      "B": 8,
+      "C": 252,
+      "Bx": 4348,
+      "sBx": -126723
+    },
+    {
+      "pc": 25,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 4,
+      "Bx": 131076,
+      "sBx": 5,
+      "jump": 31
+    },
+    {
+      "pc": 26,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "table"
+    },
+    {
+      "pc": 27,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 8,
+      "C": 261,
+      "Bx": 4357,
+      "sBx": -126714
+    },
+    {
+      "pc": 28,
+      "op": "MOVE",
+      "A": 9,
+      "B": 3,
+      "C": 0,
+      "Bx": 1536,
+      "sBx": -129535
+    },
+    {
+      "pc": 29,
+      "op": "MOVE",
+      "A": 10,
+      "B": 7,
+      "C": 0,
+      "Bx": 3584,
+      "sBx": -127487
+    },
+    {
+      "pc": 30,
+      "op": "CALL",
+      "A": 8,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 31,
+      "op": "TFORLOOP",
+      "A": 4,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 32,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 490,
+      "Bx": 131050,
+      "sBx": -21,
+      "jump": 12
+    },
+    {
+      "pc": 33,
+      "op": "GETGLOBAL",
+      "A": 4,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "table"
+    },
+    {
+      "pc": 34,
+      "op": "GETTABLE",
+      "A": 4,
+      "B": 4,
+      "C": 262,
+      "Bx": 2310,
+      "sBx": -128761
+    },
+    {
+      "pc": 35,
+      "op": "MOVE",
+      "A": 5,
+      "B": 3,
+      "C": 0,
+      "Bx": 1536,
+      "sBx": -129535
+    },
+    {
+      "pc": 36,
+      "op": "CALL",
+      "A": 4,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 37,
+      "op": "LT",
+      "A": 0,
+      "B": 252,
+      "C": 4,
+      "Bx": 129028,
+      "sBx": -2043
+    },
+    {
+      "pc": 38,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 8,
+      "Bx": 131080,
+      "sBx": 9,
+      "jump": 48
+    },
+    {
+      "pc": 39,
+      "op": "GETGLOBAL",
+      "A": 5,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "math"
+    },
+    {
+      "pc": 40,
+      "op": "GETTABLE",
+      "A": 5,
+      "B": 5,
+      "C": 264,
+      "Bx": 2824,
+      "sBx": -128247
+    },
+    {
+      "pc": 41,
+      "op": "MOVE",
+      "A": 6,
+      "B": 4,
+      "C": 0,
+      "Bx": 2048,
+      "sBx": -129023
+    },
+    {
+      "pc": 42,
+      "op": "CALL",
+      "A": 5,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 43,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 15,
+      "Bx": 15,
+      "sBx": -131056,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 44,
+      "op": "LOADK",
+      "A": 7,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 0.0
+    },
+    {
+      "pc": 45,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 3,
+      "C": 5,
+      "Bx": 1541,
+      "sBx": -129530
+    },
+    {
+      "pc": 46,
+      "op": "CALL",
+      "A": 6,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 47,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 51
+    },
+    {
+      "pc": 48,
+      "op": "GETGLOBAL",
+      "A": 5,
+      "B": 0,
+      "C": 16,
+      "Bx": 16,
+      "sBx": -131055,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 49,
+      "op": "LOADBOOL",
+      "A": 6,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 50,
+      "op": "CALL",
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 51,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

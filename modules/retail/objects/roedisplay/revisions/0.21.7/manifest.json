@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:B71FAA640DAC15EC",
+      "file": "assets/Roedisplay.modl",
+      "sha256": "961b49973ea5653472a04f1b487d3c372894c01de4565bd2c9ec2daee58ae1ce"
+    },
+    {
+      "tgi": "01D10F34:18000000:B71FAA640DAC15EC",
+      "file": "assets/Roedisplay.mlod",
+      "sha256": "df65111706a0df94cbbe38a209026e6ea1e19d1192a8a880272fa59b3a31e54d"
+    },
+    {
+      "tgi": "0333406C:00000000:2E72F4D0F5F1C004",
+      "file": "assets/Roedisplay.xml",
+      "sha256": "7da203df83a8a3cc206a4e85d5b476f1ba012ef47da4bfc5a8a4110fcff8670f"
+    },
+    {
+      "tgi": "D382BF57:00000000:996CAD096C260C92",
+      "file": "assets/Roedisplay.ftpt",
+      "sha256": "ceb8d065720521b2c1792d34b68dd8e3fcea286dfd0fb45f9ba6fc60bb731759"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

@@ -1,0 +1,79 @@
+{
+  "role": "documentation_index_only",
+  "model_tgi": "01661233:18000001:5A504547FE42ECF6",
+  "model_sha256": "f7b392531dbc31bb81a922b986baf3b4d1b01ec309b11077e657d69b21443d0f",
+  "source_model": "resources/generated/overlays/surface_repairs_0_21_3/after/Glyph_5A504547FE42ECF6.modl",
+  "embedded_materials": [
+    {
+      "mesh": 1480062903,
+      "vertices": 595,
+      "material": "0x0000000A (0x01 (Private))",
+      "body": {
+        "name": 550563790,
+        "shader": "Plumbob",
+        "fields": [
+          {
+            "field": "Shininess",
+            "value": [
+              12.054
+            ]
+          },
+          {
+            "field": "UVScales",
+            "value": [
+              3.051851e-05,
+              0,
+              0
+            ]
+          },
+          {
+            "field": "Diffuse",
+            "value": [
+              0.35,
+              4,
+              0.65
+            ]
+          },
+          {
+            "field": "RotationSpeed",
+            "value": [
+              2.09439516
+            ]
+          },
+          {
+            "field": "BounceAmountMeters",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "Specular",
+            "value": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "field": "FresnelOffset",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "RefractionDistortionScale",
+            "value": [
+              0
+            ]
+          },
+          {
+            "field": "Transparency",
+            "value": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

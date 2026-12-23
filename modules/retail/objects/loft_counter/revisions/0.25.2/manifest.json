@@ -1,0 +1,42 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/loft_counter/revisions/0.25.1",
+    "manifest": "modules/retail/objects/loft_counter/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:C6B1975016057C61",
+      "file": "assets/LoftCounter_0333406C_00000000_C6B1975016057C61.xml",
+      "sha256": "93bddbef745f726cceb31b3d80b1f7abfdc5809fd8491a3ce509142b49945f8f"
+    },
+    {
+      "tgi": "319E4F1D:00000000:6F3687C3379739F3",
+      "file": "assets/LoftCounter_319E4F1D_00000000_6F3687C3379739F3.objd",
+      "sha256": "64ed3221dce1570428d9f1bd30d216aa9e59fa2ff0d3212d581bdf4ca79f909d"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:AC7B365A4E739120",
+      "file": "assets/LoftCounter_033A1435_46C78F7D_AC7B365A4E739120.txtc",
+      "sha256": "24154dfa8263990d2348330ead9e78b996a2332f0a6db790d6fca0adf75b5d48"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:DD35B1010F021DB7",
+      "file": "assets/LoftCounter_033A1435_46C78F7D_DD35B1010F021DB7.txtc",
+      "sha256": "24154dfa8263990d2348330ead9e78b996a2332f0a6db790d6fca0adf75b5d48"
+    },
+    {
+      "tgi": "033A1435:46C78F7D:F7DCE4FBA611DA9E",
+      "file": "assets/LoftCounter_033A1435_46C78F7D_F7DCE4FBA611DA9E.txtc",
+      "sha256": "24154dfa8263990d2348330ead9e78b996a2332f0a6db790d6fca0adf75b5d48"
+    },
+    {
+      "tgi": "0341ACC9:46C78F7D:45D1DE121238A6AE",
+      "file": "assets/LoftCounter_0341ACC9_46C78F7D_45D1DE121238A6AE.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

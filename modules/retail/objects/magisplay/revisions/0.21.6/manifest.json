@@ -1,0 +1,24 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.modl",
+      "sha256": "19d00172ab4889f71be9863b383ec3da44ff1ec605361710aa05b8dd4779994a"
+    },
+    {
+      "tgi": "01D10F34:18000000:A8E0634CB0CB6495",
+      "file": "assets/Magisplay.mlod",
+      "sha256": "d6a752d47abf526d8bdad38705fb2842c88be5bd8e4784c7b400bcf40568ab9c"
+    },
+    {
+      "tgi": "0333406C:00000000:0653A974E9E0742D",
+      "file": "assets/Magisplay.xml",
+      "sha256": "f4659ec52c5ddd31080d19bd10702e992e7a5235a3d9aa7ee0daebc8a3a2207c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

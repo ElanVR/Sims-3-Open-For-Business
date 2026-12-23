@@ -1,0 +1,541 @@
+Version: 0x00000102
+Bounds: [ Min: { -0.6164; 0.0000; -0.5558 } | Max: { 0.6164; 1.1250; 0.3953 } ]
+--- BoundingBoxList: ExtraBounds (0x0) ---
+---
+FadeType: 0x00000000
+CustomFadeDistance: 0.0000
+--- LODEntryList: Entries (0x4) ---
+--- Entries[0] ---
+   ModelLodIndex: 0x00000000 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00000000 (HighDetail)
+   MinZValue: 0.0000
+   MaxZValue: 8.4523
+--- Entries[1] ---
+   ModelLodIndex: 0x00000001 (0x00 (Public))
+   Flags: 0x00000000 (0)
+   Id: 0x00000001 (MediumDetail)
+   MinZValue: 7.6839
+   MaxZValue: 340282300000000000000000000000000000000.0000
+--- Entries[2] ---
+   ModelLodIndex: 0x00000001 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00010000 (HighDetailShadow)
+   MinZValue: 340282300000000000000000000000000000000.0000
+   MaxZValue: 340282300000000000000000000000000000000.0000
+--- Entries[3] ---
+   ModelLodIndex: 0x00000002 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00010001 (MediumDetailShadow)
+   MinZValue: 340282300000000000000000000000000000000.0000
+   MaxZValue: 340282300000000000000000000000000000000.0000
+---
+Version: 0x00000102
+Bounds: [ Min: { -0.6164; 0.0000; -0.5558 } | Max: { 0.6164; 1.1250; 0.3953 } ]
+--- BoundingBoxList: ExtraBounds (0x0) ---
+---
+FadeType: 0x00000000
+CustomFadeDistance: 0.0000
+--- LODEntryList: Entries (0x4) ---
+--- Entries[0] ---
+   ModelLodIndex: 0x00000000 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00000000 (HighDetail)
+   MinZValue: 0.0000
+   MaxZValue: 8.4523
+--- Entries[1] ---
+   ModelLodIndex: 0x00000001 (0x00 (Public))
+   Flags: 0x00000000 (0)
+   Id: 0x00000001 (MediumDetail)
+   MinZValue: 7.6839
+   MaxZValue: 340282300000000000000000000000000000000.0000
+--- Entries[2] ---
+   ModelLodIndex: 0x00000001 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00010000 (HighDetailShadow)
+   MinZValue: 340282300000000000000000000000000000000.0000
+   MaxZValue: 340282300000000000000000000000000000000.0000
+--- Entries[3] ---
+   ModelLodIndex: 0x00000002 (0x03 (Delayed))
+   Flags: 0x00000000 (0)
+   Id: 0x00010001 (MediumDetailShadow)
+   MinZValue: 340282300000000000000000000000000000000.0000
+   MaxZValue: 340282300000000000000000000000000000000.0000
+---
+Version: 0x00000203
+--- MeshList: Meshes (0x1) ---
+--- Meshes[0] ---
+   Name: 0x789566EB
+   MaterialIndex: 0x00000000 (0x01 (Private))
+   VertexFormatIndex: 0x00000001 (0x01 (Private))
+   VertexBufferIndex: 0x00000002 (0x01 (Private))
+   IndexBufferIndex: 0x00000003 (0x01 (Private))
+   PrimitiveType: 0x00000003 (TriangleList)
+   Flags: 0x00000050 (ShadowCaster, Pickable)
+   StreamOffset: 0x00000000
+   StartVertex: 0x00000000
+   StartIndex: 0x00000000
+   MinVertexIndex: 0x00000000
+   VertexCount: 0x00000100
+   PrimitiveCount: 0x00000092
+   Bounds: [ Min: { -0.5036; 0.0000; -0.4250 } | Max: { 0.5036; 1.1250; 0.2750 } ]
+   SkinControllerIndex: 0x00000004 (0x01 (Private))
+   ScaleOffsetIndex: 0x00000005 (0x01 (Private))
+   --- UIntList: JointReferences (0x1) ---
+      [0]: 0xCD68F001
+   ---
+   --- GeometryStateList: GeometryStates (0x0) ---
+   ---
+   ParentName: 0x00000000
+   MirrorPlane: X: 0.0000; Y: 0.0000; Z: 1.0000; W: 0.0000
+---
+Version: 0x00000203
+--- MeshList: Meshes (0x1) ---
+--- Meshes[0] ---
+   Name: 0x789566EB
+   MaterialIndex: 0x00000000 (0x01 (Private))
+   VertexFormatIndex: 0x00000001 (0x01 (Private))
+   VertexBufferIndex: 0x00000002 (0x01 (Private))
+   IndexBufferIndex: 0x00000003 (0x01 (Private))
+   PrimitiveType: 0x00000003 (TriangleList)
+   Flags: 0x00000050 (ShadowCaster, Pickable)
+   StreamOffset: 0x00000000
+   StartVertex: 0x00000000
+   StartIndex: 0x00000000
+   MinVertexIndex: 0x00000000
+   VertexCount: 0x00000100
+   PrimitiveCount: 0x00000092
+   Bounds: [ Min: { -0.5036; 0.0000; -0.4250 } | Max: { 0.5036; 1.1250; 0.2750 } ]
+   SkinControllerIndex: 0x00000004 (0x01 (Private))
+   ScaleOffsetIndex: 0x00000005 (0x01 (Private))
+   --- UIntList: JointReferences (0x1) ---
+      [0]: 0xCD68F001
+   ---
+   --- GeometryStateList: GeometryStates (0x0) ---
+   ---
+   ParentName: 0x00000000
+   MirrorPlane: X: 0.0000; Y: 0.0000; Z: 1.0000; W: 0.0000
+---
+Version: 0x00000200
+NameHash: 0x5F6BE5DA
+Index: 0x00000006 (0x01 (Private))
+--- EntryList: Entries (0x4) ---
+   [0]: Index: 0x00000007 (0x01 (Private)); MaterialState: 0x2E5DF9BB (VeryDirty)
+   [1]: Index: 0x00000006 (0x01 (Private)); MaterialState: 0x2EA8FB98 (Default)
+   [2]: Index: 0x00000008 (0x01 (Private)); MaterialState: 0xC3867C32 (Burnt)
+   [3]: Index: 0x00000009 (0x01 (Private)); MaterialState: 0xEEAB4327 (Dirty)
+---
+Version: 0x00000200
+NameHash: 0x5F6BE5DA
+Index: 0x00000006 (0x01 (Private))
+--- EntryList: Entries (0x4) ---
+   [0]: Index: 0x00000007 (0x01 (Private)); MaterialState: 0x2E5DF9BB (VeryDirty)
+   [1]: Index: 0x00000006 (0x01 (Private)); MaterialState: 0x2EA8FB98 (Default)
+   [2]: Index: 0x00000008 (0x01 (Private)); MaterialState: 0xC3867C32 (Burnt)
+   [3]: Index: 0x00000009 (0x01 (Private)); MaterialState: 0xEEAB4327 (Dirty)
+---
+Version: 0x00000002
+Stride: 0x0000001C
+ExtendedFormat: False
+--- VertexElementLayoutList: Layouts (0x6) ---
+--- Layouts[0] ---
+   Usage: 0x00 (Position)
+   UsageIndex: 0x00
+   Format: 0x07 (Short4)
+   Offset: 0x00
+--- Layouts[1] ---
+   Usage: 0x01 (Normal)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x08
+--- Layouts[2] ---
+   Usage: 0x02 (UV)
+   UsageIndex: 0x00
+   Format: 0x06 (Short2)
+   Offset: 0x0C
+--- Layouts[3] ---
+   Usage: 0x03 (BlendIndex)
+   UsageIndex: 0x00
+   Format: 0x04 (UByte4)
+   Offset: 0x10
+--- Layouts[4] ---
+   Usage: 0x04 (BlendWeight)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x14
+--- Layouts[5] ---
+   Usage: 0x05 (Tangent)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x18
+---
+Version: 0x00000002
+Stride: 0x0000001C
+ExtendedFormat: False
+--- VertexElementLayoutList: Layouts (0x6) ---
+--- Layouts[0] ---
+   Usage: 0x00 (Position)
+   UsageIndex: 0x00
+   Format: 0x07 (Short4)
+   Offset: 0x00
+--- Layouts[1] ---
+   Usage: 0x01 (Normal)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x08
+--- Layouts[2] ---
+   Usage: 0x02 (UV)
+   UsageIndex: 0x00
+   Format: 0x06 (Short2)
+   Offset: 0x0C
+--- Layouts[3] ---
+   Usage: 0x03 (BlendIndex)
+   UsageIndex: 0x00
+   Format: 0x04 (UByte4)
+   Offset: 0x10
+--- Layouts[4] ---
+   Usage: 0x04 (BlendWeight)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x14
+--- Layouts[5] ---
+   Usage: 0x05 (Tangent)
+   UsageIndex: 0x00
+   Format: 0x05 (ColorUByte4)
+   Offset: 0x18
+---
+Version: 0x00000101
+Flags: 0x00000000 (None)
+SwizzleInfo: 0x0000000A (0x01 (Private))
+Version: 0x00000101
+Flags: 0x00000000 (None)
+SwizzleInfo: 0x0000000A (0x01 (Private))
+Version: 0x00000002
+Flags: 0x00000001 (DifferencedIndices)
+DisplayListUsage: 0x00000000
+Version: 0x00000002
+Flags: 0x00000001 (DifferencedIndices)
+DisplayListUsage: 0x00000000
+Version: 0x00000001
+--- BoneList: Bones (0x1) ---
+--- Bones[0] ---
+   NameHash: 0xCD68F001
+   --- Matrix43: InverseBindPose ---
+      [ 1.00000, 0.00000, 0.00000]
+      [ 0.00000, 1.00000, 0.00000]
+      [ 0.00000, 0.00000, 1.00000]
+      [ 0.00000, 0.00000, 0.00000]
+   ---
+---
+Version: 0x00000001
+--- BoneList: Bones (0x1) ---
+--- Bones[0] ---
+   NameHash: 0xCD68F001
+   --- Matrix43: InverseBindPose ---
+      [ 1.00000, 0.00000, 0.00000]
+      [ 0.00000, 1.00000, 0.00000]
+      [ 0.00000, 0.00000, 1.00000]
+      [ 0.00000, 0.00000, 0.00000]
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x00000000
+Shader: 0x00000000 (None)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x4) ---
+      [0]: Field: 0x57582869 (UVOffset); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000; Data3: 0.0000
+      [1]: Field: 0x487648E5 (PosScale); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [2]: Field: 0x790EBF2C (PosOffset); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000; Data3: 0.0000
+      [3]: Field: 0x159BA53E (UVScale); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x00000000
+Shader: 0x00000000 (None)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x4) ---
+      [0]: Field: 0x57582869 (UVOffset); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000; Data3: 0.0000
+      [1]: Field: 0x487648E5 (PosScale); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [2]: Field: 0x790EBF2C (PosOffset); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000; Data3: 0.0000
+      [3]: Field: 0x159BA53E (UVScale); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x5F6BE5DA
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x17) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 3.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x00000005 (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x00000006 (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [16]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x5F6BE5DA
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x17) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 3.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x00000005 (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x00000006 (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [16]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0xE0F92067
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 5.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x00000007 (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x00000008 (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.0500; Data1: 0.0500; Data2: 0.0500
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x00000009 (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0xE0F92067
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 5.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x00000007 (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x00000008 (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.0500; Data1: 0.0500; Data2: 0.0500
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x00000009 (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x64BB7076
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 3.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x0000000A (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x0000000B (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x0000000C (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x64BB7076
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 3.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x0000000A (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x0000000B (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x0000000C (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x24E5ED4B
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 5.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x0000000D (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x0000000E (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.4000; Data1: 0.4000; Data2: 0.4000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x0000000F (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+Version: 0x00000103
+MaterialNameHash: 0x24E5ED4B
+Shader: 0xA4172F62 (Counters)
+IsVideoSurface: False
+IsPaintingSurface: False
+--- MTNF: Mtnf ---
+   MTNFUnknown1: 0x00000000
+   --- ShaderDataList: SData (0x18) ---
+      [00]: Field: 0x9554D40F (SpecStyle); Data: 5.0000
+      [01]: Field: 0x05D22FD3 (Transparency); Data: 1.0000
+      [02]: Field: 0x91EEBAFF (DiffuseUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [03]: Field: 0x420520E9 (UVScales); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [04]: Field: 0xB63546AC (SpecularUVSelector); Data0: 0.0000; Data1: 0.0000; Data2: 0.0000
+      [05]: Field: 0x6CC0FD85 (DiffuseMap); Data: 0x0000000D (0x03 (Delayed))
+      [06]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [07]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [08]: Field: 0xAD528A60 (SpecularMap); Data: 0x0000000E (0x03 (Delayed))
+      [09]: Field: 0x707F712F (MaskWidth); Data: 0x00000200
+      [0A]: Field: 0x849CDADC (MaskHeight); Data: 0x00000200
+      [0B]: Field: 0xF12E27C3 (SpecularUVScale); Data0: 1.0000; Data1: 1.0000
+      [0C]: Field: 0x6D43D7B7 (CutoutValidHeights); Data0: 0.9000; Data1: 1.2000
+      [0D]: Field: 0x3C45E334 (NormalMapScale); Data: 1.0000
+      [0E]: Field: 0x449A3A67 (AverageColor); Data: 0x00FFFFFF
+      [0F]: Field: 0x2D4E507E (DiffuseUVScale); Data0: 1.0000; Data1: 1.0000
+      [10]: Field: 0x1EF8655E (CounterMatrixRow2); Data0: 0.0000; Data1: 1.0000; Data2: 0.5000
+      [11]: Field: 0xBA2D1AB9 (NormalUVScale); Data0: 1.0000; Data1: 1.0000
+      [12]: Field: 0x2CE11842 (Specular); Data0: 0.4000; Data1: 0.4000; Data2: 0.4000
+      [13]: Field: 0xF755F7FF (Shininess); Data: 20.0000
+      [14]: Field: 0x637DAA05 (Diffuse); Data0: 1.0000; Data1: 1.0000; Data2: 1.0000; Data3: 1.0000
+      [15]: Field: 0x48372E62 (DirtOverlay); Data: 0x0000000F (0x03 (Delayed))
+      [16]: Field: 0x1EF8655D (CounterMatrixRow1); Data0: 1.0000; Data1: 0.0000; Data2: 0.5000
+      [17]: Field: 0xFB66A8CB (FresnelOffset); Data: 0.5000
+   ---
+---
+
+Tag: 
+Length: 44

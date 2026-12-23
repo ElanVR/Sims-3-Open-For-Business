@@ -1,0 +1,897 @@
+{
+  "version": "0.32.0",
+  "messages": {
+    "Comprar": {
+      "id": "1186EB92744852E3",
+      "private_stbl_key": "4DFCD7463311FC37",
+      "aliases": [],
+      "new": false
+    },
+    "Examinar": {
+      "id": "45C057E00AE1F1A4",
+      "private_stbl_key": "5C2BC69FFB00B6F7",
+      "aliases": [],
+      "new": true
+    },
+    "Ajustar precio": {
+      "id": "60EB2678DF2410D9",
+      "private_stbl_key": "F0815D28E1DBFD2B",
+      "aliases": [
+        "Establecer precio"
+      ],
+      "new": false
+    },
+    "Reponer": {
+      "id": "AA0E82F9571F9718",
+      "private_stbl_key": "BF4EE3D1EB5CFD1B",
+      "aliases": [],
+      "new": false
+    },
+    "Cambiar raza para vender": {
+      "id": "56A2C46173D947DA",
+      "private_stbl_key": "9F3E677EBD614424",
+      "aliases": [
+        "Cambiar raza en venta"
+      ],
+      "new": true
+    },
+    "Comprar una mascota": {
+      "id": "9EBFD251C165330B",
+      "private_stbl_key": "5CCC9BBE3AD65B4A",
+      "aliases": [],
+      "new": true
+    },
+    "Elige tu mascota y ponle un nombre": {
+      "id": "5F4230533A700941",
+      "private_stbl_key": "69251DA5F4A031D8",
+      "aliases": [
+        "Elegir y poner nombre a tu mascota"
+      ],
+      "new": true
+    },
+    "Elegir una raza": {
+      "id": "DC1944E55CA27B0B",
+      "private_stbl_key": "38D00813AB75FD64",
+      "aliases": [
+        "Seleccionar una raza"
+      ],
+      "new": true
+    },
+    "Macho": {
+      "id": "90117B602CBB05F1",
+      "private_stbl_key": "5C93CCCF91F67154",
+      "aliases": [],
+      "new": true
+    },
+    "Hembra": {
+      "id": "45B6000D6FD91E56",
+      "private_stbl_key": "147D4C7A85BE2718",
+      "aliases": [],
+      "new": true
+    },
+    "Perro grande": {
+      "id": "4D7B2BFB615A582E",
+      "private_stbl_key": "85E1178017F0BD2D",
+      "aliases": [],
+      "new": true
+    },
+    "Perro pequeño": {
+      "id": "1A02A080AAC1343A",
+      "private_stbl_key": "7F54404F81F246D7",
+      "aliases": [],
+      "new": true
+    },
+    "Gato": {
+      "id": "FBC4537EDED65522",
+      "private_stbl_key": "7A5FE984F3060483",
+      "aliases": [],
+      "new": true
+    },
+    "Perro": {
+      "id": "A5E6E1484620927B",
+      "private_stbl_key": "4A9A855DAE68BD2C",
+      "aliases": [],
+      "new": true
+    },
+    "Cachorro": {
+      "id": "9208BD8113EB163E",
+      "private_stbl_key": "B059DD08D0844559",
+      "aliases": [],
+      "new": true
+    },
+    "Anciano": {
+      "id": "F7234F4556429CF4",
+      "private_stbl_key": "64DA81132CECD82D",
+      "aliases": [],
+      "new": true
+    },
+    "Adulto": {
+      "id": "40E1A695C109341A",
+      "private_stbl_key": "1D1A3A57B6A9D788",
+      "aliases": [],
+      "new": true
+    },
+    "Gatito": {
+      "id": "74D12096681AD9E7",
+      "private_stbl_key": "E1C87E008CCFB701",
+      "aliases": [],
+      "new": true
+    },
+    "Introducir nombre": {
+      "id": "A986B814475B860D",
+      "private_stbl_key": "0E3EF3A002BDC6B2",
+      "aliases": [
+        "Introduce el nombre de tu mascota"
+      ],
+      "new": true
+    },
+    "Lo siento, pero en casa no nos queda sitio para otra mascota.": {
+      "id": "7E374DA4C7DCAA62",
+      "private_stbl_key": "CDD8CB372A227C59",
+      "aliases": [
+        "No hay sitio para otra mascota en casa."
+      ],
+      "new": true
+    },
+    "Lástima, no tienes suficiente dinero para comprar esta mascota.": {
+      "id": "7B3542E95DD4FA5F",
+      "private_stbl_key": "FEFBD5ACA44933C1",
+      "aliases": [
+        "No tienes suficiente dinero para comprar esta mascota."
+      ],
+      "new": true
+    },
+    "Necesitas Los Sims 3 ¡Vaya fauna! para usar este objeto.": {
+      "id": "06AFBA917FB6E410",
+      "private_stbl_key": "F1D9A29CAD9A2496",
+      "aliases": [],
+      "new": true
+    },
+    "Compra de mascota": {
+      "id": "A5A039D6CE67EE0A",
+      "private_stbl_key": "429D676B135CCFAE",
+      "aliases": [],
+      "new": true
+    },
+    "Reponer mascotas": {
+      "id": "F7CEB3D78E3D9055",
+      "private_stbl_key": "6D31F88E4E50E939",
+      "aliases": [],
+      "new": true
+    },
+    "Vitrina vacía": {
+      "id": "2B9694B58B9C0641",
+      "private_stbl_key": "61641621A3F73A5F",
+      "aliases": [],
+      "new": true
+    },
+    "¿Quieres incorporar esta mascota a tu unidad doméstica?": {
+      "id": "50500C8C3C2D3CC2",
+      "private_stbl_key": "88AF4048466C9FFA",
+      "aliases": [],
+      "new": true
+    },
+    "Se devolverá el importe de la compra.": {
+      "id": "DEE44ADA50004065",
+      "private_stbl_key": "CAB449FB2AC0EC61",
+      "aliases": [],
+      "new": true
+    },
+    "Raza": {
+      "id": "9AC1807EA765C629",
+      "private_stbl_key": "146A7ACCA6B37EF6",
+      "aliases": [],
+      "new": true
+    },
+    "Precio: §{0}": {
+      "id": "F6BC49F9C3562516",
+      "private_stbl_key": "F2D1243A3908AB89",
+      "aliases": [],
+      "new": true
+    },
+    "Expositor de mascotas \"Gato loco\"": {
+      "id": "C39047274809E4F6",
+      "private_stbl_key": "7E4F1404E621A38E",
+      "aliases": [],
+      "new": true
+    },
+    "¡Ir a la tienda a recoger una nueva mascota es una gran experiencia! La emoción del animal y la cara de su nuevo dueño son dos de las mayores alegrías de la vida. Si la mascota pudiera decir \"libertad\", seguro que lo haría. Pero, como que no puede, simplemente saltará de un lado a otro y arañará cariñosamente su nuevo sillón. Resuelva estas situaciones con los estantes de Perrerías, ¡los mejores expositores de mascotas!": {
+      "id": "C307AA96EB4313A8",
+      "private_stbl_key": "C1E5E41BD1C59C60",
+      "aliases": [],
+      "new": true
+    },
+    "Expositor de mascotas \"Perrerías\"": {
+      "id": "0C7FABCD7B55D40A",
+      "private_stbl_key": "529C20A8C2E0C18F",
+      "aliases": [],
+      "new": true
+    },
+    "Ajustar precio para este tipo de artículo": {
+      "id": "590EEC16D36B0EC5",
+      "private_stbl_key": "719A44E6C4BD58AF",
+      "aliases": [],
+      "new": true
+    },
+    "Mostrar objeto": {
+      "id": "44A2CB21DE03DB76",
+      "private_stbl_key": "9A2D82CF429C1941",
+      "aliases": [],
+      "new": true
+    },
+    "Devolución de compra abandonada": {
+      "id": "63319D9FB686FB8B",
+      "private_stbl_key": "A24AE569F6F567E8",
+      "aliases": [
+        "Devolución de compra abandonada"
+      ],
+      "new": false
+    }
+  },
+  "locales": [
+    {
+      "locale": "en-US",
+      "original_ts2_language": 1,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "zh-CHS",
+      "original_ts2_language": 17,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "zh-TW",
+      "original_ts2_language": 18,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "cs-CZ",
+      "original_ts2_language": 26,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "da-DK",
+      "original_ts2_language": 8,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "nl-NL",
+      "original_ts2_language": 7,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "fi-FI",
+      "original_ts2_language": 11,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "fr-FR",
+      "original_ts2_language": 3,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "de-DE",
+      "original_ts2_language": 4,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "el-GR",
+      "original_ts2_language": null,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "hu-HU",
+      "original_ts2_language": 28,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "it-IT",
+      "original_ts2_language": 5,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "ja-JP",
+      "original_ts2_language": 15,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "ko-KR",
+      "original_ts2_language": 20,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "no-NO",
+      "original_ts2_language": 10,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "pl-PL",
+      "original_ts2_language": 16,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "pt-PT",
+      "original_ts2_language": 14,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "pt-BR",
+      "original_ts2_language": 35,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "ru-RU",
+      "original_ts2_language": 13,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "es-ES",
+      "original_ts2_language": 6,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "es-MX",
+      "original_ts2_language": 6,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "sv-SE",
+      "original_ts2_language": 9,
+      "added_keys": 37,
+      "new_messages": 31
+    },
+    {
+      "locale": "th-TH",
+      "original_ts2_language": 19,
+      "added_keys": 37,
+      "new_messages": 31
+    }
+  ],
+  "catalog_keys": {
+    "891741237631612961": {
+      "source": "Expositor de mascotas \"Gato loco\"",
+      "asset": "PetShopCatDisplay",
+      "field": "Name",
+      "tgi": "43545353:7F9EACC0:00000000000007D0",
+      "index": 0
+    },
+    "4811636220837117246": {
+      "source": "¡Ir a la tienda a recoger una nueva mascota es una gran experiencia! La emoción del animal y la cara de su nuevo dueño son dos de las mayores alegrías de la vida. Si la mascota pudiera decir \"libertad\", seguro que lo haría. Pero, como que no puede, simplemente saltará de un lado a otro y arañará cariñosamente su nuevo sillón. Resuelva estas situaciones con los estantes de Perrerías, ¡los mejores expositores de mascotas!",
+      "asset": "PetShopCatDisplay",
+      "field": "Description",
+      "tgi": "43545353:7F9EACC0:00000000000007D0",
+      "index": 1
+    },
+    "14694718397368158687": {
+      "source": "Expositor de mascotas \"Perrerías\"",
+      "asset": "PetShopDogDisplay",
+      "field": "Name",
+      "tgi": "43545353:7F3B5391:00000000000007D0",
+      "index": 0
+    },
+    "3548759288063245456": {
+      "source": "¡Ir a la tienda a recoger una nueva mascota es una gran experiencia! La emoción del animal y la cara de su nuevo dueño son dos de las mayores alegrías de la vida. Si la mascota pudiera decir \"libertad\", seguro que lo haría. Pero, como que no puede, simplemente saltará de un lado a otro y arañará cariñosamente su nuevo sillón. Resuelva estas situaciones con los estantes de Perrerías, ¡los mejores expositores de mascotas!",
+      "asset": "PetShopDogDisplay",
+      "field": "Description",
+      "tgi": "43545353:7F3B5391:00000000000007D0",
+      "index": 1
+    },
+    "1687472868979969763": {
+      "source": "Compra de mascota",
+      "asset": "PetSaleToken",
+      "field": "Name",
+      "adapted": true
+    },
+    "10541641836910732940": {
+      "source": "Compra de mascota",
+      "asset": "PetSaleToken",
+      "field": "Description",
+      "adapted": true
+    }
+  },
+  "provenance": {
+    "Comprar": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 3,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Examinar": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 9,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Ajustar precio": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 4,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Reponer": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 7,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Cambiar raza para vender": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 8,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Comprar una mascota": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:00000000000000E6",
+      "index": 38,
+      "resource_sha256": "0a93ed1db098c41c1569b7e2e463710719538ad53d9a3b053bfa5ef447b9d135"
+    },
+    "Elige tu mascota y ponle un nombre": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:00000000000000E6",
+      "index": 50,
+      "resource_sha256": "0a93ed1db098c41c1569b7e2e463710719538ad53d9a3b053bfa5ef447b9d135"
+    },
+    "Elegir una raza": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 9,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Macho": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 69,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Hembra": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 70,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Perro grande": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 0,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Perro pequeño": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 1,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Gato": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 2,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Perro": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 3,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Cachorro": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 80,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Anciano": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 81,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Adulto": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 82,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Gatito": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000097",
+      "index": 84,
+      "resource_sha256": "99501c8e6fb79664bf6cfa31f75bf617e25ce4eb7d8fe307107dd9ff36b0bed1"
+    },
+    "Introducir nombre": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:FFFFFFFF:0000000000000096",
+      "index": 4,
+      "resource_sha256": "21dc6c7c8e06cfb372e83edfd84398757548e5ccd3fcc7a532c973bb4379cb9f"
+    },
+    "Lo siento, pero en casa no nos queda sitio para otra mascota.": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:7FA083E3:000000000000012D",
+      "index": 2,
+      "resource_sha256": "2037974a2ce3e57b9dda8889db61e0ff7544d096be67ba83e491bb028ff1e81d"
+    },
+    "Lástima, no tienes suficiente dinero para comprar esta mascota.": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "53545223:7FA083E3:000000000000012D",
+      "index": 4,
+      "resource_sha256": "2037974a2ce3e57b9dda8889db61e0ff7544d096be67ba83e491bb028ff1e81d"
+    },
+    "Necesitas Los Sims 3 ¡Vaya fauna! para usar este objeto.": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Compra de mascota": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Reponer mascotas": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Vitrina vacía": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "¿Quieres incorporar esta mascota a tu unidad doméstica?": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Se devolverá el importe de la compra.": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Raza": {
+      "boundary": "pet-display-ts3-adaptation",
+      "version": "0.32.0"
+    },
+    "Precio: §{0}": {
+      "boundary": "pet-display-ts3-adaptation",
+      "derived_from_existing": "78074D8277EE4527",
+      "version": "0.32.0"
+    },
+    "Expositor de mascotas \"Gato loco\"": {
+      "boundary": "original-ts2-pet-display-catalog",
+      "tgi": "43545353:7F9EACC0:00000000000007D0",
+      "index": 0,
+      "resource_sha256": "b70aed7ccb59b8b0d39172843a03cd370a5d044420ca8872ad6bfff1d23a20b7"
+    },
+    "¡Ir a la tienda a recoger una nueva mascota es una gran experiencia! La emoción del animal y la cara de su nuevo dueño son dos de las mayores alegrías de la vida. Si la mascota pudiera decir \"libertad\", seguro que lo haría. Pero, como que no puede, simplemente saltará de un lado a otro y arañará cariñosamente su nuevo sillón. Resuelva estas situaciones con los estantes de Perrerías, ¡los mejores expositores de mascotas!": {
+      "boundary": "original-ts2-pet-display-catalog",
+      "tgi": "43545353:7F3B5391:00000000000007D0",
+      "index": 1,
+      "resource_sha256": "a1b60188f606be9ee017b72a26310c8703285096aeee9f12c0625d2703a0bd8e"
+    },
+    "Expositor de mascotas \"Perrerías\"": {
+      "boundary": "original-ts2-pet-display-catalog",
+      "tgi": "43545353:7F3B5391:00000000000007D0",
+      "index": 0,
+      "resource_sha256": "a1b60188f606be9ee017b72a26310c8703285096aeee9f12c0625d2703a0bd8e"
+    },
+    "Ajustar precio para este tipo de artículo": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 5,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Mostrar objeto": {
+      "boundary": "original-ts2-pet-display",
+      "tgi": "54544173:7F9EACC0:0000000000000001",
+      "index": 6,
+      "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be"
+    },
+    "Devolución de compra abandonada": {
+      "boundary": "existing-localization-utf8-alias",
+      "existing_message_id": "63319D9FB686FB8B",
+      "translations_reused": 23
+    }
+  },
+  "reused_message_ids": [
+    "1186EB92744852E3",
+    "60EB2678DF2410D9",
+    "AA0E82F9571F9718",
+    "C307AA96EB4313A8"
+  ],
+  "authored_sources": [
+    "Necesitas Los Sims 3 ¡Vaya fauna! para usar este objeto.",
+    "Compra de mascota",
+    "Reponer mascotas",
+    "Vitrina vacía",
+    "¿Quieres incorporar esta mascota a tu unidad doméstica?",
+    "Se devolverá el importe de la compra.",
+    "Raza",
+    "Precio: §{0}"
+  ],
+  "original_languages": 22,
+  "authored_languages": [
+    "el-GR"
+  ],
+  "empty_original_cells": [
+    {
+      "source": "Cachorro",
+      "locale": "nl-NL",
+      "authored_translation": "Puppy"
+    },
+    {
+      "source": "Gatito",
+      "locale": "nl-NL",
+      "authored_translation": "Kitten"
+    }
+  ],
+  "numeric_key_generation": {
+    "algorithm": "0.30.3 numeric ordinal key tree",
+    "helper_prefix_sha256": "7db924be8fc719ac1c9ae87cba6017ee8105129744d5856b4856bc4bb6941990",
+    "before_sha256": "7982004a96187a74066fdf753a19980a510fe16dd6e4d510661e96a908cec3c2",
+    "after_sha256": "7982004a96187a74066fdf753a19980a510fe16dd6e4d510661e96a908cec3c2"
+  },
+  "resources": [
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 29050224212812415,
+      "file": "strings/00.stbl",
+      "sha256": "3e3190abd91e616827a9c166ae755f3e9fd2d3484954e481ce5d11b580589a8b",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 101107818250740351,
+      "file": "strings/01.stbl",
+      "sha256": "c6d75c0b98e2264d0d13296fd1230b54a6777a775706af241c3ca88030c8feca",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 173165412288668287,
+      "file": "strings/02.stbl",
+      "sha256": "5cc41e1c7d179ff933af3e9822ff3d9c4821289257106c9e58db6a58aa305ef9",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 245223006326596223,
+      "file": "strings/03.stbl",
+      "sha256": "23523ba45126f9c54f93ef3d04c27ad38afdf93e16068246edb36d4cb77a53ea",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 317280600364524159,
+      "file": "strings/04.stbl",
+      "sha256": "7b8a34cc256fa93254e89a0d56795b73a6ba9ea953f198ae2ddb064efb820bf6",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 389338194402452095,
+      "file": "strings/05.stbl",
+      "sha256": "b2a3064d648aaaaff932e41ac5c417b8fff060550778858aba2aaf6bff6ddd8e",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 461395788440380031,
+      "file": "strings/06.stbl",
+      "sha256": "04f3139c9ab3f60533d60016416092f910f88f66e5de7072fafdfd23fc06253b",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 533453382478307967,
+      "file": "strings/07.stbl",
+      "sha256": "f87b3d64b4db80877ba5a5e969399a5eeeb9e2e67c5b796f99004fc33f19a5ea",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 605510976516235903,
+      "file": "strings/08.stbl",
+      "sha256": "6843021fd94c79fd094941f76f6050f70037f8fe684e76148ad5606ae7c75c8f",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 677568570554163839,
+      "file": "strings/09.stbl",
+      "sha256": "cfcfbc2d3e85954e1a10d5952d83f75292e78836a81e2dc43ce681985c1b624e",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 749626164592091775,
+      "file": "strings/0a.stbl",
+      "sha256": "8499a1077377a6d50a5e77d6da126fa96ee1b1bd7016fad76e6748ffa50368dc",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 821683758630019711,
+      "file": "strings/0b.stbl",
+      "sha256": "47f3c29a9a5b4b5057a89168a2e6692b2645f397888df26b44ff4c6d166aae01",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 893741352667947647,
+      "file": "strings/0c.stbl",
+      "sha256": "524fec2b83b9e9c6632533611e49d7dca68e7654074d95fad29611f3dd41dbec",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 965798946705875583,
+      "file": "strings/0d.stbl",
+      "sha256": "6257c81b9a36fe949311108eafca448091fca97e2fd26ae39d59462699948128",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1037856540743803519,
+      "file": "strings/0e.stbl",
+      "sha256": "620a2b85d4b4c3386a16896d4cd0044ecc87f6784265e1f8f2cf4081c94029b6",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1109914134781731455,
+      "file": "strings/0f.stbl",
+      "sha256": "2c556ac31a0cc16f8ff4a2d24d20416b03eb8ace7d0b08748b57ac77aea4174f",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1181971728819659391,
+      "file": "strings/10.stbl",
+      "sha256": "ed6ee6207d9d56506ac93cc28992d64a0a2d2e5fed2e1390f550e63764d6350f",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1254029322857587327,
+      "file": "strings/11.stbl",
+      "sha256": "98ff6ff75fad98d4a71dc425955d27c21a50661beeda9a24235189841d4a9f14",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1326086916895515263,
+      "file": "strings/12.stbl",
+      "sha256": "392b2eaccc75d7091693dbfd6076247f2c4cb83587a233449434ddd3d9c4c460",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1398144510933443199,
+      "file": "strings/13.stbl",
+      "sha256": "22338d04c48628030e309e67d0c19aa2cf147bb72ab430bded6ac0c1a8001769",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1470202104971371135,
+      "file": "strings/14.stbl",
+      "sha256": "0d83378cd2827dc6d414cdaf52e5e9bc483bb2cf46a294de1e0e54ea1027783b",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1542259699009299071,
+      "file": "strings/15.stbl",
+      "sha256": "b3758d25ec7f3fe79ae909626d66f8e3560cde7926d7572e8fe97c4cd7b17117",
+      "added": 37,
+      "preserved": 1321
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1614317293047227007,
+      "file": "strings/16.stbl",
+      "sha256": "637361576971194a3beeb140b50373350aa39192cfc78e2db9ff0e62d7af1fe3",
+      "added": 37,
+      "preserved": 1321
+    }
+  ],
+  "action_extension": {
+    "version": "0.32.0",
+    "original_tgi": "54544173:7F9EACC0:0000000000000001",
+    "resource_sha256": "f8a19c6bc487e462fad0568f174ff111a22f961e81616ae95fb2842871b9d2be",
+    "original_indexes": [
+      5,
+      6
+    ],
+    "original_locales": 22,
+    "authored_locales": [
+      "el-GR"
+    ],
+    "authored_greek": {
+      "Ajustar precio para este tipo de artículo": "Ορισμός τιμής για αυτόν τον τύπο αντικειμένου",
+      "Mostrar objeto": "Παρουσίαση αντικειμένου"
+    },
+    "new_messages": 2,
+    "previous_messages_preserved": 1061,
+    "previous_stage_rows_preserved": 31188,
+    "added_rows_per_locale": 2,
+    "total_added_rows_per_locale": 37
+  },
+  "numeric_key_generation_before_action_extension": {
+    "algorithm": "0.30.3 numeric ordinal key tree",
+    "helper_prefix_sha256": "7db924be8fc719ac1c9ae87cba6017ee8105129744d5856b4856bc4bb6941990",
+    "before_sha256": "f899d8b14278423be00e0ee265cbd2133192e8967e3403d801fbd05efa51c99c",
+    "after_sha256": "466af1b6c4513192230cc48b233163eb9c66bc029d1837333936966fc582d7f8"
+  },
+  "numeric_key_generation_before_refund_alias": {
+    "algorithm": "0.30.3 numeric ordinal key tree",
+    "helper_prefix_sha256": "7db924be8fc719ac1c9ae87cba6017ee8105129744d5856b4856bc4bb6941990",
+    "before_sha256": "466af1b6c4513192230cc48b233163eb9c66bc029d1837333936966fc582d7f8",
+    "after_sha256": "f3d1cec8a5cad83ac3017d4b9a0203deee4a78f6d4e03cbbe63de8525198bfb9"
+  },
+  "refund_utf8_alias": {
+    "source": "Devolución de compra abandonada",
+    "existing_message_id": "63319D9FB686FB8B",
+    "locales_reused": 23,
+    "new_messages": 0,
+    "new_stbl_rows": 0
+  }
+}

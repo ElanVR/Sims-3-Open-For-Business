@@ -1,0 +1,392 @@
+{
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 424198906293870538,
+      "name": "a_elanvrOFB_clothingReturn_x",
+      "file": "a_elanvrOFB_clothingReturn_x.clip",
+      "sha256": "e42a60622b85a8a78c3556e8511faa7d7ad125882dcc669e1c98dcf166d3e562"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7187896160316177692,
+      "name": "a2o_elanvrOFB_clothingReturn_parcel",
+      "file": "a2o_elanvrOFB_clothingReturn_parcel.clip",
+      "sha256": "c4a0925fd48490a0ed806ecaf38c4a80f661b450a38d65d327432fed468be9d1"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 15810047236202984508,
+      "file": "ElanvrOFBClothingReturn.jazz",
+      "name": "ElanvrOFBClothingReturn",
+      "sha256": "6dbcbf90bd161cd217dc93efba3bd37e14e10fc2d4614dcd3967067d4fabbbde"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9719628537186574282,
+      "name": "c_elanvrOFB_clothingReturn_x",
+      "file": "c_elanvrOFB_clothingReturn_x.clip",
+      "sha256": "5e05aa8f8cc3f23f84b548e51b9bf3245d5247ac2d20bd1106b9f8145610f260"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16195095415057169692,
+      "name": "c2o_elanvrOFB_clothingReturn_parcel",
+      "file": "c2o_elanvrOFB_clothingReturn_parcel.clip",
+      "sha256": "c7280e071020164f0d9958b1fc10bcc7d7390cbabfbaf35d187611b961b8c3a9"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 4567121191354796534,
+      "file": "ElanvrOFBClothingReturnChild.jazz",
+      "name": "ElanvrOFBClothingReturnChild",
+      "sha256": "8bdc82ab15c69f193d85c7928e877042da3ff115f8fc6aef17cac0af0398b726"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6204276419342473149,
+      "file": "a_elanvrOFB_cas_lookMirror_casualLook_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_casualLook_x",
+      "sha256": "0b09d67937ef78dbaa278565b39bd7cb1abc3ef0b15e93e8e0300c242c61d17f"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4566122407116766508,
+      "file": "a_elanvrOFB_cas_lookMirror_pickTeeth_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_pickTeeth_x",
+      "sha256": "8801f8b1bcf64ec23ce0946861be9ffac0449030a3295555164cf8e37452f67c"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7703636921767645451,
+      "file": "a_elanvrOFB_cas_lookMirror_twistLook_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_twistLook_x",
+      "sha256": "4c07bbd3bdf2564525698e2824c17d14cb09451f8ecdb0aadae9ae6bc3e96359"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 11941253443459040463,
+      "file": "ElanvrOFBClothingMirror.jazz",
+      "name": "ElanvrOFBClothingMirror",
+      "sha256": "cdaa259b8ca5041ca2fd0bc06ffd2f41b01589912d89bfd89d8d42188043c98f"
+    }
+  ],
+  "clips": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 424198906293870538,
+      "name": "a_elanvrOFB_clothingReturn_x",
+      "file": "a_elanvrOFB_clothingReturn_x.clip",
+      "sha256": "e42a60622b85a8a78c3556e8511faa7d7ad125882dcc669e1c98dcf166d3e562",
+      "source": "3b03db35652feb6a54c5459d888bcb1e1284a7c8b755454e8d946d3ff9d6e2f7",
+      "reverse": true,
+      "frames": 53,
+      "duration_seconds": 1.7333334237337112
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7187896160316177692,
+      "name": "a2o_elanvrOFB_clothingReturn_parcel",
+      "file": "a2o_elanvrOFB_clothingReturn_parcel.clip",
+      "sha256": "c4a0925fd48490a0ed806ecaf38c4a80f661b450a38d65d327432fed468be9d1",
+      "source": "372bd8661bb3e0ba2c86d6d165b3bb8d0c0ea0818658d6b35fc2fb010c595ac3",
+      "reverse": true,
+      "frames": 53,
+      "duration_seconds": 1.7333334237337112
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9719628537186574282,
+      "name": "c_elanvrOFB_clothingReturn_x",
+      "file": "c_elanvrOFB_clothingReturn_x.clip",
+      "sha256": "5e05aa8f8cc3f23f84b548e51b9bf3245d5247ac2d20bd1106b9f8145610f260",
+      "source": "fb7e451c42cb09f1f02337d977251cd7cb897ac662534a072555f7fcaf22646b",
+      "reverse": true,
+      "frames": 54,
+      "duration_seconds": 1.7666667588055134
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16195095415057169692,
+      "name": "c2o_elanvrOFB_clothingReturn_parcel",
+      "file": "c2o_elanvrOFB_clothingReturn_parcel.clip",
+      "sha256": "c7280e071020164f0d9958b1fc10bcc7d7390cbabfbaf35d187611b961b8c3a9",
+      "source": "25b2ed19977449b33af78dad20bea3fae5f052aa369bda1e2bc354aefc79577b",
+      "reverse": true,
+      "frames": 54,
+      "duration_seconds": 1.7666667588055134
+    },
+    {
+      "source": "a-cas-lookMirror-casualLook",
+      "duration_ms": 2316,
+      "frames": 71,
+      "deferred_ik": [],
+      "max_foot_error_m": 8.906212913792458e-16,
+      "max_hand_error_m": 5.721958498152797e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2ClothingMirror0190",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 74,
+          "text": "sound_name=vox_cas_mirror_casualA\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6204276419342473149,
+      "file": "a_elanvrOFB_cas_lookMirror_casualLook_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_casualLook_x",
+      "sha256": "0b09d67937ef78dbaa278565b39bd7cb1abc3ef0b15e93e8e0300c242c61d17f",
+      "phase_end_event": 49000,
+      "phase_end_seconds": 2.3333334550261497
+    },
+    {
+      "source": "a-cas-lookMirror-pickTeeth",
+      "duration_ms": 3300,
+      "frames": 100,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.835728851042836e-16,
+      "max_hand_error_m": 0.0451079980858403,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2ClothingMirror0190",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 73,
+          "text": "sound_name=vox_cas_mirror_teethA\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4566122407116766508,
+      "file": "a_elanvrOFB_cas_lookMirror_pickTeeth_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_pickTeeth_x",
+      "sha256": "8801f8b1bcf64ec23ce0946861be9ffac0449030a3295555164cf8e37452f67c",
+      "phase_end_event": 49000,
+      "phase_end_seconds": 3.300000172108412
+    },
+    {
+      "source": "a-cas-lookMirror-twistLook",
+      "duration_ms": 2175,
+      "frames": 67,
+      "deferred_ik": [],
+      "max_foot_error_m": 5.692034558574648e-16,
+      "max_hand_error_m": 5.782226546457897e-16,
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "2b044cabf845d5f4ad7f4484a26d81f3d85c04856a11bb320588d5f9619453d2ClothingMirror0190",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 73,
+          "text": "sound_name=vox_cas_mirror_twistA\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7703636921767645451,
+      "file": "a_elanvrOFB_cas_lookMirror_twistLook_x.clip",
+      "name": "a_elanvrOFB_cas_lookMirror_twistLook_x",
+      "sha256": "4c07bbd3bdf2564525698e2824c17d14cb09451f8ecdb0aadae9ae6bc3e96359",
+      "phase_end_event": 49000,
+      "phase_end_seconds": 2.200000114738941
+    }
+  ],
+  "graphs": [
+    {
+      "name": "ElanvrOFBClothingReturn",
+      "instance": 15810047236202984508,
+      "actors": [
+        "x",
+        "rack",
+        "parcel"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "PutBack"
+        ],
+        "PutBack": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "PutBack": {
+          "x": "a_elanvrOFB_clothingReturn_x",
+          "parcel": "a2o_elanvrOFB_clothingReturn_parcel"
+        },
+        "Exit": {}
+      },
+      "duration_seconds": {
+        "PutBack": 1.7333334237337112
+      }
+    },
+    {
+      "name": "ElanvrOFBClothingReturnChild",
+      "instance": 4567121191354796534,
+      "actors": [
+        "x",
+        "rack",
+        "parcel"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "PutBack"
+        ],
+        "PutBack": [
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "PutBack": {
+          "x": "c_elanvrOFB_clothingReturn_x",
+          "parcel": "c2o_elanvrOFB_clothingReturn_parcel"
+        },
+        "Exit": {}
+      },
+      "duration_seconds": {
+        "PutBack": 1.7666667588055134
+      }
+    },
+    {
+      "name": "ElanvrOFBClothingMirror",
+      "instance": 11941253443459040463,
+      "actors": [
+        "x"
+      ],
+      "controlling_actor": "x",
+      "state_machine_policy": "Native unilateral actor: one phase request schedules all Sim/object roots",
+      "play_flags": {
+        "sim": 5,
+        "object": 8197
+      },
+      "state_flags": {
+        "Enter": 259,
+        "Exit": 261,
+        "phase": 257
+      },
+      "automatic_loop_states": [],
+      "transitions": {
+        "Enter": [
+          "Casual",
+          "Teeth",
+          "Twist"
+        ],
+        "Casual": [
+          "Teeth",
+          "Twist",
+          "Exit"
+        ],
+        "Teeth": [
+          "Casual",
+          "Twist",
+          "Exit"
+        ],
+        "Twist": [
+          "Casual",
+          "Teeth",
+          "Exit"
+        ],
+        "Exit": []
+      },
+      "states": {
+        "Enter": {},
+        "Exit": {},
+        "Casual": {
+          "x": "a_elanvrOFB_cas_lookMirror_casualLook_x"
+        },
+        "Teeth": {
+          "x": "a_elanvrOFB_cas_lookMirror_pickTeeth_x"
+        },
+        "Twist": {
+          "x": "a_elanvrOFB_cas_lookMirror_twistLook_x"
+        }
+      },
+      "duration_seconds": {
+        "Casual": 2.316,
+        "Teeth": 3.3,
+        "Twist": 2.175
+      }
+    }
+  ],
+  "original_mirror_sources": [
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Sims00.package",
+      "name": "a-cas-lookMirror-casualLook_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C8D8ECC3FF1338FE"
+      ],
+      "size": 9945,
+      "sha256": "cdb71b8d4b684bd7ad818f313de8bb640df5beb34b618adac1285d9f690159d7"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Sims00.package",
+      "name": "a-cas-lookMirror-pickTeeth_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C6024818FF9942B5"
+      ],
+      "size": 17491,
+      "sha256": "4cd327da8a30a8c7919de590cb936a5b7dabc595da7edcf5a835b8aa588e34a3"
+    },
+    {
+      "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\Base\\TSData\\Res\\Sims3D\\Sims00.package",
+      "name": "a-cas-lookMirror-twistLook_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7D501DD0FFB7A0AF"
+      ],
+      "size": 12749,
+      "sha256": "1966043884b1a7f5b5e73a0db5b905083148744442526116c79a46960eb4b8a0"
+    }
+  ],
+  "native_game_executed": false
+}

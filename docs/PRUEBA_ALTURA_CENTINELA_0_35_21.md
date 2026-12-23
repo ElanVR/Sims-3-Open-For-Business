@@ -1,0 +1,19 @@
+# Prueba de altura del Centinela — 0.35.21
+
+Prototipo autorizado por el usuario, limitado al robot 16. La reserva exacta es 0.35.20, SHA256 52be5ce61d0b1e87222ef3291c91093be8e56dce789fa42944c0da6f072dd576. RoboÑam y los dos terrestres conservan sus perfiles anteriores. La prueba inicial debe hacerse sin guardar, para poder restaurar el paquete completo anterior.
+
+Se mantiene un solo WorkbenchRobotBody visible, con el modelo, materiales, ranuras, Steering, hilo y navegación originales. No se crean actores auxiliares ni Sims y no se modifica LocomotionConfig. El nuevo hueso privado OFB_sentry_hover_lift se añade al final del rig del Centinela, entre transformBone y OFB_attachment. Los 19 índices anteriores se conservan. El hueso no aparece en ninguna pista de animación y tiene una elevación de 1.310240507 m.
+
+La elevación se deriva del propio clip original: el cuerpo tiene altura 0.054477494 m en bind y 1.364717996 m en LoopWalk. La nueva pose bind conserva esa altura de vuelo aunque una animación de locomoción sustituya las pistas anteriores. Para que los clips originales no dupliquen la elevación, se resta exactamente ese valor a la traslación Y de OFB_attachment en las diez fases originales, incluida la pose estacionaria. Su composición final conserva exactamente las posiciones y rotaciones de todos los huesos originales en los 358 fotogramas comprobados.
+
+La reexportación general alteraba mínimamente algunas rotaciones cuantizadas. El constructor definitivo conserva los bloques de fotogramas de todas las curvas ajenas y el diccionario de floats anterior; solo reconstruye la curva vertical de compensación con datos indexados. Se conservan los eventos, actores, duración y frecuencia. El grafo privado cambia exclusivamente su identidad y referencias a clips; conserva prioridades normales 10000, transiciones, HoldPose, loops y mezclas. Un lector independiente de JAZZ comprueba 37 bloques.
+
+La inicialización del Centinela aplica el rig privado antes de adquirir la escena, mientras el modelo está oculto de forma transitoria. La pose original se presenta antes de revelarlo. Al liberar la escena se restaura el rig original después de disponer el driver; se evita restaurar por encima de una escena sucesora. Se mantienen la recuperación espacial y de Construir/Comprar de 0.35.20.
+
+Con ofbdebug on se registra SENTRY_LIFT_RIG, la altura mundial relativa de ContainmentSlot_0 —la ranura de efecto que sigue al cuerpo del Centinela— y los nombres/prioridades de sus clips activos. Los handles nativos de esa consulta se liberan mediante Dispose. El observador no se ejecuta para los otros robots ni con debug apagado.
+
+Validación: 15465 comprobaciones de recursos, 358 fotogramas con error de posición y rotación 0, dos controles negativos de altura, 22 casos de selección/restauración/diagnóstico, cinco controles negativos de código y 118 comprobaciones de IL. Se repiten la recuperación0.35.20, las pruebas dirigidas, las 9 comprobaciones de regresión de robots y las 59 suites. Estas pruebas no ejecutan la locomoción ni el render de TS3.
+
+Incógnita nativa: Walk usa un controlador humano. Puede sustituir el rig o recomponer la pose de una forma que no conserve esta rama. Esta entrega no afirma resuelto ese contrato ni introduce los cuatro controles MOAC como supuesto sustituto de un perfil de locomoción. La prueba en juego debe contrastar despegue, movimiento, giro, parada, intervención, regreso, apagado y cambio de modo. El Centinela solo sale si detecta una acción elegible; ausencia de amenaza no demuestra un fallo de navegación. Si pierde movimiento, visibilidad o altura, se retira la prueba y se restaura 0.35.20.
+
+El paquete añade 12 recursos privados: un RIG, diez CLIP y un JAZZ. Los 6995 recursos anteriores que no son S3SA se preservan byte a byte. No hay traducciones nuevas ni cambios en la partida. La instalación verifica hashes y exige TS3 cerrado.

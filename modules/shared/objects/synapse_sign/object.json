@@ -1,0 +1,92 @@
+{
+  "label": "SynapseSign",
+  "folder": "modules/shared/objects/synapse_sign",
+  "business": "shared",
+  "script_class": "SynapseSign",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:0AD95C235B77B4F8",
+      "category": "textures/specular",
+      "sha256": "ca99d9e03ef4d0a2523915f1d4ad3759985923753af9dcb148193ecd992629ae",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_0AD95C235B77B4F8.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:61D1F28A56F10FA2",
+      "category": "textures/diffuse",
+      "sha256": "6cd2fe781ba2d1eb2f3539e9e9cfb9418588c385076e6bbf91a8b988258e956c",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.dds"
+    },
+    {
+      "tgi": "01661233:18000001:9F0378F0EC3F384C",
+      "category": "models/render",
+      "sha256": "5b72c549d67a91301e43eab3c9f67406393710fe7324d6038692bf2f55c65320",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSign.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:9F0378F0EC3F384C",
+      "category": "models/render",
+      "sha256": "84e21365832ed50f754eb918e24b019bd096f798afa8f0108490090d224ba00a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSign.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:F0DD5A40126BC0A7",
+      "category": "catalog/bindings",
+      "sha256": "cb392089ab1dbc3525e832eb2f79ebf3fa5539ff3db60a17d7c425bf4f379841",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:B3C46F22AD726566",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:F0DD5A40126BC0A8",
+      "category": "catalog/definitions",
+      "sha256": "8431662d0e0694aa04b0f3750aff00c40eb40a00f9c24c8b5d166a9cbe21309c",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SynapseSign.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:9F0378F0EC3F384C",
+      "category": "models/references",
+      "sha256": "40398a369f93bfb5bd85aa7cbac280df08cbc3d0f264f3df4f0680056820af9f",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:9F0378F0EC3F384C",
+      "category": "models/rig",
+      "sha256": "b9dc2b31c419c1851495918e3acaad2898263065ae8d59ec8911a180f7b52493",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:E5EA1F444DEEDFE8",
+      "category": "models/placement",
+      "sha256": "34638d3b7f261525596ebdceef2d4480b4959ca4167cdec918580ba413b22b9b",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:918ACB8B98E05FF2",
+      "category": "models/placement",
+      "sha256": "e9b1f7e5b50b61b40dfc8fc4ab16c9655cca60c1e168242d2832319f70367b5d",
+      "package_source": "resources/generated/retail/commercial_objects/SynapseSign.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "61D1F28A56F10FA2",
+      "specular_texture": "0AD95C235B77B4F8"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/shared/objects/synapse_sign/revisions/0.25.2",
+    "manifest": "modules/shared/objects/synapse_sign/revisions/0.25.2/manifest.json"
+  }
+}

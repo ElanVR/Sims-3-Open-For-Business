@@ -1,0 +1,26 @@
+"""Record the installed, native-unvalidated Sentry-only prototype."""
+from pathlib import Path
+import json,hashlib,shutil,sys
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT));import project
+S=Path('D:/TS3_Modding_Build/OFB/sentry_lift_0_35_21');R=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.35.21');C=S/'checkpoint'
+def read(p):return json.loads(p.read_text(encoding='utf8'))
+def write(p,d):p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ i=read(S/'installation.json');m=read(R/'Elanvr_OpenForBusiness_TS3.manifest.json');assert i['installed_sha256']==m['package_sha256'] and i['game_was_closed'] and not i['saves_changed']
+ p=ROOT/'.project/current_release.json';d=read(p);d.update(version='0.35.21',candidate=True,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),sha256=m['package_sha256'],asset_manifest=str(R/'Elanvr_OpenForBusiness_TS3.manifest.json'),assembly_version='0.35.21.0',installation=i,in_game_tested=False,robot_experimental_visual_enabled=False,sentry_lift_experiment=True,robot_presentation_status='03521 single-object Sentry private lift bone and compensated original clips; native verification pending',robot_navigation_status='03520 spatial/mode corrections preserved; native Walk unchanged',sentry_lift_report=str(S/'asset_verification.json'),sentry_profile_report=str(S/'profile_verification.json'),robot_task_evidence=str(S/'controller_verification.json'),robot_regression_report=str(S/'regression.json'),robot_rollback_package=m['base'],robot_rollback_sha256=m['base_sha256']);write(p,d)
+ p=ROOT/'README.md';lines=p.read_text(encoding='utf8').splitlines();idx=next(n for n,l in enumerate(lines)if l.startswith('Entrega actual:'));lines[idx]='Entrega actual: **0.35.21 candidata instalada**, [prueba de altura del Centinela](docs/PRUEBA_ALTURA_CENTINELA_0_35_21.md). Solo Centinela (16): un hueso de elevación privado y clips compensados dentro del mismo objeto. Se comprobaron 358 fotogramas (15465 comprobaciones, error 0), 22 casos de ciclo de vida y 118 comprobaciones de IL. Mantiene otros robots y recuperación 0.35.20. Las 59 suites y 9 pruebas de regresión de robots y pruebas dirigidas PASS. Añade 12 recursos privados; 6995 anteriores idénticos. Altura, visibilidad y movimiento nativos pendientes; probar sin guardar y conservar 0.35.20.';p.write_text('\n'.join(lines)+'\n',encoding='utf8')
+ p=ROOT/'AGENTS.md';s=p.read_text(encoding='utf8');bullet='- 0.35.21 prototipo autorizado SOLO Centinela 16: mismo WorkbenchRobotBody visible; sin hijo/Sim/SetPosition periódico/LocomotionConfig/High. WorkbenchSentryHover aplica rig privado 1584779380403907447 y grafo ElanvrOFB03521SentryLift; al disponer el driver restaura rig original si no hay sucesor. OFB_sentry_hover_lift añadido al final entre transformBone/OFB_attachment, Y 1.310240507 m; 19 índices previos intactos. Diez clips restan ese Y de OFB_attachment para mantener 358 frames exactos (15465 checks, error 0). No reexportar curvas ajenas: conservar sus bytes; s3py reencuantizaba rotaciones. Nuevo payload canónico con curva POSITION indexada y floats previos intactos; wrapper conserva eventos. 12 recursos nuevos privados; 6995 previos idénticos, 7008 total y 275 fuentes. 22 casos, 5 negativos, 118 IL, 48 de recuperación, 122 dirigidos, 9 gates y 59 suites no prueban render ni que Walk conserve el rig. Trazas bodyFxHeight+clips/prioridad y Dispose handles, solo debug 16. Probar sin guardar; respaldo 20. No aplicar a 17 hasta confirmación nativa. Ver docs/PRUEBA_ALTURA_CENTINELA_0_35_21.md.\n\n';p.write_text(s.replace('# Trabajo en este proyecto\n\n','# Trabajo en este proyecto\n\n'+bullet,1),encoding='utf8')
+ sources={}
+ for row in project.current_sources():
+  n=row['new'];assert sha(ROOT/n)==m['production_source_hashes'][n]==sha(C/'sources'/n);sources[n]=sha(ROOT/n)
+ files=['AGENTS.md','README.md','.project/current_release.json','.project/current_sources.json','docs/PRUEBA_ALTURA_CENTINELA_0_35_21.md','build/Elanvr_OpenForBusiness.dll','build/compile_manifest.json','build/ticket_0_21_2_stamp.json','build/ticket_0_21_2_tests.json',*[str(p.relative_to(ROOT))for p in (ROOT/'tools').glob('*03521*')],*[str(p.relative_to(ROOT))for p in (ROOT/'tests').glob('*03521*')]];extra={}
+ for n in files:
+  dest=C/n;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(ROOT/n,dest);extra[n]=sha(dest)
+ for n in ['assets_manifest.json','asset_verification.json','profile_verification.json','recovery_verification.json','controller_verification.json','regression.json','installation.json','frozen_inputs.json']:
+  shutil.copy2(S/n,C/n);shutil.copy2(S/n,R/n)
+ shutil.copy2(ROOT/'docs/PRUEBA_ALTURA_CENTINELA_0_35_21.md',R/'PRUEBA_Y_REVERSION.md')
+ write(C/'checkpoint.json',dict(version='0.35.21',sources=sources,files=extra,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),package_sha256=m['package_sha256'],native_game_executed=False))
+ write(Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/checkpoints/current_development.json'),dict(version='0.35.21',checkpoint=str(C),installed_package=i['installed_package'],sha256=i['installed_sha256']))
+ print('Installed Sentry prototype recorded; 275 packaged source hashes match checkpoint.')
+if __name__=='__main__':main()

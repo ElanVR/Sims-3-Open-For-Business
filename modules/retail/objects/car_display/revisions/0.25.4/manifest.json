@@ -1,0 +1,17 @@
+{
+  "version": "0.25.4",
+  "role": "dense_rotation",
+  "inherits": {
+    "version": "0.25.3",
+    "folder": "modules/retail/objects/car_display/revisions/0.25.3",
+    "manifest": "modules/retail/objects/car_display/revisions/0.25.3/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "6B20C4F3:00000000:779A9E6F6DC4FA91",
+      "file": "assets/CarDisplayRotation.clip",
+      "sha256": "0475cbe229d0c012c4c421a9854785ad3e1fa94410d0c7f16d1c22c4ec27c485"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

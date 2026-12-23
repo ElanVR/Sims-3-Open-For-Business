@@ -1,0 +1,92 @@
+s3pi.GenericRCOLResource.RSLT
+Tag : System.String
+ResourceType : System.UInt32
+Version : System.UInt32
+Routes : s3pi.GenericRCOLResource.RSLT+PartList
+RouteOffsets : s3pi.GenericRCOLResource.RSLT+SlotOffsetList
+Containers : s3pi.GenericRCOLResource.RSLT+SlottedPartList
+ContainerOffsets : s3pi.GenericRCOLResource.RSLT+SlotOffsetList
+Effects : s3pi.GenericRCOLResource.RSLT+PartList
+EffectOffsets : s3pi.GenericRCOLResource.RSLT+SlotOffsetList
+InverseKineticsTargets : s3pi.GenericRCOLResource.RSLT+PartList
+InverseKineticsTargetOffsets : s3pi.GenericRCOLResource.RSLT+SlotOffsetList
+Cones : s3pi.GenericRCOLResource.RSLT+ConePartList
+ConeOffsets : s3pi.GenericRCOLResource.RSLT+SlotOffsetList
+Value : System.String
+ParentTGIBlocks : s3pi.Interfaces.DependentList`1[[s3pi.Interfaces.TGIBlock, s3pi.Interfaces, Version=1705.20.1719.31187, Culture=neutral, PublicKeyToken=null]]
+ContentFields : System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+RecommendedApiVersion : System.Int32
+Stream : System.IO.Stream
+AsBytes : System.Byte[]
+Data : System.IO.BinaryReader
+RequestedApiVersion : System.Int32
+Item : s3pi.Interfaces.TypedValue
+Version: 0x00000004
+--- PartList: Routes (0x1) ---
+--- Routes[0] ---
+   SlotName: 0x98A7748D
+   BoneName: 0x5D2145D9
+   X: Rot1: -1; Rot2: 0; Rot3: 0; Pos: 0
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 0
+   Z: Rot1: 0; Rot2: 0; Rot3: -1; Pos: 0.905152
+---
+--- SlotOffsetList: RouteOffsets (0x0) ---
+---
+--- SlottedPartList: Containers (0x6) ---
+--- Containers[0] ---
+   SlotName: 0xA820F8A6
+   BoneName: 0x5F7482EA
+   SlotPlacementFlags: 0x20080008 (Small, Decorative, FullRotation)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: 0.816057
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: 0.157093
+--- Containers[1] ---
+   SlotName: 0xA820F8A7
+   BoneName: 0xC53FA25A
+   SlotPlacementFlags: 0x20080008 (Small, Decorative, FullRotation)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: -0.002195
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29048
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: -0.363519
+--- Containers[2] ---
+   SlotName: 0xA820F8A4
+   BoneName: 0xB63434A5
+   SlotPlacementFlags: 0x00000001 (None)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: -0.003563
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29048
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: 0.062466
+--- Containers[3] ---
+   SlotName: 0xA820F8A5
+   BoneName: 0x775D2118
+   SlotPlacementFlags: 0x20080008 (Small, Decorative, FullRotation)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: -0.846964
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29048
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: 0.149409
+--- Containers[4] ---
+   SlotName: 0xA820F8A2
+   BoneName: 0x7C873D87
+   SlotPlacementFlags: 0x20080038 (Small, Medium, Large, Decorative, FullRotation)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: 0.518654
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29048
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: -0.135598
+--- Containers[5] ---
+   SlotName: 0xA820F8A3
+   BoneName: 0xF29CD40A
+   SlotPlacementFlags: 0x20080038 (Small, Medium, Large, Decorative, FullRotation)
+   X: Rot1: 1; Rot2: 0; Rot3: 0; Pos: -0.444209
+   Y: Rot1: 0; Rot2: 1; Rot3: 0; Pos: 1.29048
+   Z: Rot1: 0; Rot2: 0; Rot3: 1; Pos: -0.110052
+---
+--- SlotOffsetList: ContainerOffsets (0x0) ---
+---
+--- PartList: Effects (0x0) ---
+---
+--- SlotOffsetList: EffectOffsets (0x0) ---
+---
+--- PartList: InverseKineticsTargets (0x0) ---
+---
+--- SlotOffsetList: InverseKineticsTargetOffsets (0x0) ---
+---
+--- ConePartList: Cones (0x0) ---
+---
+--- SlotOffsetList: ConeOffsets (0x0) ---
+---

@@ -1,0 +1,29 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 17440887879482377996,
+      "file": "CarDisplay.rig",
+      "sha256": "bb0c4b316085061d7b138e4d391356e25ed9a3846a565010458226cbcf093a3c",
+      "previous_sha256": "1e02c82a28e97694ef0647d9b1535c5028a24165c061072cc570799b7d13aa9c"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 4347980739909343144,
+      "file": "CarDisplay.rslt",
+      "sha256": "d611e08e42b7b68bf19afa05a895a445d759cc9306ada01b7165203bc6fefd9c",
+      "previous_sha256": "87c4acced62423e8a98ab3cea27ce6a78f1e7817e6c2827bd4c85485744961dd"
+    }
+  ],
+  "height": 0.7395636439323425,
+  "original_ts2_car_origin_height": 0.711,
+  "source_deck_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\commercial_objects\\assets\\AC4F8687_1C0532FA_5E56CC75FFE13960.bin",
+  "source_deck_sha256": "0185d74735cc9e47f060e087fd2c88e3e4d8d76d0cd53880d8670dc4868e3872",
+  "native_parking_slot_flags": 524296,
+  "parent_bone": "turntable_rot",
+  "vehicle_bone": "_ctnm_0_",
+  "old_visuals_unchanged": true,
+  "in_game_tested": false
+}

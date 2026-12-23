@@ -1,0 +1,597 @@
+[
+  {
+    "key": [
+      62178845,
+      402653184,
+      15853098749628833221
+    ],
+    "file": "03B4C61D_18000000_DC018551C8D0DDC5.bin",
+    "bytes": 116
+  },
+  {
+    "key": [
+      23466547,
+      402653185,
+      416346094
+    ],
+    "file": "01661233_18000001_0000000018D0EFEE.bin",
+    "bytes": 8092,
+    "rcol": {
+      "refs": [
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 416346094
+        },
+        {
+          "type": 30478132,
+          "group": 402718720,
+          "instance": 416346094
+        },
+        {
+          "type": 30478132,
+          "group": 402718721,
+          "instance": 416346094
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949500
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949483
+        }
+      ],
+      "chunks": [
+        {
+          "key": {
+            "type": 23466547,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "MODL",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30478132,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "MLOD",
+          "refs": [],
+          "meshes": [
+            {
+              "vertices": 206,
+              "faces": 146,
+              "material": "0x00000000 (0x01 (Private))",
+              "vrtf": "0x00000001 (0x01 (Private))",
+              "vbuf": "0x00000002 (0x01 (Private))",
+              "ibuf": "0x00000003 (0x01 (Private))"
+            }
+          ]
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 402653184,
+            "instance": 4852594842973672238
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467875,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "VRTF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467835,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "VBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467855,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "IBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467947,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "SKIN",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "*",
+          "refs": [],
+          "meshes": []
+        }
+      ]
+    }
+  },
+  {
+    "key": [
+      3548561239,
+      402653184,
+      4852594842973672238
+    ],
+    "file": "D382BF57_18000000_4357E14CAE56932E.bin",
+    "bytes": 125
+  },
+  {
+    "key": [
+      30478132,
+      402653184,
+      416346094
+    ],
+    "file": "01D10F34_18000000_0000000018D0EFEE.bin",
+    "bytes": 11480,
+    "rcol": {
+      "refs": [
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949500
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949483
+        }
+      ],
+      "chunks": [
+        {
+          "key": {
+            "type": 30478132,
+            "group": 402653184,
+            "instance": 416346094
+          },
+          "tag": "MLOD",
+          "refs": [],
+          "meshes": [
+            {
+              "vertices": 16,
+              "faces": 18,
+              "material": "0x00000000 (0x01 (Private))",
+              "vrtf": "(unset)",
+              "vbuf": "0x00000001 (0x01 (Private))",
+              "ibuf": "0x00000002 (0x01 (Private))"
+            },
+            {
+              "vertices": 278,
+              "faces": 210,
+              "material": "0x00000004 (0x01 (Private))",
+              "vrtf": "0x00000005 (0x01 (Private))",
+              "vbuf": "0x00000006 (0x01 (Private))",
+              "ibuf": "0x00000007 (0x01 (Private))"
+            }
+          ]
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 402653184,
+            "instance": 62143606157670321
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268107,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "VBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268111,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "IBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 402653184,
+            "instance": 4852594842973672238
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467875,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "VRTF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467835,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "VBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467855,
+            "group": 402653185,
+            "instance": 416346094
+          },
+          "tag": "IBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467947,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "SKIN",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "*",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "*",
+          "refs": [],
+          "meshes": []
+        }
+      ]
+    }
+  },
+  {
+    "key": [
+      30478132,
+      402718720,
+      416346094
+    ],
+    "file": "01D10F34_18010000_0000000018D0EFEE.bin",
+    "bytes": 3048,
+    "rcol": {
+      "refs": [
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949500
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949483
+        }
+      ],
+      "chunks": [
+        {
+          "key": {
+            "type": 30478132,
+            "group": 402718720,
+            "instance": 416346094
+          },
+          "tag": "MLOD",
+          "refs": [],
+          "meshes": [
+            {
+              "vertices": 114,
+              "faces": 210,
+              "material": "0x00000000 (0x01 (Private))",
+              "vrtf": "(unset)",
+              "vbuf": "0x00000001 (0x01 (Private))",
+              "ibuf": "0x00000002 (0x01 (Private))"
+            }
+          ]
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 402653184,
+            "instance": 14367905667562693297
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268107,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "VBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268111,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "IBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467947,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "SKIN",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "*",
+          "refs": [],
+          "meshes": []
+        }
+      ]
+    }
+  },
+  {
+    "key": [
+      30478132,
+      402718721,
+      416346094
+    ],
+    "file": "01D10F34_18010001_0000000018D0EFEE.bin",
+    "bytes": 2264,
+    "rcol": {
+      "refs": [
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10627494433012198444
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949500
+        },
+        {
+          "type": 11720834,
+          "group": 402653184,
+          "instance": 12727752590179949483
+        }
+      ],
+      "chunks": [
+        {
+          "key": {
+            "type": 30478132,
+            "group": 402718721,
+            "instance": 416346094
+          },
+          "tag": "MLOD",
+          "refs": [],
+          "meshes": [
+            {
+              "vertices": 84,
+              "faces": 146,
+              "material": "0x00000000 (0x01 (Private))",
+              "vrtf": "(unset)",
+              "vbuf": "0x00000001 (0x01 (Private))",
+              "ibuf": "0x00000002 (0x01 (Private))"
+            }
+          ]
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 402653184,
+            "instance": 14367905667562693297
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268107,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "VBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 36268111,
+            "group": 402653186,
+            "instance": 416346094
+          },
+          "tag": "IBUF",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467947,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "SKIN",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 30467933,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "MATD",
+          "refs": [],
+          "meshes": []
+        },
+        {
+          "key": {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          "tag": "*",
+          "refs": [],
+          "meshes": []
+        }
+      ]
+    }
+  },
+  {
+    "key": [
+      11720834,
+      402653184,
+      12727752590179949500
+    ],
+    "file": "00B2D882_18000000_B0A20F8BD6BBDBBC.bin",
+    "bytes": 87528
+  },
+  {
+    "key": [
+      11720834,
+      402653184,
+      12727752590179949483
+    ],
+    "file": "00B2D882_18000000_B0A20F8BD6BBDBAB.bin",
+    "bytes": 87528
+  }
+]

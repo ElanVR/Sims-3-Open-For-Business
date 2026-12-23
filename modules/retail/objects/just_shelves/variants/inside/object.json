@@ -1,0 +1,150 @@
+{
+  "label": "JustShelvesInside",
+  "folder": "modules/retail/objects/just_shelves/variants/inside",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:0EC13BDE62E666F9",
+      "category": "textures/diffuse",
+      "sha256": "8c2b595985d79ce1084b6fe4b9a3925f7a9b355a2aaa6d0c563688c770924c96",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesOutside.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:2505B442625D9CA9",
+      "category": "textures/diffuse",
+      "sha256": "f175287192444b554aa52a4b0f6f135794263a58141ea19ca759941f5a39ec46",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesOutside.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:383E7BEB91C72286",
+      "category": "textures/diffuse",
+      "sha256": "dceff8f53a53374d9733f8c524744b1a979e1d704b62c1fbc1909e63104543da",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesOutside.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:6E74E3C4CA002B82",
+      "category": "textures/diffuse",
+      "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4",
+      "package_source": "resources/generated/retail/shop_fixtures/JustShelvesOutside.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:EA935052C9FD9B08",
+      "category": "textures/diffuse",
+      "sha256": "0d2bf2d241b944da082d52f9c768e776d49497448d36174ac9871667499d75e6",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesOutside.swatch4.dds"
+    },
+    {
+      "tgi": "01661233:18000001:79944DAA7CF0272C",
+      "category": "models/render",
+      "sha256": "d72d35251f3e6fc67abd600cd07bef2f2fbf94e1a79bd712ce339796a5c25117",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/JustShelvesInside.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:79944DAA7CF0272C",
+      "category": "models/render",
+      "sha256": "1d486b61c947e1078a41bf5a800c30b3e8533113e3cffa8664ce10b6305d7c6e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/JustShelvesInside.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:D819D1FC3B5DF807",
+      "category": "catalog/bindings",
+      "sha256": "615fc49fa9b7d92499413b6e21041bb27214eafd50a38251fecc47f7e93935fa",
+      "package_source": "resources/generated/retail/shop_fixtures/JustShelvesInside.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:8BFE25050827F35E",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:D819D1FC3B5DF808",
+      "category": "catalog/definitions",
+      "sha256": "7adc950ca27165a213c6b2324f77bed13bc048ca7bc1bf7dfc68a40e86b109df",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/JustShelvesInside.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:79944DAA7CF0272C",
+      "category": "models/references",
+      "sha256": "25a2729f48240237262e98656975bbd9ed5c9f053eaa9db4fb9357ced10416a0",
+      "package_source": "resources/generated/retail/shop_fixtures/JustShelvesInside.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:79944DAA7CF0272C",
+      "category": "models/rig",
+      "sha256": "551f590a2c6aea1f725241f90199a9a4e33adbaa50a77eb81b1e71061f43890a",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesInside.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:C07AF3FDDE9FCEC8",
+      "category": "models/placement",
+      "sha256": "d235214aba691a3720315230ac8cf9e59d313c5f4691629514abeee3979d1a0a",
+      "package_source": "resources/generated/overlays/catalog_repairs/JustShelvesInside.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:AB21C8381F5A91D2",
+      "category": "models/placement",
+      "sha256": "be98601a80e3e0173da0d92220e0993fe00f65a1312eab70ebbbe6a8821cc304",
+      "package_source": "resources/generated/retail/shop_fixtures/JustShelvesInside.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "6E74E3C4CA002B82",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displayshelfintl_surface_black"
+      },
+      "diffuse_texture": "383E7BEB91C72286",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displayshelfintl_surface_primaryblue"
+      },
+      "diffuse_texture": "2505B442625D9CA9",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displayshelfintl_surface_primaryyellow"
+      },
+      "diffuse_texture": "0EC13BDE62E666F9",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "0": "displayshelfintl_surface_white"
+      },
+      "diffuse_texture": "EA935052C9FD9B08",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/just_shelves/variants/inside/revisions/0.25.2",
+    "manifest": "modules/retail/objects/just_shelves/variants/inside/revisions/0.25.2/manifest.json"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "objects": [
+    {
+      "label": "HostStand",
+      "name": "ElanvrOFBRestaurantHostStand",
+      "keys": {
+        "OBJD": 5804255911628531093,
+        "OBJK": 5804255911628531098,
+        "Name": 5064185101263397624,
+        "Description": 7456957151257514733
+      },
+      "catalog": {
+        "name": "ElanvrOFBRestaurantHostStand",
+        "price": 200,
+        "function": 128,
+        "subcategory": 268435456,
+        "rooms": 4,
+        "object_type": 0,
+        "placement": 1,
+        "wall": 0,
+        "model_type": 1936229617,
+        "model_group": 402653185,
+        "model_instance": 14135561897465628931
+      },
+      "sources": {
+        "832458525": {
+          "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3 University Life\\GameData\\Shared\\Packages\\FullBuild_p18.package",
+          "tgi": [
+            832458525,
+            2281701376,
+            10017553
+          ],
+          "sha256": "593a28f80e3495dfeaa546ca51b45bbb8293d0a1bc66734ff4c10d9e4fd53e1c"
+        },
+        "47985727": {
+          "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3 University Life\\GameData\\Shared\\Packages\\FullBuild_p18.package",
+          "tgi": [
+            47985727,
+            2281701376,
+            10017553
+          ],
+          "sha256": "69612e894c43ed3802839542d60865ddd0bded80b78dfab5458a9eb9141a172f"
+        }
+      },
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.RestaurantHostStand",
+      "ts2": {
+        "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\Objects\\objects.package",
+        "tgi": [
+          1329744452,
+          2132778515,
+          16807
+        ],
+        "name": "Dining - Podium - International",
+        "price": 200,
+        "sha256": "d97480bba9bf247160c6a5e8fbee7e52ada36c7c3957b98915ff0c385c78a450"
+      },
+      "route_slot": "RoutingSlot_0",
+      "requires_expansion": "EP9 (native host physics template)",
+      "model": 14135561897465628931,
+      "original_model": true
+    },
+    {
+      "label": "Stove",
+      "name": "ElanvrOFBRestaurantStove",
+      "keys": {
+        "OBJD": 5172598960413865758,
+        "OBJK": 5172598960413865745,
+        "Name": 14577523644818465439,
+        "Description": 10636962991769401424
+      },
+      "catalog": {
+        "name": "ElanvrOFBRestaurantStove",
+        "price": 2500,
+        "function": 2,
+        "subcategory": 8,
+        "rooms": 8,
+        "object_type": 0,
+        "placement": 67108864,
+        "wall": 0,
+        "model_type": 1936229617,
+        "model_group": 402653185,
+        "model_instance": 14135914417936821753
+      },
+      "sources": {
+        "832458525": {
+          "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\GameData\\Shared\\Packages\\DeltaBuild0.package",
+          "tgi": [
+            832458525,
+            0,
+            1790
+          ],
+          "sha256": "71b5ceadd99fccb8e443d1da15c397b6158df731f3db0886cf5ecc1ee4f50765"
+        },
+        "47985727": {
+          "package": "D:\\The Sims 3 Ultimate Collection\\The Sims 3\\GameData\\Shared\\Packages\\FullBuild0.package",
+          "tgi": [
+            47985727,
+            0,
+            1790
+          ],
+          "sha256": "38fc610d28f6e7a34205f03589e0935302e7be5bd9623698b41146d54754cbb9"
+        }
+      },
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.RestaurantStove",
+      "ts2": {
+        "package": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\Objects\\objects.package",
+        "tgi": [
+          1329744452,
+          2133561268,
+          16807
+        ],
+        "name": "Stove - Restaurant",
+        "price": 2500,
+        "sha256": "9f66ec05516b58648177212cb6f148810b925a6b42ecfd72da082d87d0f05ee6"
+      },
+      "route_slot": "RoutingSlot_0",
+      "requires_expansion": null,
+      "model": 14135914417936821753,
+      "original_model": true
+    }
+  ],
+  "resources": [
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 5804255911628531093,
+      "file": "HostStand.objd",
+      "sha256": "b6030efb0798ee8d16f866a6e661875895bd31b86e2fc690e95df2b7b4346cdc"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 5804255911628531098,
+      "file": "HostStand.objk",
+      "sha256": "a7a209afd28fe2b687ac06c39194e523cb01966bd603eb594e89d936d4220bc2"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 5172598960413865758,
+      "file": "Stove.objd",
+      "sha256": "19c33355ee159c8c04ade76ff67969dd4958eb9e12f3fc388b3883d3c63b922d"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 5172598960413865745,
+      "file": "Stove.objk",
+      "sha256": "5000b040877233ff549a819c726accc6bcb146958788561552dafe818f025dd8"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 8597708487976769538,
+      "file": "RestaurantObjects.ngmp",
+      "sha256": "22c2e081ac1fbe6799d45a45d1d7042e2446831fca42f458d7bdd66b0ccebcf2"
+    }
+  ],
+  "strings": {
+    "Elanvr.OpenForBusiness.Restaurant.HostStand.Name": "Podio de recepción — Abren Negocios",
+    "Elanvr.OpenForBusiness.Restaurant.HostStand.Description": "Podio de recepción original de Los Sims 2 Abren Negocios. Permite registrar un restaurante, organizar las mesas y administrar la carta. Asigna un recepcionista y deja libre el acceso al podio.",
+    "Elanvr.OpenForBusiness.Restaurant.Stove.Name": "Cocina de restaurante — Abren Negocios",
+    "Elanvr.OpenForBusiness.Restaurant.Stove.Description": "Cocina comercial original de Los Sims 2 Abren Negocios, con área de preparación y fogones. Ocupa dos casillas de ancho. Asigna un cocinero y deja libre su frente para preparar y recoger los pedidos."
+  },
+  "provenance": "Private native TS3 catalog/script clones with original TS2 catalog prices. No native or approved retail resources overridden. All visuals and physical native resources remain installed-game references.",
+  "donor_asset_policy": "Original TS2 meshes/textures and CRES joints on private hybrid TS3 rigs; native cooking slots and private two-tile footprint.",
+  "status": "Build verified; runtime placement and restaurant flow require TS3 test."
+}

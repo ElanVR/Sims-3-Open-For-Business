@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:E6B3DB06CE30E9E1",
+      "file": "assets/ClubCounterTop.modl",
+      "sha256": "0dc3e22952b6216bb14df69354b1afb0f5ac1da08382551c34a82e04365baefb"
+    },
+    {
+      "tgi": "01D10F34:18000000:E6B3DB06CE30E9E1",
+      "file": "assets/ClubCounterTop.mlod",
+      "sha256": "18e6de6fda4cfe2cbdba0d2bc61c87bf74c24406b2b357b12d200d4bb11008de"
+    },
+    {
+      "tgi": "0333406C:00000000:5485A5B736206247",
+      "file": "assets/ClubCounterTop.xml",
+      "sha256": "f7558dcabc48d85afbacf4100b5d2f1965f1810497273708b3456788160c757c"
+    },
+    {
+      "tgi": "D382BF57:00000000:438B499DA1C6A2BB",
+      "file": "assets/ClubCounterTop.ftpt",
+      "sha256": "412997eba42354b75f92cd39d3e42dc1d390046a733472daa5a06610d9c42dd2"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

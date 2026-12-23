@@ -1,0 +1,92 @@
+{
+  "label": "ProduceMarketSignOff",
+  "folder": "modules/shared/objects/produce_market_sign/variants/off",
+  "business": "shared",
+  "script_class": "CommercialProp",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:7F8DDF805F9F417E",
+      "category": "textures/specular",
+      "sha256": "b9cda79f36bbe05415bc769ac618be79022591432b4e950c0a5fdd23cb2348f9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_7F8DDF805F9F417E.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:E74B6C052B1FB598",
+      "category": "textures/diffuse",
+      "sha256": "00048a7193bc0cfefa9274f480bfc31933eac3270bc7a6f125a6c0101cc5cf4e",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.dds"
+    },
+    {
+      "tgi": "01661233:18000001:7257E2DB3FEFBB9A",
+      "category": "models/render",
+      "sha256": "93ac7d2282223b47ddb2b2c2de0c33cbdd592f219fb891a154d3e128633a2b96",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSignOff.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:7257E2DB3FEFBB9A",
+      "category": "models/render",
+      "sha256": "06a725db38e1ca168568c61bd5c8bd29e45bdf31169c8bc270cbb3cbc7442be5",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSignOff.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:C36BF40412DCE115",
+      "category": "catalog/bindings",
+      "sha256": "0bbc5d7cd49308e91950f7c6871cb0b95e5f800f2f231c554299322934ba8951",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:3B851B76DA8C0196",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:C36BF40412DCE11A",
+      "category": "catalog/definitions",
+      "sha256": "0014838b23fc9a6bd22acb936d3d037f24b93a757b8aa78119b160c00554ded3",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSignOff.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:7257E2DB3FEFBB9A",
+      "category": "models/references",
+      "sha256": "fd391f03bb09098675a21cd09d1ea307ded7ce68397c313b809ff2286733fc0c",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:7257E2DB3FEFBB9A",
+      "category": "models/rig",
+      "sha256": "ac47b3505578dc24f7485d797c689e59ba42c3b366f6ae3e0f56619b714e8858",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:16DA0C87D1A9718E",
+      "category": "models/placement",
+      "sha256": "ed9d5abe12ed15ea1113014714ef56eb4f9d7a468e8e6bcb94b972c149b4977f",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:DC4806B34DFDC3C0",
+      "category": "models/placement",
+      "sha256": "6ee271b4c1b1dc9fe53f38cfe3d31bb24e502249d67bd069404191a6df0a8b63",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSignOff.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "E74B6C052B1FB598",
+      "specular_texture": "7F8DDF805F9F417E"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/shared/objects/produce_market_sign/variants/off/revisions/0.25.2",
+    "manifest": "modules/shared/objects/produce_market_sign/variants/off/revisions/0.25.2/manifest.json"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "label": "RestaurantPen",
+  "folder": "modules/restaurant/props/pen",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:84CC93B685375599",
+      "category": "textures/diffuse",
+      "sha256": "ebdd4c5b77277ae8524fd3f83943c318d3004aca968336cf1d0cf6a387eef061",
+      "package_source": "resources/generated/retail/trade_objects/Pen.dds"
+    },
+    {
+      "tgi": "01661233:18000001:E036161631711F9F",
+      "category": "models/render",
+      "sha256": "2c931a5e570467386940f50aa03c12c3d49e1c14714e51c7a02f3a706a08a135",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantPen_E036161631711F9F.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:E036161631711F9F",
+      "category": "models/render",
+      "sha256": "1c5e1aeb0d71f2d25608844967fa6bdd741b4f0d83623014f18056e422d4e526",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantPen_E036161631711F9F.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:15F67C9173FF888E",
+      "category": "catalog/bindings",
+      "sha256": "d81b61f7e805afba1237df6f29293a4e8538bf8ddd5a09d8267a17e213dcaba0",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantPen.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:15F67C9173FF8881",
+      "category": "catalog/definitions",
+      "sha256": "848ed16be050a84d294c268821ea1b57ed9247b5aea498502ba20c7b739073c4",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantPen.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:E036161631711F9F",
+      "category": "models/references",
+      "sha256": "02e7a867fdcc6587d7f5ed0d6a6527f0035f1bc0f22b7676f8792f8ec79c085f",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantPen.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:E036161631711F9F",
+      "category": "models/rig",
+      "sha256": "2df4b3854fbfef662e0d60522508c5d85eb4ec0d47794ec7214dd5b647d345d0",
+      "package_source": "resources/generated/restaurant/restaurant_order/RestaurantPen.rig"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_order"
+}

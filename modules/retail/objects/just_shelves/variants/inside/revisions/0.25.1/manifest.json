@@ -1,0 +1,37 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/just_shelves/variants/inside/revisions/0.21.7",
+    "manifest": "modules/retail/objects/just_shelves/variants/inside/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:79944DAA7CF0272C",
+      "file": "assets/JustShelvesInside_01661233_18000001_79944DAA7CF0272C.modl",
+      "sha256": "1a6cd17501e805c3d6aa2980dc29a6b1632e65b5395118d5e4c07788653dec0a"
+    },
+    {
+      "tgi": "01D10F34:18000000:79944DAA7CF0272C",
+      "file": "assets/JustShelvesInside_01D10F34_18000000_79944DAA7CF0272C.mlod",
+      "sha256": "1b0d6673321731f89b986ac08b34cd5c165bc96e43bdbc1bc9869025469f98ae"
+    },
+    {
+      "tgi": "319E4F1D:00000000:D819D1FC3B5DF808",
+      "file": "assets/JustShelvesInside_319E4F1D_00000000_D819D1FC3B5DF808.objd",
+      "sha256": "bb45339164779bf0ece382717d6dafb76d15e83a74c4840655b70006388dc4ed"
+    },
+    {
+      "tgi": "033A1435:7CF0272C:4DDEE8358DFB0D28",
+      "file": "assets/JustShelvesInside_033A1435_7CF0272C_4DDEE8358DFB0D28.txtc",
+      "sha256": "7f8676044081b7db925c08cae051b91b288dc272202dbda31f14d55d5e574315"
+    },
+    {
+      "tgi": "033A1435:7CF0272C:5CDFC489A5A21D59",
+      "file": "assets/JustShelvesInside_033A1435_7CF0272C_5CDFC489A5A21D59.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

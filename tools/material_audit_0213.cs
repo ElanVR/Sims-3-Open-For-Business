@@ -1,0 +1,7 @@
+using System;using System.IO;using System.Linq;using System.Collections.Generic;using System.Web.Script.Serialization;
+using s3pi.GenericRCOLResource;using meshExpImp.ModelBlocks;
+class MaterialAudit0213 {
+ static JavaScriptSerializer J=new JavaScriptSerializer{MaxJsonLength=40000000};
+ static object Value(ShaderData d){var f=d as ElementFloat;if(f!=null)return new[]{f.Data};var f2=d as ElementFloat2;if(f2!=null)return new[]{f2.Data0,f2.Data1};var f3=d as ElementFloat3;if(f3!=null)return new[]{f3.Data0,f3.Data1,f3.Data2};var f4=d as ElementFloat4;if(f4!=null)return new[]{f4.Data0,f4.Data1,f4.Data2,f4.Data3};var t=d as ElementTextureRef;if(t!=null)return new{reference=t.Data.Value};return d.ToString();}
+ static void Main(string[] a){foreach(string p in a){try{var r=new GenericRCOLResource(1,new MemoryStream(File.ReadAllBytes(p)));Console.WriteLine(J.Serialize(new{file=p,resources=r.Resources.Select(k=>new{type=k.ResourceType,group=k.ResourceGroup,instance=k.Instance}).ToArray(),materials=r.ChunkEntries.Select(e=>e.RCOLBlock as MATD).Where(m=>m!=null).Select(m=>new{name=m.MaterialNameHash,shader=m.Shader.ToString(),fields=m.Mtnf.SData.Select(d=>new{field=d.Field.ToString(),value=Value(d)}).ToArray()}).ToArray(),meshes=r.ChunkEntries.Select(e=>e.RCOLBlock as MLOD).Where(m=>m!=null).SelectMany(m=>m.Meshes).Select(m=>new{name=m.Name,flags=Convert.ToUInt32(m.Flags),vertices=m.VertexCount,material=m.MaterialIndex.Value}).ToArray()}));}catch(Exception ex){Console.WriteLine(J.Serialize(new{file=p,error=ex.ToString()}));}}}
+}

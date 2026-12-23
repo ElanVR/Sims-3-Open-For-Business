@@ -1,0 +1,137 @@
+Function args=0 stack=18 constants=23
+K0 = 'nShopping'
+K1 = 'clpGUID'
+K2 = 214574139.0
+K3 = 'nBuyBetterObjects'
+K4 = 'GetNumConstantsWithGuid'
+K5 = 4105.0
+K6 = 1.0
+K7 = 'table'
+K8 = 'insert'
+K9 = 'GetConstantWithGuid'
+K10 = 2.0
+K11 = 'CreateObjectGUID'
+K12 = 'numCategories'
+K13 = 'betterObjects'
+K14 = 'nGameState'
+K15 = 'IsEPInstalled'
+K16 = 3.0
+K17 = 'markups'
+K18 = 'GetConstantsTableByGuid'
+K19 = 1879882895.0
+K20 = 344.0
+K21 = 'percentageMarkups'
+K22 = 0.010000000000000002
+0000 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0001 SETGLOBAL    A=0 B=0 C=0 Bx=0 'nShopping'
+0002 GETGLOBAL    A=0 B=0 C=0 Bx=0 'nShopping'
+0003 SETTABLE     A=0 B=251 C=252 Bx=128764 
+0004 GETGLOBAL    A=0 B=0 C=0 Bx=0 'nShopping'
+0005 NEWTABLE     A=1 B=0 C=0 Bx=0 
+0006 SETTABLE     A=0 B=253 C=1 Bx=129537 
+0007 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0008 NEWTABLE     A=1 B=0 C=0 Bx=0 
+0009 GETGLOBAL    A=2 B=0 C=4 Bx=4 'GetNumConstantsWithGuid'
+0010 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0011 GETTABLE     A=3 B=3 C=251 Bx=1787 
+0012 LOADK        A=4 B=0 C=5 Bx=5 4105.0
+0013 CALL         A=2 B=3 C=2 Bx=1538 
+0014 LOADK        A=3 B=0 C=6 Bx=6 1.0
+0015 MOVE         A=4 B=2 C=0 Bx=1024 
+0016 LOADK        A=5 B=0 C=6 Bx=6 1.0
+0017 SUB          A=3 B=3 C=5 Bx=1541 
+0018 JMP          A=0 B=256 C=9 Bx=131081 jump 29
+0019 GETGLOBAL    A=6 B=0 C=7 Bx=7 'table'
+0020 GETTABLE     A=6 B=6 C=258 Bx=3330 
+0021 MOVE         A=7 B=1 C=0 Bx=512 
+0022 GETGLOBAL    A=8 B=0 C=9 Bx=9 'GetConstantWithGuid'
+0023 GETGLOBAL    A=9 B=0 C=0 Bx=0 'nShopping'
+0024 GETTABLE     A=9 B=9 C=251 Bx=4859 
+0025 LOADK        A=10 B=0 C=5 Bx=5 4105.0
+0026 SUB          A=11 B=3 C=256 Bx=1792 
+0027 CALL         A=8 B=4 C=0 Bx=2048 
+0028 CALL         A=6 B=0 C=1 Bx=1 
+0029 FORLOOP      A=3 B=255 C=500 Bx=131060 jump 19
+0030 LOADK        A=3 B=0 C=6 Bx=6 1.0
+0031 MOVE         A=4 B=2 C=0 Bx=1024 
+0032 LOADK        A=5 B=0 C=6 Bx=6 1.0
+0033 SUB          A=3 B=3 C=5 Bx=1541 
+0034 JMP          A=0 B=256 C=43 Bx=131115 jump 79
+0035 GETGLOBAL    A=6 B=0 C=4 Bx=4 'GetNumConstantsWithGuid'
+0036 GETGLOBAL    A=7 B=0 C=0 Bx=0 'nShopping'
+0037 GETTABLE     A=7 B=7 C=251 Bx=3835 
+0038 GETTABLE     A=8 B=1 C=3 Bx=515 
+0039 CALL         A=6 B=3 C=2 Bx=1538 
+0040 NEWTABLE     A=7 B=0 C=0 Bx=0 
+0041 NEWTABLE     A=8 B=0 C=0 Bx=0 
+0042 LOADK        A=9 B=0 C=6 Bx=6 1.0
+0043 MOVE         A=10 B=6 C=0 Bx=3072 
+0044 LOADK        A=11 B=0 C=6 Bx=6 1.0
+0045 SUB          A=9 B=9 C=11 Bx=4619 
+0046 JMP          A=0 B=256 C=9 Bx=131081 jump 57
+0047 GETGLOBAL    A=12 B=0 C=7 Bx=7 'table'
+0048 GETTABLE     A=12 B=12 C=258 Bx=6402 
+0049 MOVE         A=13 B=7 C=0 Bx=3584 
+0050 GETGLOBAL    A=14 B=0 C=9 Bx=9 'GetConstantWithGuid'
+0051 GETGLOBAL    A=15 B=0 C=0 Bx=0 'nShopping'
+0052 GETTABLE     A=15 B=15 C=251 Bx=7931 
+0053 GETTABLE     A=16 B=1 C=3 Bx=515 
+0054 SUB          A=17 B=9 C=256 Bx=4864 
+0055 CALL         A=14 B=4 C=0 Bx=2048 
+0056 CALL         A=12 B=0 C=1 Bx=1 
+0057 FORLOOP      A=9 B=255 C=500 Bx=131060 jump 47
+0058 LOADK        A=9 B=0 C=6 Bx=6 1.0
+0059 MOVE         A=10 B=6 C=0 Bx=3072 
+0060 LOADK        A=11 B=0 C=10 Bx=10 2.0
+0061 SUB          A=9 B=9 C=11 Bx=4619 
+0062 JMP          A=0 B=256 C=9 Bx=131081 jump 73
+0063 GETGLOBAL    A=12 B=0 C=11 Bx=11 'CreateObjectGUID'
+0064 ADD          A=13 B=9 C=256 Bx=4864 
+0065 GETTABLE     A=13 B=7 C=13 Bx=3597 
+0066 GETTABLE     A=14 B=7 C=9 Bx=3593 
+0067 CALL         A=12 B=3 C=2 Bx=1538 
+0068 GETGLOBAL    A=13 B=0 C=7 Bx=7 'table'
+0069 GETTABLE     A=13 B=13 C=258 Bx=6914 
+0070 MOVE         A=14 B=8 C=0 Bx=4096 
+0071 MOVE         A=15 B=12 C=0 Bx=6144 
+0072 CALL         A=13 B=3 C=1 Bx=1537 
+0073 FORLOOP      A=9 B=255 C=500 Bx=131060 jump 63
+0074 GETGLOBAL    A=9 B=0 C=7 Bx=7 'table'
+0075 GETTABLE     A=9 B=9 C=258 Bx=4866 
+0076 MOVE         A=10 B=0 C=0 Bx=0 
+0077 MOVE         A=11 B=8 C=0 Bx=4096 
+0078 CALL         A=9 B=3 C=1 Bx=1537 
+0079 FORLOOP      A=3 B=255 C=466 Bx=131026 jump 35
+0080 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0081 GETTABLE     A=3 B=3 C=253 Bx=1789 
+0082 SETTABLE     A=3 B=262 C=2 Bx=134146 
+0083 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0084 GETTABLE     A=3 B=3 C=253 Bx=1789 
+0085 SETTABLE     A=3 B=263 C=0 Bx=134656 
+0086 GETGLOBAL    A=3 B=0 C=14 Bx=14 'nGameState'
+0087 GETTABLE     A=3 B=3 C=265 Bx=1801 
+0088 LOADK        A=4 B=0 C=16 Bx=16 3.0
+0089 CALL         A=3 B=2 C=2 Bx=1026 
+0090 TEST         A=3 B=3 C=0 Bx=1536 
+0091 JMP          A=0 B=256 C=19 Bx=131091 jump 112
+0092 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0093 GETGLOBAL    A=4 B=0 C=18 Bx=18 'GetConstantsTableByGuid'
+0094 LOADK        A=5 B=0 C=19 Bx=19 1879882895.0
+0095 LOADK        A=6 B=0 C=20 Bx=20 344.0
+0096 CALL         A=4 B=3 C=2 Bx=1538 
+0097 SETTABLE     A=3 B=267 C=4 Bx=136708 
+0098 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0099 NEWTABLE     A=4 B=0 C=0 Bx=0 
+0100 SETTABLE     A=3 B=271 C=4 Bx=138756 
+0101 GETGLOBAL    A=3 B=0 C=0 Bx=0 'nShopping'
+0102 GETTABLE     A=3 B=3 C=267 Bx=1803 
+0103 LOADNIL      A=4 B=6 C=0 Bx=3072 
+0104 TFORPREP     A=3 B=256 C=4 Bx=131076 jump 110
+0105 GETGLOBAL    A=7 B=0 C=0 Bx=0 'nShopping'
+0106 GETTABLE     A=7 B=7 C=271 Bx=3855 
+0107 MUL          A=8 B=6 C=272 Bx=3344 
+0108 ADD          A=8 B=256 C=8 Bx=131080 
+0109 SETTABLE     A=7 B=5 C=8 Bx=2568 
+0110 TFORLOOP     A=3 B=0 C=1 Bx=1 
+0111 JMP          A=0 B=255 C=504 Bx=131064 jump 105
+0112 RETURN       A=0 B=1 C=0 Bx=512 

@@ -1,0 +1,15 @@
+"""Actual receiver and shared scene against cancellation/ownership boundaries."""
+from pathlib import Path
+import subprocess,json,hashlib
+ROOT=Path(__file__).resolve().parents[1];S=Path('D:/TS3_Modding_Build/OFB/sentry_tracking_0_35_24')
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def run(files,name):
+ exe=S/(name+'.exe');r=subprocess.run(['C:/Windows/Microsoft.NET/Framework/v3.5/csc.exe','/nologo','/define:GAME','/out:'+str(exe),*map(str,files)],capture_output=True,text=True);assert r.returncode==0,r.stdout+r.stderr;return subprocess.run([str(exe)],capture_output=True,text=True,timeout=30)
+def main():
+ files=[ROOT/'modules/services/crafting/WorkbenchSentryShock.cs',ROOT/'modules/services/crafting/WorkbenchSentryScene.cs',ROOT/'tests/SentryShock03523Boundary.cs',ROOT/'tests/SentryShock03523Tests.cs'];r=run(files,'Shock');assert r.returncode==0,r.stdout+r.stderr;result=r.stdout.strip();print(result);negative=[]
+ cases=[(0,'native_queue_rejects_receiver','return !Closed&&Generation==Bootstrap.Generation','return false && !Closed&&Generation==Bootstrap.Generation'),(0,'no_final_effect_cleanup','StopEffects(effects);if(Actor','if(Actor'),(1,'stale_cleanup_removes_successor','lease.StunOwner!=owner||lease.Pending','lease.Pending'),(0,'no_idle_handoff','BusinessAnimationHandoff.Idle(Actor,Generation);}',';}'),(0,'missing_stop_phase','if(!WorkbenchRobots.StunPhase(dock,Actor,"StunStop",this)||!Live)return false;','if(!Live)return false;'),(0,'ignore_target_range','.LengthSqr()<=6.25f','.LengthSqr()<=999999f'),(0,'queue_rejection_cancels_prior','if(!sim.InteractionQueue.AddNext(job))return false;','sim.InteractionQueue.AddNext(job);')]
+ for index,label,old,new in cases:
+  source=files[index];text=source.read_text(encoding='utf8');assert text.count(old)==1,label;p=S/(label+'.cs');p.write_text(text.replace(old,new),encoding='utf8');r=run([p if f==source else f for f in files],label);assert r.returncode!=0 and 'FAIL:'in r.stdout+r.stderr,(label,r.stdout,r.stderr);negative.append(label)
+ probe=ROOT/'tests/SentryShock03523Probe.cs';exe=S/'ShockProbe.exe';r=subprocess.run(['C:/Windows/Microsoft.NET/Framework/v3.5/csc.exe','/nologo','/out:'+str(exe),str(probe)],capture_output=True,text=True);assert r.returncode==0,r.stdout+r.stderr;r=subprocess.run([str(exe),str(ROOT/'build/Elanvr_OpenForBusiness.dll'),str((ROOT/'local_refs').resolve())],capture_output=True,text=True);assert r.returncode==0,r.stdout+r.stderr;print(r.stdout.strip())
+ paths=[*files,probe,Path(__file__),ROOT/'modules/services/crafting/WorkbenchSentry.cs',ROOT/'modules/services/crafting/WorkbenchRobots.cs',ROOT/'modules/services/crafting/WorkbenchSentryHover.cs'];report=dict(status='PASS',result=result,negative_controls=negative,compiled_probe=r.stdout.strip(),assembly_sha256=sha(ROOT/'build/Elanvr_OpenForBusiness.dll'),native_game_executed=False,sources={str(p.relative_to(ROOT)):sha(p)for p in paths});(S/'shock_verification.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf8')
+if __name__=='__main__':main()

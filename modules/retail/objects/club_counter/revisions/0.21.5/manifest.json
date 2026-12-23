@@ -1,0 +1,32 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:BA7E9424886E4E32",
+      "file": "assets/ClubCounter.rig",
+      "sha256": "f0dc6b806fa19a6b9dc53c7a56a7fd547f3ad00e28b17a01a637de6cae9d81f3"
+    },
+    {
+      "tgi": "01661233:18000001:BA7E9424886E4E32",
+      "file": "assets/ClubCounter.modl",
+      "sha256": "10ae472889b47b3d3985e3290a834178897e995a0f774a0d2bcf36fe4e3237ab"
+    },
+    {
+      "tgi": "01D10F34:18000000:BA7E9424886E4E32",
+      "file": "assets/ClubCounter.mlod",
+      "sha256": "598b0399df85766d3614e7de39bf2a9fb3676850bb49ff4a98e3838be633f85b"
+    },
+    {
+      "tgi": "D382BF57:00000000:205C935FCC518768",
+      "file": "assets/ClubCounter.ftpt",
+      "sha256": "35e83c15d32903e4b4c2ae2879e11d6c6657c04a1f56fdf2e5205cfa038d62c8"
+    },
+    {
+      "tgi": "736884F1:18000001:BA7E9424886E4E32",
+      "file": "assets/ClubCounter.vpxy",
+      "sha256": "646d5167552ce17a5fe5f751f54eed4dfdce358342471620bca98c73e614e9c8"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,76 @@
+{
+  "label": "FittingBooth",
+  "folder": "modules/clothing/objects/fitting_booth",
+  "business": "clothing",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.FittingBooth",
+  "scripts": [
+    "modules/clothing/logic/ClothingInteractions.cs",
+    "modules/clothing/logic/ClothingRetail.cs",
+    "modules/clothing/object_adapters/ClothingObjects.cs",
+    "modules/clothing/objects/fitting_booth/scripts/ClothingBoothRouting.cs",
+    "modules/clothing/objects/fitting_booth/scripts/ClothingBoothSocials.cs",
+    "modules/clothing/objects/fitting_booth/scripts/ClothingTryOn.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:ED8E2B94DB54729F",
+      "category": "textures/diffuse",
+      "sha256": "40923de27c687de2e8c90f69b2187ec20e4b3e058be6fc0a5d68548d14bda46a",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.dds"
+    },
+    {
+      "tgi": "01661233:18000001:A2201EA5B19E222D",
+      "category": "models/render",
+      "sha256": "318084c176e7cda9c78984dec0b49e32b39a74bc7749f49487d257f0ab0149c6",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/FittingBooth_A2201EA5B19E222D.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:A2201EA5B19E222D",
+      "category": "models/render",
+      "sha256": "59a2a65ec18f1a685c206e252f94bf508f537e4aae5c5fefa7a2e56994bf266e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/FittingBooth_A2201EA5B19E222D.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:642CAF73AFC35DCC",
+      "category": "catalog/bindings",
+      "sha256": "273e019f6054b2a51ab6956d91f5b9dacc9afbe3d72ef35e2fb8a911706accb7",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:642CAF73AFC35DC3",
+      "category": "catalog/definitions",
+      "sha256": "b484797121e3b835681a1d5da6000b0ce376564d06f492dd2a0249b01de4e5e3",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:A2201EA5B19E222D",
+      "category": "models/references",
+      "sha256": "b69745fdea6411ed29037d8d06875338bbaffe0732de97bceb08117b33ae0c71",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:A2201EA5B19E222D",
+      "category": "models/rig",
+      "sha256": "997d04370b66f987f19d99a2d68d487a92b217d8d0cb67c9bbfa63ed4f8013c5",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:3FD6682E5AA0682D",
+      "category": "models/placement",
+      "sha256": "aba66eea8fad6fa7ce36b1510c93f6c08937eeccd4e832492c9f865d6f856058",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:3F8695354FEF03EF",
+      "category": "models/placement",
+      "sha256": "e61eab2bd541f60fc4555f7674c298807bfac108fd7e70018e4098f242d440e6",
+      "package_source": "resources/generated/clothing/clothing_objects/FittingBooth.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/clothing/clothing_objects",
+  "active_revision": {
+    "version": "0.26.7",
+    "folder": "modules/clothing/objects/fitting_booth/revisions/0.26.7",
+    "manifest": "modules/clothing/objects/fitting_booth/revisions/0.26.7/manifest.json"
+  }
+}

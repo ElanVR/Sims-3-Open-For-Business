@@ -1,0 +1,32 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.rig",
+      "sha256": "83793c43f28ac102c662169af15a5b6ec03a897de28a973740e58fe8e3859574"
+    },
+    {
+      "tgi": "01661233:18000001:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.modl",
+      "sha256": "6d7dd3c2a1deeab1401d7a6b20e28d13004765712a8b6d1a15755cebd38872da"
+    },
+    {
+      "tgi": "01D10F34:18000000:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.mlod",
+      "sha256": "dc99f47083e9420041275e6b02d8a77b8a9ddd6eef5e88c3363106c2271d40b0"
+    },
+    {
+      "tgi": "D382BF57:00000000:8881AD7A52176560",
+      "file": "assets/LoftCounterCorner.ftpt",
+      "sha256": "5fe9ad70afaf0e54430014ec8113078f392e758a84102b4b9b9510fa3417a48b"
+    },
+    {
+      "tgi": "736884F1:18000001:D183AB372916233A",
+      "file": "assets/LoftCounterCorner.vpxy",
+      "sha256": "77f5387987aa761f320314fb1302a545a20a88fb6be58db356451312207a0392"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,44 @@
+{
+  "label": "PileCheap",
+  "folder": "modules/shared/objects/shopping_bag/variants/pile_cheap",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/shopping_bag/scripts/CustomerBagModels.cs",
+    "modules/shared/objects/shopping_bag/scripts/CustomerBasket.cs",
+    "modules/shared/objects/shopping_bag/scripts/ShoppingBagPosture.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:6A00814EEE64E1CD",
+      "category": "models/render",
+      "sha256": "a4096339b2daf357ae784b1a4fc1af860cd7315d280ce525a128270a0a83e81b",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/PileCheap_6A00814EEE64E1CD.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:6A00814EEE64E1CD",
+      "category": "models/render",
+      "sha256": "2fa87401e782d768d737026b346eb4dc0bcd2dacecbb33d1fa126d5d9bbd2beb",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/PileCheap_6A00814EEE64E1CD.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:BC96B41840B671AB",
+      "category": "catalog/bindings",
+      "sha256": "2e204df0218dc8884c49889ee4ae19e6ed682c4eda15e10504494715c729875e",
+      "package_source": "resources/generated/shared/customer_bags/PileCheap.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:BC96B41840B671A4",
+      "category": "catalog/definitions",
+      "sha256": "ad85cd6a195f58b697813915d350b4fef3b00d7ac7b461e6e9dc627fcc4d794f",
+      "package_source": "resources/generated/shared/customer_bags/PileCheap.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:6A00814EEE64E1CD",
+      "category": "models/references",
+      "sha256": "a86cd9bc891946a576c2d1f41def949e260e7538e99c5473d3aea75d70ec0e85",
+      "package_source": "resources/generated/shared/customer_bags/PileCheap.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/customer_bags"
+}

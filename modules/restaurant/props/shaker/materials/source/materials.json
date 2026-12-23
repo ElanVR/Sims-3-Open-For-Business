@@ -1,0 +1,26 @@
+{
+  "role": "documentation_index",
+  "geometry_recipe": "resources/generated/restaurant/restaurant_completion/RestaurantShaker.json",
+  "subsets": [
+    {
+      "name": "utensilspiceshaker_shaker",
+      "material": "utensilspiceshaker_shaker",
+      "properties": {
+        "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+        "reflectivity": "0.5",
+        "stdMatBaseTextureAddressingU": "tile",
+        "stdMatBaseTextureAddressingV": "tile",
+        "stdMatBaseTextureEnabled": "true",
+        "stdMatBaseTextureName": "utensilspiceshaker-shaker",
+        "stdMatDiffCoef": "0.8,0.8,0.8,1",
+        "stdMatEmissiveCoef": "0,0,0",
+        "stdMatEnvCubeCoef": "0,0,0",
+        "stdMatLayer": "0",
+        "stdMatSpecCoef": "0.86,0.9,0.78",
+        "stdMatSpecPower": "12",
+        "stdMatUntexturedDiffAlpha": "1",
+        "stdMatAlphaBlendMode": "none"
+      }
+    }
+  ]
+}

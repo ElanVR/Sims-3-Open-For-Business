@@ -1,0 +1,79 @@
+[
+  {
+    "category": "Everyday",
+    "original_category": 0,
+    "community_price": 200,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 0,
+    "assignment_node": 1,
+    "assignment_byte_offset": 100,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 4
+  },
+  {
+    "category": "Swim",
+    "original_category": 2,
+    "community_price": 150,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 2,
+    "assignment_node": 3,
+    "assignment_byte_offset": 146,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 7
+  },
+  {
+    "category": "Formal",
+    "original_category": 4,
+    "community_price": 400,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 4,
+    "assignment_node": 5,
+    "assignment_byte_offset": 192,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 5
+  },
+  {
+    "category": "Sleep",
+    "original_category": 5,
+    "community_price": 75,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 6,
+    "assignment_node": 7,
+    "assignment_byte_offset": 238,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 6
+  },
+  {
+    "category": "Athletic",
+    "original_category": 11,
+    "community_price": 50,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 8,
+    "assignment_node": 9,
+    "assignment_byte_offset": 284,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 8
+  },
+  {
+    "category": "Underwear",
+    "original_category": 3,
+    "community_price": 100,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 10,
+    "assignment_node": 11,
+    "assignment_byte_offset": 330,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 9
+  },
+  {
+    "category": "Outerwear",
+    "original_category": 13,
+    "community_price": 300,
+    "bhav_tgi": "42484156:7FE10572:0000000000002001",
+    "comparison_node": 13,
+    "assignment_node": 14,
+    "assignment_byte_offset": 399,
+    "price_bcon_tgi": "42434F4E:7FE10572:0000000000002002",
+    "price_bcon_index": 10
+  }
+]

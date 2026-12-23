@@ -1,0 +1,174 @@
+{
+  "label": "StockStackCube",
+  "folder": "modules/retail/objects/stock_stack_cube",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:11990199270E62BA",
+      "category": "textures/specular",
+      "sha256": "6f9bb18c68a91b5e26cc687d9a20d97685b80c99935e8331de32cf78abb0767f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_11990199270E62BA.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:1A21DB7C05EF68BC",
+      "category": "textures/diffuse",
+      "sha256": "c4ff7d562fd2246a4763dfe637abf3489d030ed9dc93980cbb6e3cfce158be83",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:3B2504E073AD0075",
+      "category": "textures/specular",
+      "sha256": "e6cff95b9b997b2bce963fac7138cf194ec9a2308f03939998c2ed765cb8d6a9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_3B2504E073AD0075.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:59BF0AB3D2AF67E1",
+      "category": "textures/specular",
+      "sha256": "e01b5bc242f048f29403a42bcfd19849844c54d74bf51ed8cfaa6c2c76fd1f13",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_59BF0AB3D2AF67E1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:8252E1C9B14D2BC3",
+      "category": "textures/diffuse",
+      "sha256": "504ed40b18f1e54a88126e601b48a3e6492f9b1a087eaae9bb7d3d6b35c9bc02",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:9AA85131268E6607",
+      "category": "textures/specular",
+      "sha256": "e2828521a07724895ea9cc2636d757ed35bd1ffc551891b73fac040cbca53c98",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_9AA85131268E6607.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:CB68451BB4F02E4E",
+      "category": "textures/specular",
+      "sha256": "31e80b8922e9e6b4971821bbd72c68e16f55c34f08ab73316d3fe8e6c668cc43",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_CB68451BB4F02E4E.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D06BEF9CE0AB7925",
+      "category": "textures/diffuse",
+      "sha256": "8bad0a1802c6478455a5f8880fb488d45ecf654b938e9ff0792bcd307be9317f",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.swatch4.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:E7E36F64DBDA9BA3",
+      "category": "textures/diffuse",
+      "sha256": "613057cca3fc16c54d74c22884adaf5bb56199f8cdcaaad351aa94f783213bca",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:FCFB39A12A3BDB43",
+      "category": "textures/diffuse",
+      "sha256": "47630ae64ebe644845262a75ec9eaa6986f1d56cff21ec23fa884bbf77d7d889",
+      "package_source": "resources/generated/retail/shop_fixtures/StockStackCube.dds"
+    },
+    {
+      "tgi": "01661233:18000001:326BBF40198B9CB1",
+      "category": "models/render",
+      "sha256": "e5ce545ecf5e239353d9231949a1dcc7b97987d9a0649b0de3a515a7b1417d3f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/StockStackCube.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:326BBF40198B9CB1",
+      "category": "models/render",
+      "sha256": "1f3d80afcf697e4fd573908e8c1efade83253bf20b0b8c755a6b2871cff069c6",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/StockStackCube.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:869450294DC4E168",
+      "category": "catalog/bindings",
+      "sha256": "854ddf17451a610031ea4c7a5ac9ab4261ceb9123e3771889ba451ff278ac6d0",
+      "package_source": "resources/generated/retail/shop_fixtures/StockStackCube.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:C7F67817FBC3CE0F",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:869450294DC4E167",
+      "category": "catalog/definitions",
+      "sha256": "f2de4b7f4d20d0d11bffbe9f0c7b27de69b127a960f9453bad0f2941cd412704",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/StockStackCube.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:326BBF40198B9CB1",
+      "category": "models/references",
+      "sha256": "07c6e3b7a5f0b233fea94bcb92362cfc1f0d3cdb14f6afaa091c53e0d9df7831",
+      "package_source": "resources/generated/retail/shop_fixtures/StockStackCube.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:326BBF40198B9CB1",
+      "category": "models/rig",
+      "sha256": "493f71b84d0ba54fae5cdfa5b0f7839ee92405494e2e1a4bc7179d2678fddbec",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:9A3C58883631A301",
+      "category": "models/placement",
+      "sha256": "e1606cd7d7d96ef4b5907a8904588bb0cf497fac7c38d9e7e6f09f0ae691a21f",
+      "package_source": "resources/generated/overlays/catalog_repairs/StockStackCube.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:C3541B3CC6C3348B",
+      "category": "models/placement",
+      "sha256": "0546772a5483a6973a7262b0675c21f773913a0a671003f8ba3b5b840563cd02",
+      "package_source": "resources/generated/retail/shop_fixtures/StockStackCube.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "FCFB39A12A3BDB43",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displaycasecubestackable_surface_black"
+      },
+      "diffuse_texture": "E7E36F64DBDA9BA3",
+      "specular_texture": "11990199270E62BA"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displaycasecubestackable_surface_blue"
+      },
+      "diffuse_texture": "1A21DB7C05EF68BC",
+      "specular_texture": "9AA85131268E6607"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displaycasecubestackable_surface_red"
+      },
+      "diffuse_texture": "8252E1C9B14D2BC3",
+      "specular_texture": "CB68451BB4F02E4E"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "0": "displaycasecubestackable_surface_white"
+      },
+      "diffuse_texture": "D06BEF9CE0AB7925",
+      "specular_texture": "3B2504E073AD0075"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/stock_stack_cube/revisions/0.25.2",
+    "manifest": "modules/retail/objects/stock_stack_cube/revisions/0.25.2/manifest.json"
+  }
+}

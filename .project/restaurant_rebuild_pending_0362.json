@@ -1,0 +1,41 @@
+{
+  "version": "0.36.2",
+  "status": "INSTALLED_CANDIDATE_NATIVE_VALIDATION_PENDING",
+  "installed_version": "0.36.2",
+  "base_package": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.36.1/Elanvr_OpenForBusiness_TS3.package",
+  "base_sha256": "43f9a6650ed1fc4ae555ba450d4619872606a73c424a2f3ad06006556f1f9864",
+  "stage": "D:/TS3_Modding_Build/OFB/restaurant_rebuild_0_36_2",
+  "source_hashes": {
+    "modules/core/lifecycle/Bootstrap.cs": "a48dad111ce5059fae7800eaf50841f36df0ca40d57c4647c46aedc7f4c2b6a9",
+    "modules/restaurant/logic/RestaurantCourses.cs": "6f5143d701d789b05534722cb07669c6bc719c87f40652020d159b7521b2296e",
+    "modules/restaurant/logic/RestaurantFlow.cs": "320d685e235d499b05c5db1a8cb32a1600a8db01f728665a027d471aed5f47a2",
+    "modules/restaurant/logic/RestaurantInteractions.cs": "23d84817cdb944d8f8595f7971772cd701875afc59b144b019ff9a45b62dc0c5",
+    "modules/restaurant/logic/RestaurantModel.cs": "740cb6aebe43ca7cf31f89504d8cbce2b47fb5956e41274d577aea268224c265",
+    "modules/restaurant/logic/RestaurantNative.cs": "d36390d21591ef2de29fed7abcb0d26492e52b06b126177585db8d29c86d02f9",
+    "modules/restaurant/logic/RestaurantPeers.cs": "5f9308930b7650a3a12f6bcb10d5b33207bd7469c6b6d2af52ad6b7266ea8ed3",
+    "modules/restaurant/logic/RestaurantService.cs": "994f15e5052dc1283365333f5827c2f02194f4d101b74b5a314d77a11891b6cb",
+    "modules/restaurant/logic/RestaurantServiceScenes.cs": "f5a591e0cfa205a0d8e57f0a8c75177580dfcf9ef5982dbff452b9d9be217512",
+    "modules/shared/localization/OFBLocalization.cs": "b1f5fecd7699d560d0a8859e8e50da2cae8d4708ec8fc2e18fb68b14eb83f6a9",
+    "modules/restaurant/logic/RestaurantCoupons.cs": "f3464356cf174fd7e268fa2b1556d6d2b1a9756a34a3ade91a63ddaf57211ab7"
+  },
+  "doc": "docs/RESTAURANTE_FLUJO_ORIGINAL_0_36_2.md",
+  "video_frames": 13743,
+  "locales": 23,
+  "messages": 6,
+  "proven_tests_before_final_freeze": {
+    "greeting": 29,
+    "ordering": 29,
+    "binding": 11,
+    "coordinator": 98,
+    "courses": 53,
+    "coupons": 38,
+    "coupon_export_import": 8,
+    "recipe_menu": 32
+  },
+  "proof_limit": "Final native-assembly compilation and full regression passed; native game session not executed.",
+  "resume_steps": [
+    "Validate greeting, waiter menu and cancellation in TS3 using ofbdebug on."
+  ],
+  "installed_sha256": "a8108209d357d13b7c2f8ca98865c438bc573df9078579395363a3dac32d5598",
+  "regression_suites": 59
+}

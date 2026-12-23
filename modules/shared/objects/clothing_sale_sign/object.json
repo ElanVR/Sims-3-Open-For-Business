@@ -1,0 +1,92 @@
+{
+  "label": "ClothingSaleSign",
+  "folder": "modules/shared/objects/clothing_sale_sign",
+  "business": "shared",
+  "script_class": "ClothingSaleSign",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:B96C211D3BD4FEC4",
+      "category": "textures/diffuse",
+      "sha256": "c1c717f69cc48b200ce67c4036dd88d7796f43f09aa53dde427ba8c2aa26546a",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSignOff.dds"
+    },
+    {
+      "tgi": "01661233:18000001:7990BCE322036446",
+      "category": "models/render",
+      "sha256": "fe981fd6226f9d2d62bfae2483d3aec57663919826b0c710e5fef9769ea64161",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClothingSaleSign.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:7990BCE322036446",
+      "category": "models/render",
+      "sha256": "a4c6e3eda765e8f91d397d0560878ac13e3b752d80083c012bf123986aef7d06",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClothingSaleSign.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:9A018CEE51A28769",
+      "category": "catalog/bindings",
+      "sha256": "86612ac69c62c55c9a266404cc5c5dae48e7db5c76caf2e7a9d4374d149316b6",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSign.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:A9BCD686DA70CEEE",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:9A018CEE51A28766",
+      "category": "catalog/definitions",
+      "sha256": "0f1468d46d434b934f5120e3d226d6d5928793d2269b731db1194d1d2b8271c5",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClothingSaleSign.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:7990BCE322036446",
+      "category": "models/references",
+      "sha256": "592a3002e5f279cf36b35e471e059d09af8c0a740d4c8b0abf30110a08f3a9bd",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSign.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:7990BCE322036446",
+      "category": "models/rig",
+      "sha256": "883e5ac9abbee2eb21972fab454f761e58c2adcaeff34676c68c6f2a025f7c44",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSign.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:6D67C6D0E0B5AA3A",
+      "category": "models/placement",
+      "sha256": "1bacce0924ba59478896fc07c8b93f07ea71b0da1ee755517333eac1e07fbd91",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSign.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:6159FAC1CDE53014",
+      "category": "models/placement",
+      "sha256": "1452c787ed552fc5b9d6e6ceec6c3386ffe46a59899859bdbfe5ceab25bd7554",
+      "package_source": "resources/generated/retail/commercial_objects/ClothingSaleSign.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "B96C211D3BD4FEC4",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/shared/objects/clothing_sale_sign/revisions/0.25.2",
+    "manifest": "modules/shared/objects/clothing_sale_sign/revisions/0.25.2/manifest.json"
+  }
+}

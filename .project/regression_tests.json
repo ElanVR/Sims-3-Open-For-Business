@@ -1,0 +1,361 @@
+{
+  "status": "PASS",
+  "suites": 59,
+  "tests": [
+    {
+      "name": "BootstrapTests",
+      "exit_code": 0,
+      "output": "30 startup assertions passed (production bootstrap; simulator doubles only)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RetailFlowTests",
+      "exit_code": 0,
+      "output": "125 retail flow assertions passed (production pickup/restock/payment/wardrobe delivery; simulator doubles only)\n",
+      "stderr": ""
+    },
+    {
+      "name": "MetadataChecks",
+      "exit_code": 0,
+      "output": "97 native metadata assertions passed (reflection only; no game methods executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "CheckoutRebuildTests",
+      "exit_code": 0,
+      "output": "534 checkout rebuild assertions passed (production classes, two scheduled halves; native engine simulated)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantRegistrationTests",
+      "exit_code": 0,
+      "output": "Restaurant registration: 13 checks PASS (production methods, UI doubles)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantDiagnosticsTests",
+      "exit_code": 0,
+      "output": "36 restaurant diagnostic assertions PASS (production command/observer, hostile native query doubles; no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantHandoffTests",
+      "exit_code": 0,
+      "output": "33 native handoff checks PASS (production pass/service/wait adapters; carry/routing engine simulated)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantChefDutyTests",
+      "exit_code": 0,
+      "output": "21 chef station checks PASS (production interaction/control with native route/idle doubles; no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantSeatedTests",
+      "exit_code": 0,
+      "output": "29 seated dining checks PASS (production adapter/init; original native posture/precondition methods, engine doubles; no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantReceptionRouteTests",
+      "exit_code": 0,
+      "output": "12 reception route checks PASS (production Follow, native engine doubles; no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantCustomerTests",
+      "exit_code": 0,
+      "output": "60 restaurant customer checks PASS (production decision, meter, original rules and review; native route/social/render engine doubles)\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantFlowTests",
+      "exit_code": 0,
+      "output": "67 restaurant coordinator/accounting assertions passed (production flow; native scheduler/routing simulated, no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "SignFlowTests",
+      "exit_code": 0,
+      "output": "43 open/closed sign flow assertions passed (production methods; simulator doubles, no game executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "BusinessLotScopeTests",
+      "exit_code": 0,
+      "output": "89 multi-lot checks PASS (production registry, sessions, UI refresh/actions; native world/render doubles, no TS3 executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "CustomerRuntimeTests",
+      "exit_code": 0,
+      "output": "42 customer runtime assertions passed (production decisions, queue, loyalty and load recovery; simulator doubles only)\n",
+      "stderr": ""
+    },
+    {
+      "name": "BrowseFlowTests",
+      "exit_code": 0,
+      "output": "14 browse interruption assertions passed (production interaction, simulated native yields and dialogs)\n",
+      "stderr": ""
+    },
+    {
+      "name": "ShoppingBagPostureTests",
+      "exit_code": 0,
+      "output": "31 bag posture assertions passed (production posture; native queue contract simulated)\n",
+      "stderr": ""
+    },
+    {
+      "name": "SoloTradeAnimationTests",
+      "exit_code": 0,
+      "output": "12 solo trade animation assertions passed (production session; native calls simulated)\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingRulesTests",
+      "exit_code": 0,
+      "output": "69 clothing rule assertions passed (original numeric fixture and purchase/refill boundaries; no game simulation)\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingRomanceRulesTests",
+      "exit_code": 0,
+      "output": "1554 dressing-booth romance assertions passed (original BHAV oracle; no game simulation)\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingRuntimeTests",
+      "exit_code": 0,
+      "output": "PASS native command completion releases all converted roots\nPASS prop script event counts do not veto native completion\nPASS native timeout fails without an unbounded wait\nPASS cancellation and world generation invalidate sessions\nPASS destroyed target and unknown phases never request animation\nPASS outfit event 101 is pumped outside synchronous event\nPASS parcel visibility and right-hand attachment on 100/101\nPASS occupied right hand fails acquisition without deleting props\nPASS published session tolerates yielding acquisition and partial init shutdown\nPASS shutdown and reset exceptions dispose owned SMC once\nPASS last clothing unit leaves fixture and changes empty model\nPASS budget, quantity and canceled visit reject without mutation\nPASS restock is affordable, authorized and switches full model\nPASS fixture variants use correct capacity and save visibility cleanup\nClothing production runtime PASS; checks=87\n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantServiceCycleTests",
+      "exit_code": 0,
+      "output": " \nRestaurant service cycles PASS; checks=98; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantAnimationBridgeTests",
+      "exit_code": 0,
+      "output": " \nRestaurant animation bridge PASS; checks=100; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantCourseProductionTests",
+      "exit_code": 0,
+      "output": " \nRestaurant multiple-course production and transaction PASS; checks=37; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantBatchProductionTests",
+      "exit_code": 0,
+      "output": " \nRestaurant batch production methods PASS; checks=78; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "NativeSacsRequestContractTests",
+      "exit_code": 0,
+      "output": "13 native SACS RequestState contract assertions passed (original method; proxy calls simulated)\n",
+      "stderr": ""
+    },
+    {
+      "name": "MixedBusinessRuntimeTests",
+      "exit_code": 0,
+      "output": "Mixed business production runtime: 65 checks PASS; native scheduling/routing/facilities simulated, no TS3 executed.\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingCollectionTests",
+      "exit_code": 0,
+      "output": " \nClothing collection production PASS; checks=45; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingAccessTests",
+      "exit_code": 0,
+      "output": "Production clothing access hooks PASS; checks=9; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingCommunityTests",
+      "exit_code": 0,
+      "output": "Production community clothing methods PASS; checks=12; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingShoppingFlowTests",
+      "exit_code": 0,
+      "output": "Production clothing suggestion/continuation PASS; checks=12; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ModRemovalTests",
+      "exit_code": 0,
+      "output": " \n \nProduction removal managed flow PASS; checks=22; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingBoothFlowTests",
+      "exit_code": 0,
+      "output": "Clothing booth managed flow PASS; checks=318; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingCategoryPickerTests",
+      "exit_code": 0,
+      "output": " \nProduction clothing category menus PASS; checks=329; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingDiagnosticEpisodeTests",
+      "exit_code": 0,
+      "output": "Clothing diagnostic episode PASS; checks=8; native_game_executed=false\nbuild\\ClothingDiagnosticEpisodeHost.cs(1,221): warning CS0414: The field 'Elanvr.OpenForBusiness.ClothingDiagnostics.sRequested' is assigned but its value is never used\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingNativeLifecycleAudit",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 21, \"native_game_executed\": false, \"scope\": \"Real native API source plus production allocation/initialization/ownership/prop callback contracts\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingExtensionResources",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 597, \"new_animation_resources\": 10, \"native_game_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingGraphTopology",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 192, \"graphs\": 20, \"manifest_sha256\": \"11ff9a8dfeb98d5747545f82a5faad29f782cd25c35027ad02926b33d6718e22\", \"native_game_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingOriginalDialogsFlow",
+      "exit_code": 0,
+      "output": " \nClothing UI production flow PASS; checks=22; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingOriginalDialogsAssets",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 1480, \"dialogs\": 3, \"private_images\": 105, \"native_game_executed\": false}\n",
+      "stderr": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\tests\\verify_clothing_ui_0_19_1.py:19: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  im=Image.open(io.BytesIO(raw)).convert('RGBA');im.putdata([(r,g,b,0 if (r,g,b)==(255,0,255)else a)for r,g,b,a in im.getdata()]);originals[source['source_tgi'][2]]=im\nC:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\tests\\verify_clothing_ui_0_19_1.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  check(not any(r==255 and g==0 and b==255 and a for r,g,b,a in packed.getdata()),'No opaque color-key magenta')\n"
+    },
+    {
+      "name": "ClothingTemporaryOutfitSelection",
+      "exit_code": 0,
+      "output": " \nClothing temporary selection production PASS; checks=14; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingCarryRecovery",
+      "exit_code": 0,
+      "output": " \nClothing carry recovery production PASS; checks=10; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingOriginalRackContacts",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 23, \"rack_variants\": 4, \"original_compare_metrics\": [{\"time_ms\": 2000, \"south_grip_to_shirt_bone_m\": 0.08003074150045057, \"previous_north_grip_to_shirt_bone_m\": 1.0363426217582707}, {\"time_ms\": 2500, \"south_grip_to_shirt_bone_m\": 0.08660292744802217, \"previous_north_grip_to_shirt_bone_m\": 1.0359094564145723}, {\"time_ms\": 3000, \"south_grip_to_shirt_bone_m\": 0.08704973773607359, \"previous_north_grip_to_shirt_bone_m\": 1.0360108078927714}], \"native_game_executed\": false, \"scope\": \"Original authored contact side; bone-origin distances are not TS3 in-game contact measurements\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingSelectedVisibleTrial",
+      "exit_code": 0,
+      "output": " \nSelected UI to visible fitting outfit production PASS; checks=22; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingExtensionTransitions",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"graphs\": 3, \"play_nodes\": 7, \"clips_changed\": 0, \"events_changed\": 0, \"actor_bindings_changed\": 0, \"independent_reader\": \"46 Jazz chunks parsed and roundtripped with independent s3pi reader\", \"native_game_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingNativeSelectionCart",
+      "exit_code": 0,
+      "output": " \nClothing native button selection/cart PASS; checks=114; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingNativeButtonLayouts",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 2132, \"dialogs\": 3, \"button_drawables\": 80, \"toggles\": 66, \"changed_images\": 0, \"native_game_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "ClothingPublicPlayerShopping",
+      "exit_code": 0,
+      "output": " \nPublic/owned player clothing purchase production PASS; checks=53; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "CommunityRestaurantStaff",
+      "exit_code": 0,
+      "output": " \nCommunity restaurant production PASS; checks=44\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "RestaurantNativeSeatingRecovery",
+      "exit_code": 0,
+      "output": " \nRestaurant native seating/recovery/routing production PASS; checks=43; native_game_executed=false\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "CommercialAdmission",
+      "exit_code": 0,
+      "output": " \n58 commercial admission assertions passed; real production rules/receipts/transitions, simulated native boundaries\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "CommercialVehicleSale",
+      "exit_code": 0,
+      "output": " \n21 commercial vehicle assertions passed (production escrow/restock/checkout/parking hooks; native inventory/hand tool boundaries simulated)\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "CommercialCustomerDuty",
+      "exit_code": 0,
+      "output": " \n15 customer autonomy assertions passed (production hold and interruption filter, simulator doubles)\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "CommercialPackedAssets",
+      "exit_code": 0,
+      "output": "Commercial assets PASS: 104 objects, 953 resources, 152168 checks (packed readback; native rendering not executed)\n",
+      "stderr": ""
+    },
+    {
+      "name": "ShopFixtureRuntime",
+      "exit_code": 0,
+      "output": " \n56 assertions passed: production freshness, placement and collection; native API boundaries simulated.\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "ShopFixtureAssets",
+      "exit_code": 0,
+      "output": "Fixture assets PASS: 22 objects, 212 resources, 71390 checks; TS3 rendering not executed\n",
+      "stderr": ""
+    },
+    {
+      "name": "CarDisplayPlacementAssets",
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"checks\": 1008, \"deck_height\": 0.7395636439323425, \"native_slot_height\": 0.7395636439323425, \"rotation_samples\": 983, \"native_game_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "name": "OriginalTicketLua",
+      "exit_code": 0,
+      "output": "856 original Lua differential cases passed.\n \n",
+      "stderr": ""
+    },
+    {
+      "name": "TicketNativeVenueAdapter",
+      "exit_code": 0,
+      "output": "10 production venue adapter assertions passed; native APIs simulated.\n \n",
+      "stderr": ""
+    }
+  ],
+  "native_game_executed": false
+}

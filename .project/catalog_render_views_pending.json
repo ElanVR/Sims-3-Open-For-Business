@@ -1,0 +1,2507 @@
+{
+  "project": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port",
+  "external_store": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7",
+  "files": [
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\0.21.7\\JustShelves.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelves_01661233_18000001_72633488E813AE34.modl",
+      "sha256": "02fd17332e8f327cf8b916866ad828150bffac811a35c9d6e133edcba3891b17"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\0.21.7\\JustShelves.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelves_01D10F34_18000000_72633488E813AE34.mlod",
+      "sha256": "a531a5dc8616dc3f998db29f94b6c0a50478c2dc6c26ce799f9af49429a837bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\0.21.7\\JustShelves.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelves_0333406C_00000000_55C9626D1A039552.xml",
+      "sha256": "8fa092879165f4d9504c0b93bcb7a3abea17755c86fe71e12855afb5413abdcc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\0.21.7\\JustShelves.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelves_D382BF57_00000000_282AC6BCD2CF054A.ftpt",
+      "sha256": "aab279b29776fe9797a09ec079f8a17119f77b3407204dcca68afe3a73c705e9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\inside\\0.21.7\\JustShelvesInside.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesInside_01661233_18000001_79944DAA7CF0272C.modl",
+      "sha256": "209b174188fa91a76092cf3c6c846eb3a14d7de884a4dcf07fe049dd250a47c6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\inside\\0.21.7\\JustShelvesInside.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesInside_01D10F34_18000000_79944DAA7CF0272C.mlod",
+      "sha256": "9bfe358418f41910d02763fe24a9286822704258c6646a3343973fa74d250c83"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\inside\\0.21.7\\JustShelvesInside.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesInside_0333406C_00000000_8BFE25050827F35E.xml",
+      "sha256": "be29fdd126feae27b0a5b0ff04dc2a025b67e3c05eec1cd417cac67691ab4413"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\inside\\0.21.7\\JustShelvesInside.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesInside_D382BF57_00000000_AB21C8381F5A91D2.ftpt",
+      "sha256": "755e3d89035ec121c8d9f7dfef42d2c301a101b2cd3628792254868460db4037"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\outside\\0.21.7\\JustShelvesOutside.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesOutside_01661233_18000001_FDC230F99712D127.modl",
+      "sha256": "c030a5f6a363b87ec1e98028f7a33ae6d8135fbbacbb338161fd591ec086706c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\outside\\0.21.7\\JustShelvesOutside.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesOutside_01D10F34_18000000_FDC230F99712D127.mlod",
+      "sha256": "a4e9c4a119e50dc7a936ccf05e835dd195ab0465f06c348160cf6cd820d08982"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\outside\\0.21.7\\JustShelvesOutside.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesOutside_0333406C_00000000_0D1D60F2B67D412D.xml",
+      "sha256": "06a82d868f59b85bf3946d319dc05638b635000a7e8201488698683eca03c752"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\outside\\0.21.7\\JustShelvesOutside.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\JustShelvesOutside_D382BF57_00000000_D03BA710A9313FF9.ftpt",
+      "sha256": "4836abc34b5c0b3ee715c885f16e2c9244eada096eaf1200d54422fbe2fa4a0c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\0.21.7\\Roedisplay.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Roedisplay_01661233_18000001_B71FAA640DAC15EC.modl",
+      "sha256": "961b49973ea5653472a04f1b487d3c372894c01de4565bd2c9ec2daee58ae1ce"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\0.21.7\\Roedisplay.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Roedisplay_01D10F34_18000000_B71FAA640DAC15EC.mlod",
+      "sha256": "df65111706a0df94cbbe38a209026e6ea1e19d1192a8a880272fa59b3a31e54d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\0.21.7\\Roedisplay.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Roedisplay_0333406C_00000000_2E72F4D0F5F1C004.xml",
+      "sha256": "7da203df83a8a3cc206a4e85d5b476f1ba012ef47da4bfc5a8a4110fcff8670f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\0.21.7\\Roedisplay.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Roedisplay_D382BF57_00000000_996CAD096C260C92.ftpt",
+      "sha256": "ceb8d065720521b2c1792d34b68dd8e3fcea286dfd0fb45f9ba6fc60bb731759"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\inside\\0.21.7\\RoedisplayInside.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayInside_01661233_18000001_6BB6FBDCF6208854.modl",
+      "sha256": "61cd06e1aefb0c56bbf754c3dc366c08531fa279fd16f9d17d5bd6c4dedb8b65"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\inside\\0.21.7\\RoedisplayInside.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayInside_01D10F34_18000000_6BB6FBDCF6208854.mlod",
+      "sha256": "79f34f1eefcfa2841f1d9c5083a6c875ff1325e8196f87ba14403bb81aede519"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\inside\\0.21.7\\RoedisplayInside.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayInside_0333406C_00000000_8C071A7BDECD3398.xml",
+      "sha256": "59844768c330ed160f40d0b0afdbb7c4ef4b84e60479ee000ad5e783ed065506"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\inside\\0.21.7\\RoedisplayInside.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayInside_D382BF57_00000000_8EE06A4525E2626A.ftpt",
+      "sha256": "a0f0ce936983f1ed649a4591576cff2da7aad25aebf69d11f0c448fdf5f5256e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\outside\\0.21.7\\RoedisplayOutside.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayOutside_01661233_18000001_FB1B443C71AD9E2F.modl",
+      "sha256": "e12cba18e69499692fdf692ab924311a0f9197aabaf9faec2ea80d2f63a389be"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\outside\\0.21.7\\RoedisplayOutside.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayOutside_01D10F34_18000000_FB1B443C71AD9E2F.mlod",
+      "sha256": "ac02614d0858ea176ebba587026c6fb23c08f0d4db6ecba60a891986280a4c15"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\outside\\0.21.7\\RoedisplayOutside.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayOutside_0333406C_00000000_C675A606DFD1DA83.xml",
+      "sha256": "6ad8e1e21e8ef10b76c1022eae310f1282a96dc965e6c9b7ed3e8a1d66750a23"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\outside\\0.21.7\\RoedisplayOutside.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\RoedisplayOutside_D382BF57_00000000_DBB26E0CB570CEF1.ftpt",
+      "sha256": "6830bdb36667fcc64171661af434c17d68935db5d783879a45e0ca7e1c8c671f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\decra_chill\\0.21.7\\DecraChill.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\DecraChill_01661233_18000001_076DD87D03F979FF.modl",
+      "sha256": "23af97228ba70b63528b0a9a4a8fb0c6260f41f5d075e07700267fdc71dda6c3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\decra_chill\\0.21.7\\DecraChill.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\DecraChill_01D10F34_18000000_076DD87D03F979FF.mlod",
+      "sha256": "eea7401ac14ee49c4ccc9a30d395fb620f6c761a031852f40c9c440308ccfeff"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\decra_chill\\0.21.7\\DecraChill.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\DecraChill_0333406C_00000000_75B2671C485BC1D9.xml",
+      "sha256": "7eef9b4fbcdea08066378ea631405972fa10e25c11cf793fbed2812b586daaac"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\decra_chill\\0.21.7\\DecraChill.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\DecraChill_D382BF57_00000000_3C3406C889EB09C1.ftpt",
+      "sha256": "9afca0040cedaf5aa3dddf811da0bbe66b395e9e0018fe88d2967cb79ffc0ed5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\squat_pedestal\\0.21.7\\SquatPedestal.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SquatPedestal_01661233_18000001_094323B80119E64E.modl",
+      "sha256": "dae63d2ce34b9dd04dabb21bd07b1f0eb6bcbb53ce1ad16b47e1bf6a063eb6dd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\squat_pedestal\\0.21.7\\SquatPedestal.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SquatPedestal_01D10F34_18000000_094323B80119E64E.mlod",
+      "sha256": "55f0fdfe71c4e102bd517d1e70bf8624cf979b778cdd935be971f896d80c1455"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\squat_pedestal\\0.21.7\\SquatPedestal.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SquatPedestal_0333406C_00000000_3151A23DEB541F50.xml",
+      "sha256": "28b6919364a0cfc47ec83c8e8340d938977d0cb561837a4d106342882c179116"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\squat_pedestal\\0.21.7\\SquatPedestal.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SquatPedestal_D382BF57_00000000_E3573B7560845E8C.ftpt",
+      "sha256": "a7929f0ce7efcd8c73c75d0b246a5e4d49628db8d272c167493a4944e718a26c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\quick_display\\0.21.7\\QuickDisplay.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\QuickDisplay_01661233_18000001_70D06382FBD9D529.modl",
+      "sha256": "8b260fe010e768d8a890b045d98e0392bff05c9823538b07a7eb934200be5da8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\quick_display\\0.21.7\\QuickDisplay.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\QuickDisplay_01D10F34_18000000_70D06382FBD9D529.mlod",
+      "sha256": "32e351c1bf290f02f5a8cfedeffd2d111fbb617c22af7bf00d5da33096193ede"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\quick_display\\0.21.7\\QuickDisplay.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\QuickDisplay_0333406C_00000000_60981950AEE7361B.xml",
+      "sha256": "ae3c1bb9a014369e2ef8670a11924e3230a0d031330df24f37e76f419df1fdcc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\quick_display\\0.21.7\\QuickDisplay.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\QuickDisplay_D382BF57_00000000_8389E0A87E71B413.ftpt",
+      "sha256": "5e1ffdad4e67cc18e6b74342068d3198b92c4d3e27c374941ae7df097e7cf2cb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\stock_stack_cube\\0.21.7\\StockStackCube.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\StockStackCube_01661233_18000001_326BBF40198B9CB1.modl",
+      "sha256": "14b96d319273c4751189935cb2d90f265eb7f26e13f1840b9111299a0af00628"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\stock_stack_cube\\0.21.7\\StockStackCube.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\StockStackCube_01D10F34_18000000_326BBF40198B9CB1.mlod",
+      "sha256": "92460942e58851efd38068fe7fc0baecb3b3da65aa033e7c837d2b585d8d6ccb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\stock_stack_cube\\0.21.7\\StockStackCube.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\StockStackCube_0333406C_00000000_C7F67817FBC3CE0F.xml",
+      "sha256": "f435a93b4bf2926b3c5b55f0a7fcb9d1f192ed08ce50aa190f67feedef0ef7ed"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\stock_stack_cube\\0.21.7\\StockStackCube.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\StockStackCube_D382BF57_00000000_C3541B3CC6C3348B.ftpt",
+      "sha256": "00f63d7142e1b88158ab06fd28ae0fcda93c8d880471211cc2cf46607e511212"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\magisplay\\0.21.7\\Magisplay.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Magisplay_01661233_18000001_A8E0634CB0CB6495.modl",
+      "sha256": "33c1c81f0211153824f2f2c93348bf98c181331457cddecc2e5573b4e7cf92c8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\magisplay\\0.21.7\\Magisplay.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Magisplay_01D10F34_18000000_A8E0634CB0CB6495.mlod",
+      "sha256": "30306757e3817231242d862fe24aa22082e48adeea0be204f40771ba9eb034de"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\magisplay\\0.21.7\\Magisplay.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Magisplay_D382BF57_00000000_BCFFA4E036C5AA87.ftpt",
+      "sha256": "db46b9e9463a8af73627abbc815c74686c35c3956f868ba164cb01fe0aebdd08"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\gaze_ease\\0.21.7\\GazeEase.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\GazeEase_01661233_18000001_D713EF4B76F1C001.modl",
+      "sha256": "cbb588ede1a0c2582eef444ebf7d9f8cdc8550760d2abfaa60a5f22222a6cb7e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\gaze_ease\\0.21.7\\GazeEase.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\GazeEase_01D10F34_18000000_D713EF4B76F1C001.mlod",
+      "sha256": "7afe3eef513f4637eef55a37ff15afec1b57de82a845e9fd7cb695434d2c846d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\gaze_ease\\0.21.7\\GazeEase.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\GazeEase_0333406C_00000000_5DBE267B9CBD85F3.xml",
+      "sha256": "cc3153a46ba4fb5cdc0c08e24ab368c4eade606a0028d1d1600c98928226d6e8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\gaze_ease\\0.21.7\\GazeEase.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\GazeEase_D382BF57_00000000_2F62A1A1567001DB.ftpt",
+      "sha256": "a1982c1f5d21c21bc667b2cbbf770e0dca1f20c3674d615ef2d0facb1324473f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\veggi_stuf\\0.21.7\\VeggiStuf.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\VeggiStuf_01661233_18000001_B0B72711233F2B0C.modl",
+      "sha256": "d1fb001c447c256fb3bb30c7a4e43e5830c8340b39908b39f47aa2302d4bb698"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\veggi_stuf\\0.21.7\\VeggiStuf.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\VeggiStuf_01D10F34_18000000_B0B72711233F2B0C.mlod",
+      "sha256": "ee18fd7bde40cdfaaac543bc201f6efde54bc145bbd30cd803488b948971e354"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\veggi_stuf\\0.21.7\\VeggiStuf.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\VeggiStuf_0333406C_00000000_5D38C8DA0ADC2972.xml",
+      "sha256": "d4b9119a15e62733a3e4f011f06685dfbb052b8a65ad3f0ee573c6ee74c3cb9d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\veggi_stuf\\0.21.7\\VeggiStuf.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\VeggiStuf_D382BF57_00000000_54BAF077FF6E3CB2.ftpt",
+      "sha256": "501c578b90ddaaaa8364609801e81dde96f36fb29d5d0c03762846b014e9097c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_shrine\\0.21.7\\FoodShrine.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodShrine_01661233_18000001_297A44AB3E8936E9.modl",
+      "sha256": "e8b3fa0329f9db4cf62c9a44f8e904f69b1f1d6d230f2d4e5d68512fa3027f4c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_shrine\\0.21.7\\FoodShrine.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodShrine_01D10F34_18000000_297A44AB3E8936E9.mlod",
+      "sha256": "2482277693bbd8864ba54322913e5508bc78b307fd5c13e69025c00a5fe4d0b6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_shrine\\0.21.7\\FoodShrine.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodShrine_0333406C_00000000_2804738149F19D1F.xml",
+      "sha256": "3fe7f0b722723c6727f833637e36dab181db093e9006a7e6b80aa7b84af73d2a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_shrine\\0.21.7\\FoodShrine.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodShrine_D382BF57_00000000_B7FD5AD5CAD3F5D3.ftpt",
+      "sha256": "7a4a5c3c8f49888d72e31246b19ac8ce3a41f3d8cf093c9baf0fd111d3bd2a4e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_temple\\0.21.7\\FoodTemple.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodTemple_01661233_18000001_F9EB05FCC24AEA9B.modl",
+      "sha256": "a8d8d4d69621dcfa8e4efc335c9d1bb7cb0f316ea62d471dbbe3a1f598508dea"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_temple\\0.21.7\\FoodTemple.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodTemple_01D10F34_18000000_F9EB05FCC24AEA9B.mlod",
+      "sha256": "c0f90308613ad67dad81976c056a0f5d3be318805588af55b50d2178826d3143"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_temple\\0.21.7\\FoodTemple.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodTemple_0333406C_00000000_5BEC81C4BFB39A81.xml",
+      "sha256": "9a4a949b1c35025fa69260abfa36660a739c43d8b37a4906a033bb7b53493ca4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_temple\\0.21.7\\FoodTemple.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\FoodTemple_D382BF57_00000000_D3D9DF1E8C66CB95.ftpt",
+      "sha256": "f7b1a5af9a9352ef3cecc9c30b6f460aced42e61e6f6509bcd54ae8fa309c3db"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\pole_air\\0.21.7\\PoleAir.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\PoleAir_01661233_18000001_DEA96E002CC394B0.modl",
+      "sha256": "935d4ef16104969112c3f96b20a89d62927899682740fa19e2486e55d33b771f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\pole_air\\0.21.7\\PoleAir.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\PoleAir_01D10F34_18000000_DEA96E002CC394B0.mlod",
+      "sha256": "f08f2b46aa82304b88e2c609bd0111bb79825dd2e3fc04b73b7e25d0a0aaae72"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\pole_air\\0.21.7\\PoleAir.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\PoleAir_0333406C_00000000_246BAE8086B9CE92.xml",
+      "sha256": "388792cf13be47c5cde423db88de596b155ab31f1a4fb69365bd744b788b60b0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\pole_air\\0.21.7\\PoleAir.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\PoleAir_D382BF57_00000000_2751374B2EBA1E9E.ftpt",
+      "sha256": "2b88efb2abcadb136f12c5f53a3be7c63c80fba57779326fca7f120dc0cd6ece"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\0.21.7\\ClubCounter.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounter_01661233_18000001_BA7E9424886E4E32.modl",
+      "sha256": "69ebaadd124ab972763f52db5cc2fef03fc92dc331d4f697096a5d97d3cfa68a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\0.21.7\\ClubCounter.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounter_01D10F34_18000000_BA7E9424886E4E32.mlod",
+      "sha256": "3f52dbcb3caef89ce615074e0d3dc38e5c715daac7f6382ac62567c2b26c0115"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\0.21.7\\ClubCounter.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounter_0333406C_00000000_E01F5EFB52A1068C.xml",
+      "sha256": "f7558dcabc48d85afbacf4100b5d2f1965f1810497273708b3456788160c757c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\0.21.7\\ClubCounter.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounter_D382BF57_00000000_205C935FCC518768.ftpt",
+      "sha256": "9be6d0a5dc525fe8c737f9fc9842c0baa84cce70acb158939391a5cd938cb8a5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\top\\0.21.7\\ClubCounterTop.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterTop_01661233_18000001_E6B3DB06CE30E9E1.modl",
+      "sha256": "0dc3e22952b6216bb14df69354b1afb0f5ac1da08382551c34a82e04365baefb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\top\\0.21.7\\ClubCounterTop.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterTop_01D10F34_18000000_E6B3DB06CE30E9E1.mlod",
+      "sha256": "18e6de6fda4cfe2cbdba0d2bc61c87bf74c24406b2b357b12d200d4bb11008de"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\top\\0.21.7\\ClubCounterTop.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterTop_0333406C_00000000_5485A5B736206247.xml",
+      "sha256": "f7558dcabc48d85afbacf4100b5d2f1965f1810497273708b3456788160c757c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\top\\0.21.7\\ClubCounterTop.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterTop_D382BF57_00000000_438B499DA1C6A2BB.ftpt",
+      "sha256": "412997eba42354b75f92cd39d3e42dc1d390046a733472daa5a06610d9c42dd2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\corner\\0.21.7\\ClubCounterCorner.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterCorner_01661233_18000001_26C52383F98AC3DD.modl",
+      "sha256": "d967f7e6b7888d967c98268a3556bcc4295fd3078f756c8263cc7e58a62f2d68"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\corner\\0.21.7\\ClubCounterCorner.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterCorner_01D10F34_18000000_26C52383F98AC3DD.mlod",
+      "sha256": "c99eea1e33cbb3268a9f7f3ca457fe14aaf0eabb656a9d3e827fbd6ef2ec477d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\corner\\0.21.7\\ClubCounterCorner.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterCorner_0333406C_00000000_24DC7D9B9121BD09.xml",
+      "sha256": "f7558dcabc48d85afbacf4100b5d2f1965f1810497273708b3456788160c757c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\corner\\0.21.7\\ClubCounterCorner.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClubCounterCorner_D382BF57_00000000_4573972D3872E79F.ftpt",
+      "sha256": "428c85acf9fdc2d9ed6704675387170e10fc6349a832ec1a37545b0cd1ccc3db"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\0.21.7\\LoftCounter.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounter_01661233_18000001_0FE45DC846C78F7D.modl",
+      "sha256": "7b5d35a57426d84b23e3d4dbe754faf1fe422a6fba3d5a9d8b4f446f7175bca1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\0.21.7\\LoftCounter.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounter_01D10F34_18000000_0FE45DC846C78F7D.mlod",
+      "sha256": "36c21fabbdbd23f0ecf7bb052c37e66d099f2abb6eea14ac16f5fed342bb3390"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\0.21.7\\LoftCounter.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounter_0333406C_00000000_C6B1975016057C61.xml",
+      "sha256": "22edad37fe0f80657179fbb1abc804e3faaf869fa3562aa342d6367fd86b75bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\0.21.7\\LoftCounter.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounter_D382BF57_00000000_3FB6878FD844413F.ftpt",
+      "sha256": "5b361000dae65c6b342138b1bbf8c938f32fede29e54d419d5fdde35a5e1ed8d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\top\\0.21.7\\LoftCounterTop.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterTop_01661233_18000001_DC6E4CB8E59870E4.modl",
+      "sha256": "03d350c4bcb2dedd9267d21e3849779e79eeb7abc6847332b251a914c28f9dca"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\top\\0.21.7\\LoftCounterTop.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterTop_01D10F34_18000000_DC6E4CB8E59870E4.mlod",
+      "sha256": "fc2f475b40b79a4be6cef8c940dd6b93566ce221066c02b28143e72a66db2d5c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\top\\0.21.7\\LoftCounterTop.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterTop_0333406C_00000000_87EB86A4DCC369A0.xml",
+      "sha256": "22edad37fe0f80657179fbb1abc804e3faaf869fa3562aa342d6367fd86b75bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\top\\0.21.7\\LoftCounterTop.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterTop_D382BF57_00000000_676514CB13981E3A.ftpt",
+      "sha256": "f85d33937636c611da1b1e83db2594f9fea172f068d024e1036e225b64677f8d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\corner\\0.21.7\\LoftCounterCorner.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterCorner_01661233_18000001_D183AB372916233A.modl",
+      "sha256": "a7f7c41c91bad8d0b9bf0eacfa6d5e3e2a64007f8e8854ba819be9113db9e902"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\corner\\0.21.7\\LoftCounterCorner.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterCorner_01D10F34_18000000_D183AB372916233A.mlod",
+      "sha256": "8af12e525695ff24d1b1aeb0edd3f761d434b1bbe219e023fc7ae05eb2d78795"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\corner\\0.21.7\\LoftCounterCorner.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterCorner_0333406C_00000000_1E609F3BEA2721BC.xml",
+      "sha256": "22edad37fe0f80657179fbb1abc804e3faaf869fa3562aa342d6367fd86b75bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\corner\\0.21.7\\LoftCounterCorner.ftpt",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\LoftCounterCorner_D382BF57_00000000_8881AD7A52176560.ftpt",
+      "sha256": "263f5015d0405f6653e3d061db2057af99a6ba8fcd575d7e52dd4d22223933c5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\0.21.7\\TicketMachine.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketMachine_01661233_18000001_BF03C2030312C885.modl",
+      "sha256": "d877e4b8cd4c33f7d3d2213ca553cf51e72eb95eb0c84f8bf5dad285b80d0706"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\0.21.7\\TicketMachine.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketMachine_01D10F34_18000000_BF03C2030312C885.mlod",
+      "sha256": "3c224d7971749c15f7a8a3094f5d8bfe966d8bea352a69019d5abac077e22eab"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\0.21.7\\TicketMachine.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketMachine_0333406C_00000000_F920B687C05F7DB5.xml",
+      "sha256": "cd9398eb471efc8a03df66ea6ede4a175eeac60a6916fc96248c8a582060255a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenoff\\0.21.7\\TicketScreenoff.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenoff_01661233_18000001_909DD8358361B389.modl",
+      "sha256": "d720f7e079d892bb6a2780a1b78d29dfdaab5df19f1f791133b14ee516b9ae57"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenoff\\0.21.7\\TicketScreenoff.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenoff_01D10F34_18000000_909DD8358361B389.mlod",
+      "sha256": "09014811aa77a82537fa2951503583847dd8d050ff2eef16605dde5dbcebf47f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenoff\\0.21.7\\TicketScreenoff.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenoff_0333406C_00000000_973B2528972552A1.xml",
+      "sha256": "0dad954c3fb05ca6ba3a38ada1ce89edb56c9d207d45e5682c7281972ecb71eb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate1\\0.21.7\\TicketScreenstate1.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate1_01661233_18000001_72BCF65AC7A2C954.modl",
+      "sha256": "af4449f2d12e2cd67374579c0460c551f4d3d280c1aa609b48ddaa229ed624a7"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate1\\0.21.7\\TicketScreenstate1.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate1_01D10F34_18000000_72BCF65AC7A2C954.mlod",
+      "sha256": "1da895d473d5e992e8f8dc8fa555c29f9a66c0b3ebb30023b589137f460ab69b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate1\\0.21.7\\TicketScreenstate1.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate1_0333406C_00000000_CD8CE3B025C0F440.xml",
+      "sha256": "0a07abd1ac90067282151ff01f3044e33b3a38dd6ae1ccd213a9ce4d1444286c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate2\\0.21.7\\TicketScreenstate2.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate2_01661233_18000001_19B692C62B79A34F.modl",
+      "sha256": "a9c991f841684bd2384e5289cf08e2518f24195d15bd82be26b6f339dd29343a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate2\\0.21.7\\TicketScreenstate2.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate2_01D10F34_18000000_19B692C62B79A34F.mlod",
+      "sha256": "a5198202cc72b320bb42468cc8a451f0551230df2738437768d8c79e2f799e66"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate2\\0.21.7\\TicketScreenstate2.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate2_0333406C_00000000_9FFBC86045C32F39.xml",
+      "sha256": "b8930a6a8891ef50ffb7aadaec90138f486ab6ca6c26a32ad12c2d9127828d44"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate3\\0.21.7\\TicketScreenstate3.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate3_01661233_18000001_933EE29B34354296.modl",
+      "sha256": "40025f606252c44d0280effe9e02ab8cbeb24ba5c724fd12904188d499309063"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate3\\0.21.7\\TicketScreenstate3.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate3_01D10F34_18000000_933EE29B34354296.mlod",
+      "sha256": "13fba8371cc8af741a0324852db463a4926395cefd663d2a3fc21e053a8994f9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate3\\0.21.7\\TicketScreenstate3.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\TicketScreenstate3_0333406C_00000000_11CD100D81A03C6E.xml",
+      "sha256": "eaa57dccc7d2e05df03a4cf26945797889041e1bbaeebe5c085b7f44167a4f50"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket\\0.21.7\\Ticket.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Ticket_01661233_18000001_C09FB330D1D8F274.modl",
+      "sha256": "a204d59d71942d59dd2ebce7a42783f49c09729145799bf082a44431dc76686a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket\\0.21.7\\Ticket.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Ticket_01D10F34_18000000_C09FB330D1D8F274.mlod",
+      "sha256": "a94d4a2830fe01f916a4f4528ec8d8fdb62a0106e0ce7928e5211db70459de18"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket\\0.21.7\\Ticket.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Ticket_0333406C_00000000_D94E3EFD71829678.xml",
+      "sha256": "f37cf60985c5650f5acc44a16d59d0804af6966a0693c6d499a23bced764645b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\car_display\\0.21.7\\CarDisplay.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\CarDisplay_01661233_18000001_F20A7B1EDFF6870C.modl",
+      "sha256": "e9990cd44cc165ea8ea6e8341edd59f40eeda1a6520b3fbdd9e3a749800ff7f9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\car_display\\0.21.7\\CarDisplay.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\CarDisplay_01D10F34_18000000_F20A7B1EDFF6870C.mlod",
+      "sha256": "6def4180ba4ef208d33bf98730083e49c5b3cfaa526be928d35c30522aa856f9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\car_display\\0.21.7\\CarDisplay.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\CarDisplay_0333406C_00000000_E72463CF7BF96C78.xml",
+      "sha256": "247d2899fd834e57e2863a545627e548657406d3e42f745c59be2bb1efd0a3e1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\0.21.7\\ProduceMarketSign.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSign_01661233_18000001_C8B84046AA32B295.modl",
+      "sha256": "7e37ba9e896196a61649a9c3571558a429108f622620625ada2a7391f819613b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\0.21.7\\ProduceMarketSign.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSign_01D10F34_18000000_C8B84046AA32B295.mlod",
+      "sha256": "5f3134a6a6f2929a7b2ce37db6877bd8673a4ebce669b2098218a7ea82a4c29e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\0.21.7\\ProduceMarketSign.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSign_0333406C_00000000_4295FD574E13C0B9.xml",
+      "sha256": "a256d7462f482210b30c91d4d6dfbbfcc066196f369e74d4b34a5beb9ee8fd7b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\variants\\off\\0.21.7\\ProduceMarketSignOff.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSignOff_01661233_18000001_7257E2DB3FEFBB9A.modl",
+      "sha256": "8f621efbea35dd9000dc1c09c8e4db7784aa93916da0e322b91acbf335c2cb64"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\variants\\off\\0.21.7\\ProduceMarketSignOff.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSignOff_01D10F34_18000000_7257E2DB3FEFBB9A.mlod",
+      "sha256": "96abc389cd723b676b3ca96a644788d8b6f9a8569736c02f5cff837335d9e01c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\variants\\off\\0.21.7\\ProduceMarketSignOff.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ProduceMarketSignOff_0333406C_00000000_3B851B76DA8C0196.xml",
+      "sha256": "30f1046c41fc5f6cf0e92ad9e37fc1a49bb5088362c1b90b481eed2f35eac2a0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\0.21.7\\SynapseSign.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSign_01661233_18000001_9F0378F0EC3F384C.modl",
+      "sha256": "d2082cfee05cadceff1f570af0847f703a420252bb39bb3796e769517d49d5d1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\0.21.7\\SynapseSign.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSign_01D10F34_18000000_9F0378F0EC3F384C.mlod",
+      "sha256": "e0277c0a560c85a3d94ff68e459aa39f7730998d2be835f69f9b50a3baf26f04"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\0.21.7\\SynapseSign.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSign_0333406C_00000000_B3C46F22AD726566.xml",
+      "sha256": "0247ca65a64de5edd201954bbc2b8ac2205173f275b75418a28ac2ddcf114eec"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\variants\\off\\0.21.7\\SynapseSignOff.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSignOff_01661233_18000001_A5BFC74F2B03DA6D.modl",
+      "sha256": "d4ffa8ed57253f1a6a1b5d497113b669dd0e3382d15558672b03f18147c20336"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\variants\\off\\0.21.7\\SynapseSignOff.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSignOff_01D10F34_18000000_A5BFC74F2B03DA6D.mlod",
+      "sha256": "4ed26028126efb500b238b7e5d89d636e11feb52b0845e308cd3a5fd3023e77d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\variants\\off\\0.21.7\\SynapseSignOff.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\SynapseSignOff_0333406C_00000000_F50198A425F42FC3.xml",
+      "sha256": "7d661b501b2b75ba1ec20ed20a3c0cdb2d3a851521e01f781ffdfe58d9d5a1be"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\0.21.7\\ClothingSaleSign.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSign_01661233_18000001_7990BCE322036446.modl",
+      "sha256": "bcbaaa4d1f10dde7efb651cff869c425284b9b88f1ea351e78447878fe97167e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\0.21.7\\ClothingSaleSign.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSign_01D10F34_18000000_7990BCE322036446.mlod",
+      "sha256": "de07f8976abda45886b01ea9b83594f0ea904b88265ce93c1a73296727513a44"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\0.21.7\\ClothingSaleSign.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSign_0333406C_00000000_A9BCD686DA70CEEE.xml",
+      "sha256": "cd1befe904a3368a076dd73786c3ed9194d156e4a129e8f290f6aea84aded12d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\variants\\off\\0.21.7\\ClothingSaleSignOff.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSignOff_01661233_18000001_0254B77902111867.modl",
+      "sha256": "49afcc201546da8af1d589bc1905bb574dc53ac5493680d44af08ef349892ed8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\variants\\off\\0.21.7\\ClothingSaleSignOff.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSignOff_01D10F34_18000000_0254B77902111867.mlod",
+      "sha256": "c5ae7deb448f25de0793684419522c937b1019139b0c0709160559b237e4b730"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\variants\\off\\0.21.7\\ClothingSaleSignOff.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\ClothingSaleSignOff_0333406C_00000000_20066143A141FC0B.xml",
+      "sha256": "6121bfc3e2e18d585818cb32dd8cb0ea6ffea7ba7a3308982bc503ad97731b12"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning000\\0.21.7\\Awning000.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning000_01661233_18000001_CC1FF375E25D7B74.modl",
+      "sha256": "53312cf2adf88c429d1b15f7fceefc56bf2b78b5bf5266320ef3353f42f03df1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning000\\0.21.7\\Awning000.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning000_01D10F34_18000000_CC1FF375E25D7B74.mlod",
+      "sha256": "10f5bc46dae539d4a8ffd89afef9be3b1a5d36174fcb5e6165c129487c712191"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning000\\0.21.7\\Awning000.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning000_0333406C_00000000_39C3744070231862.xml",
+      "sha256": "d6042c793b769588954a981dee446c91c12d11a5590d2a969143b1cef70d57f4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning001\\0.21.7\\Awning001.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning001_01661233_18000001_BEF3A89910094005.modl",
+      "sha256": "8a18af0e403c739207a028004945f6e131d921fe71d0fbb70b950bfd5618f68d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning001\\0.21.7\\Awning001.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning001_01D10F34_18000000_BEF3A89910094005.mlod",
+      "sha256": "544a497e1543194f6b0b4fa9a78535ff649f91ff139f884fdf424cea0b1c6519"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning001\\0.21.7\\Awning001.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning001_0333406C_00000000_FEC3C9317B1BCF4D.xml",
+      "sha256": "e6691e55a09f17e14d549df0fa0331d61b1d628fec5ecba23bd5a19d50ccf8e8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning002\\0.21.7\\Awning002.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning002_01661233_18000001_95314A77A73C7636.modl",
+      "sha256": "68b7e07b7cf07ae8cfe0b6df58f70994e10b9b7f768cbdaf8b266f2c1aedb076"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning002\\0.21.7\\Awning002.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning002_01D10F34_18000000_95314A77A73C7636.mlod",
+      "sha256": "b2b000a0cd61714d4973dc1eb7be63b5e5baf62e90e24c8a160175ab8a0a0324"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning002\\0.21.7\\Awning002.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning002_0333406C_00000000_23D79635662648F4.xml",
+      "sha256": "cfa0fa3ffec60214c28e3025f5401893e54ce4cad36d095245c2ba6662367f5f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning003\\0.21.7\\Awning003.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning003_01661233_18000001_1D96F24C65E11CEF.modl",
+      "sha256": "2c23938e98377761ec2ac1aa8b8a2f993b9e82df7b817efd3282189716e80fe3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning003\\0.21.7\\Awning003.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning003_01D10F34_18000000_1D96F24C65E11CEF.mlod",
+      "sha256": "579ab8255de09907a30bfb3b62b178e0227a64c01543c5bb909cf3c5ad6f716c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning003\\0.21.7\\Awning003.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning003_0333406C_00000000_672A2FFC49A4931F.xml",
+      "sha256": "b7d1cdcda3a747bfb0893aeed016598308b5d3bd7206465653b1db33b57fb419"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning004\\0.21.7\\Awning004.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning004_01661233_18000001_BF8F29AC07279A28.modl",
+      "sha256": "3e0df4de867dc8641b6d253cac43c9bbd93065cf14b03ee1e93f07f54064efac"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning004\\0.21.7\\Awning004.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning004_01D10F34_18000000_BF8F29AC07279A28.mlod",
+      "sha256": "3cd87960785e8dde8e36fafd69c75ad4762348e49d4943f6e816087a84463fd9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning004\\0.21.7\\Awning004.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning004_0333406C_00000000_5E9B339845CE957E.xml",
+      "sha256": "779a132e05c7649980f9f006d91a972846c5b4eff7188242c79ef337cad5f618"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning005\\0.21.7\\Awning005.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning005_01661233_18000001_0533F96972E4ECA9.modl",
+      "sha256": "80470b2d366fcf965886dd44d97533261f3ca4b7abcd6c92040a18a2626c871a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning005\\0.21.7\\Awning005.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning005_01D10F34_18000000_0533F96972E4ECA9.mlod",
+      "sha256": "42b839991df3c83ce26945975aad8d87c1dfe5d20d6f7352e900faad1f9a4530"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning005\\0.21.7\\Awning005.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning005_0333406C_00000000_6CD05C53D6684749.xml",
+      "sha256": "de5663993819a5450225fa7e3015fbb8fd46d9de086a9e295929894fe1a498cf"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning006\\0.21.7\\Awning006.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning006_01661233_18000001_DD31919E3077470A.modl",
+      "sha256": "28f5673360d3b3ecc6ecd7b0b1275a8d123de39d30a275beb3ac096a43658bf9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning006\\0.21.7\\Awning006.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning006_01D10F34_18000000_DD31919E3077470A.mlod",
+      "sha256": "67f311e9d404399cce40222b56c3d3e5932e2cc643649f873a5ad222919be842"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning006\\0.21.7\\Awning006.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning006_0333406C_00000000_4757F2BB3A4D9DD0.xml",
+      "sha256": "bbc7e968e174a3f258ddbee78602bf607afaed70e460d7b8edbe8b3c3918814c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning007\\0.21.7\\Awning007.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning007_01661233_18000001_92093644A8D5D223.modl",
+      "sha256": "ef4cc7e0c28aad832a21d6e01409120ae6370359cfa21e3c5d9ac2bdcd47b30b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning007\\0.21.7\\Awning007.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning007_01D10F34_18000000_92093644A8D5D223.mlod",
+      "sha256": "fbcd2860b38e7d408cf8dc8c356fc2083a9c93196bbfc861cf3f3a0120baa082"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning007\\0.21.7\\Awning007.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning007_0333406C_00000000_513DC75CAD3FB24B.xml",
+      "sha256": "786162247c79b313253d75b156f049c0cc64d9698c59907c55f0e0e7a0193085"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning008\\0.21.7\\Awning008.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning008_01661233_18000001_D327463FB330E40C.modl",
+      "sha256": "1673739aeb332804fe67e3692cf836b72a1d73bc1ca7279b8fac99fa58652236"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning008\\0.21.7\\Awning008.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning008_01D10F34_18000000_D327463FB330E40C.mlod",
+      "sha256": "eba2a85ed6f249f064ed2d65e6501fc5dc7e91d3bb5f8d4ef745b6a750ee5427"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning008\\0.21.7\\Awning008.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning008_0333406C_00000000_A159C5697191D45A.xml",
+      "sha256": "3a8c99a4b211914fa39fd767080fb5d446c60f375dd245133d6b8ef1e7121178"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning009\\0.21.7\\Awning009.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning009_01661233_18000001_5AD7AB3B2974F3DD.modl",
+      "sha256": "4b6bc6be12d349a534bf649764ca7c6a0ead96b2edfdd7567ab1d0879cbdff53"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning009\\0.21.7\\Awning009.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning009_01D10F34_18000000_5AD7AB3B2974F3DD.mlod",
+      "sha256": "c11dc7d100df2da65199f0af0f5523b44b65e06497ddfbe3cb998b2542dea3db"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning009\\0.21.7\\Awning009.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning009_0333406C_00000000_01CAAE7C5DADE2E5.xml",
+      "sha256": "5b48dfa09b2488fc4d062a5cb9b48e47551c0ddef1b03c4fe8fd239dfa13ebc6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning010\\0.21.7\\Awning010.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning010_01661233_18000001_1D7062400A12CB2B.modl",
+      "sha256": "f371ad9cc1ae7aa6b302476d2e0afeac7305c39cebaeb455b8f38b0d6949f2c5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning010\\0.21.7\\Awning010.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning010_01D10F34_18000000_1D7062400A12CB2B.mlod",
+      "sha256": "d283b103235adadfa8f58f8fced68e7a6cef6c639470faa3a6b7e3b407953fef"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning010\\0.21.7\\Awning010.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning010_0333406C_00000000_2104642EF93F3E83.xml",
+      "sha256": "4eeed9f8cf491285c9fadf4db1ed55f841ef9df17dd3200d627f56a88cbb5e9e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning011\\0.21.7\\Awning011.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning011_01661233_18000001_2A0BD548DECDF0D2.modl",
+      "sha256": "40a1ac853200fa2f9d7e7c6bd2f40e30e07f025106d0ff4d2130b06db42694b0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning011\\0.21.7\\Awning011.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning011_01D10F34_18000000_2A0BD548DECDF0D2.mlod",
+      "sha256": "e459d2cbed57c451170fcfa8f6a02c0bb606fba88bd84d3d8cd32d695bac4581"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning011\\0.21.7\\Awning011.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning011_0333406C_00000000_00436ED1D44CC428.xml",
+      "sha256": "99dd072d006456c29bbdc9fbf2f8003e9efe56c5d1ebb731b8541ba8a9281f44"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning012\\0.21.7\\Awning012.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning012_01661233_18000001_6BB82475AE33B311.modl",
+      "sha256": "3434adb77ed46adfe4870e3ca1abaf3c42f3c65a1763c4175c3a4e1607d86a25"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning012\\0.21.7\\Awning012.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning012_01D10F34_18000000_6BB82475AE33B311.mlod",
+      "sha256": "91213c0b88fb64f682f263d2fb037edf0d896417004ca163141b5fd8f53be298"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning012\\0.21.7\\Awning012.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning012_0333406C_00000000_D6EC7B1A947B7DA1.xml",
+      "sha256": "11279c7e64ead577505a89baa6b546e8dd36972cc4eb2efbb190cfe39fe70269"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning013\\0.21.7\\Awning013.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning013_01661233_18000001_60C4AE4719C1B7F0.modl",
+      "sha256": "23ac225d25ff0ae9cee9952ad718f0469359694768f3d776b34f6fe83b2a7c36"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning013\\0.21.7\\Awning013.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning013_01D10F34_18000000_60C4AE4719C1B7F0.mlod",
+      "sha256": "3112f5e2b6ecc276f31a09d91499f6fa3352b338b04e0dd325d9da97cbd5571b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning013\\0.21.7\\Awning013.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning013_0333406C_00000000_B9D1E1BC869ED636.xml",
+      "sha256": "1d45b0665f2fa6be15837415cf3a55e231dcbbab4ecc3637a4f95dd5e66370a0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning014\\0.21.7\\Awning014.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning014_01661233_18000001_53FD5D41E91E6537.modl",
+      "sha256": "52a0ff62aa4dff37faacebff1b7e645fd2d793e9e4c4678fe36ffbe234d0d7fe"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning014\\0.21.7\\Awning014.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning014_01D10F34_18000000_53FD5D41E91E6537.mlod",
+      "sha256": "05575c8e495860746b8895f07c319a6104a4a2d4e37fa4ead6b42bb6e53b5432"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning014\\0.21.7\\Awning014.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning014_0333406C_00000000_5FA585A310EE8A97.xml",
+      "sha256": "79c7947844ab75e58b3932142175d01fd4762128746be57bf137a0e7842e4008"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning015\\0.21.7\\Awning015.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning015_01661233_18000001_3BBA86BC8419959E.modl",
+      "sha256": "9d4911b56b607c4c215ac66360e0165fa6533743f38d481b9613f2f059f910bf"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning015\\0.21.7\\Awning015.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning015_01D10F34_18000000_3BBA86BC8419959E.mlod",
+      "sha256": "4f72eec69b0b6d66666f1761a0fda7d2891ff7a105219f717cf2e358763b8d47"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning015\\0.21.7\\Awning015.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning015_0333406C_00000000_31DE326F490DBD8C.xml",
+      "sha256": "4c26a8f022f8b27f867f2c4708fed9adcf71dd7966bdffcec3cf4a8fac406e08"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning016\\0.21.7\\Awning016.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning016_01661233_18000001_9045ED4ADAB328CD.modl",
+      "sha256": "6e094e14fd2dc6b1eecff81af721c438bcad23ef104d99fb4e83a7bf47d3f9a1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning016\\0.21.7\\Awning016.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning016_01D10F34_18000000_9045ED4ADAB328CD.mlod",
+      "sha256": "29995869e2e1073f7076ad5b007510ea6392a8111589177c2c503be5a845b7c3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning016\\0.21.7\\Awning016.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning016_0333406C_00000000_A47B295B0267FB25.xml",
+      "sha256": "a6c0158c78c02f89b41cab01e4ed2d4af41b414d3e2084f2150ef035df208849"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning017\\0.21.7\\Awning017.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning017_01661233_18000001_5CDC171B0DDF967C.modl",
+      "sha256": "7b6769945f3563cda460a9cb27678d7afe8044dee1e082f1360d511320e2e32a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning017\\0.21.7\\Awning017.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning017_01D10F34_18000000_5CDC171B0DDF967C.mlod",
+      "sha256": "3280f70e573cd40fa5faf5195cf8e260aee9d3705b4da5b26666bee74b33e8fe"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning017\\0.21.7\\Awning017.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning017_0333406C_00000000_0ABC06D1C0EDE49A.xml",
+      "sha256": "8974ffa54caddf79126f35b169d0dae7fa4622bd7e5889611b8e4ce6c5d5d27b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning018\\0.21.7\\Awning018.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning018_01661233_18000001_42F200AE3F3FE6D3.modl",
+      "sha256": "6101362bc94244158e6a088c4e657c0b74aa2d8b19ea30aabf88c5632a53dadb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning018\\0.21.7\\Awning018.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning018_01D10F34_18000000_42F200AE3F3FE6D3.mlod",
+      "sha256": "ac85f1f2f95b2fc77b55cc2631cc3044d59761c80018c18b298b68dcf3b8280b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning018\\0.21.7\\Awning018.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning018_0333406C_00000000_021FC0EA3C0E3E8B.xml",
+      "sha256": "7682a720f9919fc003b05dd95fda9f079ba806e7b893f4a22ba72889c76a971d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning019\\0.21.7\\Awning019.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning019_01661233_18000001_940C9A248D3EB47A.modl",
+      "sha256": "e37c02fdbbe5d46407d9ef9b9786f27ca6da169e1da7e6ee82d8446961c8b4ed"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning019\\0.21.7\\Awning019.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning019_01D10F34_18000000_940C9A248D3EB47A.mlod",
+      "sha256": "7afb1e37b24a4183f8fe480bc39a4138af657c9495d272099f763557043093e6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning019\\0.21.7\\Awning019.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning019_0333406C_00000000_DCAC67FAF2BA7310.xml",
+      "sha256": "95cb1d3335c9b4f8751b80a9eb2d0b3b65fd71cc5065de8fba7c8cd4f4ff0354"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning020\\0.21.7\\Awning020.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning020_01661233_18000001_F49077AA36BF26CE.modl",
+      "sha256": "b3dd1c96ec56a61d70bac6c4ea6cfbd5b21173ae67d1fb0d0290b7290d14d306"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning020\\0.21.7\\Awning020.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning020_01D10F34_18000000_F49077AA36BF26CE.mlod",
+      "sha256": "e7c517a3d9a6ea89891621508e9dd67d5228f9b36f4d6cccc7ce15a6708300d6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning020\\0.21.7\\Awning020.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning020_0333406C_00000000_9EEC5A52599C0430.xml",
+      "sha256": "41fd73971d283a13ac883dbfeb6b3c9c2b64c75835616260629f02b10dfd9e89"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning021\\0.21.7\\Awning021.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning021_01661233_18000001_96FACC5014750C67.modl",
+      "sha256": "b3d708f557edea27e78010b3773b8a6fcd3d9e2b5e897573a9ff8adbc8e25fa0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning021\\0.21.7\\Awning021.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning021_01D10F34_18000000_96FACC5014750C67.mlod",
+      "sha256": "6044f0594f44541b00af66de87f702e994d1c62c0868daec4d96c2199f6daf6e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning021\\0.21.7\\Awning021.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning021_0333406C_00000000_42CF4086AB57C7AB.xml",
+      "sha256": "75284717ba09c4818a42ac1d53509539a4996093b65cb2c0586a64e0e1c60250"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning022\\0.21.7\\Awning022.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning022_01661233_18000001_9B76FDA0AB58056C.modl",
+      "sha256": "23b2a18b7b15f9513dccb2c42d8ab7d319119ba856c4f872c21860dabbcfbc13"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning022\\0.21.7\\Awning022.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning022_01D10F34_18000000_9B76FDA0AB58056C.mlod",
+      "sha256": "ad80ef476fe897946b6bad52a6f0c75dc1d674cb1845d783026fc6e217563177"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning022\\0.21.7\\Awning022.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning022_0333406C_00000000_0633B7CACC05955E.xml",
+      "sha256": "b1b8f24c9a514b8d99322e7778c453c36a67693c671da4e312381eb71a9600d1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning023\\0.21.7\\Awning023.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning023_01661233_18000001_CBB6CD5D79E895BD.modl",
+      "sha256": "1f302a0f3b5fe382581fef766855d1f871d889d422d2c971f87312d19578874f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning023\\0.21.7\\Awning023.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning023_01D10F34_18000000_CBB6CD5D79E895BD.mlod",
+      "sha256": "8975eb0a6dc68376057658dd8f9f94f130b468008da81a420be34d0a69d91fd2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning023\\0.21.7\\Awning023.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning023_0333406C_00000000_FB168710CD44E029.xml",
+      "sha256": "254ac6ef93ee78950d40bd353d4019fb697c42cf0639ddd3f68b11d27672b7a3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning024\\0.21.7\\Awning024.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning024_01661233_18000001_93C6CCAE7B51FA82.modl",
+      "sha256": "ea3d63284287bafff88b120d86b329c7bc21c2d7e4cc01e8d9b4ef871d89c638"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning024\\0.21.7\\Awning024.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning024_01D10F34_18000000_93C6CCAE7B51FA82.mlod",
+      "sha256": "08c92b6c3bd52d30e26a560f11f5e0a02e183289b9a79f0e15e34ba7be8a2c42"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning024\\0.21.7\\Awning024.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning024_0333406C_00000000_D73E03413046E3D4.xml",
+      "sha256": "0ac4690fbc7d7b17cde7441ec43b7711b172b57ffda7ecf655ba6706d51c27e7"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning025\\0.21.7\\Awning025.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning025_01661233_18000001_B2014ADDAB25C5DB.modl",
+      "sha256": "1c50a7a6d32fd77c775941123ec35af11d60a504a25b3004f3f9427c89530563"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning025\\0.21.7\\Awning025.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning025_01D10F34_18000000_B2014ADDAB25C5DB.mlod",
+      "sha256": "46e21619a0e05749c7206ed83dc55aa14cacfcc41476d6b892b7bf9b3a9183ad"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning025\\0.21.7\\Awning025.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning025_0333406C_00000000_116410C4E542687F.xml",
+      "sha256": "863fac1d85f95565fa58ea2a82fee850c062ecc0b28bbc7e861b6708b7e9a90f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning026\\0.21.7\\Awning026.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning026_01661233_18000001_778D54CB7F64DAE0.modl",
+      "sha256": "3f81d533020c79f5cd4e1fa86a852091ca43dfcabbca74b1b1bab5f7523a9eb1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning026\\0.21.7\\Awning026.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning026_01D10F34_18000000_778D54CB7F64DAE0.mlod",
+      "sha256": "18760ebdc5a35018187ff24a36fb5b5424122b888b7fa1af83a912460db58a0e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning026\\0.21.7\\Awning026.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning026_0333406C_00000000_DC35566CF5E02CC2.xml",
+      "sha256": "79ad2eee23a93fac3a68b5553bd46625966c5ef7750526226a37b56f1b0fcb02"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning027\\0.21.7\\Awning027.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning027_01661233_18000001_265984849DF81F41.modl",
+      "sha256": "51fac5c4a1c01065115588729c3cbc32cc6274d447e3603c9ffa72b808274aff"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning027\\0.21.7\\Awning027.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning027_01D10F34_18000000_265984849DF81F41.mlod",
+      "sha256": "51987e99e69ab4869f1501d65ea3cd28dba188b610056b456bbcd5ccb1a7966f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning027\\0.21.7\\Awning027.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning027_0333406C_00000000_5A30C561FEA98D2D.xml",
+      "sha256": "e113c627d1d7f047d6af99e675500c3e364b0de8470e8e62ffdbc740e456a367"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning028\\0.21.7\\Awning028.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning028_01661233_18000001_5D8101D89F639696.modl",
+      "sha256": "ca8be2d35ac4cb4582525e4dffc19daa059b915d32255edb5512cc11409efb12"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning028\\0.21.7\\Awning028.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning028_01D10F34_18000000_5D8101D89F639696.mlod",
+      "sha256": "d3d7844d76847600e787f1a76e5d782af23b0d5f7595dba70c30bcda3c07afa4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning028\\0.21.7\\Awning028.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning028_0333406C_00000000_88EFAB1C3C918048.xml",
+      "sha256": "e80a5fae787fa2dda66ea1675cfee72d68950723f4b380b7dd2599a55007fb68"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning029\\0.21.7\\Awning029.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning029_01661233_18000001_E3F8B20396A7F74F.modl",
+      "sha256": "0d7f867c04e6186053319a815a450d44291754a67878e56ea563a619759872c0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning029\\0.21.7\\Awning029.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning029_01D10F34_18000000_E3F8B20396A7F74F.mlod",
+      "sha256": "e0e5fff57ea9efe623fafcc388d45902a17ba347aa761773fe973f41bf1f92ca"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning029\\0.21.7\\Awning029.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning029_0333406C_00000000_76E054EEE802F523.xml",
+      "sha256": "e3b6041774258e18118bfdc490c7bc832be25ab9c4e31c5799ec73a6cc2866b3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning030\\0.21.7\\Awning030.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning030_01661233_18000001_5F6CF5FB1A40A62D.modl",
+      "sha256": "d8e90009dff8ef5db95acc0a1c78fb302ef7c14388b3d44fbd1b338138ef7bf0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning030\\0.21.7\\Awning030.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning030_01D10F34_18000000_5F6CF5FB1A40A62D.mlod",
+      "sha256": "1ea56bc7631720d6bfc0b3f638803edfcbddb908231c0a848f63324d5963d7f8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning030\\0.21.7\\Awning030.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning030_0333406C_00000000_B9EDCAB27278D859.xml",
+      "sha256": "daafd349b902ac1c37883215e5498baff2fe8ff8783f3754495def2ea8cd6293"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning031\\0.21.7\\Awning031.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning031_01661233_18000001_2C031FCB4D6D13DC.modl",
+      "sha256": "b7dbde2c0c66e82c781c8d59eab25f300949dfaf0e4d799ba5fb134861dbfad5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning031\\0.21.7\\Awning031.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning031_01D10F34_18000000_2C031FCB4D6D13DC.mlod",
+      "sha256": "88eff10da2e3da322dcd81a9066d7e258272af19a1ce85908ae775e787eca1e3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning031\\0.21.7\\Awning031.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning031_0333406C_00000000_18A218E193351A8E.xml",
+      "sha256": "37fe46a8c2290461b8b2890ff1610182d86f362fe1235837838ae3dd5808d445"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning032\\0.21.7\\Awning032.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning032_01661233_18000001_D11AFB2BE8626917.modl",
+      "sha256": "c721d8edc39c6f6767c7d1c64944b90e6f252a529723b203fa852566af018545"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning032\\0.21.7\\Awning032.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning032_01D10F34_18000000_D11AFB2BE8626917.mlod",
+      "sha256": "b517a767c205ae20a13a5300ef400daec10afb74335c3ed8461c6d2cdc49b842"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning032\\0.21.7\\Awning032.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning032_0333406C_00000000_023C5998DEC4F29B.xml",
+      "sha256": "8626b007059caeb429e1c9b60d310a4740f6bdc7a4c9ed34b199873bdc109614"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning033\\0.21.7\\Awning033.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning033_01661233_18000001_B3842CFCB91A2B7E.modl",
+      "sha256": "3b19fa2a5bb5e0dec28b9b5b8d377ac3d6979a98f7bafb5c66cd92d8b12d7a61"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning033\\0.21.7\\Awning033.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning033_01D10F34_18000000_B3842CFCB91A2B7E.mlod",
+      "sha256": "3239eec181eeaa131fcd887566e40940b427cc4346d98d73f89f9f94707cb555"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning033\\0.21.7\\Awning033.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning033_0333406C_00000000_C83C70EE87E741E0.xml",
+      "sha256": "40ea081aa8351efb54c50ea10e821d88fecc6d79c666f7b001ff4aa45b5fcc59"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning034\\0.21.7\\Awning034.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning034_01661233_18000001_91652D2105C43971.modl",
+      "sha256": "52c7e3361e83cede8aab5d27dcd854b98e7adc0cf3026ab29be94b8fcc032fb7"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning034\\0.21.7\\Awning034.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning034_01D10F34_18000000_91652D2105C43971.mlod",
+      "sha256": "eb36f7be9f5ce5b7ae3c3d5d7a8f22be53c60493d52a4fb3611d2fc472449221"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning034\\0.21.7\\Awning034.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning034_0333406C_00000000_9992C165B190EB9D.xml",
+      "sha256": "f9f4db0831d96136517c5b45625345fd054dbd5897242950d9ace3aed020116a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning035\\0.21.7\\Awning035.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning035_01661233_18000001_8670B6F271508A50.modl",
+      "sha256": "c5e4258f109b4eebd810e39e6b64f873ca1729dded1812b7b5133a686bad7d5a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning035\\0.21.7\\Awning035.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning035_01D10F34_18000000_8670B6F271508A50.mlod",
+      "sha256": "e75454939701b571dee5bb4094ab604c6fbd39922bd132a74728f71fa9805aaa"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning035\\0.21.7\\Awning035.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning035_0333406C_00000000_4CD766DBB7EE82B2.xml",
+      "sha256": "34324c6bacc24752d7ee528fd827251e9933926fe95071ad024911547c3d170c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning036\\0.21.7\\Awning036.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning036_01661233_18000001_EC986AF049A1FB8B.modl",
+      "sha256": "af37ea93d7ae3c732432a004eb130ecea9bd19fdb3b52771ee14ab1d39032906"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning036\\0.21.7\\Awning036.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning036_01D10F34_18000000_EC986AF049A1FB8B.mlod",
+      "sha256": "d67f3b624383a08785e25e62e182b2ffdd9f65cbf8bf5a60c6d7ed2ad3a0ce9a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning036\\0.21.7\\Awning036.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning036_0333406C_00000000_2593D40A6CFEBD6F.xml",
+      "sha256": "4b420915c6a2e2c8652e76ff40ba8b978cc25240533bd68ec656fabef63a84bb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning037\\0.21.7\\Awning037.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning037_01661233_18000001_AA8F7332E0F51DB2.modl",
+      "sha256": "cec8c1e1159dd8d8d4bb57f8dc34e6fb37957b97646b165bc678d0c352623337"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning037\\0.21.7\\Awning037.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning037_01D10F34_18000000_AA8F7332E0F51DB2.mlod",
+      "sha256": "39c70d299da8b45abfe5cee7772cb0576ed7658486e0a70aa902cda1514d2070"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning037\\0.21.7\\Awning037.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning037_0333406C_00000000_EACC906CE5D5C084.xml",
+      "sha256": "346b4d8a1b737d75d4eb8cb7ae9c0bd30f5b8805da99eb0d4c40ae0b8d66c712"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning038\\0.21.7\\Awning038.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning038_01661233_18000001_1A5C4224AC703B55.modl",
+      "sha256": "2e205d240b8d6556451715267f50dbd3d2dab0b4ba1bd23ea12144c9a8371b19"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning038\\0.21.7\\Awning038.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning038_01D10F34_18000000_1A5C4224AC703B55.mlod",
+      "sha256": "510fe217b3eaa5252f0f2f09c2ffb4fa9022c551ad14df834fcfc92b50d11948"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning038\\0.21.7\\Awning038.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning038_0333406C_00000000_C395A7F16F6161B1.xml",
+      "sha256": "edd41883ff42be454dcd8ce17b9bce68af7abe5246fda3fcedc1a285deca737b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning039\\0.21.7\\Awning039.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning039_01661233_18000001_52EDFC1C97BB0944.modl",
+      "sha256": "908e609c65b51baf69b27c9d45401c55c0a93d62e1dc30e0560763ac1f205271"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning039\\0.21.7\\Awning039.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning039_01D10F34_18000000_52EDFC1C97BB0944.mlod",
+      "sha256": "43bcd873a5b53c9d687ef17eef3ef0473bd8d14584f99a0bde7f314de545a8a6"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning039\\0.21.7\\Awning039.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning039_0333406C_00000000_25E68375CA3EE586.xml",
+      "sha256": "21a531ff99ded7929b9e431fd95df137dbefaf00e86aeee47fbf5e9f4b7e1094"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning040\\0.21.7\\Awning040.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning040_01661233_18000001_17F77C2DA0D69C70.modl",
+      "sha256": "7277601990d0dc0ec6a94f5998759e5ab53931c3dc4d7a000a4795ceffd2ce0a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning040\\0.21.7\\Awning040.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning040_01D10F34_18000000_17F77C2DA0D69C70.mlod",
+      "sha256": "d9386988aa267e2053e8db66ee7036df69cd47837e0cb1995c3912e97fbd5418"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning040\\0.21.7\\Awning040.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning040_0333406C_00000000_7774177EC103EC0E.xml",
+      "sha256": "3bfd82c0b05a36c62f16c70724727967be1e49a141f380e7215ebe124086c2f3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning041\\0.21.7\\Awning041.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning041_01661233_18000001_22EAF25C35489791.modl",
+      "sha256": "9ab9380e15f93c1c680125a9b0a3be97f4b7a7cdb9f93053b5fef902cffc8b71"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning041\\0.21.7\\Awning041.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning041_01D10F34_18000000_22EAF25C35489791.mlod",
+      "sha256": "5e9face6f9930c31cfab8c4971d80340e8e1687444a02febc0f70099e9e1183b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning041\\0.21.7\\Awning041.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning041_0333406C_00000000_18BFC94FA047A9D9.xml",
+      "sha256": "8d0225be4b05aab5801ec1b5973497a7086abb59064f5f2ea2c33a02e548a586"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning042\\0.21.7\\Awning042.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning042_01661233_18000001_E13EA32F65E2D552.modl",
+      "sha256": "612890c488602784ad4deb89604a908d01b520d9cc259aa26126b00ba9f7b5dc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning042\\0.21.7\\Awning042.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning042_01D10F34_18000000_E13EA32F65E2D552.mlod",
+      "sha256": "9a2ad5aec865537e813eab6f49042d9ad7abed2c0ab99db00d560a2c700bf1bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning042\\0.21.7\\Awning042.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning042_0333406C_00000000_270E6F8BB5B61360.xml",
+      "sha256": "cf4fddf8c0d4099fd984906f6e936b9e3c83751dfffdfe3a00f6f3d3ab22e613"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning043\\0.21.7\\Awning043.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning043_01661233_18000001_D4A330269127AFAB.modl",
+      "sha256": "2090a8ec2304e1ba6224ee6ed7e530da7b123a4a300fbdc236cf7dc9f7a846cc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning043\\0.21.7\\Awning043.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning043_01D10F34_18000000_D4A330269127AFAB.mlod",
+      "sha256": "2339bbae6412a361b2dab89324cae84bef81696decf2331e9e3deb6707d6573e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning043\\0.21.7\\Awning043.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning043_0333406C_00000000_610E58360C93C41B.xml",
+      "sha256": "fdc357cec8f2ef1d77012e024b2d93f406a50168208cbae5c2feccbe9d9ddec7"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning044\\0.21.7\\Awning044.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning044_01661233_18000001_140EE50194F47AFC.modl",
+      "sha256": "0311f587886eb63ce1fc053655bfbc2094256cae25d9c9c6a80c4679daad1370"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning044\\0.21.7\\Awning044.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning044_01D10F34_18000000_140EE50194F47AFC.mlod",
+      "sha256": "a82c4fe23d9a5d4fc6dd032de07575468f5ab1476d70bb74d8760200cbb5a37b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning044\\0.21.7\\Awning044.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning044_0333406C_00000000_ABA96578E5BD5432.xml",
+      "sha256": "d2a490acfb5329c4e7825620a5845fdb3be4391cddba69edf9537b339d045e03"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning045\\0.21.7\\Awning045.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning045_01661233_18000001_4778BB3161C80D4D.modl",
+      "sha256": "abc56287b57f7530bdac5820bdd87128d83cbf4ce54db5a5c0e83a46653d5489"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning045\\0.21.7\\Awning045.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning045_01D10F34_18000000_4778BB3161C80D4D.mlod",
+      "sha256": "0de1224d3cb2405824ad64f51ec641478b23f014d74b0842277fb0579548a784"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning045\\0.21.7\\Awning045.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning045_0333406C_00000000_F864C002DF5FBD1D.xml",
+      "sha256": "249ff1cabbd2d255311c94287c694323009e02d8686d774a549f359de98ac322"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning046\\0.21.7\\Awning046.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning046_01661233_18000001_F2ED54A30B2E7A1E.modl",
+      "sha256": "d903db1d3323c6286315bb2c979b04144aed353b6f15debb20dc323d2afc1038"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning046\\0.21.7\\Awning046.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning046_01D10F34_18000000_F2ED54A30B2E7A1E.mlod",
+      "sha256": "ae7b7bfba0e402220f6494d3ef8521033b4be9062a9711856b4e7418bf72d7fd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning046\\0.21.7\\Awning046.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning046_0333406C_00000000_499E8F0A13A49204.xml",
+      "sha256": "d0a333c3093cdc400d8163d0526a6f8612a542919bae861a54a5a54661ea76b5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning047\\0.21.7\\Awning047.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning047_01661233_18000001_0B302B28703349B7.modl",
+      "sha256": "bf7f2259f83b6c389fa4a755320f26f9de46239884ee7b9573608cbc657b8e43"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning047\\0.21.7\\Awning047.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning047_01D10F34_18000000_0B302B28703349B7.mlod",
+      "sha256": "d6008fcbddb5450f5ef3e8d03c9c85ae844be839b16d51dad0aeba5932218c53"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning047\\0.21.7\\Awning047.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning047_0333406C_00000000_8465D2A79ACD8EEF.xml",
+      "sha256": "ae6271310bb1dab5775c7ea6fe00c6036eba468b3c57d2b40896ee5866cc7a29"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning048\\0.21.7\\Awning048.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning048_01661233_18000001_289D711D610DEA58.modl",
+      "sha256": "f444c22b7fee29698b1a4e07427914e3376dd8b9aead54dc7cda9c24bd140e88"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning048\\0.21.7\\Awning048.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning048_01D10F34_18000000_289D711D610DEA58.mlod",
+      "sha256": "a7d8991f198d602c313c505088562562fe23b303e6167c871b5571253a1890fd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning048\\0.21.7\\Awning048.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning048_0333406C_00000000_84B88212F80DB706.xml",
+      "sha256": "670f595b9f47ea5ab72415d2eab81abe29090c22af5c44802e164b33f921b06f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning049\\0.21.7\\Awning049.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning049_01661233_18000001_499A074C9338F219.modl",
+      "sha256": "8d4e130d4336639c91e6b304076180882ad6fd98e289103d1549ec987d8319ac"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning049\\0.21.7\\Awning049.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning049_01D10F34_18000000_499A074C9338F219.mlod",
+      "sha256": "eac24d31cb09a941337d930d648b226a05e827b8f73bfbe94cf9b490914aa7b8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning049\\0.21.7\\Awning049.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning049_0333406C_00000000_2267A68E9D303331.xml",
+      "sha256": "95a073f8cbf1b83297e8cda1ce0b97470f29d3832aaa43e750c465a4d9b001bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning050\\0.21.7\\Awning050.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning050_01661233_18000001_4E2D9A369B89F0E7.modl",
+      "sha256": "d131fd7c514057f978124b1d632073853436a91c8fca633f94b6ffc446f65249"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning050\\0.21.7\\Awning050.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning050_01D10F34_18000000_4E2D9A369B89F0E7.mlod",
+      "sha256": "0f29b428169997fb31f4b604d9df735bbcd6224e44e097491fb26aa5d3d69664"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning050\\0.21.7\\Awning050.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning050_0333406C_00000000_C5FC2E997773649F.xml",
+      "sha256": "fc3ed99e66c7364c0f0e89543163872c319e92b05a413cc438c4041f3c9cf9b9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning051\\0.21.7\\Awning051.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning051_01661233_18000001_ABC34590BDD40B4E.modl",
+      "sha256": "05a89e641f0ddd9f36686f9d97e2be5d0a0df5c0b551925465d81876f0518714"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning051\\0.21.7\\Awning051.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning051_01D10F34_18000000_ABC34590BDD40B4E.mlod",
+      "sha256": "0fb21d9b85c0295c3ba78c5eff9f5cad300158c67c27f153116dc86eaa2d383c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning051\\0.21.7\\Awning051.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning051_0333406C_00000000_82A994D293F51A74.xml",
+      "sha256": "e5f1a6e8c0cd1e989b8f381fbfb42c6d86f44d85eada0d735436abe6ec25a035"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning052\\0.21.7\\Awning052.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning052_01661233_18000001_82E99B4400FD7A3D.modl",
+      "sha256": "e323d9237e5b856d16655fd618306b9b4f068b029c75e6bcc3d43f22c650214a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning052\\0.21.7\\Awning052.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning052_01D10F34_18000000_82E99B4400FD7A3D.mlod",
+      "sha256": "6df15eab8df013aceea3bf39763eb102344577742b6d8f1015b9afdb81f79c50"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning052\\0.21.7\\Awning052.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning052_0333406C_00000000_5D95C7CEA8EAA0CD.xml",
+      "sha256": "fe5479c4c7306bbc1fe6e79f1a774134bbb2e4bafb6f87561e38a21a949cbcfd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning053\\0.21.7\\Awning053.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning053_01661233_18000001_52A9CB87326CE9EC.modl",
+      "sha256": "51cbc749df859cf4bee9b145875817737ad70d97dd8681f9da82eab590849a98"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning053\\0.21.7\\Awning053.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning053_01D10F34_18000000_52A9CB87326CE9EC.mlod",
+      "sha256": "846dd2c8b2ebc0a41925077b9e2ec0d40212b3acba37cd045f2f356ba51a8a25"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning053\\0.21.7\\Awning053.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning053_0333406C_00000000_989572DD9DF1E9E2.xml",
+      "sha256": "40fa8195efde3d520b3c326bfede070969bc811d9f52ae72fe84185796f9a6c2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning054\\0.21.7\\Awning054.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning054_01661233_18000001_693418C4323AAA5B.modl",
+      "sha256": "5e4027d688807e4183b409eef621c8c06a8eef2e21e77685ff61de946013d95f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning054\\0.21.7\\Awning054.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning054_01D10F34_18000000_693418C4323AAA5B.mlod",
+      "sha256": "d3051ab6b56842e9d1e0cfe83cc8659725f19ef332d21af5698f085d763247f5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning054\\0.21.7\\Awning054.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning054_0333406C_00000000_B00FC5F9DB0E83CB.xml",
+      "sha256": "4c48232e386ea22e868cc9cbeb5bc7fe30e0898872d0e0785f2be5f8fa770beb"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning055\\0.21.7\\Awning055.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning055_01661233_18000001_4AF99A950266DF02.modl",
+      "sha256": "06f098f1b9a464e3bfd68abaa27a37bda19a1321187d3c7404f163017cec9112"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning055\\0.21.7\\Awning055.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning055_01D10F34_18000000_4AF99A950266DF02.mlod",
+      "sha256": "17eebb095ce257c887e748c3ee2b267d77d0f3df2ed062fbd45b717ddb04c456"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning055\\0.21.7\\Awning055.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning055_0333406C_00000000_A629F158681C6F50.xml",
+      "sha256": "a4a17f1fb54d74101cad5ae6616dd993635ce6e91bd7876b52dd15399e7e376f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning056\\0.21.7\\Awning056.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning056_01661233_18000001_DD8C526B250D03C1.modl",
+      "sha256": "dfc1238346a3c4af36d5cda4a9c17194d922f082612bafed48679f6f8f25f573"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning056\\0.21.7\\Awning056.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning056_01D10F34_18000000_DD8C526B250D03C1.mlod",
+      "sha256": "d211fce52fb1d8866d27c551cbc26b110e9d4f18f1508d27fb5043665ebce8fd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning056\\0.21.7\\Awning056.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning056_0333406C_00000000_CBA25AF1043718C9.xml",
+      "sha256": "57d76cba015f85d3667ee684e9aa83cc8bd4ecf68097684d86d1dca69998b901"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning057\\0.21.7\\Awning057.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning057_01661233_18000001_2EC022B20679BF60.modl",
+      "sha256": "7a00490cec3f327462939ad659d8e6d76d337f646b831c5d1c143578179b8404"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning057\\0.21.7\\Awning057.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning057_01D10F34_18000000_2EC022B20679BF60.mlod",
+      "sha256": "4630abe73edd5fd47ffd6f8d98e56ee3fbb96dfeec006e32706a1f45a08dcb4e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning057\\0.21.7\\Awning057.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning057_0333406C_00000000_BD6D3235739D66FE.xml",
+      "sha256": "569a4aa0924ac6b850815b085e68ea841ec84838002b29c3e1a997eff72e9ab9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning058\\0.21.7\\Awning058.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning058_01661233_18000001_9B2B7FEA1DBCDBCF.modl",
+      "sha256": "64dc6a641dd0e555c768d480021484862632372cc9e5419cc9352213a279274f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning058\\0.21.7\\Awning058.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning058_01D10F34_18000000_9B2B7FEA1DBCDBCF.mlod",
+      "sha256": "99363daf855d065bca064d84fb8130051f91c19204ae10fe17c55a502a9723ab"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning058\\0.21.7\\Awning058.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning058_0333406C_00000000_C4D1C312FACCA6D7.xml",
+      "sha256": "43b75dca50a117eae0e792d835d659907dccdff42661f6236162cf7b086e9433"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning059\\0.21.7\\Awning059.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning059_01661233_18000001_14B3CFBF26787B16.modl",
+      "sha256": "5a37edb49d6767e7841bfd42a7ccca4553257325da3a0e72fbdeb1146baace04"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning059\\0.21.7\\Awning059.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning059_01D10F34_18000000_14B3CFBF26787B16.mlod",
+      "sha256": "c4efbe04d20eb2005e1f8b484927d1c971c8e3df96d592fe3634960df1936a32"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning059\\0.21.7\\Awning059.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning059_0333406C_00000000_8F8201532944C9CC.xml",
+      "sha256": "1981664c0d09edaae491c921af73fc739f1182570ed048c04fae9f96fa4ef166"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning060\\0.21.7\\Awning060.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning060_01661233_18000001_B973809CA048BAAA.modl",
+      "sha256": "6789251622e02840354af9e15e0eedec270ee32dc87439139b571aacdd819bd9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning060\\0.21.7\\Awning060.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning060_01D10F34_18000000_B973809CA048BAAA.mlod",
+      "sha256": "71d9aa2a115ec65a8756c689b04a5a3459652cf3e8d6f362bd07914df75c4acc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning060\\0.21.7\\Awning060.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning060_0333406C_00000000_69909467582C367C.xml",
+      "sha256": "3bc3f30dcf5f741e8a5f41150d6ccbb7cac1e89dc2c0b18a509a9b95955dfaad"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning061\\0.21.7\\Awning061.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning061_01661233_18000001_14EA985AA9901B43.modl",
+      "sha256": "c122dfd83be3c5f82ea7940ef9d687f25fda1931fc86da116f6b4ecac98646d2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning061\\0.21.7\\Awning061.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning061_01D10F34_18000000_14EA985AA9901B43.mlod",
+      "sha256": "b00edfd4e1e3239588deabae9888125b066285917b2742078c61657a113b26b9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning061\\0.21.7\\Awning061.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning061_0333406C_00000000_ED8FD54A2F8F96C7.xml",
+      "sha256": "8b6fd2038972ae9983709dc2cc3c80132e3bdc1c866930d28c6c8ece8d111c5e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning062\\0.21.7\\Awning062.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning062_01661233_18000001_42718BC207E39648.modl",
+      "sha256": "5974111195059de7f884a4387b66bba088d62dded3231dcb935a609cad7035af"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning062\\0.21.7\\Awning062.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning062_01D10F34_18000000_42718BC207E39648.mlod",
+      "sha256": "aad2f55dec3bdadcd961e998bc7bb134b8e95415ca9917c8e7f6b179c3b016fc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning062\\0.21.7\\Awning062.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning062_0333406C_00000000_BD6911A9C31736CA.xml",
+      "sha256": "d88a46831fedd0d232eb97ac6ee1dd5325f17627a79c5ef0c45b5ddd16d92f72"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning063\\0.21.7\\Awning063.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning063_01661233_18000001_360CF0B933576F49.modl",
+      "sha256": "abd56e3c50ea21f27f64503f0e57200256d1f081a4aac59a729e18a3f2f75857"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning063\\0.21.7\\Awning063.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning063_01D10F34_18000000_360CF0B933576F49.mlod",
+      "sha256": "d6089196e357305756c69be39153acd1674dc52401ca079edbb7f5c37f544f17"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning063\\0.21.7\\Awning063.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning063_0333406C_00000000_258E065ADF17B115.xml",
+      "sha256": "278f422d479ee3a9316b3d980155df6a7a3023c995e6262fc2500bb1eb036e06"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning064\\0.21.7\\Awning064.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning064_01661233_18000001_6F8541CC4FADA3D6.modl",
+      "sha256": "56720e4e9f0ffe7de009e7afd33da4d134b44131606f117f7ae51e3c5963f29d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning064\\0.21.7\\Awning064.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning064_01D10F34_18000000_6F8541CC4FADA3D6.mlod",
+      "sha256": "b6e22bac35e3c4a8206985e62d890645c4411ecdd44050bb088b176c6461d4d0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning064\\0.21.7\\Awning064.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning064_0333406C_00000000_17C01729B6EBD918.xml",
+      "sha256": "5c3f4d29814e9f44995ec7423d5f7d61e9c0a8ba56ca20b3c624d8d4428a5e85"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning065\\0.21.7\\Awning065.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning065_01661233_18000001_F7E9E9A10E50968F.modl",
+      "sha256": "c0b328981d4e6ebf2b810217d2f999dc83872264b693979d97eef6f784ebe546"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning065\\0.21.7\\Awning065.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning065_01D10F34_18000000_F7E9E9A10E50968F.mlod",
+      "sha256": "6ca320a99ed43e3cc037d7f8399fda1ef1226683432cbda90c23b9a522763c5f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning065\\0.21.7\\Awning065.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning065_0333406C_00000000_AA1549FDECA0A7B3.xml",
+      "sha256": "d7deec15e90566cb053cdd06dfe79c90ab84f03ce05b1536eb5cbce6e4b1c6bd"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning066\\0.21.7\\Awning066.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning066_01661233_18000001_54564D35AD5CE594.modl",
+      "sha256": "f07db65a95cd1fee12c1029b9313272ccd60ae4304a3f6f498e97dfd8d47ecf2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning066\\0.21.7\\Awning066.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning066_01D10F34_18000000_54564D35AD5CE594.mlod",
+      "sha256": "e404e0f1ad0cb0cf608287d6f7fcf4362a501d9425f8cf569623fae4e59ed64c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning066\\0.21.7\\Awning066.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning066_0333406C_00000000_45DA4E25BA730F66.xml",
+      "sha256": "8c240ae063d30f602a35d7d76aa273b74c252c064563a7bb228858268f4529ed"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning067\\0.21.7\\Awning067.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning067_01661233_18000001_41D50AAF10C38925.modl",
+      "sha256": "9877bb81e2a8a58ed59a1efcf2d2e5a6926a561bbe2ecc3355ce6c80db4c5a72"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning067\\0.21.7\\Awning067.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning067_01D10F34_18000000_41D50AAF10C38925.mlod",
+      "sha256": "e20c9e9efa8eae674c4ccac171845617e2317f07871d2bea5621c11091231401"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning067\\0.21.7\\Awning067.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning067_0333406C_00000000_1C4956B0D0203F91.xml",
+      "sha256": "794375c5a6aed0b85b54bac32a887bcbc1e126232272c2b163525a7ced1c3c5b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning068\\0.21.7\\Awning068.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning068_01661233_18000001_FE3D04470AFBEFC2.modl",
+      "sha256": "536b1268f94be426263e6731133bc29b1ce982a0746512bc2e4405a1783a3d1c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning068\\0.21.7\\Awning068.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning068_01D10F34_18000000_FE3D04470AFBEFC2.mlod",
+      "sha256": "4423d891dc416a27c4f01af8e3529bb856673f78369e9fd620fe6e1cfe2529f8"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning068\\0.21.7\\Awning068.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning068_0333406C_00000000_D8D68FB961427C64.xml",
+      "sha256": "a8dc681473590721c508df5e8bb93814ec3fbcab694576bf6f24d9294fdab634"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning069\\0.21.7\\Awning069.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning069_01661233_18000001_1C7782763ACFBA1B.modl",
+      "sha256": "a335b2d820566e07804cd0870defde60cb9f48330efa4d086e875693f0f96e0b"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning069\\0.21.7\\Awning069.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning069_01D10F34_18000000_1C7782763ACFBA1B.mlod",
+      "sha256": "d06217362d960ecb39308ee8665f8cbd9095374f42c9931816139eeeedb2d921"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning069\\0.21.7\\Awning069.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning069_0333406C_00000000_935118DD4602214F.xml",
+      "sha256": "07b04f34d47938565b8fb26234e6b70f2043ab727e6fc7136e12f1990912d4ae"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning070\\0.21.7\\Awning070.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning070_01661233_18000001_74A8173ED0D04AB9.modl",
+      "sha256": "55fd1a93f5a331a05fa72d68c4778fe9a971a55ba49b8b49c704e59370f93f42"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning070\\0.21.7\\Awning070.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning070_01D10F34_18000000_74A8173ED0D04AB9.mlod",
+      "sha256": "5a81db4baa4da8189589fcdfb8996a8c9b2c2f64b708f1b07624e65f920bc8cf"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning070\\0.21.7\\Awning070.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning070_0333406C_00000000_C99F37625DFF9345.xml",
+      "sha256": "ef86d8450fa855064f217b8786a3dd7948b28a19c5507484ec2f2fe08ce929d2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning071\\0.21.7\\Awning071.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning071_01661233_18000001_5710810FA186B8F8.modl",
+      "sha256": "ffd0e3d1b8d9698b4edbea9fff5384c09ae4ae287c046f34849e5deb206938b1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning071\\0.21.7\\Awning071.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning071_01D10F34_18000000_5710810FA186B8F8.mlod",
+      "sha256": "8ebbd54d175e3c9e22c9480733a38729322cc1d289be664416f30ebbb77c2ff3"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning071\\0.21.7\\Awning071.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning071_0333406C_00000000_C446032A17DE08BA.xml",
+      "sha256": "203a7faabab4930169cc481ed05a19817764d89eb7b44fdb90438c8e1d864288"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning072\\0.21.7\\Awning072.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning072_01661233_18000001_D31540F2267A6173.modl",
+      "sha256": "9ae18d45f2b5e5c1c8216ce2b7400723906a9442bbef3db6d4f209e0f9bd4d8d"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning072\\0.21.7\\Awning072.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning072_01D10F34_18000000_D31540F2267A6173.mlod",
+      "sha256": "5e253dc95a9d82faa2ebf33bbf98d8343bcb30090a1a107d0e17ce60f3520265"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning072\\0.21.7\\Awning072.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning072_0333406C_00000000_1CB55290437427B7.xml",
+      "sha256": "e28460abdea5860c36e6fe1407a9292dcd8b3bc60b215b6fd5a45194514758f0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning073\\0.21.7\\Awning073.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning073_01661233_18000001_CBBCE2C39517931A.modl",
+      "sha256": "7a3907bc50b1b93683ab0bfb493998a200fcb8bc89f66ae51fbb3612f6dd2eee"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning073\\0.21.7\\Awning073.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning073_01D10F34_18000000_CBBCE2C39517931A.mlod",
+      "sha256": "d55a353ad455acf6cf0dab455075cac625e24f27aa14e2f86594cccdce6dd24f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning073\\0.21.7\\Awning073.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning073_0333406C_00000000_DB38E6774A7E4A2C.xml",
+      "sha256": "3f9b6c3e22ec659d9260d6ba3c1b8ba04e0b67a1d91e0703d939fcb8bf931fe4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning074\\0.21.7\\Awning074.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning074_01661233_18000001_7F7E821371D6C095.modl",
+      "sha256": "c856620d8d7787842624abbb54f5ea586c643e99f2c43656b17931620dcc8ba5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning074\\0.21.7\\Awning074.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning074_01D10F34_18000000_7F7E821371D6C095.mlod",
+      "sha256": "d677ff5a52365672d146c1a91ba386572fbf6e11f52ab0158f1ba426c4f8911c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning074\\0.21.7\\Awning074.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning074_0333406C_00000000_2C4A121F2433B341.xml",
+      "sha256": "c14139f468053c147e8dddd0be4de74cb654f5827b82dea9f7e2ee6cec12a8ad"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning075\\0.21.7\\Awning075.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning075_01661233_18000001_64F23C1048051584.modl",
+      "sha256": "503eb0ac88530d783efd181f99fcb2b72fa1bed8c8f883be9964e9e963237889"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning075\\0.21.7\\Awning075.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning075_01D10F34_18000000_64F23C1048051584.mlod",
+      "sha256": "93797f7339d20340f78355c6ec603c5248b9a7587a0fd0df1972c34f7fb75912"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning075\\0.21.7\\Awning075.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning075_0333406C_00000000_E937C8D878539956.xml",
+      "sha256": "691e0d3690084e81e4b5e73a0b43ecee8dbd138a077be1bcc08e7a1cec55a6f1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning076\\0.21.7\\Awning076.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning076_01661233_18000001_B51809B0003FCE7F.modl",
+      "sha256": "454d3a774d060b71a451732f7030b73965002ccffe72d2147dac9e2f4f83a412"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning076\\0.21.7\\Awning076.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning076_01D10F34_18000000_B51809B0003FCE7F.mlod",
+      "sha256": "56bb2d50e52f665a54734de81889cac261f187d19afd227b65686225346af28c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning076\\0.21.7\\Awning076.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning076_0333406C_00000000_D5B2538C15D1C6A3.xml",
+      "sha256": "2a5efa08adba27934d51cd7fef436b926f41a03fe607ac3fde895659014459a2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning077\\0.21.7\\Awning077.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning077_01661233_18000001_83BC5B9D0BDC55C6.modl",
+      "sha256": "372752e08d595330b7e599373198fbbdeab231e385ea22292b9556c32d51a0e9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning077\\0.21.7\\Awning077.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning077_01D10F34_18000000_83BC5B9D0BDC55C6.mlod",
+      "sha256": "44c4ff2ad1a7b6ff11eb675cf449103d2597a3347ec64f9d0e03666d76b86412"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning077\\0.21.7\\Awning077.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning077_0333406C_00000000_E7C1A9B96A6051C8.xml",
+      "sha256": "262416fabb1e70ed6e90f0afe38998484152a56ae874873e2bbb0f8d534190ae"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning078\\0.21.7\\Awning078.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning078_01661233_18000001_A0026D14B32969B1.modl",
+      "sha256": "f70df70b55026e53f597055e56ef2e19035ef2c2a1c43e3acf4a675549735ad4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning078\\0.21.7\\Awning078.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning078_01D10F34_18000000_A0026D14B32969B1.mlod",
+      "sha256": "7feeee85fc63b139d6b1b5184be87d0bac86e0e1b25c6ebe781bcc3c5e693dd4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning078\\0.21.7\\Awning078.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning078_0333406C_00000000_B902C3FF2C785EAD.xml",
+      "sha256": "2a12fcb554f19ca4233e249e71b3efe6642832e55f250e25e014346c98628610"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning079\\0.21.7\\Awning079.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning079_01661233_18000001_F44CEE8B03DDA790.modl",
+      "sha256": "ac4eaea0e838fcb301e729cb09481588980c43bede4148848323c67a36260b79"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning079\\0.21.7\\Awning079.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning079_01D10F34_18000000_F44CEE8B03DDA790.mlod",
+      "sha256": "afd091f6798c522fa6b30bc1df3854c36178b0a700f20850c0c85bd34edcd318"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning079\\0.21.7\\Awning079.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning079_0333406C_00000000_3B07550A23AEFE42.xml",
+      "sha256": "7e33feabba05728bea690e3af7a7bfb57478435b8b847ef5e9183738122307f9"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning080\\0.21.7\\Awning080.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning080_01661233_18000001_09DC996DB981CE6C.modl",
+      "sha256": "00b509becd8b55612d8809b254ff11d08ab72edecd2dbdde0f815ff624f738af"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning080\\0.21.7\\Awning080.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning080_01D10F34_18000000_09DC996DB981CE6C.mlod",
+      "sha256": "881cf3b4546b7d0b3035b5aded334ef0b442886389420cff34c0a8c74add39ab"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning080\\0.21.7\\Awning080.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning080_0333406C_00000000_FFC5146F677993CA.xml",
+      "sha256": "00604b0600ed225072a66d3664639ac2a46bb21d737d7f7381cc6bf5e9050daa"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning081\\0.21.7\\Awning081.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning081_01661233_18000001_3A1C692A88125EBD.modl",
+      "sha256": "b83a76ad300ce57561adab68e25f9ba03798b4a2d619bbe9b174e04d71ebc296"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning081\\0.21.7\\Awning081.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning081_01D10F34_18000000_3A1C692A88125EBD.mlod",
+      "sha256": "74cd74236d0e8d137dad57e3ece673b8989d947b37ecd82d6f6831738af9a846"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning081\\0.21.7\\Awning081.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning081_0333406C_00000000_67EA0920837A0E15.xml",
+      "sha256": "2c7053db192678543b651b430875c883d892fb42730ddd914ae0a7eed35b822a"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning082\\0.21.7\\Awning082.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning082_01661233_18000001_62F6137744E8EFCE.modl",
+      "sha256": "ac777e4a2fc4ff0055ae4bb6ef2ec82fe71cc3328a0e0a771135dce5e8958f62"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning082\\0.21.7\\Awning082.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning082_01D10F34_18000000_62F6137744E8EFCE.mlod",
+      "sha256": "7f98899fee571f793a1ec43f12b48da6e118204a0b37ae61bd44312d36bba4c5"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning082\\0.21.7\\Awning082.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning082_0333406C_00000000_ABEC972CFC8E937C.xml",
+      "sha256": "82f52b7fc064548d265015fa56ffe09ab1f84c3aa8199c4295a8f0b8586b6173"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning083\\0.21.7\\Awning083.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning083_01661233_18000001_0560681D229ED567.modl",
+      "sha256": "13fab0d6ef837ff9fe51b203445087dc3bdae493b0e45e019e07cc185051fb17"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning083\\0.21.7\\Awning083.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning083_01D10F34_18000000_0560681D229ED567.mlod",
+      "sha256": "5ef9f2677dfb5e3f9a4eacd26f40f086f423fecd25b201d861767a515b7b61c2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning083\\0.21.7\\Awning083.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning083_0333406C_00000000_2FEBD80FD3F1F3C7.xml",
+      "sha256": "894f96c93289da77241b5ece2d8b23584bf16b15aa60a584b74486a1432bc032"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning084\\0.21.7\\Awning084.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning084_01661233_18000001_E5F2F0988D8EA3E0.modl",
+      "sha256": "b6444a971e58e85635f84414f2d5e9f1b191f8ae934cdfb2ff912b398f174d8f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning084\\0.21.7\\Awning084.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning084_01D10F34_18000000_E5F2F0988D8EA3E0.mlod",
+      "sha256": "b1cf176acc9d491a76f775a89b523a5ddf2d7488d02e30d4086c5c9b01d4ca6e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning084\\0.21.7\\Awning084.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning084_0333406C_00000000_883650EB5ED56C66.xml",
+      "sha256": "a5a4ad84234d4f7a360923007952c05e34021eb81c26097ddaf3f4c24f6eb5a4"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning085\\0.21.7\\Awning085.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning085_01661233_18000001_94BF2051AC21E841.modl",
+      "sha256": "9c27a247ed14b176d0377a73b2252b0eca6c5bf6ef42e6b9dbee9e0d3b8e1269"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning085\\0.21.7\\Awning085.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning085_01D10F34_18000000_94BF2051AC21E841.mlod",
+      "sha256": "e24ddf5800bb182ddb87ce6413b5d906fdb3bf67d5405002aa3e6c7e4cfaa380"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning085\\0.21.7\\Awning085.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning085_0333406C_00000000_5EA5597674829C91.xml",
+      "sha256": "ed48dcac7668f21f51e0e030baebda23ca16b7a70be67bdb1d63ce5d162afd9e"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning086\\0.21.7\\Awning086.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning086_01661233_18000001_022C687B897BC382.modl",
+      "sha256": "a9dc9945e89c0354a1ca4f8a06031dda9cb19fbc2c28e381799fc9ff3e9ece38"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning086\\0.21.7\\Awning086.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning086_01D10F34_18000000_022C687B897BC382.mlod",
+      "sha256": "a3cdcd9b6e33c8e628c341e5de530369cc57cfbe3bf62859916fcab36dfdd9d0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning086\\0.21.7\\Awning086.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning086_0333406C_00000000_5A1C19EF5B4E3618.xml",
+      "sha256": "510ddea3a25b91a4b4322010b94b5b4fb369e34d593546adaabc09ba6575859f"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning087\\0.21.7\\Awning087.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning087_01661233_18000001_2066E6AAB94F8EDB.modl",
+      "sha256": "e5884a8a916dc7acf9fdee82342ab39657d33802da6dd946802800f796bfda54"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning087\\0.21.7\\Awning087.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning087_01D10F34_18000000_2066E6AAB94F8EDB.mlod",
+      "sha256": "31772fe1d06210965b8b493b27e1f21706d6c516476003655ce4174f95406595"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning087\\0.21.7\\Awning087.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning087_0333406C_00000000_EC714CC3910304B3.xml",
+      "sha256": "4378a41825f20837f015182c49a8ae0f3142e5a491bf7a4e08af3948dddcf8a7"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning088\\0.21.7\\Awning088.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning088_01661233_18000001_AB64B16540FAE654.modl",
+      "sha256": "ba76305661a3c765445305eb15a6cb95e78d85da368715e7e1a8ce5e2047a1c0"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning088\\0.21.7\\Awning088.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning088_01D10F34_18000000_AB64B16540FAE654.mlod",
+      "sha256": "1504b57a1f6b4ba2d6e22ed4899d6533cd46f6aadcb898ca1a13c50595b40500"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning088\\0.21.7\\Awning088.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning088_0333406C_00000000_C8C6598274FA8912.xml",
+      "sha256": "3794dadd0d3f6851c3680ca97c5f644e1833ade8fd499822d2f41d7b89d101e1"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning089\\0.21.7\\Awning089.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning089_01661233_18000001_A19D6688718821E5.modl",
+      "sha256": "e0cd9d1300b78a8c25610f46caa25bb74b0af2a9e9cb6d6aed06bf9c29128fb2"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning089\\0.21.7\\Awning089.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning089_01D10F34_18000000_A19D6688718821E5.mlod",
+      "sha256": "15c37e5c0e6d3e3d536b4302f66aca9eb51b5b99ec19dcae3ad1a43dd1ed3ffc"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning089\\0.21.7\\Awning089.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning089_0333406C_00000000_D1F6B1F9070F50FD.xml",
+      "sha256": "0ee447200ad8dac44146b4df5ed6fddb053b80ab8e2a4d7ad120a82c7d334321"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning090\\0.21.7\\Awning090.modl",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning090_01661233_18000001_CC1D664130A4FFC3.modl",
+      "sha256": "1053619e46b607ad1c1a2a7c5ea1b78897f2cb148446019f372dbbbd160dd50c"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning090\\0.21.7\\Awning090.mlod",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning090_01D10F34_18000000_CC1D664130A4FFC3.mlod",
+      "sha256": "cbfdb7ca31f089ae54fc022e0012f42c890c2aa1a0437d0d91a74b5639a96b29"
+    },
+    {
+      "path": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning090\\0.21.7\\Awning090.xml",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\after\\Awning090_0333406C_00000000_E3FD41E97D88F62B.xml",
+      "sha256": "690897244bfd0d7bb8f67b7b89aac9e771bc4503072521f9718870b55cb8dd6b"
+    }
+  ],
+  "junctions": [
+    {
+      "path": "modules/retail/objects/just_shelves/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/just_shelves/variants/inside/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\inside\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/just_shelves/variants/outside/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\just_shelves\\variants\\outside\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/roedisplay/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/roedisplay/variants/inside/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\inside\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/roedisplay/variants/outside/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\roedisplay\\variants\\outside\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/decra_chill/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\decra_chill\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/squat_pedestal/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\squat_pedestal\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/quick_display/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\quick_display\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/stock_stack_cube/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\stock_stack_cube\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/magisplay/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\magisplay\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/gaze_ease/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\gaze_ease\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/veggi_stuf/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\veggi_stuf\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/food_shrine/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_shrine\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/food_temple/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\food_temple\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/pole_air/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\pole_air\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/club_counter/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/club_counter/variants/top/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\top\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/club_counter/variants/corner/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\club_counter\\variants\\corner\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/loft_counter/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/loft_counter/variants/top/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\top\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/loft_counter/variants/corner/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\loft_counter\\variants\\corner\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenoff\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate1/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate1\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate2/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate2\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate3/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket_screenstate3\\0.21.7"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\ticket_venues\\objects\\electron_ticket\\variants\\ticket\\0.21.7"
+    },
+    {
+      "path": "modules/retail/objects/car_display/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\retail\\objects\\car_display\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/produce_market_sign/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/produce_market_sign/variants/off/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\produce_market_sign\\variants\\off\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/synapse_sign/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/synapse_sign/variants/off/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\synapse_sign\\variants\\off\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/clothing_sale_sign/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/clothing_sale_sign/variants/off/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\clothing_sale_sign\\variants\\off\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning000/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning000\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning001/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning001\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning002/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning002\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning003/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning003\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning004/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning004\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning005/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning005\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning006/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning006\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning007/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning007\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning008/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning008\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning009/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning009\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning010/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning010\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning011/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning011\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning012/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning012\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning013/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning013\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning014/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning014\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning015/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning015\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning016/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning016\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning017/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning017\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning018/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning018\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning019/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning019\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning020/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning020\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning021/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning021\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning022/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning022\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning023/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning023\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning024/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning024\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning025/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning025\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning026/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning026\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning027/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning027\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning028/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning028\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning029/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning029\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning030/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning030\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning031/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning031\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning032/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning032\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning033/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning033\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning034/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning034\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning035/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning035\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning036/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning036\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning037/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning037\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning038/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning038\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning039/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning039\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning040/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning040\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning041/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning041\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning042/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning042\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning043/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning043\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning044/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning044\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning045/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning045\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning046/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning046\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning047/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning047\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning048/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning048\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning049/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning049\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning050/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning050\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning051/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning051\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning052/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning052\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning053/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning053\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning054/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning054\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning055/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning055\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning056/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning056\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning057/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning057\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning058/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning058\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning059/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning059\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning060/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning060\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning061/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning061\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning062/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning062\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning063/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning063\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning064/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning064\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning065/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning065\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning066/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning066\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning067/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning067\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning068/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning068\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning069/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning069\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning070/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning070\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning071/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning071\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning072/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning072\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning073/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning073\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning074/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning074\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning075/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning075\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning076/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning076\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning077/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning077\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning078/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning078\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning079/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning079\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning080/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning080\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning081/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning081\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning082/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning082\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning083/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning083\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning084/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning084\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning085/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning085\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning086/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning086\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning087/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning087\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning088/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning088\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning089/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning089\\0.21.7"
+    },
+    {
+      "path": "modules/shared/objects/awnings/variants/awning090/revisions/0.21.7/assets",
+      "target": "D:\\TS3_Modding_Build\\OFB\\catalog_render_0_21_7\\object_views\\modules\\shared\\objects\\awnings\\variants\\awning090\\0.21.7"
+    }
+  ]
+}

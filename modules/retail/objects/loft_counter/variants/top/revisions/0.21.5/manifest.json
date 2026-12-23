@@ -1,0 +1,32 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop.rig",
+      "sha256": "b6e936759fbcc3827f70a2474f9bca9faa86b8125d7537b28fbe3cf7ebdbce84"
+    },
+    {
+      "tgi": "01661233:18000001:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop.modl",
+      "sha256": "b1c7b75df29b8e70cea6306a7a7f0526e13cf08794724e407f19685126290173"
+    },
+    {
+      "tgi": "01D10F34:18000000:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop.mlod",
+      "sha256": "1509bf8c8a404ecc5cd266800322aa2cbce2d6393f3c3fa439928ef19c38e28c"
+    },
+    {
+      "tgi": "D382BF57:00000000:676514CB13981E3A",
+      "file": "assets/LoftCounterTop.ftpt",
+      "sha256": "512c613c8bd5bdb8dc0aac2a325b010e0da9df89a1a6b1d248ca05838ea7e4de"
+    },
+    {
+      "tgi": "736884F1:18000001:DC6E4CB8E59870E4",
+      "file": "assets/LoftCounterTop.vpxy",
+      "sha256": "d26a1294a7136784c863077a42e5a89a1dcdc48a53f2c6ecca85812eac59a10e"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

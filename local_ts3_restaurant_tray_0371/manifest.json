@@ -1,0 +1,37 @@
+{
+  "version": "0.36.11",
+  "purpose": "RestaurantTray OBJK gains Animation and Sacs so SACS plays its CLIPs (chef dome, carry, serve, pick-up, drop).",
+  "resources": [
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 10348720677451357347,
+      "file": "RestaurantTray.objk",
+      "sha256": "b1e59bc691fc86b869672f3779a8e1cd77f2d89f2bb60bd9c0ac5e20afcfb2ea",
+      "replaces_sha256": "976cbe9c377a1010d024068be8f72a7fc3f1d7977cba47b35f346db3b3dcbc20",
+      "components_before": [
+        "54CB7EBB",
+        "6693C8B3",
+        "1A8FEB14",
+        "2954E734",
+        "23177498",
+        "461922C8"
+      ],
+      "components_after": [
+        "54CB7EBB",
+        "6693C8B3",
+        "1A8FEB14",
+        "2954E734",
+        "EE17C6AD",
+        "3AE9A8E7",
+        "23177498",
+        "461922C8"
+      ]
+    }
+  ],
+  "builder": [
+    "tools/objk_components.py",
+    "tools/package_restaurant_tray_03611.py"
+  ],
+  "in_game_tested": false
+}

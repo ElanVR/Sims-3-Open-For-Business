@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": 3732,
+  "model_resources": 332,
+  "changed_models": 328,
+  "draw_subsets": 490,
+  "renderer_uv_selectors": 940,
+  "alpha_subsets": 138,
+  "original_binary_cutout_subsets": 124,
+  "non_material_chunks_byte_identical": 5106,
+  "stage": "Before neutral-specular-map append",
+  "game_executed": false
+}

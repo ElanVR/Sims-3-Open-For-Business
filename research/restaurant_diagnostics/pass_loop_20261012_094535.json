@@ -1,0 +1,62 @@
+{
+  "archive": "20261012_094535_683.zip",
+  "traces": [
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-13__56F24D6B.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=PASS_REFUSED; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-18__540CDE42.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=ASSIGNED Pass; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-18__70EAEBD0.xml",
+      "version": "0.12.5",
+      "content": "RESTAURANT; party=3; step=BEGIN Pass; stage=WaitingFood; diner=8318"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-20__5675BB9B.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=PASS_REFUSED; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-20__F9A7BD0C.xml",
+      "version": "0.12.5",
+      "content": "RESTAURANT; party=3; step=FAIL Pass; stage=WaitingFood; diner=8318"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-23__0B751771.xml",
+      "version": "0.12.5",
+      "content": "RESTAURANT; party=3; step=BEGIN Pass; stage=WaitingFood; diner=8318"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-23__DA094885.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=ASSIGNED Pass; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-28__62939282.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=PASS_REFUSED; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-28__7008D4DA.xml",
+      "version": "0.12.5",
+      "content": "RESTAURANT; party=3; step=FAIL Pass; stage=WaitingFood; diner=8318"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-35__94442E7F.xml",
+      "version": "0.12.5",
+      "content": "RESTAURANT; party=3; step=BEGIN Pass; stage=WaitingFood; diner=8318"
+    },
+    {
+      "file": "20261012_094535_683/ScriptError_DESKTOP-IS2B3T7__10-12-2026__09-45-35__A15FA941.xml",
+      "version": "0.12.5",
+      "content": "NATIVE; party=3; step=ASSIGNED Pass; actorId=17416828182320412240; staffRole=Chef; prepared=True; plate=0xf1b500f448afc460"
+    }
+  ],
+  "observed": "Repeated refusal on same prepared plate. Exact refusal condition absent in 0.12.5 diagnostic; candidate replaces burner pass with proper worktop.",
+  "native_test_verified": false
+}

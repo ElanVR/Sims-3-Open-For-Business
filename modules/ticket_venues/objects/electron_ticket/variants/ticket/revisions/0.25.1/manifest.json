@@ -1,0 +1,37 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket/revisions/0.21.7",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/variants/ticket/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:C09FB330D1D8F274",
+      "file": "assets/Ticket_01661233_18000001_C09FB330D1D8F274.modl",
+      "sha256": "0279ad598f76a55dbf1d2e70e9411d2debecbb7de9152d9e56a4317fee443e1c"
+    },
+    {
+      "tgi": "01D10F34:18000000:C09FB330D1D8F274",
+      "file": "assets/Ticket_01D10F34_18000000_C09FB330D1D8F274.mlod",
+      "sha256": "f5a63bff4723d4860d5bf73226efb1585d45178ac12d3de8bdb2e844be7afb48"
+    },
+    {
+      "tgi": "319E4F1D:00000000:44A4E2B718A7C970",
+      "file": "assets/Ticket_319E4F1D_00000000_44A4E2B718A7C970.objd",
+      "sha256": "4fd2ff3669ae937e1e9babcd3b982c686bb8ed5a22812a9b74f55e06edde27bc"
+    },
+    {
+      "tgi": "033A1435:D1D8F274:E0949463A0A43F58",
+      "file": "assets/Ticket_033A1435_D1D8F274_E0949463A0A43F58.txtc",
+      "sha256": "29736520d20a8420dfeda9d7fdb1936b0bd5da2de61b88781876c8911de046d2"
+    },
+    {
+      "tgi": "033A1435:D1D8F274:977E434169B3DA69",
+      "file": "assets/Ticket_033A1435_D1D8F274_977E434169B3DA69.txtc",
+      "sha256": "5ce982ebc0be39262455051fdd1aaf5bdfed30ff8ea13a7c38ed6ab537ee06d6"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

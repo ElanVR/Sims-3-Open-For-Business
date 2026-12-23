@@ -1,0 +1,29 @@
+{
+  "component": "clothing/wardrobe",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/clothing/wardrobe/layouts/packaged/Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "9b3db3b0bf17d6896ceb7c9cf736c4800da6117bf73baba21eec14e83b69c340",
+      "tgi": "025C95B6:00000000:64EB3BEC4D065B8C",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/clothing/wardrobe/layouts/source/Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingCollection.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "clothing/wardrobe"
+      ],
+      "sha256": "9b3db3b0bf17d6896ceb7c9cf736c4800da6117bf73baba21eec14e83b69c340",
+      "legacy": "assets/Elanvr.OpenForBusiness.ClothingCollection.xml"
+    }
+  ]
+}

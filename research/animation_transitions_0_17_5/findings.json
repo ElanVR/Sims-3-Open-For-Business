@@ -1,0 +1,80 @@
+{
+  "version": "0.17.5",
+  "user_report": "Intermittent T pose at beginning/end and abrupt TS2-port transitions, most noticeable on restaurant waiter",
+  "native_game_executed": false,
+  "visual_root_cause_confirmed": false,
+  "observed_code_findings": [
+    "Menu End went directly to Reset/Dispose without Exit",
+    "Serve/Drop released native tray carry before yielding scene acquisition/helper creation",
+    "Converted finite Play nodes had 0.15-second blend fields but no explicit ForceBlend, Sim Stop nodes had zero blend-out",
+    "Native StandingPosture.Idle consumes BridgeOrigin; an outgoing scene must stay alive while its Exit is bridged to native standing",
+    "Native ForceBlend flag 0x100 and explicit blend fields occur in installed TS3 TattooChair; persistent carry/IK needs a separate unchanged contract"
+  ],
+  "measured_clip_endpoints": [
+    {
+      "file": "a_elanvrOFB_takeOrder_lowScale_x.clip",
+      "frames": 143,
+      "upper_arm_degrees_from_down_start": [
+        17.7,
+        17.8
+      ],
+      "upper_arm_degrees_from_down_end": [
+        17.7,
+        19.4
+      ]
+    },
+    {
+      "file": "a_elanvrOFB_takeOrder_upScale_x.clip",
+      "frames": 162,
+      "upper_arm_degrees_from_down_start": [
+        17.7,
+        17.7
+      ],
+      "upper_arm_degrees_from_down_end": [
+        17.7,
+        17.7
+      ]
+    },
+    {
+      "file": "a_elanvrOFB_servingTray_serveFood_lowScale_x.clip",
+      "frames": 100,
+      "upper_arm_degrees_from_down_start": [
+        17.8,
+        59.7
+      ],
+      "upper_arm_degrees_from_down_end": [
+        17.8,
+        17.8
+      ]
+    },
+    {
+      "file": "a_elanvrOFB_servingTray_serveFood_upScale_x.clip",
+      "frames": 174,
+      "upper_arm_degrees_from_down_start": [
+        29.7,
+        57.3
+      ],
+      "upper_arm_degrees_from_down_end": [
+        29.5,
+        29.7
+      ]
+    }
+  ],
+  "sources": {
+    "research\\animation_transitions_0_17_5\\TattooChair.jazz": "647dff4d8c93eb5b6210265be4d601ec4b6eda624dac1b6b06326ee86031203b",
+    "research\\animation_transitions_0_17_5\\tendregister.jazz": "ccd75a2bb2fd76ef3b82008f653e58139e843be00f3897749c22207563b98925",
+    "research\\animation_transitions_0_17_5\\social_askFor.jazz": "9dc125a40d5c0a0442d60e3b76e44ade6c0baf518addf1fb0a23c63c89476cbf",
+    "research\\animation_transitions_0_17_5\\LitterBox.jazz": "5b53382f82314f59e586f4ee2716412090d2aa2d4ae1bd33dde6410ad3d6fa86",
+    "research\\animation_transitions_0_17_5\\Eat.jazz": "0f8deba3787767d1ffd017a131bda88180e395af68a2b2406ec2879f18b678f4",
+    "research\\animation_transitions_0_17_5\\CarryTrash.jazz": "87d2e519440456b34e1ff11a54129836801ea63ba908e4baa5a9b186f38b08bd",
+    "research\\animation_transitions_0_17_5\\NativeBridgeOrigin.cs": "c73bd858b240bd175ecee1658447d3bcfd9b2459353745f9cdf3a73759ad2409",
+    "research\\animations\\Sim.cs": "3be30b68915b633b0ba8511ec87a62b29b94c07dd76c7c79de8b826210f20d85",
+    "research\\animations\\StateMachineClient.cs": "26019ec00209a88f3f06938e8ac9bbb30764f5a3e600ca987545fa495a9fca40",
+    "research\\customer_audit\\JazzResource.cs": "f6099f89a41cc646fe7913745459cbce0fe4bfea2f8b4b96becb3c78420fd5c7"
+  },
+  "limitations": [
+    "No screenshot/video of current T pose was supplied in this task",
+    "Code/serialized-resource checks cannot certify native bridge timing or visual blend quality",
+    "Only transition weighting is smoothed; original gesture amplitude, motion clocks, CLIP data and events are retained"
+  ]
+}

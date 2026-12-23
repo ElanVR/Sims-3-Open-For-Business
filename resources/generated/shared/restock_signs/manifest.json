@@ -1,0 +1,579 @@
+{
+  "objects": [
+    {
+      "variant": "Floor",
+      "name": "ElanvrOFBRestockFloor",
+      "keys": {
+        "OBJD": 5239237230490448595,
+        "OBJK": 5239237230490448604,
+        "Model": 18194978191251991264
+      },
+      "source": {
+        "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+        "key": "AC4F8687_1C0532FA_A6FA472CFF64ABFE",
+        "bytes": 16150,
+        "strings": [
+          "cGeometryDataContainer",
+          "cSGResource",
+          "!signOutOfStockFloor_root_rot_gmdc"
+        ]
+      },
+      "catalog": {
+        "version": 22,
+        "name": "ElanvrOFBRestockFloor",
+        "common_name": "Elanvr.OpenForBusiness.RestockSign.Name",
+        "common_desc": "Elanvr.OpenForBusiness.RestockSign.Description",
+        "common_version": 12,
+        "name_guid": 657971321867121535,
+        "desc_guid": 13718141267900277424,
+        "price": 0,
+        "status": 96,
+        "png": 0,
+        "rooms": 0,
+        "function": 128,
+        "subcategory": 268435456,
+        "objk_index": 0,
+        "tgi": [
+          {
+            "type": 47985727,
+            "group": 0,
+            "instance": 5239237230490448604
+          },
+          {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          {
+            "type": 11720834,
+            "group": 402653184,
+            "instance": 0
+          },
+          {
+            "type": 832458525,
+            "group": 0,
+            "instance": 1762
+          }
+        ],
+        "placement": 1,
+        "wall": 0,
+        "object_type": 0
+      },
+      "wall_transform": null
+    },
+    {
+      "variant": "Shelf",
+      "name": "ElanvrOFBRestockShelf",
+      "keys": {
+        "OBJD": 16380900422416473809,
+        "OBJK": 16380900422416473822,
+        "Model": 14545961037493519410
+      },
+      "source": {
+        "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+        "key": "AC4F8687_1C0532FA_508212C5FF1CD0D6",
+        "bytes": 7786,
+        "strings": [
+          "cGeometryDataContainer",
+          "cSGResource",
+          "!signOutOfStockShelf_root_rot_gmdc"
+        ]
+      },
+      "catalog": {
+        "version": 22,
+        "name": "ElanvrOFBRestockShelf",
+        "common_name": "Elanvr.OpenForBusiness.RestockSign.Name",
+        "common_desc": "Elanvr.OpenForBusiness.RestockSign.Description",
+        "common_version": 12,
+        "name_guid": 657971321867121535,
+        "desc_guid": 13718141267900277424,
+        "price": 0,
+        "status": 96,
+        "png": 0,
+        "rooms": 0,
+        "function": 128,
+        "subcategory": 268435456,
+        "objk_index": 0,
+        "tgi": [
+          {
+            "type": 47985727,
+            "group": 0,
+            "instance": 16380900422416473822
+          },
+          {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          {
+            "type": 11720834,
+            "group": 402653184,
+            "instance": 0
+          },
+          {
+            "type": 832458525,
+            "group": 0,
+            "instance": 1762
+          }
+        ],
+        "placement": 524296,
+        "wall": 0,
+        "object_type": 0
+      },
+      "wall_transform": null
+    },
+    {
+      "variant": "Wall",
+      "name": "ElanvrOFBRestockWall",
+      "keys": {
+        "OBJD": 3130431144448917809,
+        "OBJK": 3130431144448917822,
+        "Model": 13044811442773300744
+      },
+      "source": {
+        "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+        "key": "AC4F8687_1C0532FA_02E6EAA0FFB78AE9",
+        "bytes": 11012,
+        "strings": [
+          "cGeometryDataContainer",
+          "cSGResource",
+          " signOutOfStockWall_root_rot_gmdc"
+        ]
+      },
+      "catalog": {
+        "version": 22,
+        "name": "ElanvrOFBRestockWall",
+        "common_name": "Elanvr.OpenForBusiness.RestockSign.Name",
+        "common_desc": "Elanvr.OpenForBusiness.RestockSign.Description",
+        "common_version": 12,
+        "name_guid": 657971321867121535,
+        "desc_guid": 13718141267900277424,
+        "price": 0,
+        "status": 96,
+        "png": 0,
+        "rooms": 198,
+        "function": 128,
+        "subcategory": 1073741824,
+        "objk_index": 15,
+        "tgi": [
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 11304189700245769179
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 12185165525747822636
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 11304189700245769177
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 11304189700245769159
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 8500810507577736364
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 8468866696885035193
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 8468866696885035195
+          },
+          {
+            "type": 796721156,
+            "group": 0,
+            "instance": 12556873814666998494
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 7999730169898550508
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 18762677654586462
+          },
+          {
+            "type": 53690476,
+            "group": 0,
+            "instance": 10418978592295610411
+          },
+          {
+            "type": 53690476,
+            "group": 0,
+            "instance": 18085216634903632073
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 336503239520786081
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 17443525665669063763
+          },
+          {
+            "type": 53690476,
+            "group": 0,
+            "instance": 336503239520786147
+          },
+          {
+            "type": 47985727,
+            "group": 0,
+            "instance": 3130431144448917822
+          },
+          {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          {
+            "type": 11720834,
+            "group": 0,
+            "instance": 0
+          }
+        ],
+        "placement": 1,
+        "wall": 52226,
+        "object_type": 64
+      },
+      "wall_transform": {
+        "rotation_y_degrees": 180,
+        "translation_z": 0.006444519662857029,
+        "wall_plane_z": -0.4176,
+        "wall_profile": {
+          "donor": "PaintingHomeSweetHome",
+          "wall_plane_z": -0.4176,
+          "vpxy_sha256": "f9129014e4a69cf6daa5b36170ffc8b746a64dae961ad5349a6a87623098d90b",
+          "footprint": 13598712818634106472,
+          "rig": 11484759644705157142
+        }
+      }
+    },
+    {
+      "variant": "Ceiling",
+      "name": "ElanvrOFBRestockCeiling",
+      "keys": {
+        "OBJD": 17153743391740972354,
+        "OBJK": 17153743391740972365,
+        "Model": 12432498487173306311
+      },
+      "source": {
+        "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+        "key": "AC4F8687_1C0532FA_D38BB740FFC35AB3",
+        "bytes": 15831,
+        "strings": [
+          "cGeometryDataContainer",
+          "cSGResource",
+          "#signOutOfStockCeiling_root_rot_gmdc"
+        ]
+      },
+      "catalog": {
+        "version": 22,
+        "name": "ElanvrOFBRestockCeiling",
+        "common_name": "Elanvr.OpenForBusiness.RestockSign.Name",
+        "common_desc": "Elanvr.OpenForBusiness.RestockSign.Description",
+        "common_version": 12,
+        "name_guid": 657971321867121535,
+        "desc_guid": 13718141267900277424,
+        "price": 0,
+        "status": 96,
+        "png": 0,
+        "rooms": 0,
+        "function": 128,
+        "subcategory": 268435456,
+        "objk_index": 0,
+        "tgi": [
+          {
+            "type": 47985727,
+            "group": 0,
+            "instance": 17153743391740972365
+          },
+          {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          {
+            "type": 11720834,
+            "group": 402653184,
+            "instance": 0
+          },
+          {
+            "type": 832458525,
+            "group": 0,
+            "instance": 1762
+          }
+        ],
+        "placement": 1,
+        "wall": 0,
+        "object_type": 134217728
+      },
+      "wall_transform": null
+    },
+    {
+      "variant": "Counter",
+      "name": "ElanvrOFBRestockCounter",
+      "keys": {
+        "OBJD": 16148772932956292689,
+        "OBJK": 16148772932956292702,
+        "Model": 3028118747454747394
+      },
+      "source": {
+        "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+        "key": "AC4F8687_1C0532FA_034F1C95FFA8C223",
+        "bytes": 17875,
+        "strings": [
+          "cGeometryDataContainer",
+          "cSGResource",
+          "#signOutOfStockCounter_root_rot_gmdc",
+          "?*ol>K",
+          "?*ol>K"
+        ]
+      },
+      "catalog": {
+        "version": 22,
+        "name": "ElanvrOFBRestockCounter",
+        "common_name": "Elanvr.OpenForBusiness.RestockSign.Name",
+        "common_desc": "Elanvr.OpenForBusiness.RestockSign.Description",
+        "common_version": 12,
+        "name_guid": 657971321867121535,
+        "desc_guid": 13718141267900277424,
+        "price": 0,
+        "status": 96,
+        "png": 0,
+        "rooms": 0,
+        "function": 128,
+        "subcategory": 268435456,
+        "objk_index": 0,
+        "tgi": [
+          {
+            "type": 47985727,
+            "group": 0,
+            "instance": 16148772932956292702
+          },
+          {
+            "type": 0,
+            "group": 0,
+            "instance": 0
+          },
+          {
+            "type": 11720834,
+            "group": 402653184,
+            "instance": 0
+          },
+          {
+            "type": 832458525,
+            "group": 0,
+            "instance": 1762
+          }
+        ],
+        "placement": 524296,
+        "wall": 0,
+        "object_type": 0
+      },
+      "wall_transform": null
+    }
+  ],
+  "resources": [
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 942507799540548235,
+      "file": "RestockSign.dds",
+      "sha256": "8fe8fa0cb3a8399d92da6ab5ce5a743bacec49e74ebc3074490707b2260575a3"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 18194978191251991264,
+      "file": "Floor.vpxy",
+      "sha256": "29900a51603b842b9d771a92973178daf87df9d7ab8991af577865f8185ad35a"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 18194978191251991264,
+      "file": "Floor.modl",
+      "sha256": "9a254a485f4d77f09472fe12d857ed6638ec8cbce9b1616c29709e462eac7d6c"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 18194978191251991264,
+      "file": "Floor.mlod",
+      "sha256": "3d91462b2999c797d069f6c0a4e5740379c27cc1109670ad28fee00303c8f6ff"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 5239237230490448595,
+      "file": "Floor.objd",
+      "sha256": "a23e11d0ccdb6af31f51a6ef10b68fed07e7041ca6642670ac080c25617ca402"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 5239237230490448604,
+      "file": "Floor.objk",
+      "sha256": "0175367f3dd5bf2dc05b3397e661d8f235ee01c8157cc368f65ab9451d9764da"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 14545961037493519410,
+      "file": "Shelf.vpxy",
+      "sha256": "50b7b39b1a4b4ef45e7bf896feb2989899d7ad281ea3cc167f67a043ba1a2f73"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 14545961037493519410,
+      "file": "Shelf.modl",
+      "sha256": "1826babd41f0ef144e11392f5a815251f25b82169caf7808abe63bfc60c54e42"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 14545961037493519410,
+      "file": "Shelf.mlod",
+      "sha256": "93c3481cbdc5d1e56f1e000b863f7c7f71313934539fbaed8f31ba23d04f1456"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 16380900422416473809,
+      "file": "Shelf.objd",
+      "sha256": "b3a65b4164dcc8340a40a483783584cdc4f3e86e1a193f01b5f3fb9f9cca6620"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 16380900422416473822,
+      "file": "Shelf.objk",
+      "sha256": "ccc47f78986b5b2ebad4dd93d802149b4ecb6226408aebbee187f8f7c9a06d48"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 13044811442773300744,
+      "file": "Wall.vpxy",
+      "sha256": "9ef73ef6860753baa2b295f2e395b9ebf2921b5be14f235134e6c9196690ded0"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 13044811442773300744,
+      "file": "Wall.modl",
+      "sha256": "80feb04894243df7653952eefb0f5586760d6dda47c0a13c68b58aca042bc877"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 13044811442773300744,
+      "file": "Wall.mlod",
+      "sha256": "3806a809f7b9e74e506433b1814f7912f4b13fa91cdb3267c424e2ddb1b6a128"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 3130431144448917809,
+      "file": "Wall.objd",
+      "sha256": "50d913abdf1e3093631d1a167163afc76f695d07b77ae0cd17c32c4b6f790a07"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 3130431144448917822,
+      "file": "Wall.objk",
+      "sha256": "04545806fefafca4a9c1900e1ddf02d08b6c306844e83ce0c60e7a9acbcbf93e"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 12432498487173306311,
+      "file": "Ceiling.vpxy",
+      "sha256": "c99fd1405533fd8842c2de2a9915a6f7fc08ac302c50a797957a2f9a247f6905"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 12432498487173306311,
+      "file": "Ceiling.modl",
+      "sha256": "ef0a77f95733474ceeb02e482922adc768c9e7642ab73d01759edfc1f1192179"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 12432498487173306311,
+      "file": "Ceiling.mlod",
+      "sha256": "68831c98e105d620f035f676b4b7dcc2a847ea4a65b01a53fab57d99ed71da6b"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 17153743391740972354,
+      "file": "Ceiling.objd",
+      "sha256": "6ed8c7f6f300913401cf9710a5b85c4ef13a5dc3fce2b7491e730cb0bb60cc8c"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 17153743391740972365,
+      "file": "Ceiling.objk",
+      "sha256": "b194adbeafb947bc5e5d3e656cbc7613b2d993885537730cd5067c7c71363ab5"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 3028118747454747394,
+      "file": "Counter.vpxy",
+      "sha256": "2727abb9cd2c67d1632e893e69b087a00cec9ba52d843c61d8d02ab18d25c7d0"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 3028118747454747394,
+      "file": "Counter.modl",
+      "sha256": "673abfbb94b5316ffa3d4daa39987e330a1e30d04941a2a169cb321dcfb09b9d"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 3028118747454747394,
+      "file": "Counter.mlod",
+      "sha256": "d088e4c6a1f3b185756d2cc67011571cf5df19789a5145798da069eaf1531aaf"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 16148772932956292689,
+      "file": "Counter.objd",
+      "sha256": "15dcebdf6fc96ef0b959230a606436be0a45f1ac62ea30563445b1a7c6608442"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 16148772932956292702,
+      "file": "Counter.objk",
+      "sha256": "b2116e0ef6faa74386566062364b54142ac198bf44458d823a8c37b1b2c9d442"
+    }
+  ],
+  "provenance": "Original meshes and DXT1 texture extracted read-only from the local TS2 EP3 installation. TS3 coordinate conversion (x,z,-y); TS2 shadow quads omitted, native donor drop-shadow draw group disabled while preserving its index; donor dynamic-shadow caster flag removed. Native TS3 object rig/footprint reused; no native objects overridden.",
+  "dynamic_shadows": false,
+  "geometry_encoding": "Native TS3 packed 28-byte vertices; version-2 delta-coded indices; original native transformBone palette and SKIN; tangents and untyped VBSI (0,0,0); TS2 visible subsets merged into the single native Phong group, preserving native group names/order and private material identifiers"
+}

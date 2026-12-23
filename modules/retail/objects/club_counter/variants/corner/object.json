@@ -1,0 +1,310 @@
+{
+  "label": "ClubCounterCorner",
+  "folder": "modules/retail/objects/club_counter/variants/corner",
+  "business": "retail",
+  "script_class": "ClubShopCounter",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:020978C7625618D1",
+      "category": "textures/diffuse",
+      "sha256": "ce7590f1e71bc6e7763a30d5e0f0ea5917dcfae69004ecd820a4fbb9c4900385",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch10.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:0B6A554D98AB496F",
+      "category": "textures/diffuse",
+      "sha256": "19d45ddf44dbfbc42a6bd50027478b36ed0501f2d743d108210b0dbb782995ac",
+      "package_source": "resources/generated/retail/shop_fixtures/ClubCounterCorner.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:0DD6A22A99488512",
+      "category": "textures/diffuse",
+      "sha256": "eeb9c08d2d4bbadd7b866a9c732e003f21e00edbe9e209d92458bcf6cb5e7484",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch11.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:11998540A4D8ABF1",
+      "category": "textures/diffuse",
+      "sha256": "8888458bd33520ce9499c72fa13fe48f38a36c01fc2bb428559f175915816d72",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch12.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:129CDB076E42DCC0",
+      "category": "textures/diffuse",
+      "sha256": "b88647b13b46f8640a80719cfeae286f76126640e90d500541225eb849b80059",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch14.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:1D8E8635A8365C00",
+      "category": "textures/diffuse",
+      "sha256": "268cea0ad875092a85ddae511cf50c48e3c048a48f8cc4a85e59f60f7c8ce8dd",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch13.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:2A6C339BEFFDABBB",
+      "category": "textures/diffuse",
+      "sha256": "b7bc797fc7d6d04ade0dea89d355c6685ce4f438ce985ac40f48c4b05e0db7b8",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:412B98FCFD19162A",
+      "category": "textures/diffuse",
+      "sha256": "9c819346b8d380a40d5743df4aa530c9fb781d86d2247f6785e2ff6c21176e48",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch6.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:5D540631CF2C7935",
+      "category": "textures/specular",
+      "sha256": "5e3a9235dae0431860c6e872cab5652bac2487c093f13eb50dedf7e21f7472a5",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_5D540631CF2C7935.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:737B8870F22504EC",
+      "category": "textures/diffuse",
+      "sha256": "67f31e5d29591770e1dc9454a6f91efd6196d192b0d6d06a0480c6447412e8ae",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch4.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:86006E2E015B39BB",
+      "category": "textures/specular",
+      "sha256": "ce810dfa0bd54edfe93b64d95192deb470251b6064ef1092005f2555f0ce131a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_86006E2E015B39BB.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:9BEF0E21886A8320",
+      "category": "textures/diffuse",
+      "sha256": "c5c330b77eebb23887867c1c3eddcd1f52d4325462686360877d66aff67e472b",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:9DD8CDCABA8F9F3D",
+      "category": "textures/diffuse",
+      "sha256": "fb135353c9c8ea1e584e36634d94dd5eb70c836cfcb2e06c12bf4fe1459cb78c",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch9.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:A2F0BA561CCBCFD5",
+      "category": "textures/diffuse",
+      "sha256": "0e1ea21e6ff6fb4a4247cc9e0651c96cafd50e3b159d7233ecaa77600da15d3d",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch15.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:AE2554C0D0C79C75",
+      "category": "textures/diffuse",
+      "sha256": "e777d3c2077cf24ca596ab73ba11b3174a5298dc530e5fda18f03838e4ff8c6f",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch8.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C05033692DD0437A",
+      "category": "textures/diffuse",
+      "sha256": "49de62f895096fcdb40729860212d05ec9db294c0d0d562885163220d09bff25",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D485EF9F0BC0AAE7",
+      "category": "textures/diffuse",
+      "sha256": "0b859a0abb81cff4ca76cf78f363f3e5ddbd86132f82996df9a783b372618ec3",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch7.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:F22B3DA249154828",
+      "category": "textures/diffuse",
+      "sha256": "b56d4a020ec5d7496ae511f44b44fe3e08ef3cb51103b543229aba7d0d58e59b",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.swatch2.dds"
+    },
+    {
+      "tgi": "01661233:18000001:26C52383F98AC3DD",
+      "category": "models/render",
+      "sha256": "32460c830deb652bdac497b51035aa22b8b83c40132b707ca8bf8146821b529a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClubCounterCorner.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:26C52383F98AC3DD",
+      "category": "models/render",
+      "sha256": "535fee4d41030361c16ad0ca28ee23c543cf7e99d4101e16f414e728e2480db8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClubCounterCorner.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:E866E2EBAAC455DC",
+      "category": "catalog/bindings",
+      "sha256": "573d118cab68cf12c6a91ed99c71bb48c1103e23ca62af5bd076636a20366f9a",
+      "package_source": "resources/generated/retail/shop_fixtures/ClubCounterCorner.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:24DC7D9B9121BD09",
+      "category": "materials/compositors",
+      "sha256": "057d0b97aa8a522fe33a612b346564f0bb04b15ddc81408cdb9e09e14b9c2b0f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClubCounterTop.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E866E2EBAAC455D3",
+      "category": "catalog/definitions",
+      "sha256": "302fb842f88bdf342f1f4585bafe0c5adc20d008ba1d11887d593e65854d7108",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ClubCounterCorner.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:26C52383F98AC3DD",
+      "category": "models/references",
+      "sha256": "541974499190cbb661757988fa101bc0d95b560643b623009ce26e120b1aed26",
+      "package_source": "resources/generated/retail/shop_fixtures/ClubCounterCorner.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:26C52383F98AC3DD",
+      "category": "models/rig",
+      "sha256": "fa61cc2d7b54425a0c3084e816f966e3d5affaced1408205e9002e2f7f62cd5d",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:17B5CE19DC8CA3BD",
+      "category": "models/placement",
+      "sha256": "5fd558e5392bb3f5b20b86198cf6efc8ac91ce84f302b20ce108be8c13af694b",
+      "package_source": "resources/generated/overlays/catalog_repairs/ClubCounterCorner.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:4573972D3872E79F",
+      "category": "models/placement",
+      "sha256": "6c64834884d9b9732b5f1227733e21e62c592a6ab39d42fee0923b89b7bbbc5c",
+      "package_source": "resources/generated/retail/shop_fixtures/ClubCounterCorner.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "0B6A554D98AB496F",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_blkcorian_clean"
+      },
+      "diffuse_texture": "9BEF0E21886A8320",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_brwnash_clean"
+      },
+      "diffuse_texture": "F22B3DA249154828",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_brwnoak_clean"
+      },
+      "diffuse_texture": "2A6C339BEFFDABBB",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_grnash_clean"
+      },
+      "diffuse_texture": "737B8870F22504EC",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 6,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_grntile_clean"
+      },
+      "diffuse_texture": "C05033692DD0437A",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 7,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_ltoak_clean"
+      },
+      "diffuse_texture": "412B98FCFD19162A",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 8,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_mdoak_clean"
+      },
+      "diffuse_texture": "D485EF9F0BC0AAE7",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 9,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_redoak_clean"
+      },
+      "diffuse_texture": "AE2554C0D0C79C75",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 10,
+      "original_material_mapping": {
+        "0": "counterclub_counterfinish_woodblk_clean"
+      },
+      "diffuse_texture": "9DD8CDCABA8F9F3D",
+      "specular_texture": "86006E2E015B39BB"
+    },
+    {
+      "preset_id": 11,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_black_clean"
+      },
+      "diffuse_texture": "020978C7625618D1",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 12,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_blue_clean"
+      },
+      "diffuse_texture": "0DD6A22A99488512",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 13,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_green_clean"
+      },
+      "diffuse_texture": "11998540A4D8ABF1",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 14,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_greenspeckle_clean"
+      },
+      "diffuse_texture": "1D8E8635A8365C00",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 15,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_redspeckle_clean"
+      },
+      "diffuse_texture": "129CDB076E42DCC0",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 16,
+      "original_material_mapping": {
+        "1": "counterclub_countertop_wood_clean"
+      },
+      "diffuse_texture": "A2F0BA561CCBCFD5",
+      "specular_texture": "5D540631CF2C7935"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/club_counter/variants/corner/revisions/0.25.2",
+    "manifest": "modules/retail/objects/club_counter/variants/corner/revisions/0.25.2/manifest.json"
+  }
+}

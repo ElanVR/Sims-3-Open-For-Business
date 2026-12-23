@@ -1,0 +1,44 @@
+{
+  "label": "CarryCheap",
+  "folder": "modules/shared/objects/shopping_bag/variants/carry_cheap",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/shopping_bag/scripts/CustomerBagModels.cs",
+    "modules/shared/objects/shopping_bag/scripts/CustomerBasket.cs",
+    "modules/shared/objects/shopping_bag/scripts/ShoppingBagPosture.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:E20E67B62D172B4C",
+      "category": "models/render",
+      "sha256": "5201514dfa7b23e014a467e8346b8fc3a94bdb14fcba07f37dcb35cace3c3d2e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/CarryCheap_E20E67B62D172B4C.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:E20E67B62D172B4C",
+      "category": "models/render",
+      "sha256": "0269a819714333a86d1e349ab32dc756047b5e5eea077f174449a77e5abffb27",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/CarryCheap_E20E67B62D172B4C.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:63D58331C2B831CE",
+      "category": "catalog/bindings",
+      "sha256": "6b678e482d9cbdb4d983fa06a81782581adb1d0647c3cb4a0e1edd863f67e791",
+      "package_source": "resources/generated/shared/customer_bags/CarryCheap.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:63D58331C2B831C1",
+      "category": "catalog/definitions",
+      "sha256": "408745a71cdc76d80044beaf5f96355de6a93835d2ef4f36383bd2c852ab2b4a",
+      "package_source": "resources/generated/shared/customer_bags/CarryCheap.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:E20E67B62D172B4C",
+      "category": "models/references",
+      "sha256": "7ac1b06471c47a746036520e55c06461c6dd98a0b2a54297fd959a3719f01bc0",
+      "package_source": "resources/generated/shared/customer_bags/CarryCheap.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/customer_bags"
+}

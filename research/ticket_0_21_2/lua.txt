@@ -1,0 +1,436 @@
+
+### CreateBandatronCustomerTable
+  0 GETGLOBAL 0,0,0 ; 'GetPrimitiveParameter'
+  1 LOADK 1,0,1 ; 0.0
+  2 CALL 0,2,2
+  3 GETGLOBAL 1,0,2 ; 'CachedPerson'
+  4 GETTABLE 1,1,253 ; R1 , 'new'
+  5 MOVE 2,0,0
+  6 CALL 1,2,2
+  7 GETGLOBAL 2,0,4 ; 'GenericDataTable'
+  8 GETTABLE 2,2,253 ; R2 , 'new'
+  9 MOVE 3,0,0
+ 10 GETGLOBAL 4,0,5 ; 'gObjectDataTableID'
+ 11 GETTABLE 4,4,256 ; R4 , 'Bandatron Customer'
+ 12 LOADK 5,0,6 ; 'Bandatron Customer'
+ 13 CALL 2,4,2
+ 14 SELF 3,2,257
+ 15 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 16 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 17 GETTABLE 5,5,259 ; R5 , 'Current Points'
+ 18 LOADK 6,0,1 ; 0.0
+ 19 CALL 3,4,1
+ 20 SELF 3,2,257
+ 21 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 22 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 23 GETTABLE 5,5,260 ; R5 , 'Mood'
+ 24 SELF 6,1,261
+ 25 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 26 GETTABLE 8,8,260 ; R8 , 'Mood'
+ 27 CALL 6,3,0
+ 28 CALL 3,0,1
+ 29 SELF 3,2,257
+ 30 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 31 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 32 GETTABLE 5,5,263 ; R5 , 'Hunger'
+ 33 SELF 6,1,261
+ 34 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 35 GETTABLE 8,8,263 ; R8 , 'Hunger'
+ 36 CALL 6,3,0
+ 37 CALL 3,0,1
+ 38 SELF 3,2,257
+ 39 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 40 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 41 GETTABLE 5,5,264 ; R5 , 'Comfort'
+ 42 SELF 6,1,261
+ 43 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 44 GETTABLE 8,8,264 ; R8 , 'Comfort'
+ 45 CALL 6,3,0
+ 46 CALL 3,0,1
+ 47 SELF 3,2,257
+ 48 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 49 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 50 GETTABLE 5,5,265 ; R5 , 'Bladder'
+ 51 SELF 6,1,261
+ 52 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 53 GETTABLE 8,8,265 ; R8 , 'Bladder'
+ 54 CALL 6,3,0
+ 55 CALL 3,0,1
+ 56 SELF 3,2,257
+ 57 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 58 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 59 GETTABLE 5,5,266 ; R5 , 'Energy'
+ 60 SELF 6,1,261
+ 61 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 62 GETTABLE 8,8,266 ; R8 , 'Energy'
+ 63 CALL 6,3,0
+ 64 CALL 3,0,1
+ 65 SELF 3,2,257
+ 66 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 67 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 68 GETTABLE 5,5,267 ; R5 , 'Fun'
+ 69 SELF 6,1,261
+ 70 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 71 GETTABLE 8,8,267 ; R8 , 'Fun'
+ 72 CALL 6,3,0
+ 73 CALL 3,0,1
+ 74 SELF 3,2,257
+ 75 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 76 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 77 GETTABLE 5,5,268 ; R5 , 'Social'
+ 78 SELF 6,1,261
+ 79 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 80 GETTABLE 8,8,268 ; R8 , 'Social'
+ 81 CALL 6,3,0
+ 82 CALL 3,0,1
+ 83 SELF 3,2,257
+ 84 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 85 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 86 GETTABLE 5,5,269 ; R5 , 'Hygiene'
+ 87 SELF 6,1,261
+ 88 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 89 GETTABLE 8,8,269 ; R8 , 'Hygiene'
+ 90 CALL 6,3,0
+ 91 CALL 3,0,1
+ 92 SELF 3,2,257
+ 93 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+ 94 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+ 95 GETTABLE 5,5,270 ; R5 , 'Environment'
+ 96 SELF 6,1,261
+ 97 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+ 98 GETTABLE 8,8,270 ; R8 , 'Environment'
+ 99 CALL 6,3,0
+100 CALL 3,0,1
+101 SELF 3,2,257
+102 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+103 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+104 GETTABLE 5,5,271 ; R5 , 'Shopping'
+105 SELF 6,1,261
+106 GETGLOBAL 8,0,12 ; 'MotiveIndex'
+107 GETTABLE 8,8,271 ; R8 , 'Shopping'
+108 CALL 6,3,0
+109 CALL 3,0,1
+110 SELF 3,2,272
+111 GETGLOBAL 5,0,4 ; 'GenericDataTable'
+112 GETTABLE 5,5,258 ; R5 , 'Bandatron'
+113 GETTABLE 5,5,273 ; R5 , 'Cost'
+114 CALL 3,3,2
+115 EQ 0,3,274 ; R3 , None
+116 JMP 0,256,13 ; ->131
+117 GETGLOBAL 4,0,0 ; 'GetPrimitiveParameter'
+118 LOADK 5,0,25 ; 1.0
+119 CALL 4,2,2
+120 MUL 4,4,276 ; R4 , 10000.0
+121 GETGLOBAL 5,0,0 ; 'GetPrimitiveParameter'
+122 LOADK 6,0,27 ; 2.0
+123 CALL 5,2,2
+124 ADD 3,4,5 ; R4 , R5
+125 SELF 4,2,257
+126 GETGLOBAL 6,0,4 ; 'GenericDataTable'
+127 GETTABLE 6,6,258 ; R6 , 'Bandatron'
+128 GETTABLE 6,6,273 ; R6 , 'Cost'
+129 MOVE 7,3,0
+130 CALL 4,4,1
+131 RETURN 0,1,0
+
+### VerifyBandatronCustomer
+  0 GETGLOBAL 0,0,0 ; 'ObjectDataTable'
+  1 GETTABLE 0,0,251 ; R0 , 'new'
+  2 GETGLOBAL 1,0,2 ; 'GetPrimitiveParameter'
+  3 LOADK 2,0,3 ; 0.0
+  4 CALL 1,2,0
+  5 CALL 0,0,2
+  6 SELF 1,0,254
+  7 GETGLOBAL 3,0,5 ; 'gObjectDataTableID'
+  8 GETTABLE 3,3,256 ; R3 , 'Bandatron Customer'
+  9 CALL 1,3,2
+ 10 TEST 1,1,1
+ 11 JMP 0,256,2 ; ->15
+ 12 GETGLOBAL 1,0,7 ; 'SetScriptReturnValue'
+ 13 LOADBOOL 2,0,0
+ 14 CALL 1,2,1
+ 15 RETURN 0,1,0
+
+### LotValue
+  0 GETGLOBAL 0,0,0 ; 'GlobalObjManager'
+  1 SELF 0,0,251
+  2 CALL 0,2,2
+  3 NEWTABLE 1,0,0
+  4 LOADK 2,0,2 ; 0.0
+  5 LOADK 3,0,2 ; 0.0
+  6 GETGLOBAL 4,0,3 ; 'pairs'
+  7 GETGLOBAL 5,0,4 ; 'Shop2Tuning'
+  8 GETTABLE 5,5,255 ; R5 , 'motiveList'
+  9 CALL 4,2,5
+ 10 TFORPREP 4,256,14 ; ->26
+ 11 GETGLOBAL 8,0,6 ; 'Shop2'
+ 12 GETTABLE 8,8,257 ; R8 , 'GetLotAverageMotiveScore'
+ 13 MOVE 9,0,0
+ 14 GETGLOBAL 10,0,8 ; 'ObjDef'
+ 15 GETTABLE 10,10,7 ; R10 , R7
+ 16 CALL 8,3,2
+ 17 MOVE 1,8,0
+ 18 GETGLOBAL 8,0,6 ; 'Shop2'
+ 19 GETTABLE 8,8,259 ; R8 , 'GetAverageMotiveBonus'
+ 20 MOVE 9,7,0
+ 21 GETTABLE 10,1,260 ; R1 , 3.0
+ 22 CALL 8,3,2
+ 23 GETTABLE 9,1,261 ; R1 , 1.0
+ 24 MUL 3,8,9 ; R8 , R9
+ 25 ADD 2,2,3 ; R2 , R3
+ 26 TFORLOOP 4,0,1
+ 27 JMP 0,255,494 ; ->11
+ 28 GETGLOBAL 4,0,12 ; 'SetTemp'
+ 29 LOADK 5,0,2 ; 0.0
+ 30 MOVE 6,2,0
+ 31 CALL 4,3,1
+ 32 RETURN 0,1,0
+
+### UpdateBandatronCustomer
+  0 GETGLOBAL 0,0,0 ; 'nBusiness'
+  1 GETTABLE 0,0,251 ; R0 , 'LotHasBusiness'
+  2 GETGLOBAL 1,0,2 ; 'GetSimulatorGlobal'
+  3 GETGLOBAL 2,0,3 ; 'SimulatorGlobal'
+  4 GETTABLE 2,2,254 ; R2 , 'Current House'
+  5 CALL 1,2,0
+  6 CALL 0,0,2
+  7 TEST 0,0,1
+  8 JMP 0,256,3 ; ->13
+  9 GETGLOBAL 0,0,5 ; 'SetScriptReturnValue'
+ 10 LOADBOOL 1,0,0
+ 11 CALL 0,2,1
+ 12 RETURN 0,1,0
+ 13 GETGLOBAL 0,0,6 ; 'CachedPerson'
+ 14 GETTABLE 0,0,257 ; R0 , 'new'
+ 15 GETGLOBAL 1,0,8 ; 'GetPrimitiveParameter'
+ 16 LOADK 2,0,9 ; 0.0
+ 17 CALL 1,2,0
+ 18 CALL 0,0,2
+ 19 GETGLOBAL 1,0,10 ; 'GenericDataTable'
+ 20 GETTABLE 1,1,257 ; R1 , 'new'
+ 21 GETGLOBAL 2,0,8 ; 'GetPrimitiveParameter'
+ 22 LOADK 3,0,9 ; 0.0
+ 23 CALL 2,2,2
+ 24 GETGLOBAL 3,0,11 ; 'gObjectDataTableID'
+ 25 GETTABLE 3,3,262 ; R3 , 'Bandatron Customer'
+ 26 LOADK 4,0,12 ; 'Bandatron Customer'
+ 27 CALL 1,4,2
+ 28 LOADK 2,0,13 ; 343.0
+ 29 LOADK 3,0,14 ; 18.0
+ 30 GETGLOBAL 4,0,15 ; 'GetConstant'
+ 31 MOVE 5,2,0
+ 32 MOVE 6,3,0
+ 33 CALL 4,3,2
+ 34 LOADK 5,0,9 ; 0.0
+ 35 LOADK 6,0,9 ; 0.0
+ 36 SELF 7,1,266
+ 37 GETGLOBAL 9,0,10 ; 'GenericDataTable'
+ 38 GETTABLE 9,9,267 ; R9 , 'Bandatron'
+ 39 GETTABLE 9,9,268 ; R9 , 'Current Points'
+ 40 CALL 7,3,2
+ 41 GETGLOBAL 8,0,19 ; 'pairs'
+ 42 GETGLOBAL 9,0,20 ; 'Shop2Tuning'
+ 43 GETTABLE 9,9,271 ; R9 , 'MotiveDeltaTuning'
+ 44 CALL 8,2,5
+ 45 TFORPREP 8,256,30 ; ->77
+ 46 SELF 12,0,272
+ 47 GETGLOBAL 14,0,23 ; 'MotiveIndex'
+ 48 GETTABLE 14,14,10 ; R14 , R10
+ 49 CALL 12,3,2
+ 50 MOVE 5,12,0
+ 51 SELF 12,1,266
+ 52 GETGLOBAL 14,0,10 ; 'GenericDataTable'
+ 53 GETTABLE 14,14,267 ; R14 , 'Bandatron'
+ 54 GETTABLE 14,14,10 ; R14 , R10
+ 55 CALL 12,3,2
+ 56 EQ 0,12,274 ; R12 , None
+ 57 JMP 0,256,0 ; ->59
+ 58 LOADK 12,0,9 ; 0.0
+ 59 EQ 0,10,275 ; R10 , 'Shopping'
+ 60 JMP 0,256,3 ; ->65
+ 61 SUB 13,5,12 ; R5 , R12
+ 62 MUL 13,13,11 ; R13 , R11
+ 63 MUL 6,13,277 ; R13 , -1.0
+ 64 JMP 0,256,10 ; ->76
+ 65 SUB 13,5,12 ; R5 , R12
+ 66 MUL 6,13,11 ; R13 , R11
+ 67 GETGLOBAL 13,0,20 ; 'Shop2Tuning'
+ 68 GETTABLE 13,13,278 ; R13 , 'HighMotiveTuning'
+ 69 GETTABLE 13,13,279 ; R13 , 'High Threshold'
+ 70 LT 0,13,5 ; R13 , R5
+ 71 JMP 0,256,3 ; ->76
+ 72 GETGLOBAL 13,0,20 ; 'Shop2Tuning'
+ 73 GETTABLE 13,13,278 ; R13 , 'HighMotiveTuning'
+ 74 GETTABLE 13,13,280 ; R13 , 'High Threshold Bonus'
+ 75 ADD 6,6,13 ; R6 , R13
+ 76 ADD 7,7,6 ; R7 , R6
+ 77 TFORLOOP 8,0,1
+ 78 JMP 0,255,478 ; ->46
+ 79 GETGLOBAL 8,0,31 ; 'BusinessInfo'
+ 80 GETTABLE 8,8,257 ; R8 , 'new'
+ 81 GETGLOBAL 9,0,2 ; 'GetSimulatorGlobal'
+ 82 GETGLOBAL 10,0,3 ; 'SimulatorGlobal'
+ 83 GETTABLE 10,10,254 ; R10 , 'Current House'
+ 84 CALL 9,2,0
+ 85 CALL 8,0,2
+ 86 SELF 9,8,282
+ 87 CALL 9,2,2
+ 88 LOADK 10,0,33 ; 1001.0
+ 89 GETGLOBAL 11,0,20 ; 'Shop2Tuning'
+ 90 GETTABLE 11,11,284 ; R11 , 'StayOnLotThreshold'
+ 91 LT 0,9,259 ; R9 , 0.0
+ 92 JMP 0,256,3 ; ->97
+ 93 GETGLOBAL 12,0,20 ; 'Shop2Tuning'
+ 94 GETTABLE 11,12,285 ; R12 , 'NegativeRankStayOnLotThreshold'
+ 95 MUL 9,9,277 ; R9 , -1.0
+ 96 JMP 0,256,5 ; ->103
+ 97 EQ 0,9,4 ; R9 , R4
+ 98 JMP 0,256,3 ; ->103
+ 99 GETGLOBAL 12,0,20 ; 'Shop2Tuning'
+100 GETTABLE 12,12,284 ; R12 , 'StayOnLotThreshold'
+101 GETTABLE 10,12,4 ; R12 , R4
+102 RETURN 0,1,0
+103 GETGLOBAL 12,0,19 ; 'pairs'
+104 MOVE 13,11,0
+105 CALL 12,2,5
+106 TFORPREP 12,256,4 ; ->112
+107 LT 0,9,14 ; R9 , R14
+108 JMP 0,256,2 ; ->112
+109 SUB 16,14,276 ; R14 , 1.0
+110 GETTABLE 10,11,16 ; R11 , R16
+111 JMP 0,256,1 ; ->114
+112 TFORLOOP 12,0,1
+113 JMP 0,255,504 ; ->107
+114 LE 0,10,7 ; R10 , R7
+115 JMP 0,256,5 ; ->122
+116 GETGLOBAL 12,0,36 ; 'CreateBandatronCustomerTable'
+117 CALL 12,1,1
+118 GETGLOBAL 12,0,5 ; 'SetScriptReturnValue'
+119 LOADBOOL 13,1,0
+120 CALL 12,2,1
+121 JMP 0,256,2 ; ->125
+122 GETGLOBAL 12,0,5 ; 'SetScriptReturnValue'
+123 LOADBOOL 13,0,0
+124 CALL 12,2,1
+125 RETURN 0,1,0
+
+### Shop2ShoppingMoitve
+  0 GETGLOBAL 0,0,0 ; 'CachedPerson'
+  1 GETTABLE 0,0,251 ; R0 , 'new'
+  2 GETGLOBAL 1,0,2 ; 'GetPrimitiveParameter'
+  3 LOADK 2,0,3 ; 0.0
+  4 CALL 1,2,0
+  5 CALL 0,0,2
+  6 SELF 1,0,254
+  7 GETGLOBAL 3,0,5 ; 'MotiveIndex'
+  8 GETTABLE 3,3,256 ; R3 , 'Shopping'
+  9 CALL 1,3,2
+ 10 GETGLOBAL 2,0,2 ; 'GetPrimitiveParameter'
+ 11 LOADK 3,0,7 ; 1.0
+ 12 CALL 2,2,2
+ 13 GETGLOBAL 3,0,8 ; 'GenericDataTable'
+ 14 GETTABLE 3,3,251 ; R3 , 'new'
+ 15 MOVE 4,2,0
+ 16 GETGLOBAL 5,0,9 ; 'gObjectDataTableID'
+ 17 GETTABLE 5,5,260 ; R5 , 'Sales Info'
+ 18 LOADK 6,0,10 ; 'Sales Info'
+ 19 CALL 3,4,2
+ 20 SELF 4,3,261
+ 21 GETGLOBAL 6,0,8 ; 'GenericDataTable'
+ 22 GETTABLE 6,6,262 ; R6 , 'SalesTable'
+ 23 GETTABLE 6,6,263 ; R6 , 'For-Sale Price'
+ 24 CALL 4,3,2
+ 25 SELF 5,3,261
+ 26 GETGLOBAL 7,0,8 ; 'GenericDataTable'
+ 27 GETTABLE 7,7,262 ; R7 , 'SalesTable'
+ 28 GETTABLE 7,7,264 ; R7 , 'Object Value'
+ 29 CALL 5,3,2
+ 30 EQ 0,4,265 ; R4 , None
+ 31 JMP 0,256,0 ; ->33
+ 32 LOADK 4,0,3 ; 0.0
+ 33 EQ 0,5,265 ; R5 , None
+ 34 JMP 0,256,0 ; ->36
+ 35 LOADK 5,0,3 ; 0.0
+ 36 DIV 6,4,5 ; R4 , R5
+ 37 SUB 6,6,257 ; R6 , 1.0
+ 38 MUL 6,6,266 ; R6 , 100.0
+ 39 LOADK 7,0,3 ; 0.0
+ 40 GETGLOBAL 8,0,17 ; 'pairs'
+ 41 GETGLOBAL 9,0,18 ; 'Shop2Tuning'
+ 42 GETTABLE 9,9,269 ; R9 , 'ProfitPercentages'
+ 43 CALL 8,2,5
+ 44 TFORPREP 8,256,3 ; ->49
+ 45 LT 0,6,11 ; R6 , R11
+ 46 JMP 0,256,1 ; ->49
+ 47 SUB 7,10,257 ; R10 , 1.0
+ 48 JMP 0,256,1 ; ->51
+ 49 TFORLOOP 8,0,1
+ 50 JMP 0,255,505 ; ->45
+ 51 EQ 0,7,253 ; R7 , 0.0
+ 52 JMP 0,256,0 ; ->54
+ 53 LOADK 7,0,7 ; 1.0
+ 54 GETGLOBAL 8,0,2 ; 'GetPrimitiveParameter'
+ 55 LOADK 9,0,20 ; 2.0
+ 56 CALL 8,2,2
+ 57 EQ 0,8,253 ; R8 , 0.0
+ 58 JMP 0,256,4 ; ->64
+ 59 GETGLOBAL 8,0,18 ; 'Shop2Tuning'
+ 60 GETTABLE 8,8,271 ; R8 , 'ShoppingMotiveTuningOnPurchase'
+ 61 GETTABLE 8,8,7 ; R8 , R7
+ 62 ADD 1,1,8 ; R1 , R8
+ 63 JMP 0,256,3 ; ->68
+ 64 GETGLOBAL 8,0,18 ; 'Shop2Tuning'
+ 65 GETTABLE 8,8,272 ; R8 , 'ShoppingMotiveTuningOnDecision'
+ 66 GETTABLE 8,8,7 ; R8 , R7
+ 67 ADD 1,1,8 ; R1 , R8
+ 68 LE 0,266,1 ; 100.0 , R1
+ 69 JMP 0,256,0 ; ->71
+ 70 LOADK 1,0,16 ; 100.0
+ 71 SELF 8,0,273
+ 72 GETGLOBAL 10,0,5 ; 'MotiveIndex'
+ 73 GETTABLE 10,10,256 ; R10 , 'Shopping'
+ 74 MOVE 11,1,0
+ 75 CALL 8,4,1
+ 76 RETURN 0,1,0
+
+### GetSubscriptionPrice
+  0 GETGLOBAL 0,0,0 ; 'GetPrimitiveParameter'
+  1 LOADK 1,0,1 ; 0.0
+  2 CALL 0,2,2
+  3 GETGLOBAL 1,0,2 ; 'GenericDataTable'
+  4 GETTABLE 1,1,253 ; R1 , 'new'
+  5 MOVE 2,0,0
+  6 GETGLOBAL 3,0,4 ; 'gObjectDataTableID'
+  7 GETTABLE 3,3,255 ; R3 , 'Bandatron Customer'
+  8 LOADK 4,0,5 ; 'Bandatron Customer'
+  9 CALL 1,4,2
+ 10 SELF 2,1,256
+ 11 GETGLOBAL 4,0,2 ; 'GenericDataTable'
+ 12 GETTABLE 4,4,257 ; R4 , 'Bandatron'
+ 13 GETTABLE 4,4,258 ; R4 , 'Cost'
+ 14 CALL 2,3,2
+ 15 LOADK 3,0,1 ; 0.0
+ 16 LOADK 4,0,1 ; 0.0
+ 17 EQ 1,2,259 ; R2 , None
+ 18 JMP 0,256,11 ; ->31
+ 19 LT 0,251,2 ; 0.0 , R2
+ 20 JMP 0,256,9 ; ->31
+ 21 DIV 3,2,260 ; R2 , 10000.0
+ 22 GETGLOBAL 5,0,11 ; 'math'
+ 23 GETTABLE 5,5,262 ; R5 , 'round'
+ 24 GETGLOBAL 6,0,11 ; 'math'
+ 25 GETTABLE 6,6,263 ; R6 , 'mod'
+ 26 MOVE 7,2,0
+ 27 LOADK 8,0,10 ; 10000.0
+ 28 CALL 6,3,0
+ 29 CALL 5,0,2
+ 30 MOVE 4,5,0
+ 31 GETGLOBAL 5,0,14 ; 'SetTemp'
+ 32 LOADK 6,0,1 ; 0.0
+ 33 MOVE 7,3,0
+ 34 CALL 5,3,1
+ 35 GETGLOBAL 5,0,14 ; 'SetTemp'
+ 36 LOADK 6,0,15 ; 1.0
+ 37 MOVE 7,4,0
+ 38 CALL 5,3,1
+ 39 RETURN 0,1,0

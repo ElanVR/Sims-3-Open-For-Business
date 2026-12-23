@@ -1,0 +1,29 @@
+{
+  "component": "business_hud",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/business_hud/layouts/packaged/Elanvr.OpenForBusiness.Tracker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Tracker.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "business_hud"
+      ],
+      "sha256": "995e5de4198b9873c21c092f2dde57ad170f78d2e5c0f4a052d03ecc7efbf1b3",
+      "tgi": "025C95B6:00000000:14D77E2742BBEB28",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/business_hud/layouts/source/Elanvr.OpenForBusiness.Tracker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Tracker.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "business_hud"
+      ],
+      "sha256": "995e5de4198b9873c21c092f2dde57ad170f78d2e5c0f4a052d03ecc7efbf1b3",
+      "legacy": "assets/Elanvr.OpenForBusiness.Tracker.xml"
+    }
+  ]
+}

@@ -1,0 +1,2273 @@
+[
+  {
+    "name": "CT - Business - Get Fair Wage",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32751,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000001d00006191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010002d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020003d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "030004d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000d00005191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000319190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000300000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 12,
+        "opcode": 1267,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Badge - Get in Temp 0/1/2/3 - Total/Bronze/Silver/Gold"
+      },
+      {
+        "index": 13,
+        "opcode": 1268,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Skill - Get in Temp 0 - Total Skill Points"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010005d00003191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "14",
+        "false": "11",
+        "node_version": 0,
+        "operands": "39000200000220080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 16,
+        "opcode": 1334,
+        "true": "15",
+        "false": "11",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Business - Does Sim Have Owned Business Job?"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FD46CD0:000004EF",
+    "purpose": "fair_wage"
+  },
+  {
+    "name": "Business - Hire Employee",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 425,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Verify - Neighbor ID"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "37",
+        "false": "7",
+        "node_version": 0,
+        "operands": "c3000000000013070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "35",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c3000000000020070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 6,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012400f9ff09010007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "200016420005131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c3000100000513090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c3000100000520090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 10,
+        "opcode": 126,
+        "true": "11",
+        "false": "11",
+        "node_version": 0,
+        "operands": "30015c00f9ff09000009010007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 11,
+        "opcode": 126,
+        "true": "12",
+        "false": "12",
+        "node_version": 0,
+        "operands": "30012700f9ff09000009010007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 12,
+        "opcode": 126,
+        "true": "13",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30013f00f9ff09000009010007030000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 13,
+        "opcode": 1263,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "CT - Business - Get Fair Wage"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "31",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c4000000000513190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 15,
+        "opcode": 126,
+        "true": "26",
+        "false": "26",
+        "node_version": 0,
+        "operands": "30015800f9ff09000009010019000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "32",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c4000000000520190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 18,
+        "opcode": 32,
+        "true": "20",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0a408fd000000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "39000100000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "21",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "59000000000513080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "5a000100000513080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 22,
+        "opcode": 32,
+        "true": "24",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0a408fd000000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "39000100000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "59000000000520080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "23",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "5a000100000520080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 26,
+        "opcode": 124,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "090000eca577d0090000070000030000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 27,
+        "opcode": 124,
+        "true": "39",
+        "false": "39",
+        "node_version": 0,
+        "operands": "090000c634b98d131800070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 28,
+        "opcode": 124,
+        "true": "39",
+        "false": "39",
+        "node_version": 0,
+        "operands": "090000c634b98d201800070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 29,
+        "opcode": 126,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30012a00f9ff09000013c30007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 30,
+        "opcode": 126,
+        "true": "9",
+        "false": "9",
+        "node_version": 0,
+        "operands": "30012a00f9ff09000020c30007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 31,
+        "opcode": 2,
+        "true": "34",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c5000000000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 32,
+        "opcode": 2,
+        "true": "33",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c5000000000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 33,
+        "opcode": 2,
+        "true": "36",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c6000000000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 34,
+        "opcode": 2,
+        "true": "38",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c6000000000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 35,
+        "opcode": 2,
+        "true": "30",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c3000100001020090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 36,
+        "opcode": 2,
+        "true": "47",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c50006cf0009201a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 37,
+        "opcode": 2,
+        "true": "29",
+        "false": "7",
+        "node_version": 0,
+        "operands": "c3000100001013090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 38,
+        "opcode": 2,
+        "true": "45",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c50006cf0009131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 39,
+        "opcode": 2,
+        "true": "40",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 40,
+        "opcode": 31,
+        "true": "41",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "a059b4d0840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      },
+      {
+        "index": 41,
+        "opcode": 2,
+        "true": "42",
+        "false": "40",
+        "node_version": 0,
+        "operands": "00000100000201090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 42,
+        "opcode": 2,
+        "true": "43",
+        "false": "40",
+        "node_version": 0,
+        "operands": "03000000000201070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 43,
+        "opcode": 28,
+        "true": "44",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00002500df0000000000000000000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 44,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001500e00008000009010009000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 45,
+        "opcode": 2,
+        "true": "46",
+        "false": "18",
+        "node_version": 0,
+        "operands": "3a0002480002131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 46,
+        "opcode": 32,
+        "true": "20",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1fd96b3100000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 47,
+        "opcode": 2,
+        "true": "48",
+        "false": "22",
+        "node_version": 0,
+        "operands": "3a0002480002201a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 48,
+        "opcode": 32,
+        "true": "24",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "1fd96b3100000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FD46CD0:00000528",
+    "purpose": "hire_employee"
+  },
+  {
+    "name": "Hire Employees TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 1028,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0300000000000000000a000000000000",
+        "resolved_name": "Expansion Pack - EP(param) Installed?"
+      },
+      {
+        "index": 1,
+        "opcode": 8235,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a0e230a00000a00000a000001000000",
+        "resolved_name": "EXTERNAL BHAV UNRESOLVED"
+      },
+      {
+        "index": 2,
+        "opcode": 462,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b001a02480a00000a000001000000",
+        "resolved_name": "Age - Sims Age >= Param 1?"
+      },
+      {
+        "index": 3,
+        "opcode": 28,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140002030a000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 4,
+        "opcode": 50,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000000000198de62f00010a00000100",
+        "resolved_name": "Action String"
+      },
+      {
+        "index": 5,
+        "opcode": 32,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FA27AF4:00001006",
+    "purpose": "phone_hire_test"
+  },
+  {
+    "name": "CT - Start Business",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 1,
+        "opcode": 36,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000000100000000140000010000",
+        "resolved_name": "Dialog"
+      },
+      {
+        "index": 2,
+        "opcode": 126,
+        "true": "3",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "30012500f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 3,
+        "opcode": 126,
+        "true": "15",
+        "false": "4",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 4,
+        "opcode": 126,
+        "true": "6",
+        "false": "14",
+        "node_version": 0,
+        "operands": "30011700f9ff060a00121f0007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 5,
+        "opcode": 124,
+        "true": "13",
+        "false": "13",
+        "node_version": 0,
+        "operands": "121f00741c7db0070000070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 6,
+        "opcode": 36,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "00000000000800000000140001030000",
+        "resolved_name": "Dialog"
+      },
+      {
+        "index": 7,
+        "opcode": 42,
+        "true": "8",
+        "false": "9",
+        "node_version": 0,
+        "operands": "1fbb8f10060100000000000000000000",
+        "resolved_name": "New Object"
+      },
+      {
+        "index": 8,
+        "opcode": 28,
+        "true": "11",
+        "false": "11",
+        "node_version": 0,
+        "operands": "000016000702121f00030b0007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 9,
+        "opcode": 15,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000",
+        "resolved_name": "Breakpoint"
+      },
+      {
+        "index": 10,
+        "opcode": 31,
+        "true": "12",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "37445930840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 12,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001400010207000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 13,
+        "opcode": 1307,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000",
+        "resolved_name": "Shops - Open Store"
+      },
+      {
+        "index": 14,
+        "opcode": 15,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000",
+        "resolved_name": "Breakpoint"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00001f00000208120000000000000000",
+        "resolved_name": "Expression"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FB06133:00001006",
+    "purpose": "start_home"
+  },
+  {
+    "name": "Hire Employees",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 106,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400030307000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 2,
+        "opcode": 32,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 3,
+        "opcode": 28,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140002030a000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 6,
+        "opcode": 106,
+        "true": "FALSE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 7,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "6",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FA27AF4:00001008",
+    "purpose": "phone_hire"
+  },
+  {
+    "name": "Hire Employees Here",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 106,
+        "true": "4",
+        "false": "4",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "000014000303060a0007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 3,
+        "opcode": 32,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 4,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FA27AF4:00001009",
+    "purpose": "phone_hire_here"
+  },
+  {
+    "name": "Hire Employees Home",
+    "signature": "8009",
+    "args": 0,
+    "locals": 3,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 106,
+        "true": "5",
+        "false": "5",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 2,
+        "opcode": 28,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400030319010007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 6,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001f0000050a120000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000600000519180000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000",
+        "resolved_name": "Expression"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7FA27AF4:0000100C",
+    "purpose": "phone_hire_home"
+  },
+  {
+    "name": "Business - Any Open/Close Signs On Lot?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "980d86b0840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      }
+    ],
+    "pack": "EP3",
+    "tgi": "42484156:7F028F29:00001069",
+    "purpose": "open_close_sign_test"
+  },
+  {
+    "name": "CT - Business - Get Fair Wage",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32751,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000001d00006191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010002d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020003d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "030004d00006081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000d00005191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000319190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000300000319080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 12,
+        "opcode": 1267,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Badge - Get in Temp 0/1/2/3 - Total/Bronze/Silver/Gold"
+      },
+      {
+        "index": 13,
+        "opcode": 1268,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Skill - Get in Temp 0 - Total Skill Points"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010005d00003191a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "14",
+        "false": "11",
+        "node_version": 0,
+        "operands": "39000200000220080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 16,
+        "opcode": 1402,
+        "true": "15",
+        "false": "11",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Business - NID Has Owned Job?"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FD46CD0:000004EF",
+    "purpose": "fair_wage"
+  },
+  {
+    "name": "Business - Hire Employee",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 425,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "Verify - Neighbor ID"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "37",
+        "false": "7",
+        "node_version": 0,
+        "operands": "c3000000000013070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "35",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c3000000000020070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 6,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012400f9ff09010007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "200016420005131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c3000100000513090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c3000100000520090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 10,
+        "opcode": 126,
+        "true": "11",
+        "false": "11",
+        "node_version": 0,
+        "operands": "30015c00f9ff09000009010007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 11,
+        "opcode": 126,
+        "true": "12",
+        "false": "12",
+        "node_version": 0,
+        "operands": "30012700f9ff09000009010007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 12,
+        "opcode": 126,
+        "true": "13",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30013f00f9ff09000009010007030000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 13,
+        "opcode": 1263,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000",
+        "resolved_name": "CT - Business - Get Fair Wage"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "31",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c4000000000513190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 15,
+        "opcode": 126,
+        "true": "26",
+        "false": "26",
+        "node_version": 0,
+        "operands": "30015800f9ff09000009010019000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "32",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c4000000000520190000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 18,
+        "opcode": 32,
+        "true": "20",
+        "false": "20",
+        "node_version": 0,
+        "operands": "1fd96b3100000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "39000100000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "21",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "59000000000513080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "5a000100000513080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 22,
+        "opcode": 32,
+        "true": "24",
+        "false": "24",
+        "node_version": 0,
+        "operands": "0a408fd000000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "39000100000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "59000000000520080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "23",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "5a000100000520080000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 26,
+        "opcode": 124,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "090000eca577d0090000070000030000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 27,
+        "opcode": 124,
+        "true": "39",
+        "false": "39",
+        "node_version": 0,
+        "operands": "090000c634b98d131800070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 28,
+        "opcode": 124,
+        "true": "39",
+        "false": "39",
+        "node_version": 0,
+        "operands": "090000c634b98d201800070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 29,
+        "opcode": 126,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30012a00f9ff09000013c30007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 30,
+        "opcode": 126,
+        "true": "9",
+        "false": "9",
+        "node_version": 0,
+        "operands": "30012a00f9ff09000020c30007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 31,
+        "opcode": 2,
+        "true": "34",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c5000000000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 32,
+        "opcode": 2,
+        "true": "33",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c5000000000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 33,
+        "opcode": 2,
+        "true": "36",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c6000000000520070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 34,
+        "opcode": 2,
+        "true": "38",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c6000000000513070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 35,
+        "opcode": 2,
+        "true": "30",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c3000100001020090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 36,
+        "opcode": 2,
+        "true": "47",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c50006cf0009201a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 37,
+        "opcode": 2,
+        "true": "29",
+        "false": "7",
+        "node_version": 0,
+        "operands": "c3000100001013090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 38,
+        "opcode": 2,
+        "true": "45",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "c50006cf0009131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 39,
+        "opcode": 2,
+        "true": "40",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 40,
+        "opcode": 31,
+        "true": "41",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "a059b4d0840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      },
+      {
+        "index": 41,
+        "opcode": 2,
+        "true": "42",
+        "false": "40",
+        "node_version": 0,
+        "operands": "00000100000201090000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 42,
+        "opcode": 2,
+        "true": "43",
+        "false": "40",
+        "node_version": 0,
+        "operands": "03000000000201070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 43,
+        "opcode": 28,
+        "true": "44",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00002500df0000000000000000000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 44,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001500e00008000009010009000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 45,
+        "opcode": 2,
+        "true": "18",
+        "false": "46",
+        "node_version": 0,
+        "operands": "3a0002480002131a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 46,
+        "opcode": 32,
+        "true": "20",
+        "false": "20",
+        "node_version": 0,
+        "operands": "0a408fd000000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 47,
+        "opcode": 2,
+        "true": "48",
+        "false": "22",
+        "node_version": 0,
+        "operands": "3a0002480002201a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 48,
+        "opcode": 32,
+        "true": "24",
+        "false": "24",
+        "node_version": 0,
+        "operands": "1fd96b3100000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FD46CD0:00000528",
+    "purpose": "hire_employee"
+  },
+  {
+    "name": "Hire Employees TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 1028,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0300000000000000000a000000000000",
+        "resolved_name": "Expansion Pack - EP(param) Installed?"
+      },
+      {
+        "index": 1,
+        "opcode": 8235,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a04d60a00000a00000a000001000000",
+        "resolved_name": "EXTERNAL BHAV UNRESOLVED"
+      },
+      {
+        "index": 2,
+        "opcode": 462,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b001a02480a00000a000001000000",
+        "resolved_name": "Age - Sims Age >= Param 1?"
+      },
+      {
+        "index": 3,
+        "opcode": 28,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140002030a000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 4,
+        "opcode": 50,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000000000198de62f00010a00000100",
+        "resolved_name": "Action String"
+      },
+      {
+        "index": 5,
+        "opcode": 32,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000004d600050a1a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000080250005081a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 1498,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000",
+        "resolved_name": "Neighborhood - Is Vacation? - EP6"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FA27AF4:00001006",
+    "purpose": "phone_hire_test"
+  },
+  {
+    "name": "CT - Start Business",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 1,
+        "opcode": 36,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000000100000000140000010000",
+        "resolved_name": "Dialog"
+      },
+      {
+        "index": 2,
+        "opcode": 126,
+        "true": "3",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "30012500f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 3,
+        "opcode": 126,
+        "true": "15",
+        "false": "4",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 4,
+        "opcode": 126,
+        "true": "6",
+        "false": "14",
+        "node_version": 0,
+        "operands": "30011700f9ff060a00121f0007000000",
+        "resolved_name": "Lua"
+      },
+      {
+        "index": 5,
+        "opcode": 124,
+        "true": "13",
+        "false": "13",
+        "node_version": 0,
+        "operands": "121f00741c7db0070000070000010000",
+        "resolved_name": "Want"
+      },
+      {
+        "index": 6,
+        "opcode": 36,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "00000000000800000000140001030000",
+        "resolved_name": "Dialog"
+      },
+      {
+        "index": 7,
+        "opcode": 42,
+        "true": "8",
+        "false": "9",
+        "node_version": 0,
+        "operands": "1fbb8f10060100000000000000000000",
+        "resolved_name": "New Object"
+      },
+      {
+        "index": 8,
+        "opcode": 28,
+        "true": "11",
+        "false": "11",
+        "node_version": 0,
+        "operands": "000016000702121f00030b0007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 9,
+        "opcode": 15,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000",
+        "resolved_name": "Breakpoint"
+      },
+      {
+        "index": 10,
+        "opcode": 31,
+        "true": "12",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "37445930840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 12,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001400010207000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 13,
+        "opcode": 1307,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000",
+        "resolved_name": "Shops - Open Store"
+      },
+      {
+        "index": 14,
+        "opcode": 15,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000",
+        "resolved_name": "Breakpoint"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00001f00000208120000000000000000",
+        "resolved_name": "Expression"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FB06133:00001006",
+    "purpose": "start_home"
+  },
+  {
+    "name": "Hire Employees",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 106,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400030307000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 2,
+        "opcode": 32,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 3,
+        "opcode": 28,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140002030a000007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 6,
+        "opcode": 106,
+        "true": "FALSE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 7,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "6",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FA27AF4:00001008",
+    "purpose": "phone_hire"
+  },
+  {
+    "name": "Hire Employees Here",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 106,
+        "true": "4",
+        "false": "4",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "000014000303060a0007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 2,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 3,
+        "opcode": 32,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 4,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FA27AF4:00001009",
+    "purpose": "phone_hire_here"
+  },
+  {
+    "name": "Hire Employees Home",
+    "signature": "8009",
+    "args": 0,
+    "locals": 3,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 106,
+        "true": "5",
+        "false": "5",
+        "node_version": 0,
+        "operands": "0d00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 2,
+        "opcode": 28,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400030319010007000007000000",
+        "resolved_name": "Run Tree by Name"
+      },
+      {
+        "index": 3,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0f00c02000008100000a000001ff0000",
+        "resolved_name": "Animate Sim"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "33e1816c00000a040000000000000000",
+        "resolved_name": "Object Type Test"
+      },
+      {
+        "index": 5,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 6,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000",
+        "resolved_name": "Wait For Notify"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00001f0000050a120000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000600000519180000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000",
+        "resolved_name": "Expression"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7FA27AF4:0000100C",
+    "purpose": "phone_hire_home"
+  },
+  {
+    "name": "Business - Any Open/Close Signs On Lot?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000",
+        "resolved_name": "Expression"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "980d86b0840a00000000000000000000",
+        "resolved_name": "Set to Next"
+      }
+    ],
+    "pack": "EP9",
+    "tgi": "42484156:7F028F29:00001069",
+    "purpose": "open_close_sign_test"
+  }
+]

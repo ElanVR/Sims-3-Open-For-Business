@@ -1,0 +1,134 @@
+{
+  "label": "PoleAir",
+  "folder": "modules/retail/objects/pole_air",
+  "business": "retail",
+  "script_class": "RefrigeratedDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:52B43BF5760B1712",
+      "category": "textures/specular",
+      "sha256": "4385fbb539f4e589176a823323d772c398818628226671295a6fef01c0130ee1",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_52B43BF5760B1712.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:9EF07964AC4461E5",
+      "category": "textures/specular",
+      "sha256": "a005a2d22160124552f1f88275e963858ff2ebe0fc7b8664c28e2f096ee161cd",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_9EF07964AC4461E5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:B131F85579004496",
+      "category": "textures/diffuse",
+      "sha256": "a6a0f572d168d857fc1f7fbb0fd4ffe181fc25efd8ae26cc5444d98f97e6251d",
+      "package_source": "resources/generated/retail/shop_fixtures/PoleAir.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:B7ED655A575F7163",
+      "category": "textures/specular",
+      "sha256": "9a223a1d15cc8051f380df5504ed74ac2a1553fc1cd34aa1476263c7cdc170ca",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_B7ED655A575F7163.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D3F73E7B4E55FC9E",
+      "category": "textures/diffuse",
+      "sha256": "b482b271e7d85c7da79e22bd901d23e1a0e917deebf1277b2af8cdf720ab1991",
+      "package_source": "resources/generated/overlays/catalog_repairs/PoleAir.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:FEF124383F3BED93",
+      "category": "textures/diffuse",
+      "sha256": "4bce406d6ea9916c0ec6ee3e5df9f1de7ccc452d12d617d2824521c5c2b39ddf",
+      "package_source": "resources/generated/overlays/catalog_repairs/PoleAir.swatch2.dds"
+    },
+    {
+      "tgi": "01661233:18000001:DEA96E002CC394B0",
+      "category": "models/render",
+      "sha256": "23ccad21cfd9a092f471db5a6c90269148cd8fc43f35ccdba58894e653b3eaa4",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/PoleAir.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:DEA96E002CC394B0",
+      "category": "models/render",
+      "sha256": "1436dcd3424552f117088afe542795bb20bfffd3c2ff235be193620d7d49d771",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/PoleAir.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:EF019F9ABC8ECB73",
+      "category": "catalog/bindings",
+      "sha256": "9543635616fc85bce0585728968c058480b41dba170f862e20f2b86bfbfd5ea6",
+      "package_source": "resources/generated/retail/shop_fixtures/PoleAir.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:246BAE8086B9CE92",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:EF019F9ABC8ECB7C",
+      "category": "catalog/definitions",
+      "sha256": "84547394cefdb025357ee8a7a331f51cd118fb5ff71a3717c7b77e2b49525320",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/PoleAir.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:DEA96E002CC394B0",
+      "category": "models/references",
+      "sha256": "c480046e896ada8f312e610fd1f8532499f8515e8c90b2dfc1f611d38ce64c88",
+      "package_source": "resources/generated/retail/shop_fixtures/PoleAir.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:DEA96E002CC394B0",
+      "category": "models/rig",
+      "sha256": "c5cf5f58a326fc1b997d9bdbe4b7186762838631f33dfe9d0a848c8541aa0048",
+      "package_source": "resources/generated/overlays/catalog_repairs/PoleAir.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:85C4C30529D571CC",
+      "category": "models/placement",
+      "sha256": "ec71657fcc1d72998f7881b18b1affcb7a32ad9591e40a88949072e50ca7b4b9",
+      "package_source": "resources/generated/overlays/catalog_repairs/PoleAir.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:2751374B2EBA1E9E",
+      "category": "models/placement",
+      "sha256": "76e34052736da02e38b0c10ffadef9f564f86973687af6702b18a8d51cdeed29",
+      "package_source": "resources/generated/retail/shop_fixtures/PoleAir.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "B131F85579004496",
+      "specular_texture": "B7ED655A575F7163"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "2": "fooddisplayfreezerbin_frame_chrome"
+      },
+      "diffuse_texture": "D3F73E7B4E55FC9E",
+      "specular_texture": "9EF07964AC4461E5"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "2": "fooddisplayfreezerbin_frame_tan"
+      },
+      "diffuse_texture": "FEF124383F3BED93",
+      "specular_texture": "52B43BF5760B1712"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.3",
+    "folder": "modules/retail/objects/pole_air/revisions/0.25.3",
+    "manifest": "modules/retail/objects/pole_air/revisions/0.25.3/manifest.json"
+  }
+}

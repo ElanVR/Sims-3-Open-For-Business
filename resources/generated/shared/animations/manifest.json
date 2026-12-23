@@ -1,0 +1,151 @@
+{
+  "graph": "ElanvrOFBCarryShoppingBag",
+  "clip": "a2o_elanvrOFB_shoppingBag_carry_x",
+  "prop_clip": "a2o_elanvrOFB_shoppingBag_carry_bag",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8592798169366442769,
+      "file": "ShoppingBagCarry.clip",
+      "name": "a2o_elanvrOFB_shoppingBag_carry_x",
+      "sha256": "b613c2e199ac8c378a6949f172f69e64a0099934405dbcbfcadc1683524b3dd8"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17599997424107434769,
+      "file": "ShoppingBagCarryChild.clip",
+      "name": "c2o_elanvrOFB_shoppingBag_carry_x",
+      "sha256": "32f3c714f15555dcf35f30864a945dac06710b5f8ace21e5e60511d34d2da2c6"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 439990036580770327,
+      "file": "ShoppingBagCarryObject.clip",
+      "name": "a2o_elanvrOFB_shoppingBag_carry_bag",
+      "sha256": "64bf4b9eb9b87bbd3be93af8265ea732c56f9a0f665c57297a63d5942dda8f57"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9591304479397618199,
+      "file": "ShoppingBagCarryObjectChild.clip",
+      "name": "c2o_elanvrOFB_shoppingBag_carry_bag",
+      "sha256": "03c9bdf56413f659ccd6ed4bddab19ea3ad46005e723d5bad6431a920f7011fc"
+    },
+    {
+      "type": 53633251,
+      "group": 0,
+      "instance": 16518580954678781364,
+      "file": "ShoppingBagCarry.tkmk",
+      "sha256": "20f598dc81c95c452bd936487ed848653d3307168d772c594a23a9f5a0cd958d"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 15517987683637514091,
+      "file": "ShoppingBagCarry.jazz",
+      "sha256": "1d8979516c6de36041bda2fa2246d3ec2381dc28ad24d2568c0e7c8e21af3c69"
+    }
+  ],
+  "masked_bones": [
+    "b__R_Clavicle__",
+    "b__R_UpperArm__",
+    "b__R_Bicep__",
+    "b__R_UpperArmTarget_slot",
+    "b__R_Forearm__",
+    "b__R_Wrist__",
+    "b__R_Bracelet_slot",
+    "b__R_ForearmTarget_slot",
+    "b__R_Hand__",
+    "b__R_Index0__",
+    "b__R_Index1__",
+    "b__R_Index2__",
+    "b__R_Mid0__",
+    "b__R_Mid1__",
+    "b__R_Mid2__",
+    "b__R_Pinky0__",
+    "b__R_Pinky1__",
+    "b__R_Pinky2__",
+    "b__R_Ring0__",
+    "b__R_Ring1__",
+    "b__R_Ring2__",
+    "b__R_Ring_slot",
+    "b__R_Hand_slot",
+    "b__R_Thumb0__",
+    "b__R_Thumb1__",
+    "b__R_Thumb2__",
+    "b__R_inForearmTarget_slot",
+    "b__R_outShortSleeve_slot",
+    "b__R_inShortSleeve_slot",
+    "b__R_ShoulderTwist__",
+    "b__R_ShoulderTarget_slot",
+    "R_armExportPole",
+    "b__R_BackShoulderTarget_slot",
+    "b__R_FrontShoulderTarget_slot",
+    "R_slotOffset",
+    "R_slotInfo",
+    "R_Info1",
+    "R_Info2",
+    "R_Info3",
+    "R_Info4",
+    "R_Info5",
+    "R_Info6",
+    "R_Info7",
+    "R_Info8",
+    "R_Info9",
+    "R_Info10"
+  ],
+  "metrics": {
+    "hand_position_error_m": 0.00038560067674520116,
+    "elbow_position_error_m": 0.0033750007740680293
+  },
+  "ages": {
+    "a": {
+      "source": "a2o-shppingBag-carry_anim",
+      "source_sha256": "a5d2d98ff74ee4c2bd3ece251424380b15a1c9c384843ce1a9583d45de0a7c6e",
+      "rig": "auRig.rig",
+      "bond": "afBottomPantsSkinnyLegLowRise_longnormal.bond",
+      "bond_sha256": "e87284c8379880dbad828cf5b8dadd54a5e32a13d4d4c896b6f92850c19801bc",
+      "metrics": {
+        "hand_position_error_m": 0.00038560067674520116,
+        "elbow_position_error_m": 0.0033750007740680293
+      }
+    },
+    "c": {
+      "source": "c2o-shoppingBag-carry_anim",
+      "source_sha256": "d80562975a5e2269210b3c56e714d7c9e22704c3c2408f9186477842f77c4608",
+      "rig": "cuRig.rig",
+      "bond": "cfShoesLowHeel_strapsBownormal.bond",
+      "bond_sha256": "71f5493181243686b37c9c4477aa65e6dcd07253545abcd647c62d9657956770",
+      "metrics": {
+        "hand_position_error_m": 0.04438691854662513,
+        "elbow_position_error_m": 0.027579480580354598
+      }
+    }
+  },
+  "source": "a2o-shppingBag-carry_anim",
+  "source_sha256": "a5d2d98ff74ee4c2bd3ece251424380b15a1c9c384843ce1a9583d45de0a7c6e",
+  "activated": [
+    "Adult and child static original TS2 carry poses",
+    "Native right-arm IK target metadata and complete controller mask",
+    "Normal CAS hand/thigh slot calibration",
+    "Private adult/child prop CLIPs preserve donor rig bind transform; no native trash-bag rotation"
+  ],
+  "native_transitions": [
+    "PickUp",
+    "PutDown",
+    "Exit",
+    "ExitNoPut"
+  ],
+  "not_activated": [
+    "Time-varying curves (tangent interpretation provisional)",
+    "Paired hands/object IK",
+    "Facial morphs",
+    "TS2 sound and behavior events"
+  ],
+  "in_game_tested": false,
+  "provenance": "Locally installed TS2 PC animation; private native TS3 carry graph clone, no EA IDs overridden."
+}

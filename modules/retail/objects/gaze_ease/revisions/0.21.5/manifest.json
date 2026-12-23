@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:D713EF4B76F1C001",
+      "file": "assets/GazeEase.rig",
+      "sha256": "688b6a89af62c2891cf4a775889d86e7c884026867375638e1cfd5046585739d"
+    },
+    {
+      "tgi": "01661233:18000001:D713EF4B76F1C001",
+      "file": "assets/GazeEase.modl",
+      "sha256": "c05a1b5cb416d32777ee5748673d2c1a31a130c62ab69bd0b9d65c638b637923"
+    },
+    {
+      "tgi": "01D10F34:18000000:D713EF4B76F1C001",
+      "file": "assets/GazeEase.mlod",
+      "sha256": "e65f6b10a50571aac2d3bf3b2869633c5c0e2bccca6990cd62190def057877c0"
+    },
+    {
+      "tgi": "D382BF57:00000000:2F62A1A1567001DB",
+      "file": "assets/GazeEase.ftpt",
+      "sha256": "c2b252bb73dbd7dc79f97bb853a249e6575b84e64dd9f9522d9e104e04c3fd0d"
+    },
+    {
+      "tgi": "D3044521:00000000:3D60299E5995EBB1",
+      "file": "assets/GazeEase.rslt",
+      "sha256": "124aa0e5c5630f1bca236008d63f3549fd03c86a61bedc1a79b8aec5b498be51"
+    },
+    {
+      "tgi": "736884F1:18000001:D713EF4B76F1C001",
+      "file": "assets/GazeEase.vpxy",
+      "sha256": "83c09dd40f154c9569cbaab155ebaa0dc235e07a12f64e1df9f6c97177e583d8"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

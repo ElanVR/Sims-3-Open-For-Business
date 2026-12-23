@@ -1,0 +1,668 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 15,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "GlobalObjManager",
+    "GetPrimitiveParameter",
+    0.0,
+    "verifyObjectId",
+    "getObjectGUIDFromObjectId",
+    334037582.0,
+    -334037582.0,
+    "SetScriptReturnValue",
+    1.0,
+    "GetObjectData",
+    "ObjData",
+    "category",
+    22.0,
+    "nWorld",
+    "GetObjectLocation",
+    "GetRunningObjectId",
+    "MoveObjectToLocation"
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GlobalObjManager"
+    },
+    {
+      "pc": 1,
+      "op": "GETGLOBAL",
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 2,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": 0.0
+    },
+    {
+      "pc": 3,
+      "op": "CALL",
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 4,
+      "op": "SELF",
+      "A": 2,
+      "B": 0,
+      "C": 253,
+      "Bx": 253,
+      "sBx": -130818
+    },
+    {
+      "pc": 5,
+      "op": "MOVE",
+      "A": 4,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 6,
+      "op": "CALL",
+      "A": 2,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 7,
+      "op": "LOADBOOL",
+      "A": 3,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 8,
+      "op": "EQ",
+      "A": 0,
+      "B": 2,
+      "C": 3,
+      "Bx": 1027,
+      "sBx": -130044
+    },
+    {
+      "pc": 9,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 8,
+      "Bx": 131080,
+      "sBx": 9,
+      "jump": 19
+    },
+    {
+      "pc": 10,
+      "op": "SELF",
+      "A": 2,
+      "B": 0,
+      "C": 254,
+      "Bx": 254,
+      "sBx": -130817
+    },
+    {
+      "pc": 11,
+      "op": "MOVE",
+      "A": 4,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 12,
+      "op": "CALL",
+      "A": 2,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 13,
+      "op": "EQ",
+      "A": 1,
+      "B": 2,
+      "C": 256,
+      "Bx": 1280,
+      "sBx": -129791
+    },
+    {
+      "pc": 14,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 6,
+      "Bx": 131078,
+      "sBx": 7,
+      "jump": 22
+    },
+    {
+      "pc": 15,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 16,
+      "op": "LOADBOOL",
+      "A": 4,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 17,
+      "op": "CALL",
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 18,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 22
+    },
+    {
+      "pc": 19,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 20,
+      "op": "LOADBOOL",
+      "A": 3,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 21,
+      "op": "CALL",
+      "A": 2,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 22,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 23,
+      "op": "LOADK",
+      "A": 3,
+      "B": 0,
+      "C": 8,
+      "Bx": 8,
+      "sBx": -131063,
+      "constant": 1.0
+    },
+    {
+      "pc": 24,
+      "op": "CALL",
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 25,
+      "op": "SELF",
+      "A": 3,
+      "B": 0,
+      "C": 253,
+      "Bx": 253,
+      "sBx": -130818
+    },
+    {
+      "pc": 26,
+      "op": "MOVE",
+      "A": 5,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 27,
+      "op": "CALL",
+      "A": 3,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 28,
+      "op": "LOADBOOL",
+      "A": 4,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 29,
+      "op": "EQ",
+      "A": 0,
+      "B": 3,
+      "C": 4,
+      "Bx": 1540,
+      "sBx": -129531
+    },
+    {
+      "pc": 30,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 10,
+      "Bx": 131082,
+      "sBx": 11,
+      "jump": 42
+    },
+    {
+      "pc": 31,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 9,
+      "Bx": 9,
+      "sBx": -131062,
+      "constant": "GetObjectData"
+    },
+    {
+      "pc": 32,
+      "op": "MOVE",
+      "A": 4,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 33,
+      "op": "GETGLOBAL",
+      "A": 5,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "ObjData"
+    },
+    {
+      "pc": 34,
+      "op": "GETTABLE",
+      "A": 5,
+      "B": 5,
+      "C": 261,
+      "Bx": 2821,
+      "sBx": -128250
+    },
+    {
+      "pc": 35,
+      "op": "CALL",
+      "A": 3,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 36,
+      "op": "EQ",
+      "A": 1,
+      "B": 3,
+      "C": 262,
+      "Bx": 1798,
+      "sBx": -129273
+    },
+    {
+      "pc": 37,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 6,
+      "Bx": 131078,
+      "sBx": 7,
+      "jump": 45
+    },
+    {
+      "pc": 38,
+      "op": "GETGLOBAL",
+      "A": 4,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 39,
+      "op": "LOADBOOL",
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 40,
+      "op": "CALL",
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 41,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 45
+    },
+    {
+      "pc": 42,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 43,
+      "op": "LOADBOOL",
+      "A": 4,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 44,
+      "op": "CALL",
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 45,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "nWorld"
+    },
+    {
+      "pc": 46,
+      "op": "GETTABLE",
+      "A": 3,
+      "B": 3,
+      "C": 264,
+      "Bx": 1800,
+      "sBx": -129271
+    },
+    {
+      "pc": 47,
+      "op": "MOVE",
+      "A": 4,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 48,
+      "op": "CALL",
+      "A": 3,
+      "B": 2,
+      "C": 4,
+      "Bx": 1028,
+      "sBx": -130043
+    },
+    {
+      "pc": 49,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 15,
+      "Bx": 15,
+      "sBx": -131056,
+      "constant": "GetRunningObjectId"
+    },
+    {
+      "pc": 50,
+      "op": "CALL",
+      "A": 6,
+      "B": 1,
+      "C": 2,
+      "Bx": 514,
+      "sBx": -130557
+    },
+    {
+      "pc": 51,
+      "op": "GETGLOBAL",
+      "A": 7,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "nWorld"
+    },
+    {
+      "pc": 52,
+      "op": "GETTABLE",
+      "A": 7,
+      "B": 7,
+      "C": 264,
+      "Bx": 3848,
+      "sBx": -127223
+    },
+    {
+      "pc": 53,
+      "op": "MOVE",
+      "A": 8,
+      "B": 6,
+      "C": 0,
+      "Bx": 3072,
+      "sBx": -127999
+    },
+    {
+      "pc": 54,
+      "op": "CALL",
+      "A": 7,
+      "B": 2,
+      "C": 4,
+      "Bx": 1028,
+      "sBx": -130043
+    },
+    {
+      "pc": 55,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 13,
+      "Bx": 13,
+      "sBx": -131058,
+      "constant": "nWorld"
+    },
+    {
+      "pc": 56,
+      "op": "GETTABLE",
+      "A": 10,
+      "B": 10,
+      "C": 266,
+      "Bx": 5386,
+      "sBx": -125685
+    },
+    {
+      "pc": 57,
+      "op": "MOVE",
+      "A": 11,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 58,
+      "op": "MOVE",
+      "A": 12,
+      "B": 3,
+      "C": 0,
+      "Bx": 1536,
+      "sBx": -129535
+    },
+    {
+      "pc": 59,
+      "op": "MOVE",
+      "A": 13,
+      "B": 8,
+      "C": 0,
+      "Bx": 4096,
+      "sBx": -126975
+    },
+    {
+      "pc": 60,
+      "op": "MOVE",
+      "A": 14,
+      "B": 9,
+      "C": 0,
+      "Bx": 4608,
+      "sBx": -126463
+    },
+    {
+      "pc": 61,
+      "op": "CALL",
+      "A": 10,
+      "B": 5,
+      "C": 2,
+      "Bx": 2562,
+      "sBx": -128509
+    },
+    {
+      "pc": 62,
+      "op": "TEST",
+      "A": 10,
+      "B": 10,
+      "C": 1,
+      "Bx": 5121,
+      "sBx": -125950
+    },
+    {
+      "pc": 63,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 67
+    },
+    {
+      "pc": 64,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": "SetScriptReturnValue"
+    },
+    {
+      "pc": 65,
+      "op": "LOADBOOL",
+      "A": 11,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 66,
+      "op": "CALL",
+      "A": 10,
+      "B": 2,
+      "C": 1,
+      "Bx": 1025,
+      "sBx": -130046
+    },
+    {
+      "pc": 67,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

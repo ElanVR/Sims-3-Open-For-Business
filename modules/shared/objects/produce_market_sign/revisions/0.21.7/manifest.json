@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:C8B84046AA32B295",
+      "file": "assets/ProduceMarketSign.modl",
+      "sha256": "7e37ba9e896196a61649a9c3571558a429108f622620625ada2a7391f819613b"
+    },
+    {
+      "tgi": "01D10F34:18000000:C8B84046AA32B295",
+      "file": "assets/ProduceMarketSign.mlod",
+      "sha256": "5f3134a6a6f2929a7b2ce37db6877bd8673a4ebce669b2098218a7ea82a4c29e"
+    },
+    {
+      "tgi": "0333406C:00000000:4295FD574E13C0B9",
+      "file": "assets/ProduceMarketSign.xml",
+      "sha256": "a256d7462f482210b30c91d4d6dfbbfcc066196f369e74d4b34a5beb9ee8fd7b"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

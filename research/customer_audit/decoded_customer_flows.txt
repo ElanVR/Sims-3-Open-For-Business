@@ -1,0 +1,667 @@
+
+## 7F8FA832:1001 Function - Main
+000 062B Lot - Is Apartment? T:15 F:1
+001 007E Business - Lot Has Business T:5 F:2
+002 0118 Idle T:1 F:ERROR
+003 1002 Decrement All Lockouts T:7 F:ERROR
+004 0118 Idle T:1 F:ERROR
+005 007E Lot - Is Owned [Get in Temp0 - Owner nID] T:3 F:14
+006 1003 Poll Environment Motive T:10 F:ERROR
+007 0002 Temp[0000] := Global[0005] T:8 F:ERROR
+008 0002 Temp[0000] %= Const(1000:00=20) T:9 F:ERROR
+009 0002 Temp[0000] == 0 T:6 F:10
+010 0002 Temp[0000] := Global[0005] T:11 F:ERROR
+011 0002 Temp[0000] %= Const(1000:00=20) T:12 F:ERROR
+012 0002 Temp[0000] == 0 T:13 F:4
+013 1004 Customer Loyalty Decay T:4 F:ERROR
+014 0118 Idle T:1 F:ERROR
+015 0118 Idle T:15 F:ERROR
+
+## 7F8FA832:1004 Customer Loyalty Decay
+000 0002 StackID[0000] := 0 T:1 F:ERROR
+001 001F Set to Next T:5 F:TRUE
+002 001A Relationship T:3 F:ERROR
+003 0002 Temp[0000] > 0 T:1 F:4
+004 04CF Business - Adjust Customer Loyalty T:1 F:1
+005 04DD Business - nID is Owner or Owner Family Member? T:1 F:2
+
+## 7F4A60B2:1006 Interaction - Browse
+000 0002 StackID[0000] := SO[0013] T:188 F:ERROR
+001 0002 Person[0019] := StackID[0000] T:44 F:ERROR
+002 0002 Local[0000] := StackID[0000] T:140 F:ERROR
+003 002D Route to Slot T:200 F:4
+004 002D Route to Slot T:201 F:115
+005 0016 Turn Towards T:203 F:FALSE
+006 0186 Overhead Meter - Track Custom T:104 F:10
+007 0187 Overhead Meter - Update Custom T:194 F:194
+008 0002 Person[001C] := Temp[0000] T:6 F:ERROR
+009 0119 Wait For Notify T:139 F:139
+010 014C Overhead Meter - Stop T:11 F:11
+011 0186 Overhead Meter - Track Custom T:104 F:104
+012 0002 Temp[0000] := Local[0000] T:13 F:ERROR
+013 0002 Temp[0001] := My[000B] T:17 F:ERROR
+014 007E CustomerInterestLevel T:8 F:187
+015 0002 Person[001C] >= 99 T:133 F:32
+016 0002 Person[001C] := 99 T:18 F:ERROR
+017 0002 Temp[0002] := -1 T:47 F:ERROR
+018 0187 Overhead Meter - Update Custom T:50 F:50
+019 0002 StackID[0000] := Local[0000] T:196 F:ERROR
+020 014C Overhead Meter - Stop T:88 F:88
+021 0102 In Use? T:FALSE F:22
+022 0002 SO[0008] setFlag 6 T:71 F:ERROR
+023 0002 SO[0008] clearFlag 6 T:169 F:ERROR
+024 0002 Temp[0000] := Local[0000] T:25 F:ERROR
+025 0002 Temp[0001] := My[000B] T:31 F:ERROR
+026 0002 Temp[0002] := Person[001C] T:24 F:ERROR
+027 007E CustomerInterestLevel T:28 F:28
+028 0002 Person[001C] := Temp[0000] T:111 F:ERROR
+029 0008 Random Number T:30 F:ERROR
+030 0002 Local[0003] %= 3 T:51 F:ERROR
+031 0002 Temp[0003] := Local[0003] T:40 F:ERROR
+032 0002 Person[001C] <= 0 T:33 F:7
+033 0002 Person[001C] := 0 T:118 F:ERROR
+034 0002 Local[0004] ++ < Const(1000:03=15) T:113 F:110
+035 0178 Verify - Object ID T:86 F:187
+036 014C Overhead Meter - Stop T:58 F:58
+037 002D Route to Slot T:38 F:38
+038 0016 Turn Towards T:182 F:182
+039 0002 Person[001B] := 0 T:81 F:ERROR
+040 0002 Temp[0004] := Local[0005] T:76 F:ERROR
+041 0002 SO[0008] clearFlag 6 T:43 F:ERROR
+042 0002 Local[0005] += Person[001B] T:134 F:ERROR
+043 0002 SO[0029] := 0 T:177 F:ERROR
+044 0002 Person[001C] := 0 T:2 F:ERROR
+045 0002 Param[0000] == 1 T:69 F:161
+046 0002 Temp[0000] := Person[001C] T:TRUE F:ERROR
+047 0002 Temp[0003] := Local[0003] T:48 F:ERROR
+048 0002 Temp[0004] := Local[0005] T:74 F:ERROR
+049 001C Run Tree by Name T:108 F:198
+050 0002 StackID[0000] := Local[0000] T:59 F:ERROR
+051 0002 Param[0001] == 1 T:71 F:21
+052 0002 Param[0001] == 1 T:177 F:54
+053 0002 Param[0001] == 1 T:169 F:23
+054 0002 StackID[0000] := Local[0000] T:41 F:ERROR
+055 100D Restock Sign T:161 F:161
+056 100E Query - Ok To Browse? T:77 F:187
+057 100F Animate - Browse Start T:12 F:ERROR
+058 1010 Animate - Browse End T:67 F:ERROR
+059 1010 Animate - Browse End T:20 F:ERROR
+060 0008 Random Number T:61 F:ERROR
+061 0002 Local[0002] %= 2 T:62 F:ERROR
+062 0002 Local[000B] == Local[0002] T:63 F:155
+063 1011 Animate - Browse T:123 F:ERROR
+064 0002 Local[000B] := Local[0002] T:63 F:ERROR
+065 1012 Animate - Flip T:64 F:ERROR
+066 04DB Look At - Stop T:175 F:ERROR
+067 0002 Attribute[0001] clearFlag Const(0119:04=5) T:53 F:ERROR
+068 0002 Attribute[0001] clearFlag Const(0119:04=5) T:166 F:ERROR
+069 1013 Animate - Buy Object T:19 F:ERROR
+070 0002 Temp[0006] := Local[000D] T:14 F:ERROR
+071 007E Business - Get In Temp 0 - Customer Loyalty T:72 F:73
+072 0002 Local[000C] := Temp[0000] T:167 F:ERROR
+073 0002 Local[000C] := 0 T:167 F:ERROR
+074 0002 Temp[0005] := Local[000C] T:70 F:ERROR
+075 0002 Temp[0006] := Local[000D] T:27 F:ERROR
+076 0002 Temp[0005] := Local[000C] T:75 F:ERROR
+077 007E Business - Get In Temp 0 - Customer Loyalty T:78 F:79
+078 0002 Local[000C] := Temp[0000] T:35 F:ERROR
+079 0002 Local[000C] := 0 T:35 F:ERROR
+080 1018 Token - Browsing Now - Add T:99 F:ERROR
+081 101B Query - Ok To Run Action? T:137 F:42
+082 0002 SO[003B] == Const(0106:78=120) T:83 F:3
+083 0002 SO[006A] == 0 T:85 F:3
+084 002D Route to Slot T:89 F:3
+085 0002 Local[000D] := 1 T:84 F:ERROR
+086 0002 Local[000E] != 0 T:173 F:143
+087 101A Token - Browsing Now - Remove T:106 F:ERROR
+088 101A Token - Browsing Now - Remove T:193 F:ERROR
+089 0002 Local[000E] := 1 T:204 F:ERROR
+090 0002 Person[0021] := 49 T:9 F:ERROR
+091 04E9 Budget - TEST - Can nID Afford? T:92 F:91
+092 0002 Local[000F] := 1 T:92 F:ERROR
+093 1024 Query - Is Food? T:93 F:93
+094 101F Query - Is Restaurant? T:94 F:94
+095 0002 SO.Attribute[0000] == 0 T:94 F:94
+096 1021 Dining - Get Random Food T:96 F:96
+097 1022 Dining - Get Favorite Food T:97 F:97
+098 102A Dining - Choose Food T:56 F:ERROR
+099 0002 Local[000D] != 0 T:98 F:56
+100 01EF Balloon - Display Thought Balloon of GUID T:TRUE F:ERROR
+101 102B Token - Browsing Now - Get GUID T:100 F:TRUE
+102 001C Run Tree by Name T:103 F:82
+103 0002 Temp[0000] == 0 T:204 F:FALSE
+104 007E ShoppingBargain T:105 F:105
+105 007E ShoppingForceGoodDeal T:80 F:80
+106 007E ShoppingBargain T:107 F:107
+107 007E ShoppingForceGoodDeal T:36 F:36
+108 0002 Param[0000] := Temp[0000] T:198 F:ERROR
+109 1037 Copy Object to Shop Inv T:116 F:ERROR
+110 04CF Business - Adjust Customer Loyalty T:187 F:187
+111 0002 Local[0010] := Temp[0001] T:199 F:ERROR
+112 04CF Business - Adjust Customer Loyalty T:197 F:197
+113 0002 Person[0020] != Const(0104:16=6) T:56 F:187
+114 0002 Person[0020] != Const(0104:16=6) T:16 F:187
+115 002D Route to Slot T:202 F:FALSE
+116 001C Run Tree by Name T:117 F:55
+117 0012 Remove Object Instance T:161 F:161
+118 0002 Local[0011] ++ < Const(1000:09=5) T:7 F:187
+119 046B Game Tips - Notify Controller T:29 F:ERROR
+120 007E ShoppingGetPrice T:121 F:121
+121 0002 Local[0012] := Temp[0000] T:122 F:ERROR
+122 0002 Local[0013] := Temp[0001] T:1 F:ERROR
+123 007E ShoppingGetPrice T:124 F:124
+124 0002 Local[0012] == Temp[0000] T:125 F:126
+125 0002 Local[0013] == Temp[0001] T:26 F:126
+126 0002 Local[0012] := Temp[0000] T:127 F:ERROR
+127 0002 Local[0013] := Temp[0001] T:128 F:ERROR
+128 0002 Temp[0002] := -1 T:24 F:ERROR
+129 0002 Person[001C] >= 99 T:133 F:39
+130 007E ShoppingGetPrice T:162 F:162
+131 0002 Local[0012] == Temp[0000] T:132 F:7
+132 0002 Local[0013] == Temp[0001] T:15 F:7
+133 0016 Turn Towards T:114 F:114
+134 0002 Person[001C] <= -50 T:187 F:130
+135 0002 Local[0014] := Temp[0003] T:120 F:ERROR
+136 0002 Local[0014] == 1 T:190 F:57
+137 1010 Animate - Browse End T:90 F:ERROR
+138 100F Animate - Browse Start T:180 F:ERROR
+139 0016 Turn Towards T:138 F:138
+140 0002 My[001D] < 0 T:FALSE F:141
+141 0002 SO[0002] > 0 T:184 F:102
+142 0002 Local[0016] := 1 T:204 F:ERROR
+143 0002 Local[0016] != 0 T:173 F:178
+144 1040 Route - Custom Route to Container T:145 F:157
+145 0020 Object Type Test T:147 F:142
+146 0002 SO.Attribute[0002] := 1 T:149 F:ERROR
+147 0002 Local[0015] := StackID[0000] T:148 F:ERROR
+148 0002 StackID[0000] := SO[0002] T:146 F:ERROR
+149 0002 StackID[0000] := Local[0015] T:142 F:ERROR
+150 0001 Generic Sims Call T:204 F:4
+151 0001 Generic Sims Call T:204 F:115
+152 0001 Generic Sims Call T:204 F:FALSE
+153 0001 Generic Sims Call T:119 F:FALSE
+154 0002 Local[0017] ++ < 4 T:63 F:60
+155 0002 Local[0017] := 0 T:65 F:ERROR
+156 0002 SO[003B] == Const(0106:7B=123) T:FALSE F:158
+157 0002 StackID[0000] := SO[0002] T:185 F:ERROR
+158 0002 StackID[0000] := Local[0000] T:102 F:ERROR
+159 007E ShoppingBargain T:160 F:160
+160 007E ShoppingForceGoodDeal T:52 F:52
+161 0178 Verify - Object ID T:159 F:52
+162 0002 Local[0018] := Temp[0000] T:163 F:ERROR
+163 0002 Local[0019] := Temp[0001] T:131 F:ERROR
+164 0002 Temp[0001] := Local[0018] T:165 F:ERROR
+165 0002 Temp[0002] := Local[0019] T:TRUE F:ERROR
+166 0002 Temp[0000] := Person[001C] T:164 F:ERROR
+167 0002 SO[0002] > 0 T:168 F:66
+168 1044 Browse - Set Container in Use T:66 F:ERROR
+169 0002 SO[0002] > 0 T:170 F:46
+170 1045 Browse - Unset Container In Use T:46 F:ERROR
+171 0002 SO[0002] > 0 T:172 F:109
+172 1045 Browse - Unset Container In Use T:109 F:ERROR
+173 0002 SO[0002] > 0 T:174 F:154
+174 1044 Browse - Set Container in Use T:154 F:ERROR
+175 0002 SemiAttribute[0018] setFlag Const(0119:14=4) T:136 F:ERROR
+176 0002 SemiAttribute[0018] clearFlag Const(0119:14=4) T:87 F:ERROR
+177 0002 SemiAttribute[0018] clearFlag Const(0119:14=4) T:68 F:ERROR
+178 000B Get Distance T:179 F:ERROR
+179 0002 Temp[0000] >= 2 T:181 F:173
+180 0002 Local[000B] := 0 T:42 F:ERROR
+181 1010 Animate - Browse End T:192 F:ERROR
+182 100F Animate - Browse Start T:183 F:ERROR
+183 0002 Local[000B] := 0 T:173 F:ERROR
+184 0002 Temp[0000] := 0 T:144 F:ERROR
+185 0002 Temp[0000] == 0 T:158 F:156
+186 0002 Motive[0000] += 35 T:45 F:ERROR
+187 0002 Motive[0000] += 25 T:176 F:ERROR
+188 001C Run Tree by Name T:FALSE F:135
+189 04E9 Budget - TEST - Can nID Afford? T:193 F:191
+190 02FE Selectable: Is Sim Selectable? T:189 F:193
+191 0024 Dialog T:187 F:ERROR
+192 001C Run Tree by Name T:38 F:37
+193 007E GetLoyaltyGainFromProfit T:112 F:112
+194 0002 Local[000D] == 0 T:34 F:195
+195 0002 Local[0004] ++ < Const(1000:0A=15) T:113 F:110
+196 0002 SO[0008] clearFlag 6 T:171 F:ERROR
+197 0002 Person[0047] := 1 T:49 F:ERROR
+198 0002 Person[0047] := 0 T:186 F:ERROR
+199 0187 Overhead Meter - Update Custom T:129 F:129
+200 0002 Temp[0000] := 0 T:150 F:ERROR
+201 0002 Temp[0000] := 0 T:151 F:ERROR
+202 0002 Temp[0000] := 0 T:152 F:ERROR
+203 0002 Temp[0000] := 0 T:153 F:ERROR
+204 001C Run Tree by Name T:203 F:5
+
+## 7F4A60B2:101C Interaction - Need Help
+000 0002 Person[001B] := 0 T:25 F:ERROR
+001 0008 Random Number T:13 F:ERROR
+002 01D2 Coin Flip T:3 F:10
+003 006A Animate Sim T:6 F:6
+004 006A Animate Sim T:5 F:5
+005 006A Animate Sim T:50 F:50
+006 0008 Random Number T:7 F:ERROR
+007 0002 Param[0002] += 42 T:4 F:ERROR
+008 006A Animate Sim T:50 F:50
+009 006A Animate Sim T:50 F:50
+010 01D2 Coin Flip T:8 F:9
+011 002D Route to Slot T:50 F:50
+012 0002 Temp[0000] < Const(1001:00=10) T:41 F:2
+013 0002 Temp[0000] %= 100 T:12 F:ERROR
+014 101E Need Help - Get Object Guid T:15 F:TRUE
+015 0002 Local[0000] := Temp[0000] T:16 F:ERROR
+016 0002 Local[0001] := Temp[0001] T:35 F:ERROR
+017 0002 Temp[0000] := Person[001B] T:18 F:ERROR
+018 0002 Temp[0000] /= 30 T:19 F:ERROR
+019 0002 Temp[0000] > Const(1001:01=45) T:20 F:58
+020 04CF Business - Adjust Customer Loyalty T:47 F:47
+021 0008 Random Number T:22 F:ERROR
+022 0002 Temp[0000] %= 5 T:23 F:ERROR
+023 0002 Temp[0000] == 0 T:24 F:1
+024 01EF Balloon - Display Thought Balloon of GUID T:1 F:ERROR
+025 0002 Param[0000] != 0 T:26 F:14
+026 0002 Param[0001] != 0 T:27 F:14
+027 0002 Local[0000] := Param[0000] T:28 F:ERROR
+028 0002 Local[0001] := Param[0001] T:35 F:ERROR
+029 1001 Get in Temp 0 - Closest Obj of GUID For Sale T:32 F:21
+030 0148 Test - Can Sim X See Sim/Obj Y? T:61 F:21
+031 0002 Local[0002] := Temp[0000] T:30 F:ERROR
+032 0002 Temp[0001] <= Const(1001:03=4) T:31 F:21
+033 0002 StackID[0000] := My[000B] T:34 F:ERROR
+034 000D Push Interaction T:47 F:39
+035 1024 Query - Is Food? T:36 F:46
+036 0002 Local[0003] := 1 T:46 F:ERROR
+037 0002 Local[0003] == 0 T:29 F:38
+038 1025 Get in Temp 0 - Closest Podium w/ Host T:32 F:21
+039 0002 Local[0003] != 0 T:40 F:47
+040 000D Push Interaction T:47 F:47
+041 0002 StackID[0000] := My[000B] T:11 F:ERROR
+042 0002 StackID[0000] := Person[004F] T:44 F:ERROR
+043 0178 Verify - Object ID T:42 F:21
+044 0002 SO[003B] == Const(0106:0C=12) T:56 F:21
+045 0119 Wait For Notify T:49 F:49
+046 1026 Token - Need Help - Add T:48 F:ERROR
+047 1027 Token - Need Help - Remove T:TRUE F:ERROR
+048 101A Token - Browsing Now - Remove T:21 F:ERROR
+049 0002 Person[0020] != Const(0104:16=6) T:59 F:47
+050 0510 Business - Shop is Open? T:17 F:47
+051 02FE Selectable: Is Sim Selectable? T:33 F:52
+052 0002 StackID[0000] := My[000B] T:53 F:ERROR
+053 000D Push Interaction T:47 F:54
+054 0002 Local[0003] != 0 T:55 F:47
+055 000D Push Interaction T:47 F:47
+056 0002 Person[0021] -- > 0 T:45 F:57
+057 0002 Person[0021] := 0 T:45 F:ERROR
+058 0002 Person[004F] > 0 T:43 F:21
+059 1029 Token - Need Help - Get Index T:37 F:47
+060 001C Run Tree by Name T:62 F:63
+061 0002 StackID[0000] := Local[0002] T:64 F:ERROR
+062 0002 Local[0004] := Temp[0000] T:51 F:ERROR
+063 0002 Local[0004] := 0 T:51 F:ERROR
+064 0002 SO[0057] == 0 T:60 F:21
+
+## 7F028F29:1050 CT - Start Shopping
+000 0510 Business - Shop is Open? T:1 F:8
+001 0008 Random Number T:4 F:ERROR
+002 104F Shopping - Browse Random Object T:TRUE F:TRUE
+003 1051 Shopping - Look For Something Better T:TRUE F:2
+004 0002 Temp[0000] < Const(1006:05=20) T:3 F:6
+005 0002 Temp[0000] < Const(1006:07=60) T:2 F:TRUE
+006 0002 Temp[0000] < Const(1006:06=35) T:7 F:5
+007 1052 Shopping - Need Help T:TRUE F:2
+008 012F Leave T:TRUE F:ERROR
+
+## 7F028F29:105C Business Lot - Process
+000 0002 Param[0000] == 1 T:36 F:1
+001 0002 Local[0001] := 1 T:23 F:ERROR
+002 100E Population Manage - Bring Sim(s) T:12 F:ERROR
+003 100F Population Manage - Leave Sim(s) T:TRUE F:ERROR
+004 0002 Attribute[0001] < Temp[0000] T:6 F:14
+005 0002 Attribute[0001] > Temp[0000] T:3 F:14
+006 0002 Local[0000] := Temp[0000] T:7 F:ERROR
+007 0002 Local[0000] -= Attribute[0001] T:8 F:ERROR
+008 0002 Local[0000] > Const(1001:02=3) T:10 F:9
+009 0008 Random Number T:11 F:ERROR
+010 0008 Random Number T:11 F:ERROR
+011 0002 Local[0001] += Temp[0000] T:13 F:ERROR
+012 0076 Array T:TRUE F:ERROR
+013 101A Non-Family Array - Fill with Eligible Sims T:2 F:ERROR
+014 103E Walkby - Time for Walkby? T:16 F:TRUE
+015 100E Population Manage - Bring Sim(s) T:17 F:ERROR
+016 101A Non-Family Array - Fill with Eligible Sims T:15 F:ERROR
+017 0076 Array T:TRUE F:ERROR
+018 0002 Local[0004] -= Const(1000:01=6) T:39 F:ERROR
+019 0002 Global[0032] == 2 T:33 F:20
+020 0002 Global[0032] == 4 T:34 F:35
+021 0002 Local[0004] -= Const(1000:02=9) T:40 F:ERROR
+022 0002 Local[0004] -= Const(1000:03=12) T:41 F:ERROR
+023 1045 Update Visitor Count T:24 F:ERROR
+024 0002 Local[0002] := Temp[0000] T:27 F:ERROR
+025 0002 Temp[0000] < 2 T:26 F:4
+026 0002 Temp[0000] := 2 T:4 F:ERROR
+027 04EA CT - Shop Rank Values T:28 F:ERROR
+028 105D Get in T[0] - Target Number of Customers T:29 F:ERROR
+029 0002 Local[0003] := Temp[0000] T:42 F:ERROR
+030 105E Get in T[0] - Population Cap by Hour T:31 F:ERROR
+031 0002 Temp[0000] > Local[0003] T:32 F:37
+032 0002 Temp[0000] := Local[0003] T:37 F:ERROR
+033 0002 Local[0004] > Const(1000:01=6) T:18 F:25
+034 0002 Local[0004] > Const(1000:02=9) T:21 F:25
+035 0002 Local[0004] > Const(1000:03=12) T:22 F:25
+036 02E4 Schedule - NPC - Once T:1 F:ERROR
+037 0002 Local[0004] := Temp[0000] T:38 F:ERROR
+038 0002 Local[0004] += Local[0002] T:19 F:ERROR
+039 0002 Temp[0000] -= Local[0004] T:25 F:ERROR
+040 0002 Temp[0000] -= Local[0004] T:25 F:ERROR
+041 0002 Temp[0000] -= Local[0004] T:25 F:ERROR
+042 0002 Attribute[0010] == Const(100C:01=1) T:44 F:43
+043 0002 Attribute[0010] == Const(100C:02=2) T:45 F:30
+044 0002 Local[0003] += Const(1011:0C=2) T:30 F:ERROR
+045 0002 Local[0003] -= Const(1011:0D=2) T:30 F:ERROR
+
+## 7F028F29:105D Get in T[0] - Target Number of Customers
+000 0002 Temp[0000] := Param[0000] T:1 F:ERROR
+001 0002 Param[0000] < 0 T:2 F:4
+002 0002 Temp[0000] *= 1 T:3 F:ERROR
+003 0002 Temp[0000] += 19 T:4 F:ERROR
+004 0002 Temp[0000] := 0x2f[0070] T:TRUE F:ERROR
+
+## 7F028F29:105E Get in T[0] - Population Cap by Hour
+000 05DA Neighborhood - Is Vacation? - EP6 T:78 F:1
+001 0002 Global[0000] <= 4 T:14 F:2
+002 0002 Global[0000] <= 5 T:17 F:3
+003 0002 Global[0000] <= 6 T:20 F:4
+004 0002 Global[0000] <= 8 T:24 F:5
+005 0002 Global[0000] <= 11 T:11 F:6
+006 0002 Global[0000] <= 16 T:12 F:7
+007 0002 Global[0000] <= 21 T:27 F:28
+008 0002 Temp[0000] := Const(1003:00=7) T:TRUE F:ERROR
+009 0002 Temp[0000] := Const(1003:01=3) T:TRUE F:ERROR
+010 0002 Temp[0000] := Const(1003:02=4) T:TRUE F:ERROR
+011 0002 Temp[0000] := Const(1003:04=6) T:TRUE F:ERROR
+012 0002 Temp[0000] := Const(1003:05=8) T:TRUE F:ERROR
+013 0002 Temp[0000] := Const(1003:06=8) T:TRUE F:ERROR
+014 0008 Random Number T:15 F:ERROR
+015 0002 Temp[0001] > 95 T:16 F:8
+016 0002 Temp[0000] := 1 T:TRUE F:ERROR
+017 0008 Random Number T:18 F:ERROR
+018 0002 Temp[0001] > 70 T:19 F:9
+019 0002 Temp[0000] := 0 T:TRUE F:ERROR
+020 0008 Random Number T:21 F:ERROR
+021 0002 Temp[0001] > 50 T:22 F:10
+022 0008 Random Number T:TRUE F:ERROR
+023 0008 Random Number T:TRUE F:ERROR
+024 01D2 Coin Flip T:23 F:25
+025 0002 Temp[0000] := Const(1003:03=5) T:TRUE F:ERROR
+026 0008 Random Number T:TRUE F:ERROR
+027 01D2 Coin Flip T:26 F:13
+028 0008 Random Number T:29 F:ERROR
+029 0002 Temp[0001] > 60 T:31 F:30
+030 0002 Temp[0000] := 0 T:TRUE F:ERROR
+031 0008 Random Number T:TRUE F:ERROR
+032 0002 Global[0000] <= 4 T:45 F:33
+033 0002 Global[0000] <= 5 T:48 F:34
+034 0002 Global[0000] <= 6 T:51 F:35
+035 0002 Global[0000] <= 8 T:55 F:36
+036 0002 Global[0000] <= 11 T:42 F:37
+037 0002 Global[0000] <= 16 T:43 F:38
+038 0002 Global[0000] <= 21 T:58 F:59
+039 0002 Temp[0000] := Const(1018:00=7) T:TRUE F:ERROR
+040 0002 Temp[0000] := Const(1018:01=3) T:TRUE F:ERROR
+041 0002 Temp[0000] := Const(1018:02=4) T:TRUE F:ERROR
+042 0002 Temp[0000] := Const(1018:04=6) T:TRUE F:ERROR
+043 0002 Temp[0000] := Const(1018:05=8) T:TRUE F:ERROR
+044 0002 Temp[0000] := Const(1018:06=8) T:TRUE F:ERROR
+045 0008 Random Number T:46 F:ERROR
+046 0002 Temp[0001] > 95 T:47 F:39
+047 0002 Temp[0000] := 1 T:TRUE F:ERROR
+048 0008 Random Number T:49 F:ERROR
+049 0002 Temp[0001] > 70 T:50 F:40
+050 0002 Temp[0000] := 0 T:TRUE F:ERROR
+051 0008 Random Number T:52 F:ERROR
+052 0002 Temp[0001] > 50 T:53 F:41
+053 0008 Random Number T:TRUE F:ERROR
+054 0008 Random Number T:TRUE F:ERROR
+055 01D2 Coin Flip T:54 F:56
+056 0002 Temp[0000] := Const(1018:03=5) T:TRUE F:ERROR
+057 0008 Random Number T:TRUE F:ERROR
+058 01D2 Coin Flip T:57 F:44
+059 0008 Random Number T:60 F:ERROR
+060 0002 Temp[0001] > 60 T:62 F:61
+061 0002 Temp[0000] := 0 T:TRUE F:ERROR
+062 0008 Random Number T:TRUE F:ERROR
+063 0002 Global[0000] <= 4 T:70 F:64
+064 0002 Global[0000] <= 5 T:71 F:65
+065 0002 Global[0000] <= 6 T:72 F:66
+066 0002 Global[0000] <= 8 T:76 F:67
+067 0002 Global[0000] <= 11 T:73 F:68
+068 0002 Global[0000] <= 16 T:74 F:69
+069 0002 Global[0000] <= 21 T:75 F:77
+070 0002 Temp[0000] := Const(1019:00=7) T:TRUE F:ERROR
+071 0002 Temp[0000] := Const(1019:01=5) T:TRUE F:ERROR
+072 0002 Temp[0000] := Const(1019:02=5) T:TRUE F:ERROR
+073 0002 Temp[0000] := Const(1019:04=6) T:TRUE F:ERROR
+074 0002 Temp[0000] := Const(1019:05=8) T:TRUE F:ERROR
+075 0002 Temp[0000] := Const(1019:06=8) T:TRUE F:ERROR
+076 0002 Temp[0000] := Const(1019:03=3) T:TRUE F:ERROR
+077 0002 Temp[0000] := Const(1019:07=8) T:TRUE F:ERROR
+078 0607 Lot - Is Campground? - EP10 T:63 F:32
+
+## 7F028F29:1066 Business - Visitor Customer Loyalty Check
+000 04FA Get in Temp 0 - Customer Loyalty Level T:2 F:ERROR
+001 0002 Temp[0000] == Const(0157:01=250) T:19 F:9
+002 0002 Temp[0000] <= Const(0157:10=-950) T:12 F:3
+003 0002 Temp[0000] == Const(0157:0F=-700) T:13 F:4
+004 0002 Temp[0000] == Const(0157:0E=-450) T:14 F:5
+005 0002 Temp[0000] == Const(0157:0D=-250) T:15 F:6
+006 0002 Temp[0000] == Const(0157:0C=-100) T:16 F:7
+007 0002 Temp[0000] == Const(0157:0B=0) T:17 F:8
+008 0002 Temp[0000] == Const(0157:00=100) T:18 F:1
+009 0002 Temp[0000] == Const(0157:02=450) T:20 F:10
+010 0002 Temp[0000] == Const(0157:03=700) T:21 F:11
+011 0002 Temp[0000] >= Const(0157:04=950) T:22 F:FALSE
+012 0002 Local[0000] := Const(1011:01=15) T:23 F:ERROR
+013 0002 Local[0000] := Const(1011:02=25) T:23 F:ERROR
+014 0002 Local[0000] := Const(1011:03=35) T:23 F:ERROR
+015 0002 Local[0000] := Const(1011:04=45) T:23 F:ERROR
+016 0002 Local[0000] := Const(1011:05=65) T:23 F:ERROR
+017 0002 Local[0000] := Const(1011:06=75) T:23 F:ERROR
+018 0002 Local[0000] := Const(1011:07=80) T:23 F:ERROR
+019 0002 Local[0000] := Const(1011:08=85) T:23 F:ERROR
+020 0002 Local[0000] := Const(1011:09=90) T:23 F:ERROR
+021 0002 Local[0000] := Const(1011:0A=95) T:23 F:ERROR
+022 0002 Local[0000] := Const(1011:0B=100) T:23 F:ERROR
+023 0008 Random Number T:24 F:ERROR
+024 0002 Temp[0000] < Local[0000] T:TRUE F:FALSE
+
+## 7FDE81DC:2007 Interaction - Patron Buy
+000 0002 Person[0019] := 0 T:23 F:ERROR
+001 0002 Local[0008] := Const(2001:09=50) T:2 F:ERROR
+002 0002 Local[0006] := StackID[0000] T:8 F:ERROR
+003 0118 Idle T:18 F:ERROR
+004 0162 Idle System - Start T:57 F:ERROR
+005 0163 Idle System - Stop T:35 F:ERROR
+006 0002 Local[0008] > 0 T:109 F:67
+007 0002 Person[0019] == 1 T:28 F:6
+008 0076 Array T:4 F:ERROR
+009 0002 StackID[0000] := Local[0006] T:5 F:ERROR
+010 0076 Array T:11 F:21
+011 0076 Array T:21 F:ERROR
+012 0002 Local[0009] := 0 T:68 F:ERROR
+013 007E ShoppingInventory T:14 F:14
+014 0002 Local[000B] := Temp[0002] T:25 F:ERROR
+015 007E ShoppingInventory T:16 F:16
+016 0002 Local[000B] := Temp[0000] T:24 F:ERROR
+017 200A Remove Shopping Tokens T:62 F:ERROR
+018 200D Get Route Target T:22 F:34
+019 0002 Local[0007] := 0 T:18 F:ERROR
+020 0002 StackID[0000] := Local[0006] T:37 F:ERROR
+021 002D Route to Slot T:85 F:85
+022 200E Route In Line T:34 F:27
+023 0002 Person[001C] := 0 T:1 F:ERROR
+024 0002 Local[000C] := Temp[0001] T:88 F:ERROR
+025 0002 Local[000C] := Temp[0003] T:62 F:ERROR
+026 0002 Motive[0000] += Temp[0004] T:114 F:ERROR
+027 0002 Local[0007] ++ < 10 T:3 F:58
+028 200D Get Route Target T:29 F:65
+029 200E Route In Line T:65 F:65
+030 2013 Find - Best Register T:19 F:31
+031 0002 Local[000E] := Temp[0000] T:32 F:ERROR
+032 0002 StackID[0000] := My[000B] T:33 F:ERROR
+033 000D Push Interaction T:58 F:58
+034 2014 Bag - Create T:20 F:ERROR
+035 2015 Bag - Remove T:10 F:10
+036 2017 Animate - Purchaser T:15 F:ERROR
+037 0002 Local[0008] <= Const(2001:0D=10) T:53 F:38
+038 0002 Local[0008] <= Const(2001:0C=20) T:52 F:39
+039 0002 Local[0008] <= Const(2001:0B=30) T:51 F:44
+040 201A Animate - Wait In Line T:45 F:ERROR
+041 0002 Local[000F] := 3 T:40 F:ERROR
+042 0002 Local[000F] := 2 T:40 F:ERROR
+043 0002 Local[000F] := 1 T:40 F:ERROR
+044 0002 Local[000F] := 0 T:40 F:ERROR
+045 0002 Local[0008] -= 2 T:7 F:ERROR
+046 201B Throw Bag Down T:121 F:13
+047 0119 Wait For Notify T:58 F:55
+048 04CF Business - Adjust Customer Loyalty T:43 F:43
+049 04CF Business - Adjust Customer Loyalty T:42 F:42
+050 04CF Business - Adjust Customer Loyalty T:41 F:41
+051 0002 Local[000F] == 1 T:43 F:48
+052 0002 Local[000F] == 2 T:42 F:49
+053 0002 Local[000F] == 3 T:41 F:50
+054 04CF Business - Adjust Customer Loyalty T:12 F:12
+055 007E Lot - Is Owned [Get in Temp0 - Owner nID] T:56 F:58
+056 007E Business - Lot Has Business T:30 F:58
+057 2026 Protect Motives T:109 F:ERROR
+058 0002 Person[001D] := 0 T:9 F:ERROR
+059 0002 Local[0011] := 1 T:54 F:ERROR
+060 0002 Local[0011] == 1 T:119 F:107
+061 012F Leave T:TRUE F:ERROR
+062 2027 Is Owner Selectable? T:111 F:66
+063 04C7 Budget - Make Transaction - Debit T:12 F:86
+064 0024 Dialog T:87 F:ERROR
+065 0213 Sync - Lightweight T:36 F:67
+066 02FE Selectable: Is Sim Selectable? T:63 F:12
+067 2028 Handle Preserve Tokens T:125 F:ERROR
+068 202A Remove Shopping Tokens - Failure T:58 F:ERROR
+069 0002 Person[003D] >= Const(013A:04=32000) T:90 F:95
+070 0001 Generic Sims Call T:74 F:ERROR
+071 0002 Temp[0000] := Person[003D] T:72 F:ERROR
+072 0002 Temp[0001] := 0 T:83 F:ERROR
+073 007E Money - Subtract T:80 F:80
+074 0002 Temp[0000] := Temp[0002] T:75 F:ERROR
+075 0002 Temp[0001] := Temp[0003] T:76 F:ERROR
+076 0002 Temp[0002] := Local[000B] T:77 F:ERROR
+077 0002 Temp[0003] := Local[000C] T:73 F:ERROR
+078 0002 Temp[0000] := Person[003D] T:79 F:ERROR
+079 0002 Temp[0001] := 1 T:82 F:ERROR
+080 0002 Temp[0002] := Temp[0000] T:81 F:ERROR
+081 0002 Temp[0003] := Temp[0001] T:84 F:ERROR
+082 0001 Generic Sims Call T:90 F:ERROR
+083 0002 Temp[0004] := 100 T:70 F:ERROR
+084 0002 Temp[0004] := 100 T:78 F:ERROR
+085 02FE Selectable: Is Sim Selectable? T:TRUE F:60
+086 0002 StackID[0000] := Person[001F] T:64 F:ERROR
+087 0002 StackID[0000] := Local[0006] T:12 F:ERROR
+088 0002 Local[0012] := Temp[0002] T:89 F:ERROR
+089 0002 Local[0013] := Temp[0003] T:26 F:ERROR
+090 202D Sub - Subtract Wholesale from Personal Wealth T:17 F:ERROR
+091 202E Sub - Update Wealth of Family Members on Lot T:12 F:ERROR
+092 0008 Random Number T:93 F:ERROR
+093 0002 Local[0002] %= 101 T:94 F:ERROR
+094 0002 Local[0002] > Const(2001:01=75) T:TRUE F:119
+095 02FE Selectable: Is Sim Selectable? T:97 F:71
+096 007E Money - Subtract T:103 F:103
+097 0002 Temp[0000] := Local[000B] T:98 F:ERROR
+098 0002 Temp[0001] := Local[000C] T:99 F:ERROR
+099 0002 Temp[0002] := Local[0012] T:100 F:ERROR
+100 0002 Temp[0003] := Local[0013] T:96 F:ERROR
+101 04D1 Budget - Business - Credit Owner T:102 F:ERROR
+102 202E Sub - Update Wealth of Family Members on Lot T:105 F:ERROR
+103 0002 Local[0015] := Temp[0000] T:104 F:ERROR
+104 0002 Local[0016] := Temp[0001] T:101 F:ERROR
+105 200A Remove Shopping Tokens T:62 F:ERROR
+106 0002 Local[0017] := 1 T:69 F:ERROR
+107 0002 Local[0017] == 1 T:92 F:TRUE
+108 0076 Array T:47 F:0
+109 0002 Temp[0000] := 0 T:108 F:ERROR
+110 04ED Budget - Make Transaction - Credit nID T:91 F:ERROR
+111 0002 StackID[0000] := Temp[0000] T:110 F:ERROR
+112 04ED Budget - Make Transaction - Credit nID T:106 F:ERROR
+113 2027 Is Owner Selectable? T:118 F:106
+114 0002 Local[0018] := Temp[0005] T:115 F:ERROR
+115 0002 Local[0019] := Temp[0006] T:116 F:ERROR
+116 0002 Local[0018] > 0 T:113 F:117
+117 0002 Local[0019] > 0 T:113 F:106
+118 0002 StackID[0000] := Temp[0000] T:112 F:ERROR
+119 0002 Person[004F] > 0 T:120 F:61
+120 0020 Object Type Test T:126 F:61
+121 0008 Random Number T:122 F:ERROR
+122 0002 Temp[0000] < Const(0157:41=10) T:123 F:59
+123 0530 Complain - Push Complain Social T:59 F:59
+124 0119 Wait For Notify T:61 F:61
+125 0002 Person[0021] := 50 T:46 F:ERROR
+126 0002 Person[0021] := 49 T:124 F:ERROR
+
+## 7FD90EDB:2095 Business - Modify Buy Bar
+000 0002 Local[0001] := StackID[0000] T:18 F:ERROR
+001 0002 0x5[0003] == Const(200E:01=1) T:3 F:2
+002 0002 0x5[0003] == Const(200E:02=2) T:10 F:TRUE
+003 0002 Local[0000] += Param[0000] T:11 F:ERROR
+004 0002 Person[001C] += Local[0000] T:5 F:ERROR
+005 0002 Person[001C] >= 99 T:32 F:7
+006 0002 Person[001C] := 99 T:7 F:ERROR
+007 0002 Person[001C] <= 0 T:8 F:9
+008 0002 Person[001C] := 0 T:9 F:ERROR
+009 0187 Overhead Meter - Update Custom T:TRUE F:TRUE
+010 0002 Local[0000] += Param[0001] T:11 F:ERROR
+011 0002 StackID[0000] := SO.Attribute[0000] T:12 F:ERROR
+012 007E Business - Has Reward T:14 F:30
+013 007E Lua STR 7FD90EDB:130:4 T:16 F:16
+014 0002 Temp[0000] := Local[0000] T:15 F:ERROR
+015 0002 Temp[0001] := Const(0156:11=30) T:13 F:ERROR
+016 0002 Local[0000] += Temp[0000] T:30 F:ERROR
+017 007C Want T:20 F:20
+018 2090 Business - Sell - Get Obj of Interest T:19 F:TRUE
+019 0002 Local[0002] := Temp[0000] T:1 F:ERROR
+020 007E Shopping - Get Object Price Markup T:21 F:22
+021 0002 Local[0003] := Temp[0000] T:23 F:ERROR
+022 000F Breakpoint T:6 F:ERROR
+023 0002 Local[0003] -= 100 T:24 F:ERROR
+024 0002 Local[0003] >= Const(0158:06=100) T:25 F:26
+025 007C Want T:6 F:6
+026 0002 Local[0003] >= Const(0158:05=50) T:27 F:28
+027 007C Want T:6 F:6
+028 0002 Local[0003] >= Const(0158:04=25) T:29 F:6
+029 007C Want T:6 F:6
+030 007E SocialModifier T:31 F:31
+031 0002 Local[0000] := Temp[0000] T:34 F:ERROR
+032 0002 0x5[0003] == Const(200E:01=1) T:17 F:7
+033 209B Business - Modify Buy Bar - Diminishing Returns T:35 F:ERROR
+034 0002 StackID[0000] := Local[0001] T:33 F:ERROR
+035 0002 Local[0000] := Temp[0000] T:4 F:ERROR
+
+## 7FD90EDB:209B Business - Modify Buy Bar - Diminishing Returns
+000 0002 StackID[0000] := Param[0002] T:12 F:ERROR
+001 0002 Local[0004] <= 0 T:4 F:2
+002 0002 Local[0004] == 1 T:3 F:5
+003 0485 Percentage - Get in T[0] - Y % of Z T:6 F:ERROR
+004 0002 Temp[0000] := Param[0003] T:TRUE F:ERROR
+005 0485 Percentage - Get in T[0] - Y % of Z T:6 F:ERROR
+006 0002 Temp[0000] == 0 T:7 F:TRUE
+007 0002 Param[0003] > 0 T:8 F:9
+008 0002 Temp[0000] := 1 T:TRUE F:ERROR
+009 0002 Param[0003] < 0 T:10 F:TRUE
+010 0002 Temp[0000] := -1 T:TRUE F:ERROR
+011 0002 StackID[0000] := Param[0001] T:15 F:ERROR
+012 0002 Local[0000] := Definition[000E] T:13 F:ERROR
+013 0002 Local[0001] := Definition[000F] T:11 F:ERROR
+014 0002 Temp[0000] += 1 T:16 F:ERROR
+015 0076 Array T:17 F:ERROR
+016 0002 Temp[0000] < Local[0002] T:18 F:23
+017 0002 Temp[0000] := 0 T:16 F:ERROR
+018 0002 Local[0000] == Array[Temp][0005] T:19 F:14
+019 0002 Local[0001] == Array[Temp][0006] T:20 F:14
+020 0002 Param[0000] == Array[Temp][0007] T:22 F:14
+021 0002 Local[0004] += 1 T:14 F:ERROR
+022 0002 SO.Person[0066] == Array[Temp][0008] T:21 F:14
+023 0002 Local[0004] -= 1 T:1 F:ERROR

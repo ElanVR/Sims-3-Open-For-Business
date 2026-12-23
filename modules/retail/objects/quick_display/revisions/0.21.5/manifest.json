@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.rig",
+      "sha256": "a8cc121c2cbaeb6820501a758df689a32d711866fac850d8af1cc9a5efced7f5"
+    },
+    {
+      "tgi": "01661233:18000001:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.modl",
+      "sha256": "9a52ffbcbcea6d6cffd8277476215c90b07907030d6ee56a51dcb5d5a8687c0d"
+    },
+    {
+      "tgi": "01D10F34:18000000:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.mlod",
+      "sha256": "1d2bc8ab8825b29bd3fd5b6816df868ed463227ab5fc377438150284a1690dfb"
+    },
+    {
+      "tgi": "D382BF57:00000000:8389E0A87E71B413",
+      "file": "assets/QuickDisplay.ftpt",
+      "sha256": "dc394eec168898d0658dccacd7e4e471b55fcf4df51a4d6a550d627bf0f6a3ce"
+    },
+    {
+      "tgi": "D3044521:00000000:98F41D4EA50A8DC9",
+      "file": "assets/QuickDisplay.rslt",
+      "sha256": "867d35887ca31ae461bd3d4e6ff3ad96c34f5e2d169210362e7ac0cfac2cbdc8"
+    },
+    {
+      "tgi": "736884F1:18000001:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.vpxy",
+      "sha256": "b13b702d12aadbd96fe3cbec7a32734c4ca66f31dd4a5d66f18bee0205a9fc4e"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,86 @@
+Function args=0 stack=15 constants=17
+K0 = 'GlobalObjManager'
+K1 = 'GetPrimitiveParameter'
+K2 = 0.0
+K3 = 'verifyObjectId'
+K4 = 'getObjectGUIDFromObjectId'
+K5 = 334037582.0
+K6 = -334037582.0
+K7 = 'SetScriptReturnValue'
+K8 = 1.0
+K9 = 'GetObjectData'
+K10 = 'ObjData'
+K11 = 'category'
+K12 = 22.0
+K13 = 'nWorld'
+K14 = 'GetObjectLocation'
+K15 = 'GetRunningObjectId'
+K16 = 'MoveObjectToLocation'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GlobalObjManager'
+0001 GETGLOBAL    A=1 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0002 LOADK        A=2 B=0 C=2 Bx=2 0.0
+0003 CALL         A=1 B=2 C=2 Bx=1026 
+0004 SELF         A=2 B=0 C=253 Bx=253 
+0005 MOVE         A=4 B=1 C=0 Bx=512 
+0006 CALL         A=2 B=3 C=2 Bx=1538 
+0007 LOADBOOL     A=3 B=1 C=0 Bx=512 
+0008 EQ           A=0 B=2 C=3 Bx=1027 
+0009 JMP          A=0 B=256 C=8 Bx=131080 jump 19
+0010 SELF         A=2 B=0 C=254 Bx=254 
+0011 MOVE         A=4 B=1 C=0 Bx=512 
+0012 CALL         A=2 B=3 C=2 Bx=1538 
+0013 EQ           A=1 B=2 C=256 Bx=1280 
+0014 JMP          A=0 B=256 C=6 Bx=131078 jump 22
+0015 GETGLOBAL    A=3 B=0 C=7 Bx=7 'SetScriptReturnValue'
+0016 LOADBOOL     A=4 B=0 C=0 Bx=0 
+0017 CALL         A=3 B=2 C=1 Bx=1025 
+0018 JMP          A=0 B=256 C=2 Bx=131074 jump 22
+0019 GETGLOBAL    A=2 B=0 C=7 Bx=7 'SetScriptReturnValue'
+0020 LOADBOOL     A=3 B=0 C=0 Bx=0 
+0021 CALL         A=2 B=2 C=1 Bx=1025 
+0022 GETGLOBAL    A=2 B=0 C=1 Bx=1 'GetPrimitiveParameter'
+0023 LOADK        A=3 B=0 C=8 Bx=8 1.0
+0024 CALL         A=2 B=2 C=2 Bx=1026 
+0025 SELF         A=3 B=0 C=253 Bx=253 
+0026 MOVE         A=5 B=2 C=0 Bx=1024 
+0027 CALL         A=3 B=3 C=2 Bx=1538 
+0028 LOADBOOL     A=4 B=1 C=0 Bx=512 
+0029 EQ           A=0 B=3 C=4 Bx=1540 
+0030 JMP          A=0 B=256 C=10 Bx=131082 jump 42
+0031 GETGLOBAL    A=3 B=0 C=9 Bx=9 'GetObjectData'
+0032 MOVE         A=4 B=2 C=0 Bx=1024 
+0033 GETGLOBAL    A=5 B=0 C=10 Bx=10 'ObjData'
+0034 GETTABLE     A=5 B=5 C=261 Bx=2821 
+0035 CALL         A=3 B=3 C=2 Bx=1538 
+0036 EQ           A=1 B=3 C=262 Bx=1798 
+0037 JMP          A=0 B=256 C=6 Bx=131078 jump 45
+0038 GETGLOBAL    A=4 B=0 C=7 Bx=7 'SetScriptReturnValue'
+0039 LOADBOOL     A=5 B=0 C=0 Bx=0 
+0040 CALL         A=4 B=2 C=1 Bx=1025 
+0041 JMP          A=0 B=256 C=2 Bx=131074 jump 45
+0042 GETGLOBAL    A=3 B=0 C=7 Bx=7 'SetScriptReturnValue'
+0043 LOADBOOL     A=4 B=0 C=0 Bx=0 
+0044 CALL         A=3 B=2 C=1 Bx=1025 
+0045 GETGLOBAL    A=3 B=0 C=13 Bx=13 'nWorld'
+0046 GETTABLE     A=3 B=3 C=264 Bx=1800 
+0047 MOVE         A=4 B=2 C=0 Bx=1024 
+0048 CALL         A=3 B=2 C=4 Bx=1028 
+0049 GETGLOBAL    A=6 B=0 C=15 Bx=15 'GetRunningObjectId'
+0050 CALL         A=6 B=1 C=2 Bx=514 
+0051 GETGLOBAL    A=7 B=0 C=13 Bx=13 'nWorld'
+0052 GETTABLE     A=7 B=7 C=264 Bx=3848 
+0053 MOVE         A=8 B=6 C=0 Bx=3072 
+0054 CALL         A=7 B=2 C=4 Bx=1028 
+0055 GETGLOBAL    A=10 B=0 C=13 Bx=13 'nWorld'
+0056 GETTABLE     A=10 B=10 C=266 Bx=5386 
+0057 MOVE         A=11 B=1 C=0 Bx=512 
+0058 MOVE         A=12 B=3 C=0 Bx=1536 
+0059 MOVE         A=13 B=8 C=0 Bx=4096 
+0060 MOVE         A=14 B=9 C=0 Bx=4608 
+0061 CALL         A=10 B=5 C=2 Bx=2562 
+0062 TEST         A=10 B=10 C=1 Bx=5121 
+0063 JMP          A=0 B=256 C=2 Bx=131074 jump 67
+0064 GETGLOBAL    A=10 B=0 C=7 Bx=7 'SetScriptReturnValue'
+0065 LOADBOOL     A=11 B=0 C=0 Bx=0 
+0066 CALL         A=10 B=2 C=1 Bx=1025 
+0067 RETURN       A=0 B=1 C=0 Bx=512 

@@ -1,0 +1,487 @@
+Function args=0 stack=32 constants=75
+K0 = 'GetTemp'
+K1 = 0.0
+K2 = 1.0
+K3 = 2.0
+K4 = 3.0
+K5 = 4.0
+K6 = 30.0
+K7 = 5.0
+K8 = 6.0
+K9 = 'GetPersonMotive'
+K10 = 'MotiveIndex'
+K11 = 'Shopping'
+K12 = 'Hunger'
+K13 = 'GenericDataTable'
+K14 = 'new'
+K15 = 'gObjectDataTableID'
+K16 = 'Sales Info'
+K17 = 'GetObjectData'
+K18 = 'ObjData'
+K19 = 'Crapness Score'
+K20 = 'GetProperty'
+K21 = 'SalesTable'
+K22 = 'For-Sale Price'
+K23 = 'Object Value'
+K24 = 'Force Good Deal'
+K25 = None
+K26 = 'GlobalObjManager'
+K27 = 'getObjectGUIDFromObjectId'
+K28 = 100.0
+K29 = 50.0
+K30 = -50.0
+K31 = 'SetTemp'
+K32 = -1.0
+K33 = 'pairs'
+K34 = 'gShopsProfitPercentages'
+K35 = 'gShopsBaseInterests'
+K36 = 'gShopsSaleAmount'
+K37 = 'gShopsInterestModify'
+K38 = 'gShopsRandomInterestVals'
+K39 = 'gShopsCustomerLoyalty'
+K40 = 'gShopsCustomerLoyaltyBonus'
+K41 = 'gShopsCurrentCrapScore'
+K42 = 'gShopsCurrentCrapScoreBonus'
+K43 = 'gShopsShoppingMotive'
+K44 = 'gShopsShoppingMotiveBonus'
+K45 = 'gShopsMotiveInterestModes'
+K46 = 'Dining'
+K47 = 'gShopsHungerMotive'
+K48 = 'gShopsHungerMotiveBonus'
+K49 = 'nDataTable'
+K50 = 'GetObjectTableValue'
+K51 = 'GetRunningObjectId'
+K52 = 'Customer Info'
+K53 = 'CustomerInfo'
+K54 = 'Best Award Boost'
+K55 = 'gShopsBestOfBestOfBest'
+K56 = 'math'
+K57 = 'random'
+K58 = 0.5
+K59 = 99.0
+K60 = 'gShopsInterestMod'
+K61 = 'table'
+K62 = 'getn'
+K63 = 'gShopsTimeSpent'
+K64 = 'gShopsTimeModifier'
+K65 = 'gShopsCurrentCrapScoreMod'
+K66 = 'gShopsShoppingMotiveMod'
+K67 = 'gShopsHungerMotiveMod'
+K68 = 'gShopsCustomerLoyaltyMod'
+K69 = 'getObjectIdFromGUID'
+K70 = 214574139.0
+K71 = 'GetObjectAttribute'
+K72 = 16.0
+K73 = 'gShopsReviewModGood'
+K74 = 'gShopsReviewModBad'
+0000 GETGLOBAL    A=0 B=0 C=0 Bx=0 'GetTemp'
+0001 LOADK        A=1 B=0 C=1 Bx=1 0.0
+0002 CALL         A=0 B=2 C=2 Bx=1026 
+0003 GETGLOBAL    A=1 B=0 C=0 Bx=0 'GetTemp'
+0004 LOADK        A=2 B=0 C=2 Bx=2 1.0
+0005 CALL         A=1 B=2 C=2 Bx=1026 
+0006 GETGLOBAL    A=2 B=0 C=0 Bx=0 'GetTemp'
+0007 LOADK        A=3 B=0 C=3 Bx=3 2.0
+0008 CALL         A=2 B=2 C=2 Bx=1026 
+0009 GETGLOBAL    A=3 B=0 C=0 Bx=0 'GetTemp'
+0010 LOADK        A=4 B=0 C=4 Bx=4 3.0
+0011 CALL         A=3 B=2 C=2 Bx=1026 
+0012 GETGLOBAL    A=4 B=0 C=0 Bx=0 'GetTemp'
+0013 LOADK        A=5 B=0 C=5 Bx=5 4.0
+0014 CALL         A=4 B=2 C=2 Bx=1026 
+0015 DIV          A=4 B=4 C=256 Bx=2304 
+0016 GETGLOBAL    A=5 B=0 C=0 Bx=0 'GetTemp'
+0017 LOADK        A=6 B=0 C=7 Bx=7 5.0
+0018 CALL         A=5 B=2 C=2 Bx=1026 
+0019 GETGLOBAL    A=6 B=0 C=0 Bx=0 'GetTemp'
+0020 LOADK        A=7 B=0 C=8 Bx=8 6.0
+0021 CALL         A=6 B=2 C=2 Bx=1026 
+0022 GETGLOBAL    A=7 B=0 C=9 Bx=9 'GetPersonMotive'
+0023 MOVE         A=8 B=1 C=0 Bx=512 
+0024 GETGLOBAL    A=9 B=0 C=10 Bx=10 'MotiveIndex'
+0025 GETTABLE     A=9 B=9 C=261 Bx=4869 
+0026 CALL         A=7 B=3 C=2 Bx=1538 
+0027 GETGLOBAL    A=8 B=0 C=9 Bx=9 'GetPersonMotive'
+0028 MOVE         A=9 B=1 C=0 Bx=512 
+0029 GETGLOBAL    A=10 B=0 C=10 Bx=10 'MotiveIndex'
+0030 GETTABLE     A=10 B=10 C=262 Bx=5382 
+0031 CALL         A=8 B=3 C=2 Bx=1538 
+0032 GETGLOBAL    A=9 B=0 C=13 Bx=13 'GenericDataTable'
+0033 GETTABLE     A=9 B=9 C=264 Bx=4872 
+0034 MOVE         A=10 B=0 C=0 Bx=0 
+0035 GETGLOBAL    A=11 B=0 C=15 Bx=15 'gObjectDataTableID'
+0036 GETTABLE     A=11 B=11 C=266 Bx=5898 
+0037 LOADK        A=12 B=0 C=16 Bx=16 'Sales Info'
+0038 CALL         A=9 B=4 C=2 Bx=2050 
+0039 GETGLOBAL    A=10 B=0 C=17 Bx=17 'GetObjectData'
+0040 MOVE         A=11 B=0 C=0 Bx=0 
+0041 GETGLOBAL    A=12 B=0 C=18 Bx=18 'ObjData'
+0042 GETTABLE     A=12 B=12 C=269 Bx=6413 
+0043 CALL         A=10 B=3 C=2 Bx=1538 
+0044 LOADK        A=11 B=0 C=1 Bx=1 0.0
+0045 LOADK        A=12 B=0 C=1 Bx=1 0.0
+0046 LOADK        A=13 B=0 C=1 Bx=1 0.0
+0047 SELF         A=14 B=9 C=270 Bx=4878 
+0048 GETGLOBAL    A=16 B=0 C=13 Bx=13 'GenericDataTable'
+0049 GETTABLE     A=16 B=16 C=271 Bx=8463 
+0050 GETTABLE     A=16 B=16 C=272 Bx=8464 
+0051 CALL         A=14 B=3 C=2 Bx=1538 
+0052 MOVE         A=11 B=14 C=0 Bx=7168 
+0053 SELF         A=14 B=9 C=270 Bx=4878 
+0054 GETGLOBAL    A=16 B=0 C=13 Bx=13 'GenericDataTable'
+0055 GETTABLE     A=16 B=16 C=271 Bx=8463 
+0056 GETTABLE     A=16 B=16 C=273 Bx=8465 
+0057 CALL         A=14 B=3 C=2 Bx=1538 
+0058 MOVE         A=12 B=14 C=0 Bx=7168 
+0059 SELF         A=14 B=9 C=270 Bx=4878 
+0060 GETGLOBAL    A=16 B=0 C=13 Bx=13 'GenericDataTable'
+0061 GETTABLE     A=16 B=16 C=271 Bx=8463 
+0062 GETTABLE     A=16 B=16 C=274 Bx=8466 
+0063 CALL         A=14 B=3 C=2 Bx=1538 
+0064 MOVE         A=13 B=14 C=0 Bx=7168 
+0065 EQ           A=0 B=11 C=275 Bx=5907 
+0066 JMP          A=0 B=256 C=0 Bx=131072 jump 68
+0067 LOADK        A=11 B=0 C=1 Bx=1 0.0
+0068 EQ           A=0 B=12 C=275 Bx=6419 
+0069 JMP          A=0 B=256 C=0 Bx=131072 jump 71
+0070 LOADK        A=12 B=0 C=1 Bx=1 0.0
+0071 LOADNIL      A=14 B=16 C=0 Bx=8192 
+0072 GETGLOBAL    A=17 B=0 C=26 Bx=26 'GlobalObjManager'
+0073 SELF         A=17 B=17 C=277 Bx=8981 
+0074 MOVE         A=19 B=0 C=0 Bx=0 
+0075 CALL         A=17 B=3 C=2 Bx=1538 
+0076 MOVE         A=14 B=17 C=0 Bx=8704 
+0077 EQ           A=0 B=12 C=251 Bx=6395 
+0078 JMP          A=0 B=256 C=0 Bx=131072 jump 80
+0079 LOADK        A=12 B=0 C=2 Bx=2 1.0
+0080 DIV          A=17 B=11 C=12 Bx=5644 
+0081 SUB          A=17 B=17 C=252 Bx=8956 
+0082 MUL          A=17 B=17 C=278 Bx=8982 
+0083 EQ           A=0 B=2 C=280 Bx=1304 
+0084 JMP          A=0 B=256 C=4 Bx=131076 jump 90
+0085 GETGLOBAL    A=18 B=0 C=31 Bx=31 'SetTemp'
+0086 LOADK        A=19 B=0 C=1 Bx=1 0.0
+0087 LOADK        A=20 B=0 C=30 Bx=30 -50.0
+0088 CALL         A=18 B=3 C=1 Bx=1537 
+0089 RETURN       A=0 B=1 C=0 Bx=512 
+0090 EQ           A=0 B=2 C=282 Bx=1306 
+0091 JMP          A=0 B=256 C=150 Bx=131222 jump 243
+0092 LOADK        A=18 B=0 C=1 Bx=1 0.0
+0093 GETGLOBAL    A=19 B=0 C=33 Bx=33 'pairs'
+0094 GETGLOBAL    A=20 B=0 C=34 Bx=34 'gShopsProfitPercentages'
+0095 CALL         A=19 B=2 C=5 Bx=1029 
+0096 TFORPREP     A=19 B=256 C=9 Bx=131081 jump 107
+0097 LE           A=0 B=22 C=17 Bx=11281 
+0098 JMP          A=0 B=256 C=7 Bx=131079 jump 107
+0099 GETGLOBAL    A=23 B=0 C=34 Bx=34 'gShopsProfitPercentages'
+0100 ADD          A=24 B=21 C=252 Bx=11004 
+0101 GETTABLE     A=23 B=23 C=24 Bx=11800 
+0102 LT           A=0 B=17 C=23 Bx=8727 
+0103 JMP          A=0 B=256 C=2 Bx=131074 jump 107
+0104 GETGLOBAL    A=23 B=0 C=35 Bx=35 'gShopsBaseInterests'
+0105 GETTABLE     A=18 B=23 C=21 Bx=11797 
+0106 JMP          A=0 B=256 C=1 Bx=131073 jump 109
+0107 TFORLOOP     A=19 B=0 C=1 Bx=1 
+0108 JMP          A=0 B=255 C=499 Bx=131059 jump 97
+0109 GETGLOBAL    A=19 B=0 C=33 Bx=33 'pairs'
+0110 GETGLOBAL    A=20 B=0 C=36 Bx=36 'gShopsSaleAmount'
+0111 CALL         A=19 B=2 C=5 Bx=1029 
+0112 TFORPREP     A=19 B=256 C=12 Bx=131084 jump 126
+0113 LE           A=0 B=22 C=11 Bx=11275 
+0114 JMP          A=0 B=256 C=10 Bx=131082 jump 126
+0115 GETGLOBAL    A=23 B=0 C=36 Bx=36 'gShopsSaleAmount'
+0116 ADD          A=24 B=21 C=252 Bx=11004 
+0117 GETTABLE     A=23 B=23 C=24 Bx=11800 
+0118 LT           A=0 B=11 C=23 Bx=5655 
+0119 JMP          A=0 B=256 C=5 Bx=131077 jump 126
+0120 GETGLOBAL    A=23 B=0 C=37 Bx=37 'gShopsInterestModify'
+0121 GETTABLE     A=23 B=23 C=21 Bx=11797 
+0122 ADD          A=18 B=18 C=23 Bx=9239 
+0123 GETGLOBAL    A=23 B=0 C=38 Bx=38 'gShopsRandomInterestVals'
+0124 GETTABLE     A=16 B=23 C=21 Bx=11797 
+0125 JMP          A=0 B=256 C=1 Bx=131073 jump 128
+0126 TFORLOOP     A=19 B=0 C=1 Bx=1 
+0127 JMP          A=0 B=255 C=496 Bx=131056 jump 113
+0128 GETGLOBAL    A=19 B=0 C=33 Bx=33 'pairs'
+0129 GETGLOBAL    A=20 B=0 C=39 Bx=39 'gShopsCustomerLoyalty'
+0130 CALL         A=19 B=2 C=5 Bx=1029 
+0131 TFORPREP     A=19 B=256 C=10 Bx=131082 jump 143
+0132 LE           A=0 B=22 C=5 Bx=11269 
+0133 JMP          A=0 B=256 C=8 Bx=131080 jump 143
+0134 GETGLOBAL    A=23 B=0 C=39 Bx=39 'gShopsCustomerLoyalty'
+0135 ADD          A=24 B=21 C=252 Bx=11004 
+0136 GETTABLE     A=23 B=23 C=24 Bx=11800 
+0137 LT           A=0 B=5 C=23 Bx=2583 
+0138 JMP          A=0 B=256 C=3 Bx=131075 jump 143
+0139 GETGLOBAL    A=23 B=0 C=40 Bx=40 'gShopsCustomerLoyaltyBonus'
+0140 GETTABLE     A=23 B=23 C=21 Bx=11797 
+0141 ADD          A=18 B=18 C=23 Bx=9239 
+0142 JMP          A=0 B=256 C=1 Bx=131073 jump 145
+0143 TFORLOOP     A=19 B=0 C=1 Bx=1 
+0144 JMP          A=0 B=255 C=498 Bx=131058 jump 132
+0145 GETGLOBAL    A=19 B=0 C=33 Bx=33 'pairs'
+0146 GETGLOBAL    A=20 B=0 C=41 Bx=41 'gShopsCurrentCrapScore'
+0147 CALL         A=19 B=2 C=5 Bx=1029 
+0148 TFORPREP     A=19 B=256 C=10 Bx=131082 jump 160
+0149 LE           A=0 B=22 C=10 Bx=11274 
+0150 JMP          A=0 B=256 C=8 Bx=131080 jump 160
+0151 GETGLOBAL    A=23 B=0 C=41 Bx=41 'gShopsCurrentCrapScore'
+0152 ADD          A=24 B=21 C=252 Bx=11004 
+0153 GETTABLE     A=23 B=23 C=24 Bx=11800 
+0154 LT           A=0 B=10 C=23 Bx=5143 
+0155 JMP          A=0 B=256 C=3 Bx=131075 jump 160
+0156 GETGLOBAL    A=23 B=0 C=42 Bx=42 'gShopsCurrentCrapScoreBonus'
+0157 GETTABLE     A=23 B=23 C=21 Bx=11797 
+0158 ADD          A=18 B=18 C=23 Bx=9239 
+0159 JMP          A=0 B=256 C=1 Bx=131073 jump 162
+0160 TFORLOOP     A=19 B=0 C=1 Bx=1 
+0161 JMP          A=0 B=255 C=498 Bx=131058 jump 149
+0162 LOADNIL      A=19 B=19 C=0 Bx=9728 
+0163 GETGLOBAL    A=20 B=0 C=33 Bx=33 'pairs'
+0164 GETGLOBAL    A=21 B=0 C=43 Bx=43 'gShopsShoppingMotive'
+0165 CALL         A=20 B=2 C=5 Bx=1029 
+0166 TFORPREP     A=20 B=256 C=9 Bx=131081 jump 177
+0167 LE           A=0 B=23 C=7 Bx=11783 
+0168 JMP          A=0 B=256 C=7 Bx=131079 jump 177
+0169 GETGLOBAL    A=24 B=0 C=43 Bx=43 'gShopsShoppingMotive'
+0170 ADD          A=25 B=22 C=252 Bx=11516 
+0171 GETTABLE     A=24 B=24 C=25 Bx=12313 
+0172 LT           A=0 B=7 C=24 Bx=3608 
+0173 JMP          A=0 B=256 C=2 Bx=131074 jump 177
+0174 GETGLOBAL    A=24 B=0 C=44 Bx=44 'gShopsShoppingMotiveBonus'
+0175 GETTABLE     A=19 B=24 C=22 Bx=12310 
+0176 JMP          A=0 B=256 C=1 Bx=131073 jump 179
+0177 TFORLOOP     A=20 B=0 C=1 Bx=1 
+0178 JMP          A=0 B=255 C=499 Bx=131059 jump 167
+0179 GETGLOBAL    A=20 B=0 C=45 Bx=45 'gShopsMotiveInterestModes'
+0180 GETTABLE     A=20 B=20 C=296 Bx=10536 
+0181 EQ           A=0 B=6 C=20 Bx=3092 
+0182 JMP          A=0 B=256 C=17 Bx=131089 jump 201
+0183 GETGLOBAL    A=20 B=0 C=33 Bx=33 'pairs'
+0184 GETGLOBAL    A=21 B=0 C=47 Bx=47 'gShopsHungerMotive'
+0185 CALL         A=20 B=2 C=5 Bx=1029 
+0186 TFORPREP     A=20 B=256 C=11 Bx=131083 jump 199
+0187 LE           A=0 B=23 C=8 Bx=11784 
+0188 JMP          A=0 B=256 C=9 Bx=131081 jump 199
+0189 GETGLOBAL    A=24 B=0 C=47 Bx=47 'gShopsHungerMotive'
+0190 ADD          A=25 B=22 C=252 Bx=11516 
+0191 GETTABLE     A=24 B=24 C=25 Bx=12313 
+0192 LT           A=0 B=8 C=24 Bx=4120 
+0193 JMP          A=0 B=256 C=4 Bx=131076 jump 199
+0194 GETGLOBAL    A=24 B=0 C=48 Bx=48 'gShopsHungerMotiveBonus'
+0195 GETTABLE     A=24 B=24 C=22 Bx=12310 
+0196 ADD          A=19 B=19 C=24 Bx=9752 
+0197 DIV          A=19 B=19 C=253 Bx=9981 
+0198 JMP          A=0 B=256 C=1 Bx=131073 jump 201
+0199 TFORLOOP     A=20 B=0 C=1 Bx=1 
+0200 JMP          A=0 B=255 C=497 Bx=131057 jump 187
+0201 ADD          A=18 B=18 C=19 Bx=9235 
+0202 GETGLOBAL    A=20 B=0 C=49 Bx=49 'nDataTable'
+0203 GETTABLE     A=20 B=20 C=300 Bx=10540 
+0204 GETGLOBAL    A=21 B=0 C=51 Bx=51 'GetRunningObjectId'
+0205 CALL         A=21 B=1 C=2 Bx=514 
+0206 GETGLOBAL    A=22 B=0 C=15 Bx=15 'gObjectDataTableID'
+0207 GETTABLE     A=22 B=22 C=302 Bx=11566 
+0208 GETGLOBAL    A=23 B=0 C=13 Bx=13 'GenericDataTable'
+0209 GETTABLE     A=23 B=23 C=303 Bx=12079 
+0210 GETTABLE     A=23 B=23 C=304 Bx=12080 
+0211 CALL         A=20 B=4 C=2 Bx=2050 
+0212 TEST         A=20 B=20 C=0 Bx=10240 
+0213 JMP          A=0 B=256 C=1 Bx=131073 jump 216
+0214 GETGLOBAL    A=21 B=0 C=55 Bx=55 'gShopsBestOfBestOfBest'
+0215 ADD          A=18 B=18 C=21 Bx=9237 
+0216 GETGLOBAL    A=21 B=0 C=56 Bx=56 'math'
+0217 GETTABLE     A=21 B=21 C=307 Bx=11059 
+0218 MOVE         A=22 B=16 C=0 Bx=8192 
+0219 CALL         A=21 B=2 C=2 Bx=1026 
+0220 GETGLOBAL    A=22 B=0 C=56 Bx=56 'math'
+0221 GETTABLE     A=22 B=22 C=307 Bx=11571 
+0222 CALL         A=22 B=1 C=2 Bx=514 
+0223 LT           A=0 B=308 C=22 Bx=157718 
+0224 JMP          A=0 B=256 C=1 Bx=131073 jump 227
+0225 ADD          A=18 B=18 C=21 Bx=9237 
+0226 JMP          A=0 B=256 C=0 Bx=131072 jump 228
+0227 SUB          A=18 B=18 C=21 Bx=9237 
+0228 LE           A=0 B=278 C=18 Bx=142354 
+0229 JMP          A=0 B=256 C=0 Bx=131072 jump 231
+0230 LOADK        A=18 B=0 C=59 Bx=59 99.0
+0231 LT           A=0 B=18 C=251 Bx=9467 
+0232 JMP          A=0 B=256 C=0 Bx=131072 jump 234
+0233 LOADK        A=18 B=0 C=1 Bx=1 0.0
+0234 GETGLOBAL    A=23 B=0 C=31 Bx=31 'SetTemp'
+0235 LOADK        A=24 B=0 C=1 Bx=1 0.0
+0236 MOVE         A=25 B=18 C=0 Bx=9216 
+0237 CALL         A=23 B=3 C=1 Bx=1537 
+0238 GETGLOBAL    A=23 B=0 C=31 Bx=31 'SetTemp'
+0239 LOADK        A=24 B=0 C=2 Bx=2 1.0
+0240 MOVE         A=25 B=17 C=0 Bx=8704 
+0241 CALL         A=23 B=3 C=1 Bx=1537 
+0242 JMP          A=0 B=256 C=166 Bx=131238 jump 410
+0243 LOADK        A=18 B=0 C=1 Bx=1 0.0
+0244 LOADK        A=19 B=0 C=1 Bx=1 0.0
+0245 LOADK        A=20 B=0 C=1 Bx=1 0.0
+0246 LOADK        A=21 B=0 C=1 Bx=1 0.0
+0247 LOADK        A=22 B=0 C=1 Bx=1 0.0
+0248 LOADK        A=23 B=0 C=1 Bx=1 0.0
+0249 GETGLOBAL    A=24 B=0 C=33 Bx=33 'pairs'
+0250 GETGLOBAL    A=25 B=0 C=34 Bx=34 'gShopsProfitPercentages'
+0251 CALL         A=24 B=2 C=5 Bx=1029 
+0252 TFORPREP     A=24 B=256 C=8 Bx=131080 jump 262
+0253 LE           A=0 B=27 C=17 Bx=13841 
+0254 JMP          A=0 B=256 C=6 Bx=131078 jump 262
+0255 GETGLOBAL    A=28 B=0 C=34 Bx=34 'gShopsProfitPercentages'
+0256 ADD          A=29 B=26 C=252 Bx=13564 
+0257 GETTABLE     A=28 B=28 C=29 Bx=14365 
+0258 LT           A=0 B=17 C=28 Bx=8732 
+0259 JMP          A=0 B=256 C=1 Bx=131073 jump 262
+0260 MOVE         A=22 B=26 C=0 Bx=13312 
+0261 JMP          A=0 B=256 C=1 Bx=131073 jump 264
+0262 TFORLOOP     A=24 B=0 C=1 Bx=1 
+0263 JMP          A=0 B=255 C=500 Bx=131060 jump 253
+0264 LT           A=0 B=251 C=22 Bx=128534 
+0265 JMP          A=0 B=256 C=9 Bx=131081 jump 276
+0266 EQ           A=1 B=13 C=275 Bx=6931 
+0267 JMP          A=0 B=256 C=5 Bx=131077 jump 274
+0268 LT           A=0 B=251 C=13 Bx=128525 
+0269 JMP          A=0 B=256 C=3 Bx=131075 jump 274
+0270 SUB          A=22 B=22 C=13 Bx=11277 
+0271 LT           A=0 B=22 C=252 Bx=11516 
+0272 JMP          A=0 B=256 C=0 Bx=131072 jump 274
+0273 LOADK        A=22 B=0 C=2 Bx=2 1.0
+0274 GETGLOBAL    A=24 B=0 C=60 Bx=60 'gShopsInterestMod'
+0275 GETTABLE     A=18 B=24 C=22 Bx=12310 
+0276 GETGLOBAL    A=24 B=0 C=61 Bx=61 'table'
+0277 GETTABLE     A=24 B=24 C=312 Bx=12600 
+0278 GETGLOBAL    A=25 B=0 C=63 Bx=63 'gShopsTimeSpent'
+0279 CALL         A=24 B=2 C=2 Bx=1026 
+0280 GETGLOBAL    A=25 B=0 C=33 Bx=33 'pairs'
+0281 GETGLOBAL    A=26 B=0 C=63 Bx=63 'gShopsTimeSpent'
+0282 CALL         A=25 B=2 C=5 Bx=1029 
+0283 TFORPREP     A=25 B=256 C=14 Bx=131086 jump 299
+0284 LE           A=0 B=24 C=27 Bx=12315 
+0285 JMP          A=0 B=256 C=2 Bx=131074 jump 289
+0286 GETGLOBAL    A=29 B=0 C=64 Bx=64 'gShopsTimeModifier'
+0287 GETTABLE     A=19 B=29 C=24 Bx=14872 
+0288 JMP          A=0 B=256 C=11 Bx=131083 jump 301
+0289 LE           A=0 B=28 C=4 Bx=14340 
+0290 JMP          A=0 B=256 C=7 Bx=131079 jump 299
+0291 GETGLOBAL    A=29 B=0 C=63 Bx=63 'gShopsTimeSpent'
+0292 ADD          A=30 B=27 C=252 Bx=14076 
+0293 GETTABLE     A=29 B=29 C=30 Bx=14878 
+0294 LT           A=0 B=4 C=29 Bx=2077 
+0295 JMP          A=0 B=256 C=2 Bx=131074 jump 299
+0296 GETGLOBAL    A=29 B=0 C=64 Bx=64 'gShopsTimeModifier'
+0297 GETTABLE     A=19 B=29 C=27 Bx=14875 
+0298 JMP          A=0 B=256 C=1 Bx=131073 jump 301
+0299 TFORLOOP     A=25 B=0 C=1 Bx=1 
+0300 JMP          A=0 B=255 C=494 Bx=131054 jump 284
+0301 GETGLOBAL    A=25 B=0 C=33 Bx=33 'pairs'
+0302 GETGLOBAL    A=26 B=0 C=41 Bx=41 'gShopsCurrentCrapScore'
+0303 CALL         A=25 B=2 C=5 Bx=1029 
+0304 TFORPREP     A=25 B=256 C=9 Bx=131081 jump 315
+0305 LE           A=0 B=28 C=10 Bx=14346 
+0306 JMP          A=0 B=256 C=7 Bx=131079 jump 315
+0307 GETGLOBAL    A=29 B=0 C=41 Bx=41 'gShopsCurrentCrapScore'
+0308 ADD          A=30 B=27 C=252 Bx=14076 
+0309 GETTABLE     A=29 B=29 C=30 Bx=14878 
+0310 LT           A=0 B=10 C=29 Bx=5149 
+0311 JMP          A=0 B=256 C=2 Bx=131074 jump 315
+0312 GETGLOBAL    A=29 B=0 C=65 Bx=65 'gShopsCurrentCrapScoreMod'
+0313 GETTABLE     A=23 B=29 C=27 Bx=14875 
+0314 JMP          A=0 B=256 C=1 Bx=131073 jump 317
+0315 TFORLOOP     A=25 B=0 C=1 Bx=1 
+0316 JMP          A=0 B=255 C=499 Bx=131059 jump 305
+0317 GETGLOBAL    A=25 B=0 C=33 Bx=33 'pairs'
+0318 GETGLOBAL    A=26 B=0 C=43 Bx=43 'gShopsShoppingMotive'
+0319 CALL         A=25 B=2 C=5 Bx=1029 
+0320 TFORPREP     A=25 B=256 C=9 Bx=131081 jump 331
+0321 LE           A=0 B=28 C=7 Bx=14343 
+0322 JMP          A=0 B=256 C=7 Bx=131079 jump 331
+0323 GETGLOBAL    A=29 B=0 C=43 Bx=43 'gShopsShoppingMotive'
+0324 ADD          A=30 B=27 C=252 Bx=14076 
+0325 GETTABLE     A=29 B=29 C=30 Bx=14878 
+0326 LT           A=0 B=7 C=29 Bx=3613 
+0327 JMP          A=0 B=256 C=2 Bx=131074 jump 331
+0328 GETGLOBAL    A=29 B=0 C=66 Bx=66 'gShopsShoppingMotiveMod'
+0329 GETTABLE     A=20 B=29 C=27 Bx=14875 
+0330 JMP          A=0 B=256 C=1 Bx=131073 jump 333
+0331 TFORLOOP     A=25 B=0 C=1 Bx=1 
+0332 JMP          A=0 B=255 C=499 Bx=131059 jump 321
+0333 GETGLOBAL    A=25 B=0 C=45 Bx=45 'gShopsMotiveInterestModes'
+0334 GETTABLE     A=25 B=25 C=296 Bx=13096 
+0335 EQ           A=0 B=6 C=25 Bx=3097 
+0336 JMP          A=0 B=256 C=17 Bx=131089 jump 355
+0337 GETGLOBAL    A=25 B=0 C=33 Bx=33 'pairs'
+0338 GETGLOBAL    A=26 B=0 C=47 Bx=47 'gShopsHungerMotive'
+0339 CALL         A=25 B=2 C=5 Bx=1029 
+0340 TFORPREP     A=25 B=256 C=11 Bx=131083 jump 353
+0341 LE           A=0 B=28 C=8 Bx=14344 
+0342 JMP          A=0 B=256 C=9 Bx=131081 jump 353
+0343 GETGLOBAL    A=29 B=0 C=47 Bx=47 'gShopsHungerMotive'
+0344 ADD          A=30 B=27 C=252 Bx=14076 
+0345 GETTABLE     A=29 B=29 C=30 Bx=14878 
+0346 LT           A=0 B=8 C=29 Bx=4125 
+0347 JMP          A=0 B=256 C=4 Bx=131076 jump 353
+0348 GETGLOBAL    A=29 B=0 C=67 Bx=67 'gShopsHungerMotiveMod'
+0349 GETTABLE     A=29 B=29 C=27 Bx=14875 
+0350 ADD          A=20 B=20 C=29 Bx=10269 
+0351 DIV          A=20 B=20 C=253 Bx=10493 
+0352 JMP          A=0 B=256 C=1 Bx=131073 jump 355
+0353 TFORLOOP     A=25 B=0 C=1 Bx=1 
+0354 JMP          A=0 B=255 C=497 Bx=131057 jump 341
+0355 GETGLOBAL    A=25 B=0 C=33 Bx=33 'pairs'
+0356 GETGLOBAL    A=26 B=0 C=39 Bx=39 'gShopsCustomerLoyalty'
+0357 CALL         A=25 B=2 C=5 Bx=1029 
+0358 TFORPREP     A=25 B=256 C=9 Bx=131081 jump 369
+0359 LE           A=0 B=28 C=5 Bx=14341 
+0360 JMP          A=0 B=256 C=7 Bx=131079 jump 369
+0361 GETGLOBAL    A=29 B=0 C=39 Bx=39 'gShopsCustomerLoyalty'
+0362 ADD          A=30 B=27 C=252 Bx=14076 
+0363 GETTABLE     A=29 B=29 C=30 Bx=14878 
+0364 LT           A=0 B=5 C=29 Bx=2589 
+0365 JMP          A=0 B=256 C=2 Bx=131074 jump 369
+0366 GETGLOBAL    A=29 B=0 C=68 Bx=68 'gShopsCustomerLoyaltyMod'
+0367 GETTABLE     A=21 B=29 C=27 Bx=14875 
+0368 JMP          A=0 B=256 C=1 Bx=131073 jump 371
+0369 TFORLOOP     A=25 B=0 C=1 Bx=1 
+0370 JMP          A=0 B=255 C=499 Bx=131059 jump 359
+0371 ADD          A=25 B=2 C=18 Bx=1042 
+0372 ADD          A=25 B=25 C=19 Bx=12819 
+0373 ADD          A=25 B=25 C=20 Bx=12820 
+0374 ADD          A=25 B=25 C=21 Bx=12821 
+0375 ADD          A=2 B=25 C=23 Bx=12823 
+0376 GETGLOBAL    A=25 B=0 C=26 Bx=26 'GlobalObjManager'
+0377 SELF         A=25 B=25 C=319 Bx=13119 
+0378 LOADK        A=27 B=0 C=70 Bx=70 214574139.0
+0379 CALL         A=25 B=3 C=2 Bx=1538 
+0380 LT           A=0 B=251 C=25 Bx=128537 
+0381 JMP          A=0 B=256 C=13 Bx=131085 jump 396
+0382 LOADNIL      A=26 B=26 C=0 Bx=13312 
+0383 GETGLOBAL    A=27 B=0 C=71 Bx=71 'GetObjectAttribute'
+0384 MOVE         A=28 B=25 C=0 Bx=12800 
+0385 LOADK        A=29 B=0 C=72 Bx=72 16.0
+0386 CALL         A=27 B=3 C=1 Bx=1537 
+0387 EQ           A=0 B=26 C=252 Bx=13564 
+0388 JMP          A=0 B=256 C=2 Bx=131074 jump 392
+0389 GETGLOBAL    A=27 B=0 C=73 Bx=73 'gShopsReviewModGood'
+0390 ADD          A=2 B=2 C=27 Bx=1051 
+0391 JMP          A=0 B=256 C=3 Bx=131075 jump 396
+0392 EQ           A=0 B=26 C=253 Bx=13565 
+0393 JMP          A=0 B=256 C=1 Bx=131073 jump 396
+0394 GETGLOBAL    A=27 B=0 C=74 Bx=74 'gShopsReviewModBad'
+0395 ADD          A=2 B=2 C=27 Bx=1051 
+0396 LE           A=0 B=278 C=2 Bx=142338 
+0397 JMP          A=0 B=256 C=0 Bx=131072 jump 399
+0398 LOADK        A=2 B=0 C=59 Bx=59 99.0
+0399 LT           A=0 B=2 C=251 Bx=1275 
+0400 JMP          A=0 B=256 C=0 Bx=131072 jump 402
+0401 LOADK        A=2 B=0 C=1 Bx=1 0.0
+0402 GETGLOBAL    A=26 B=0 C=31 Bx=31 'SetTemp'
+0403 LOADK        A=27 B=0 C=1 Bx=1 0.0
+0404 MOVE         A=28 B=2 C=0 Bx=1024 
+0405 CALL         A=26 B=3 C=1 Bx=1537 
+0406 GETGLOBAL    A=26 B=0 C=31 Bx=31 'SetTemp'
+0407 LOADK        A=27 B=0 C=2 Bx=2 1.0
+0408 MOVE         A=28 B=17 C=0 Bx=8704 
+0409 CALL         A=26 B=3 C=1 Bx=1537 
+0410 RETURN       A=0 B=1 C=0 Bx=512 

@@ -1,0 +1,57 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/car_display/revisions/0.21.7",
+    "manifest": "modules/retail/objects/car_display/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay_01661233_18000001_F20A7B1EDFF6870C.modl",
+      "sha256": "c04117068705e3f31f778c57fc684133e0d4b529c7c3a2aed27cd2fb5fc5d585"
+    },
+    {
+      "tgi": "01D10F34:18000000:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay_01D10F34_18000000_F20A7B1EDFF6870C.mlod",
+      "sha256": "9f6e28fccb1822ffdbb37212865c4d31866f0311a859a743c0b11a8220cbcf97"
+    },
+    {
+      "tgi": "319E4F1D:00000000:76D39540C420C868",
+      "file": "assets/CarDisplay_319E4F1D_00000000_76D39540C420C868.objd",
+      "sha256": "638ad3225401eafb180ebae135aa22314364847f4928f982c0d3d8e292b81fb3"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:4EDCA5B94B6243AC",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_4EDCA5B94B6243AC.txtc",
+      "sha256": "f53bfe0a771bfcd6c65c2d20ab72e79897e5b69707aaac12b3cc8bfd54d8599b"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:8152CB3FE88F5E65",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_8152CB3FE88F5E65.txtc",
+      "sha256": "6dbfb7c158faa571d9f0ec9c34a652b1a1fc55b290cb59ab319cca04ab10c42e"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:722B673211F587EA",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_722B673211F587EA.txtc",
+      "sha256": "f53bfe0a771bfcd6c65c2d20ab72e79897e5b69707aaac12b3cc8bfd54d8599b"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:7852F11F1AE6E433",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_7852F11F1AE6E433.txtc",
+      "sha256": "6dbfb7c158faa571d9f0ec9c34a652b1a1fc55b290cb59ab319cca04ab10c42e"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:6C2A8BA4311C3041",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_6C2A8BA4311C3041.txtc",
+      "sha256": "f53bfe0a771bfcd6c65c2d20ab72e79897e5b69707aaac12b3cc8bfd54d8599b"
+    },
+    {
+      "tgi": "033A1435:DFF6870C:EB39E6944E2116BE",
+      "file": "assets/CarDisplay_033A1435_DFF6870C_EB39E6944E2116BE.txtc",
+      "sha256": "6dbfb7c158faa571d9f0ec9c34a652b1a1fc55b290cb59ab319cca04ab10c42e"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

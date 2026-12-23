@@ -1,0 +1,42 @@
+{
+  "label": "Wall",
+  "folder": "modules/shared/objects/restock_sign/variants/wall",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/restock_sign/scripts/RestockSign.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:B5087AE490741608",
+      "category": "models/render",
+      "sha256": "6679d1cdfed2a79638d94ab6f72164cca7f31af32ff2b2b6cd0f3da247f1233e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Wall_B5087AE490741608.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:B5087AE490741608",
+      "category": "models/render",
+      "sha256": "86f5e9588b027f3e363a6d48e940d18f59bce0e9afd6ef427dcac3814aa8d314",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Wall_B5087AE490741608.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:2B71868A46B2813E",
+      "category": "catalog/bindings",
+      "sha256": "04545806fefafca4a9c1900e1ddf02d08b6c306844e83ce0c60e7a9acbcbf93e",
+      "package_source": "resources/generated/shared/restock_signs/Wall.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:2B71868A46B28131",
+      "category": "catalog/definitions",
+      "sha256": "50d913abdf1e3093631d1a167163afc76f695d07b77ae0cd17c32c4b6f790a07",
+      "package_source": "resources/generated/shared/restock_signs/Wall.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:B5087AE490741608",
+      "category": "models/references",
+      "sha256": "9ef73ef6860753baa2b295f2e395b9ebf2921b5be14f235134e6c9196690ded0",
+      "package_source": "resources/generated/shared/restock_signs/Wall.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/restock_signs"
+}

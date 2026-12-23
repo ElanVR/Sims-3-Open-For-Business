@@ -1,0 +1,26 @@
+{
+  "name": "ElanvrOFBBestBusinessAward",
+  "keys": {
+    "Name": 6209600639158518700,
+    "Description": 10658637939067733641,
+    "OBJD": 2087165045646990959,
+    "OBJK": 2087165045646990944
+  },
+  "resources": [
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 2087165045646990959,
+      "file": "BestBusinessAward.objd",
+      "sha256": "ebee46b500c7a8ab84e0d7761b4ae315596a28d75d424916ee432aaffe14e1d9"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 2087165045646990944,
+      "file": "BestBusinessAward.objk",
+      "sha256": "31283006f4b6b3301e57a8405dc1c6c4c9a16fc930de3b050987f3b05f4ab0a9"
+    }
+  ],
+  "provenance": "Private catalog/script clone of native TS3 CertificateReward. Native wall model and material references; no EA mesh or texture copied."
+}

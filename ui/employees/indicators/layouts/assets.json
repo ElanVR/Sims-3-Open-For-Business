@@ -1,0 +1,29 @@
+{
+  "component": "employees/indicators",
+  "role": "layout_inventory",
+  "assets": [
+    {
+      "path": "ui/employees/indicators/layouts/packaged/Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "510814809bd91ff63ac4ffb305bac961448a6f84cf38b75d33ba701385da691a",
+      "tgi": "025C95B6:00000000:A3CADDE1927899CA",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/employees/indicators/layouts/source/Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "510814809bd91ff63ac4ffb305bac961448a6f84cf38b75d33ba701385da691a",
+      "legacy": "assets/Elanvr.OpenForBusiness.EmployeeMarker.xml"
+    }
+  ]
+}

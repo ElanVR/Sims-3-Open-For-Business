@@ -1,0 +1,2602 @@
+{
+  "package": "D:\\Sims 3 Saves\\Los Sims 3\\Mods\\Packages\\Elanvr_OpenForBusiness_TS3.package",
+  "sha256": "1921ccfba64566da28e1a287fce1ac1734f8e9e182bb91b57c2e01de64a6a5b2",
+  "models": [
+    {
+      "label": "JustShelves",
+      "packed": {
+        "size": [
+          1024,
+          1024
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 65.7421875,
+        "partial": 0.0,
+        "opaque": 0.2578125,
+        "rgb_mean": [
+          48.64790153503418,
+          4.208483695983887,
+          0.05594444274902344
+        ]
+      },
+      "groups": [
+        {
+          "name": "surface",
+          "material": "displayshelfintl_surface_redgloss",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "displayshelfintl-surface-redgloss",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.73,0.73,0.73",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.008730892091989517,
+            0.005580425262451172
+          ],
+          "uv_max": [
+            0.49960553646087646,
+            0.49840036034584045
+          ],
+          "source": {
+            "size": [
+              512,
+              512
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              205.33777618408203,
+              20.010601043701172,
+              0.24383544921875
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              504,
+              506
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              189.48946373674636,
+              16.27650338791643,
+              0.14586078173034694
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "Roedisplay",
+      "packed": {
+        "size": [
+          1024,
+          1024
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 65.7421875,
+        "partial": 0.0,
+        "opaque": 0.2578125,
+        "rgb_mean": [
+          10.54865837097168,
+          11.026384353637695,
+          18.491724967956543
+        ]
+      },
+      "groups": [
+        {
+          "name": "surface",
+          "material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.1",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "displaycaseshelvingflooreuro-1and1a",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.9,0.9,0.9",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.15,0.15,0.15",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.006058971397578716,
+            0.005385220050811768
+          ],
+          "uv_max": [
+            0.4980662167072296,
+            0.5009860396385193
+          ],
+          "source": {
+            "size": [
+              512,
+              512
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              39.21710968017578,
+              38.55625915527344,
+              63.983375549316406
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              505,
+              509
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              40.86212919916746,
+              42.69606878173082,
+              71.41051566846272
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "DecraChill",
+      "packed": {
+        "size": [
+          1024,
+          1024
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 78.45048904418945,
+        "partial": 0.0050048828125,
+        "opaque": 0.3050041198730469,
+        "rgb_mean": [
+          45.951955795288086,
+          31.18830394744873,
+          21.963810920715332
+        ]
+      },
+      "groups": [
+        {
+          "name": "surface",
+          "material": "displaycaserefrigerator_surface_medium",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "1",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "displaycaserefrigerator-medium",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.003959958827181254,
+            0.00391724705696106
+          ],
+          "uv_max": [
+            0.2530721575021744,
+            0.7453938722610474
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              158.58981323242188,
+              85.96664428710938,
+              38.975311279296875
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              256,
+              760
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              158.81927425986842,
+              86.00922594572368,
+              38.86853926809211
+            ]
+          }
+        },
+        {
+          "name": "displaycaserefrigerator_metal",
+          "material": "displaycaserefrigerator_metal",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.15",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "1",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "displaycaserefrigerator-metal-metal",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.15,0.15,0.15",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.26254412543494254,
+            0.25362449884414673
+          ],
+          "uv_max": [
+            0.5113553702831268,
+            0.5014475584030151
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 212.78274536132812,
+            "partial": 0.0,
+            "opaque": 0.834442138671875,
+            "rgb_mean": [
+              117.12034606933594,
+              110.41133117675781,
+              106.83805847167969
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              256,
+              255
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 212.6171875,
+            "partial": 0.0,
+            "opaque": 0.8337928921568627,
+            "rgb_mean": [
+              117.93166360294117,
+              110.47006740196079,
+              107.39175857843138
+            ]
+          }
+        },
+        {
+          "name": "displaycaserefrigerator_glass1",
+          "material": "displaycaserefrigerator_glass1",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.2",
+            "stdMatAlphaBlendMode": "blend",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.49,0.55,0.62",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.2,0.2,0.2",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "0.77"
+          },
+          "uv_min": [
+            0.51953125,
+            0.00390625
+          ],
+          "uv_max": [
+            0.53515625,
+            0.05078125
+          ],
+          "packed_uv_rectangle": {
+            "size": [
+              16,
+              48
+            ],
+            "alpha_min": 196,
+            "alpha_max": 196,
+            "alpha_mean": 196.0,
+            "partial": 1.0,
+            "opaque": 0.0,
+            "rgb_mean": [
+              156.0,
+              174.0,
+              198.0
+            ]
+          }
+        },
+        {
+          "name": "displaycaserefrigerator_glass",
+          "material": "displaycaserefrigerator_glass",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.2",
+            "stdMatAlphaBlendMode": "blend",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.16,0.27,0.4",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.2,0.2,0.2",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "0.45"
+          },
+          "uv_min": [
+            0.54296875,
+            0.00390625
+          ],
+          "uv_max": [
+            0.58984375,
+            0.06640625
+          ],
+          "packed_uv_rectangle": {
+            "size": [
+              48,
+              64
+            ],
+            "alpha_min": 115,
+            "alpha_max": 115,
+            "alpha_mean": 115.0,
+            "partial": 1.0,
+            "opaque": 0.0,
+            "rgb_mean": [
+              49.0,
+              85.0,
+              132.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "StockStackCube",
+      "packed": {
+        "size": [
+          1024,
+          512
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 66.73828125,
+        "partial": 0.0,
+        "opaque": 0.26171875,
+        "rgb_mean": [
+          54.72024917602539,
+          52.15317916870117,
+          4.304424285888672
+        ]
+      },
+      "groups": [
+        {
+          "name": "surface",
+          "material": "displaycasecubestackable_surface_yellow",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.4",
+            "forceHighQualitySkinning": "0",
+            "reflectivity": "0.05",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "displaycasecubestackable-yellow",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.7,0.7,0.7",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.05,0.05,0.05",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionsilver-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0,0,0",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1",
+            "stdMatSpecPower": "20"
+          },
+          "uv_min": [
+            0.006184595171362162,
+            0.014066189527511597
+          ],
+          "uv_max": [
+            0.5004750192165375,
+            0.5061684250831604
+          ],
+          "source": {
+            "size": [
+              512,
+              256
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              237.3799285888672,
+              226.37476348876953,
+              22.80664825439453
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              507,
+              253
+            ],
+            "alpha_min": 255,
+            "alpha_max": 255,
+            "alpha_mean": 255.0,
+            "partial": 0.0,
+            "opaque": 1.0,
+            "rgb_mean": [
+              209.14203522230278,
+              199.28229295787824,
+              16.421888033928166
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "FoodShrine",
+      "packed": {
+        "size": [
+          1024,
+          512
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 94.82055473327637,
+        "partial": 0.06429672241210938,
+        "opaque": 0.3341255187988281,
+        "rgb_mean": [
+          59.19500732421875,
+          59.04929733276367,
+          42.7022819519043
+        ]
+      },
+      "groups": [
+        {
+          "name": "frame",
+          "material": "fooddisplayfreezercase_frame_orange",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-yellow",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.03459306061267853,
+            0.011087745428085327
+          ],
+          "uv_max": [
+            0.19103018939495087,
+            0.5072670578956604
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 34,
+            "alpha_max": 255,
+            "alpha_mean": 239.0778045654297,
+            "partial": 0.124481201171875,
+            "opaque": 0.875518798828125,
+            "rgb_mean": [
+              183.76454162597656,
+              156.79478454589844,
+              74.58694458007812
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              161,
+              255
+            ],
+            "alpha_min": 51,
+            "alpha_max": 255,
+            "alpha_mean": 236.7582998416758,
+            "partial": 0.14714407502131288,
+            "opaque": 0.8528559249786871,
+            "rgb_mean": [
+              157.82995981001096,
+              136.56119839240043,
+              87.5756424308854
+            ]
+          }
+        },
+        {
+          "name": "fooddisplayfreezercaseempty_glass",
+          "material": "fooddisplayfreezercaseempty_glass",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "forceIgnoreShapeBlend": "0",
+            "reflectivity": "0.54",
+            "stdMatAlphaBlendMode": "blend",
+            "stdMatAlphaMultiplier": "0.500000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-gray",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.54,0.54,0.54",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.2625806927680969,
+            0.008289486169815063
+          ],
+          "uv_max": [
+            0.4216565191745758,
+            0.0890360176563263
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 239.01710510253906,
+            "partial": 0.116973876953125,
+            "opaque": 0.882965087890625,
+            "rgb_mean": [
+              144.29014587402344,
+              145.91285705566406,
+              146.5390167236328
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              164,
+              42
+            ],
+            "alpha_min": 44,
+            "alpha_max": 238,
+            "alpha_mean": 111.03295586527294,
+            "partial": 1.0,
+            "opaque": 0.0,
+            "rgb_mean": [
+              218.47923925667828,
+              239.88574332171893,
+              251.51204994192798
+            ]
+          }
+        },
+        {
+          "name": "body",
+          "material": "fooddisplayfreezercase_body_orange",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-green",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.5197609066963196,
+            0.010420531034469604
+          ],
+          "uv_max": [
+            0.7681606262922287,
+            0.5070660710334778
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 238.98960876464844,
+            "partial": 0.117645263671875,
+            "opaque": 0.882293701171875,
+            "rgb_mean": [
+              115.04672241210938,
+              137.0816650390625,
+              100.36479187011719
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              255,
+              255
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 239.3107727797001,
+            "partial": 0.1146328335255671,
+            "opaque": 0.8853056516724337,
+            "rgb_mean": [
+              113.2876585928489,
+              137.479108035371,
+              98.62173010380623
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "FoodTemple",
+      "packed": {
+        "size": [
+          1024,
+          512
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 94.82055473327637,
+        "partial": 0.06429672241210938,
+        "opaque": 0.3341255187988281,
+        "rgb_mean": [
+          59.19500732421875,
+          59.04929733276367,
+          42.7022819519043
+        ]
+      },
+      "groups": [
+        {
+          "name": "frame",
+          "material": "fooddisplayfreezercase_frame_orange",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-yellow",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.03459306061267853,
+            0.011087745428085327
+          ],
+          "uv_max": [
+            0.19103018939495087,
+            0.5072670578956604
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 34,
+            "alpha_max": 255,
+            "alpha_mean": 239.0778045654297,
+            "partial": 0.124481201171875,
+            "opaque": 0.875518798828125,
+            "rgb_mean": [
+              183.76454162597656,
+              156.79478454589844,
+              74.58694458007812
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              161,
+              255
+            ],
+            "alpha_min": 51,
+            "alpha_max": 255,
+            "alpha_mean": 236.7582998416758,
+            "partial": 0.14714407502131288,
+            "opaque": 0.8528559249786871,
+            "rgb_mean": [
+              157.82995981001096,
+              136.56119839240043,
+              87.5756424308854
+            ]
+          }
+        },
+        {
+          "name": "fooddisplayfreezercasealternateempty_glass",
+          "material": "fooddisplayfreezercasealternateempty_glass",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "forceIgnoreShapeBlend": "0",
+            "reflectivity": "0.54",
+            "stdMatAlphaBlendMode": "blend",
+            "stdMatAlphaMultiplier": "0.500000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-gray",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.54,0.54,0.54",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.2625806927680969,
+            0.008289486169815063
+          ],
+          "uv_max": [
+            0.4216565191745758,
+            0.0890360176563263
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 239.01710510253906,
+            "partial": 0.116973876953125,
+            "opaque": 0.882965087890625,
+            "rgb_mean": [
+              144.29014587402344,
+              145.91285705566406,
+              146.5390167236328
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              164,
+              42
+            ],
+            "alpha_min": 44,
+            "alpha_max": 238,
+            "alpha_mean": 111.03295586527294,
+            "partial": 1.0,
+            "opaque": 0.0,
+            "rgb_mean": [
+              218.47923925667828,
+              239.88574332171893,
+              251.51204994192798
+            ]
+          }
+        },
+        {
+          "name": "body",
+          "material": "fooddisplayfreezercase_body_orange",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "reflectivity": "0.5",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezercase-green",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "none",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.5,0.5,0.5",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.5197609066963196,
+            0.010420531034469604
+          ],
+          "uv_max": [
+            0.7681606262922287,
+            0.5070660710334778
+          ],
+          "source": {
+            "size": [
+              256,
+              256
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 238.98960876464844,
+            "partial": 0.117645263671875,
+            "opaque": 0.882293701171875,
+            "rgb_mean": [
+              115.04672241210938,
+              137.0816650390625,
+              100.36479187011719
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              255,
+              255
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 239.3107727797001,
+            "partial": 0.1146328335255671,
+            "opaque": 0.8853056516724337,
+            "rgb_mean": [
+              113.2876585928489,
+              137.479108035371,
+              98.62173010380623
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "PoleAir",
+      "packed": {
+        "size": [
+          1024,
+          1024
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 38.82231903076172,
+        "partial": 0.01151275634765625,
+        "opaque": 0.1466388702392578,
+        "rgb_mean": [
+          25.64643383026123,
+          26.118159294128418,
+          11.199319839477539
+        ]
+      },
+      "groups": [
+        {
+          "name": "fooddisplayfreezerbinempty_glass",
+          "material": "fooddisplayfreezerbinempty_glass",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "forceIgnoreShapeBlend": "0",
+            "reflectivity": "0.2",
+            "stdMatAlphaBlendMode": "blend",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezerbin-frame-tan",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.2,0.2,0.2",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.25,0.25,0.25",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.030146189033985138,
+            0.004971235990524292
+          ],
+          "uv_max": [
+            0.11917174607515335,
+            0.028495371341705322
+          ],
+          "source": {
+            "size": [
+              128,
+              512
+            ],
+            "alpha_min": 68,
+            "alpha_max": 255,
+            "alpha_mean": 248.2465362548828,
+            "partial": 0.05224609375,
+            "opaque": 0.94775390625,
+            "rgb_mean": [
+              79.00215148925781,
+              130.76805114746094,
+              69.78781127929688
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              93,
+              25
+            ],
+            "alpha_min": 68,
+            "alpha_max": 204,
+            "alpha_mean": 104.81204301075269,
+            "partial": 1.0,
+            "opaque": 0.0,
+            "rgb_mean": [
+              222.25118279569892,
+              224.86494623655915,
+              227.28817204301075
+            ]
+          }
+        },
+        {
+          "name": "fooddisplayfreezerbinempty_metal",
+          "material": "fooddisplayfreezerbinempty_metal",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "forceHighQualitySkinning": "0",
+            "forceIgnoreShapeBlend": "0",
+            "reflectivity": "0.1",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "1",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezerbinempty-metal-surface",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0.1,0.1,0.1",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatEnvCubeTextureName": "reflectionkitchenhighcontrast-envcube",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.31,0.31,0.31",
+            "stdMatSpecPower": "20",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.1379557983018458,
+            0.004447482526302338
+          ],
+          "uv_max": [
+            0.38571852445602417,
+            0.12488141655921936
+          ],
+          "source": {
+            "size": [
+              256,
+              128
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 153.28533935546875,
+            "partial": 0.13330078125,
+            "opaque": 0.53399658203125,
+            "rgb_mean": [
+              118.15621948242188,
+              115.6817626953125,
+              116.09848022460938
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              254,
+              124
+            ],
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "alpha_mean": 150.38982727965455,
+            "partial": 0.13868427736855474,
+            "opaque": 0.5191135382270764,
+            "rgb_mean": [
+              116.49164973329947,
+              114.21301117602235,
+              114.63081026162052
+            ]
+          }
+        },
+        {
+          "name": "frame",
+          "material": "fooddisplayfreezerbin_frame_orange",
+          "properties": {
+            "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+            "reflectivity": "0.57",
+            "stdMatAlphaBlendMode": "none",
+            "stdMatAlphaMultiplier": "1.000000",
+            "stdMatAlphaRefValue": "127",
+            "stdMatAlphaTestEnabled": "0",
+            "stdMatBaseTextureAddressingU": "tile",
+            "stdMatBaseTextureAddressingV": "tile",
+            "stdMatBaseTextureAlphaReplicate": "0",
+            "stdMatBaseTextureEnabled": "true",
+            "stdMatBaseTextureName": "fooddisplayfreezerbin-frame-orange",
+            "stdMatCullMode": "cullClockwise",
+            "stdMatDiffCoef": "0.8,0.8,0.8",
+            "stdMatEmissiveCoef": "0,0,0",
+            "stdMatEnvCubeBlurFactor": "0.000000",
+            "stdMatEnvCubeCoef": "0,0,0",
+            "stdMatEnvCubeLockedToCamera": "0",
+            "stdMatEnvCubeMode": "reflection",
+            "stdMatFillMode": "solid",
+            "stdMatLayer": "0",
+            "stdMatLightingEnabled": "1",
+            "stdMatMinLightRangeHint": "4",
+            "stdMatSpecCoef": "0.45,0.45,0.45",
+            "stdMatSpecPower": "25",
+            "stdMatTextureCoordAnimMode": "none",
+            "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+            "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+            "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+            "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimScaleStartEnd": "0.000000,1.000000",
+            "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+            "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+            "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+            "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+            "stdMatTextureCoordTileAnimSpeed": "0.000000",
+            "stdMatUntexturedDiffAlpha": "1"
+          },
+          "uv_min": [
+            0.3951038186205551,
+            0.006766766309738159
+          ],
+          "uv_max": [
+            0.518694706261158,
+            0.5024328529834747
+          ],
+          "source": {
+            "size": [
+              128,
+              512
+            ],
+            "alpha_min": 68,
+            "alpha_max": 255,
+            "alpha_mean": 248.2465362548828,
+            "partial": 0.05224609375,
+            "opaque": 0.94775390625,
+            "rgb_mean": [
+              243.05259704589844,
+              198.47918701171875,
+              41.17765808105469
+            ]
+          },
+          "packed_uv_rectangle": {
+            "size": [
+              128,
+              509
+            ],
+            "alpha_min": 68,
+            "alpha_max": 255,
+            "alpha_mean": 248.78049791257368,
+            "partial": 0.049269400785854615,
+            "opaque": 0.9507305992141454,
+            "rgb_mean": [
+              243.46727652259332,
+              200.75474275540276,
+              36.19571156679764
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "swatch_render_property_differences": [
+    {
+      "label": "Roedisplay",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "Roedisplay",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "Roedisplay",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayInside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_red",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "RoedisplayOutside",
+      "subset": "surface",
+      "old_material": "displaycaseshelvingflooroutsidecornereuro_surface_blue",
+      "new_material": "displaycaseshelvingflooroutsidecornereuro_surface_white",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.15,0.15,0.15",
+          "0.4,0.4,0.4"
+        ]
+      }
+    },
+    {
+      "label": "SquatPedestal",
+      "subset": "pedestal",
+      "old_material": "displaypedestalintl_pedestal_redgloss",
+      "new_material": "displaypedestalintl_pedestal_primaryyellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.5,0.5,0.5",
+          "0.41,0.39,0.31"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "subset": "colors",
+      "old_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "new_material": "displaypedestalshorteuro_colors_ep2darkgreen",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.24,0.24,0.24"
+        ],
+        "stdMatSpecPower": [
+          "1e+002",
+          "23"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.066,0.066,0.066",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "subset": "colors",
+      "old_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "new_material": "displaypedestalshorteuro_colors_ultramarine",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.27,0.27,0.27"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.066,0.066,0.066",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "QuickDisplay",
+      "subset": "colors",
+      "old_material": "displaypedestalshorteuro_colors_ep2darkred",
+      "new_material": "displaypedestalshorteuro_colors_white",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.26,0.26,0.26",
+          "0.21,0.21,0.21"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "subset": "surface",
+      "old_material": "displaycasecubestackable_surface_yellow",
+      "new_material": "displaycasecubestackable_surface_black",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.091,0.091,0.091"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ],
+        "stdMatEmissiveCoef": [
+          "0,0,0",
+          "0.16,0.16,0.16"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "subset": "surface",
+      "old_material": "displaycasecubestackable_surface_yellow",
+      "new_material": "displaycasecubestackable_surface_blue",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.01,0.019,0.05"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ],
+        "stdMatEmissiveCoef": [
+          "0,0,0",
+          "0.099,0.099,0.099"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "subset": "surface",
+      "old_material": "displaycasecubestackable_surface_yellow",
+      "new_material": "displaycasecubestackable_surface_red",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.066,0.004,0.004"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ]
+      }
+    },
+    {
+      "label": "StockStackCube",
+      "subset": "surface",
+      "old_material": "displaycasecubestackable_surface_yellow",
+      "new_material": "displaycasecubestackable_surface_white",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0,0,0",
+          "0.027,0.027,0.027"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "80"
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_greenad",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_materials",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_materialsad",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "GazeEase",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0.45,0.45,0.45"
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_greenad",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_materials",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_materialsad",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          null
+        ]
+      }
+    },
+    {
+      "label": "VeggiStuf",
+      "subset": "wood",
+      "old_material": "fooddisplayproduce_wood_yellowad",
+      "new_material": "fooddisplayproduce_wood_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.46,0.46,0.46",
+          "0.45,0.45,0.45"
+        ]
+      }
+    },
+    {
+      "label": "FoodShrine",
+      "subset": "frame",
+      "old_material": "fooddisplayfreezercase_frame_orange",
+      "new_material": "fooddisplayfreezercase_frame_chrome",
+      "differences": {
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.64,0.64,0.64"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatEnvCubeTextureName": [
+          null,
+          "reflectionkitchenhighcontrast-envcube"
+        ]
+      }
+    },
+    {
+      "label": "FoodTemple",
+      "subset": "frame",
+      "old_material": "fooddisplayfreezercase_frame_orange",
+      "new_material": "fooddisplayfreezercase_frame_chrome",
+      "differences": {
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.64,0.64,0.64"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatEnvCubeTextureName": [
+          null,
+          "reflectionkitchenhighcontrast-envcube"
+        ]
+      }
+    },
+    {
+      "label": "PoleAir",
+      "subset": "frame",
+      "old_material": "fooddisplayfreezerbin_frame_orange",
+      "new_material": "fooddisplayfreezerbin_frame_chrome",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.45,0.45,0.45",
+          "0,0,0"
+        ],
+        "stdMatSpecPower": [
+          "25",
+          null
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.2,0.2,0.2"
+        ],
+        "stdMatEnvCubeTextureName": [
+          null,
+          "reflectionkitchenhighcontrast-envcube"
+        ]
+      }
+    },
+    {
+      "label": "PoleAir",
+      "subset": "frame",
+      "old_material": "fooddisplayfreezerbin_frame_orange",
+      "new_material": "fooddisplayfreezerbin_frame_tan",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.45,0.45,0.45",
+          "0.49,0.49,0.49"
+        ],
+        "stdMatSpecPower": [
+          "25",
+          "19"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_black_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_blue_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_green_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_greenspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_redspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounter",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_wood_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_black_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_blue_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_green_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_greenspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_redspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterTop",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_wood_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_black_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_blue_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_green_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_greenspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_redspeckle_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "ClubCounterCorner",
+      "subset": "countertop",
+      "old_material": "counterclub_countertop_concrete_clean",
+      "new_material": "counterclub_countertop_wood_clean",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.083,0.083,0.083",
+          "0.14,0.14,0.14"
+        ],
+        "stdMatSpecPower": [
+          "10",
+          "8.5"
+        ],
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatCullMode": [
+          null,
+          "cullClockwise"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounter",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_green",
+      "new_material": "countercommercialloft_counterfinish_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounter",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_green",
+      "new_material": "countercommercialloft_counterfinish_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterTop",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_green",
+      "new_material": "countercommercialloft_counterfinish_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterTop",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_green",
+      "new_material": "countercommercialloft_counterfinish_yellow",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.8,0.8,0.8",
+          "0.14,0.14,0.14"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterCorner",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_yellow",
+      "new_material": "countercommercialloft_counterfinish_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.14,0.14,0.14",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "LoftCounterCorner",
+      "subset": "counterfinish",
+      "old_material": "countercommercialloft_counterfinish_yellow",
+      "new_material": "countercommercialloft_counterfinish_green",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.14,0.14,0.14",
+          "0.8,0.8,0.8"
+        ]
+      }
+    },
+    {
+      "label": "TicketMachine",
+      "subset": "surfacemetal",
+      "old_material": "bandatron_surfacemetal_charcoal",
+      "new_material": "bandatron_surfacemetal_brass",
+      "differences": {
+        "stdMatSpecCoef": [
+          "0.5,0.5,0.5",
+          "0.89,0.81,0.48"
+        ],
+        "stdMatSpecPower": [
+          "20",
+          "12"
+        ],
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.12,0.12,0.12"
+        ],
+        "stdMatEnvCubeTextureName": [
+          null,
+          "reflectionkitchenhighcontrast-envcube"
+        ]
+      }
+    },
+    {
+      "label": "TicketMachine",
+      "subset": "surfacemetal",
+      "old_material": "bandatron_surfacemetal_charcoal",
+      "new_material": "bandatron_surfacemetal_chrome",
+      "differences": {
+        "stdMatEnvCubeCoef": [
+          "0,0,0",
+          "0.2,0.2,0.2"
+        ],
+        "stdMatEnvCubeTextureName": [
+          null,
+          "reflectionkitchenhighcontrast-envcube"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate1",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state1",
+      "new_material": "bandatron_screen_off",
+      "differences": {
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate1",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state1",
+      "new_material": "bandatron_screen_state3",
+      "differences": {
+        "stdMatEnvCubeMode": [
+          "reflection",
+          "none"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate2",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state2",
+      "new_material": "bandatron_screen_off",
+      "differences": {
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate2",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state2",
+      "new_material": "bandatron_screen_state3",
+      "differences": {
+        "stdMatEnvCubeMode": [
+          "reflection",
+          "none"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state3",
+      "new_material": "bandatron_screen_off",
+      "differences": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ],
+        "stdMatEmissiveCoef": [
+          "0.46,0.76,0.93",
+          "0,0,0"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state3",
+      "new_material": "bandatron_screen_state1",
+      "differences": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    },
+    {
+      "label": "TicketScreenstate3",
+      "subset": "screen",
+      "old_material": "bandatron_screen_state3",
+      "new_material": "bandatron_screen_state2",
+      "differences": {
+        "stdMatEnvCubeMode": [
+          "none",
+          "reflection"
+        ]
+      }
+    }
+  ]
+}

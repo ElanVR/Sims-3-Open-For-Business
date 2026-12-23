@@ -1,0 +1,246 @@
+{
+  "version": "0.36.10",
+  "purpose": "Remove long-way-around hand/forearm spins (podium menu, upscale serve, cook v3); chef simmer standing upright with the same hands and feet.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2717000492195801367,
+      "name": "a_elanvrOFB_industrialStove_cook_version3_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version3_x.clip",
+      "sha256": "27320877f34c12a1ee9b7de11f4fce1531455cb2b8eb9824d14b0f844d20706d",
+      "replaces_sha256": "a5893c393d6a0d9efc9057f1129d5f2e8b09fb8a206840aef24154403575160c",
+      "spins_removed": [
+        {
+          "bone": "b__L_Forearm__",
+          "first": 162,
+          "last": 178,
+          "path_deg": 310,
+          "direct_deg": 43
+        },
+        {
+          "bone": "b__L_Hand__",
+          "first": 162,
+          "last": 178,
+          "path_deg": 315,
+          "direct_deg": 46
+        }
+      ],
+      "verify": {
+        "name": "a_elanvrOFB_industrialStove_cook_version3_x",
+        "hand_pos_max_delta_mm": {
+          "L": 17.5,
+          "R": 0.2
+        },
+        "wrist_p95_0369": 172,
+        "wrist_p95_0370": 172,
+        "wrist_p95_legacy": 169,
+        "legacy": "resources\\generated\\restaurant\\restaurant_completion\\a_elanvrOFB_industrialStove_cook_version3_x.clip"
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "3e5b43ec4f0c6ed01dc171ed9d558a5c442a06d0421a6a01ff718f72d3d9a4d4",
+      "replaces_sha256": "4e7c8570d46b9662a45a920887814f48e1d2eab482fb2880cf53bb99e817ded1",
+      "spins_removed": [
+        {
+          "bone": "b__R_Hand__",
+          "first": 17,
+          "last": 27,
+          "path_deg": 290,
+          "direct_deg": 72
+        }
+      ],
+      "verify": {
+        "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+        "hand_pos_max_delta_mm": {
+          "L": 0.1,
+          "R": 0.1
+        },
+        "wrist_p95_0369": 74,
+        "wrist_p95_0370": 69,
+        "wrist_p95_legacy": 75,
+        "legacy": "resources\\generated\\restaurant\\restaurant_reception\\a_elanvrOFB_podium_browse_menu_general_begin_x.clip"
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6705398352342618508,
+      "name": "a_elanvrOFB_servingTray_serveFood_upScale_x",
+      "file": "a_elanvrOFB_servingTray_serveFood_upScale_x.clip",
+      "sha256": "02988705ee3b6c5464af2c51bb09c39e4a67182e191126b2cc59399a43b6be01",
+      "replaces_sha256": "3c04d43100bfd84d9c507f9ebd547315c4a29617ff88baea6034cf9474a6d5da",
+      "spins_removed": [
+        {
+          "bone": "b__L_Hand__",
+          "first": 90,
+          "last": 106,
+          "path_deg": 313,
+          "direct_deg": 65
+        }
+      ],
+      "verify": {
+        "name": "a_elanvrOFB_servingTray_serveFood_upScale_x",
+        "hand_pos_max_delta_mm": {
+          "L": 0.1,
+          "R": 0.2
+        },
+        "wrist_p95_0369": 141,
+        "wrist_p95_0370": 141,
+        "wrist_p95_legacy": 141,
+        "legacy": "resources\\generated\\restaurant\\restaurant_completion\\a_elanvrOFB_servingTray_serveFood_upScale_x.clip"
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "b59dc48eea6d6a55f89f19abd1015dd04415d30dacbd6b0509f5d34369d41b5a",
+      "replaces_sha256": "7f4551c18e53adb4c8512ca8539b85012386bad088e0eac58770d4df1dc1dbf4",
+      "spins_removed": [
+        {
+          "bone": "b__R_Hand__",
+          "first": 17,
+          "last": 27,
+          "path_deg": 289,
+          "direct_deg": 72
+        }
+      ],
+      "verify": {
+        "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+        "hand_pos_max_delta_mm": {
+          "L": 0.1,
+          "R": 0.1
+        },
+        "wrist_p95_0369": 73,
+        "wrist_p95_0370": 69,
+        "wrist_p95_legacy": 75,
+        "legacy": "resources\\generated\\restaurant\\restaurant_reception\\c_elanvrOFB_podium_browse_menu_general_begin_x.clip"
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3241599439570331099,
+      "name": "a_elanvrOFB_stove_simmer_loopSeason_x",
+      "file": "a_elanvrOFB_stove_simmer_loopSeason_x.clip",
+      "sha256": "fc76039d6d0fd8cab46b8c16ee90231fe6260f5935737fff8786220d60fe6d2e",
+      "replaces_sha256": "ff649b8a1cce260ea85380107ca50add54e2ad5d8f0eb9e5536a4b3a4dbc58e6",
+      "straighten": {
+        "name": "a_elanvrOFB_stove_simmer_loopSeason_x",
+        "sha256": "fc76039d6d0fd8cab46b8c16ee90231fe6260f5935737fff8786220d60fe6d2e",
+        "raise_cm": [
+          2.9,
+          3.7
+        ],
+        "ik_error_max_mm": 0.0,
+        "worst": [
+          "b__L_Foot__",
+          4
+        ]
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7283375862333120664,
+      "name": "a_elanvrOFB_stove_simmer_loopStir_x",
+      "file": "a_elanvrOFB_stove_simmer_loopStir_x.clip",
+      "sha256": "6e4873a83f130aefbe556aa06938c75e2861767201dd25918f6cecff29877b78",
+      "replaces_sha256": "f8070892ad703f581a05506170a76834d110bb5bbc82f3139726d223d76b9d47",
+      "straighten": {
+        "name": "a_elanvrOFB_stove_simmer_loopStir_x",
+        "sha256": "6e4873a83f130aefbe556aa06938c75e2861767201dd25918f6cecff29877b78",
+        "raise_cm": [
+          2.9,
+          3.5
+        ],
+        "ik_error_max_mm": 0.0,
+        "worst": [
+          "b__R_Foot__",
+          64
+        ]
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8402003623527560751,
+      "name": "a_elanvrOFB_stove_simmer_loopTaste_x",
+      "file": "a_elanvrOFB_stove_simmer_loopTaste_x.clip",
+      "sha256": "5a63d120588032f5a07213ba16c98aecf50c8b37b83236ede05970e5f9566812",
+      "replaces_sha256": "9f1ed383220d90ae829001951be3b74e966550af80ab7e9ceab689463642ab9f",
+      "straighten": {
+        "name": "a_elanvrOFB_stove_simmer_loopTaste_x",
+        "sha256": "5a63d120588032f5a07213ba16c98aecf50c8b37b83236ede05970e5f9566812",
+        "raise_cm": [
+          3.1,
+          6.4
+        ],
+        "ik_error_max_mm": 0.0,
+        "worst": [
+          "b__L_Foot__",
+          13
+        ]
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7471245604198527336,
+      "name": "a_elanvrOFB_stove_simmer_start_x",
+      "file": "a_elanvrOFB_stove_simmer_start_x.clip",
+      "sha256": "5cb7b27e821a37fc3d94e9a4ee8c7dfb68bdfb2f60d91d8e26ee5c86d81b8dd0",
+      "replaces_sha256": "ca93b07a7bb77de63bbf6b39b3c40bee47440e76cccef03a634680208d3f26e0",
+      "straighten": {
+        "name": "a_elanvrOFB_stove_simmer_start_x",
+        "sha256": "5cb7b27e821a37fc3d94e9a4ee8c7dfb68bdfb2f60d91d8e26ee5c86d81b8dd0",
+        "raise_cm": [
+          3.1,
+          4.1
+        ],
+        "ik_error_max_mm": 27.07,
+        "worst": [
+          "b__L_Hand__",
+          1
+        ]
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2439480927274776326,
+      "name": "a_elanvrOFB_stove_simmer_stop_x",
+      "file": "a_elanvrOFB_stove_simmer_stop_x.clip",
+      "sha256": "665daaa5a479725d24e63e488adff0746ab63feda927f88069d6ebcb1d6bb831",
+      "replaces_sha256": "bb5ae2d5afcc9731b7557806c432f6acb7211115a756128a10bd57e8767d686e",
+      "straighten": {
+        "name": "a_elanvrOFB_stove_simmer_stop_x",
+        "sha256": "665daaa5a479725d24e63e488adff0746ab63feda927f88069d6ebcb1d6bb831",
+        "raise_cm": [
+          2.9,
+          4.2
+        ],
+        "ik_error_max_mm": 26.95,
+        "worst": [
+          "b__L_Hand__",
+          35
+        ]
+      }
+    }
+  ],
+  "builder": [
+    "tools/fix_rotation_spins_0370.py",
+    "tools/reconvert_restaurant_scenes_0367.py",
+    "tools/restore_hand_orientation_0369.py",
+    "tools/straighten_simmer_legs_0370.py"
+  ],
+  "in_game_tested": false
+}

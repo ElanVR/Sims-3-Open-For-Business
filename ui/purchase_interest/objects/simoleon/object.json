@@ -1,0 +1,67 @@
+{
+  "label": "Glyph",
+  "folder": "ui/purchase_interest/objects/simoleon",
+  "business": "purchase_interest",
+  "script_class": null,
+  "scripts": [
+    "ui/purchase_interest/scripts/CustomerIndicators.cs",
+    "ui/purchase_interest/scripts/PurchaseInterestMeter.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:5A504547FE42ECF6",
+      "category": "models/render",
+      "sha256": "f7b392531dbc31bb81a922b986baf3b4d1b01ec309b11077e657d69b21443d0f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Glyph_5A504547FE42ECF6.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:5A504547FE42ECF6",
+      "category": "models/render",
+      "sha256": "bec85c53a50ef4ec216dabcf9bad975203436dc1aca4ae0fdbfba26600bf7e08",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Glyph_5A504547FE42ECF6.mlod"
+    },
+    {
+      "tgi": "02D5DF13:00000000:0B868DD81B05DCF3",
+      "category": "animations/graphs",
+      "sha256": "f4b4330555dec4d0dabbabde9589d4528acedad655e58f2dee71af6c167e632b",
+      "package_source": "resources/generated/shared/customer_indicator/GlyphSpin.jazz"
+    },
+    {
+      "tgi": "02DC343F:00000000:3A10618124810BBE",
+      "category": "catalog/bindings",
+      "sha256": "fd335c871706b0108e05d2244f271053e55583d1f56748de435ae14617c5ef2b",
+      "package_source": "resources/generated/shared/customer_indicator/Glyph.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:3A10618124810BB1",
+      "category": "catalog/definitions",
+      "sha256": "ba5bc034a28d568cd0d61df6c66a8e2af20015c7605fb1b605872228242dac44",
+      "package_source": "resources/generated/shared/customer_indicator/Glyph.objd"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:55AE46DEB3C7082B",
+      "category": "animations/clips",
+      "sha256": "c515cb0c379841f37c9348cc86c70718bbb5f00115a433fbcf920ad58cae46f7",
+      "package_source": "resources/generated/shared/customer_indicator/GlyphSpin.clip"
+    },
+    {
+      "tgi": "736884F1:18000001:5A504547FE42ECF6",
+      "category": "models/references",
+      "sha256": "975a2c0486ef3aa7c5c9d5a14b78738802543b62b031be96bd9168655acdb5bc",
+      "package_source": "resources/generated/shared/customer_indicator/Glyph.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:5A504547FE42ECF6",
+      "category": "models/rig",
+      "sha256": "75ef592183799e448f6b23d407ebd036ccc5e8fc1b0b03b67858877b85dcd154",
+      "package_source": "resources/generated/shared/customer_indicator/Glyph.rig"
+    },
+    {
+      "tgi": "F3A38370:00000000:9B6859F498390FFB",
+      "category": "catalog/metadata",
+      "sha256": "ec78f43c679dc5653c8092dd4ce7602ed931f733a2b390c44b26f90648786cff",
+      "package_source": "resources/generated/shared/customer_indicator/Glyph.ngmp"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/customer_indicator"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:B0B72711233F2B0C",
+      "file": "assets/VeggiStuf.modl",
+      "sha256": "7b9fc3efa2aef2af4240ef430fb7d49a4655c29073b0484ff9a90e7abfb3de61"
+    },
+    {
+      "tgi": "01D10F34:18000000:B0B72711233F2B0C",
+      "file": "assets/VeggiStuf.mlod",
+      "sha256": "4b55d976192ff28fd3c9d87d67d3c4bcbdbe02efd0560756dd8e8391a2affaca"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

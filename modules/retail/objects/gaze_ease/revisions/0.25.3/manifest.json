@@ -1,0 +1,17 @@
+{
+  "version": "0.25.3",
+  "role": "motion_and_bulbs",
+  "inherits": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/gaze_ease/revisions/0.25.2",
+    "manifest": "modules/retail/objects/gaze_ease/revisions/0.25.2/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "6B20C4F3:00000000:34F6236F93B8253D",
+      "file": "assets/a2o-foodDisplayLow-get_6B20C4F3_00000000_34F6236F93B8253D.clip",
+      "sha256": "064a2ce444f4393709a2f8e9f56ea17de586c815dec676c9a4939aced8373ed6"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign.modl",
+      "sha256": "d2082cfee05cadceff1f570af0847f703a420252bb39bb3796e769517d49d5d1"
+    },
+    {
+      "tgi": "01D10F34:18000000:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign.mlod",
+      "sha256": "e0277c0a560c85a3d94ff68e459aa39f7730998d2be835f69f9b50a3baf26f04"
+    },
+    {
+      "tgi": "0333406C:00000000:B3C46F22AD726566",
+      "file": "assets/SynapseSign.xml",
+      "sha256": "0247ca65a64de5edd201954bbc2b8ac2205173f275b75418a28ac2ddcf114eec"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

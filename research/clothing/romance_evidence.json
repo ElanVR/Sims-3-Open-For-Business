@@ -1,0 +1,23 @@
+{
+  "source": "42484156:7F48AF7A:0000000000002007",
+  "sha256": "5916f826914effb7e2b8ff4d3e7d89ceb696c8b25a05e59d18b063dc9fb3a4ba",
+  "node_count": 15,
+  "relationship_labels": [
+    "STR",
+    "UI Flags/Ownership Value",
+    "LTR"
+  ],
+  "source_relationship_labels_tgi": "53545223:7FD46CD0:0000000000000102",
+  "oracle_rows": 1536,
+  "unreachable_random_nodes": [
+    2,
+    3
+  ],
+  "tfb": {
+    "source": "42484156:7F48AF7A:000000000000200B",
+    "node": 1,
+    "operand": "030b001000001a07010a000001000000",
+    "caller_constant": "BCON concrete booth 1002 index7",
+    "value50": true
+  }
+}

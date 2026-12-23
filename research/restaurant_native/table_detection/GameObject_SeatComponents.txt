@@ -1,0 +1,49 @@
+public bool IsSittable => GetComponent<SittableComponent>() != null;
+
+	public SittableComponent Sittable => GetComponent<SittableComponent>();
+
+	public PetSurfaceComponent PetSurfaceComponent => GetComponent<PetSurfaceComponent>();
+
+	public bool IsItem => ItemComp != null;
+
+	public ItemComponent ItemComp
+	{
+		get
+		{
+			ItemComponent component = GetComponent<ItemComponent>();
+			if (component == null)
+			{
+				component = GetComponent<IngredientItemComponent>();
+			}
+			return component;
+		}
+	}
+
+	public bool HasInventory => GetComponent<InventoryComponent>() != null;
+
+	public virtual InventoryComponent InventoryComp => GetComponent<InventoryComponent>();
+
+	public Inventory Inventory => InventoryComp?.Inventory;
+
+	public RoutingComponent RoutingComponent => GetComponent<RoutingComponent>();
+
+	public OverlayComponent OverlayComponent => GetComponent<OverlayComponent>();
+
+	public NameComponent NameComponent => GetComponent<NameComponent>();
+
+	public PlantableComponent Plantable => GetComponent<PlantableComponent>();
+
+	public FertilizerComponent FertilizerComp => GetComponent<FertilizerComponent>();
+
+	public PartComponent PartComponent
+	{
+		get
+		{
+			PartComponent component = GetComponent<PartComponent>();
+			if (component == null)
+			{
+				component = GetComponent<SittableComponent>();
+			}
+			return component;
+		}
+	}

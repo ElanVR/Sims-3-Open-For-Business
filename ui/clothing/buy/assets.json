@@ -1,0 +1,665 @@
+{
+  "component": "clothing/buy",
+  "assets": [
+    {
+      "path": "ui/clothing/buy/textures/a9b30245_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30245_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "41e3626803c2ec77f0fc9bdb6c50be4b993566e7ecea283dc0da2110cacbbddd",
+      "tgi": "2F7D0004:00000000:02C9D65C722A5FF4",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30245_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30245_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "b083215aeb9da9320a3898b8c516b57d61f9b8bb7e1aff0e3174c1b14fb7696c",
+      "tgi": "2F7D0004:00000000:02C9D65C722A5FF5",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30245_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30245_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "86cc1d823bc6d2c484ffcebc8ac4c6965b2abb9f9ba7218bdbf6dd50498faf1a",
+      "tgi": "2F7D0004:00000000:02C9D65C722A5FF6",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30245_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30245_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "4c6f7f24eac3b4bd14054192bd1bae4c19df8ce00aa57fef8274ef0d7f2d999a",
+      "tgi": "2F7D0004:00000000:02C9D65C722A5FF7",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30220_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30220_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "9b2fd963e11f0179ec6166f7ce8e6156901bd82e8c0f1f613aade8ea4268dd85",
+      "tgi": "2F7D0004:00000000:0AB3936A798FC0CC",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30220_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30220_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "95e3e51a6e3c33c76f12af046d4e8a6f354443185bc26bb684e2f4e64982a161",
+      "tgi": "2F7D0004:00000000:0AB3936A798FC0CD",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30220_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30220_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "f24cc1d70ca0c3119806f8fb1ce53ea230355655666bd493d568910e418aed59",
+      "tgi": "2F7D0004:00000000:0AB3936A798FC0CE",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30220_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30220_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "00fb69adf3f49bfafb66659fe0523b2f98b595835c4ea4773ac615121f5fc218",
+      "tgi": "2F7D0004:00000000:0AB3936A798FC0CF",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30255_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30255_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "f86f1a9e88d59653cfafd523a32ada31aac6002198d65884d1ec85825a412692",
+      "tgi": "2F7D0004:00000000:1F2C264C94C7F6C8",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30255_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30255_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "c416da1e8efc79f0cf737a2e465be3ff0271969e4fb46a8334adf8f8cd6f08f4",
+      "tgi": "2F7D0004:00000000:1F2C264C94C7F6C9",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30255_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30255_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "da073c92cf0910d222948c8c94b01f2bfca4057e5d396442c0a7fde5cbb8c108",
+      "tgi": "2F7D0004:00000000:1F2C264C94C7F6CA",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30255_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30255_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "14892a8a1bf54d52040ae154dac28aaf40b10f5356da385ac392b99abb2d82c2",
+      "tgi": "2F7D0004:00000000:1F2C264C94C7F6CB",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30270_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30270_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "60c84181f902595218e2481744abd164c9e814afde7e87ed4acda0a36bce94fb",
+      "tgi": "2F7D0004:00000000:227D546A50B2C898",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30270_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30270_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "7029c8cc364ff7f44d340d9202b92ba7da3f8894ca05688678d2a8eb9c6e26b7",
+      "tgi": "2F7D0004:00000000:227D546A50B2C899",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30270_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30270_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "0195b4e30fe3dac1c9539c5a7de736ecad2f6ec57e57d613ca00d7a25f5d9ff5",
+      "tgi": "2F7D0004:00000000:227D546A50B2C89A",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30270_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30270_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "c4387cfedfe0fdd02e78385ff45340cf4ff1657931ac2f5d02c17c141bf42524",
+      "tgi": "2F7D0004:00000000:227D546A50B2C89B",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30215.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30215.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "1ed3a1878d5b7169dd36c4588be2f0d6bde34388b6bdd39328b11171c8000deb",
+      "tgi": "2F7D0004:00000000:3A1749F25AC32B9B",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30200.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30200.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "000f0965d9853cfe6706a0679e673066dbb9c91f9ad8108a0f04c66a093925f9",
+      "tgi": "2F7D0004:00000000:3A174AF25AC32D51",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30225_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30225_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "06f0a8eaf9c48a532e1c3d8ca4aaca7ae778587d82f03a5fd131580db3435aa0",
+      "tgi": "2F7D0004:00000000:54B17C88ADC2A230",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30225_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30225_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "4a3baa62692c5a60a320eb98b41ddff827f9b5a3922d4937ff92cf717ab20304",
+      "tgi": "2F7D0004:00000000:54B17C88ADC2A231",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30225_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30225_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "3e4fd4ab65f0c2d5953588f0cc85229baa15b792dc6993caf645db7399044263",
+      "tgi": "2F7D0004:00000000:54B17C88ADC2A232",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30225_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30225_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "1b5b65932f81c22548db94c90c63d44a7b4b45430531b594581c86feb8ecc3af",
+      "tgi": "2F7D0004:00000000:54B17C88ADC2A233",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30230_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30230_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "41f3e9909c32ac807824c25dc78920b04e4f8a52c14ebc797bae4b1dec800f20",
+      "tgi": "2F7D0004:00000000:5667D3991850BE94",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30230_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30230_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "26136bc5cbf369e068f143466b09c67f9996ad162fe71ab29c0d1084198d35da",
+      "tgi": "2F7D0004:00000000:5667D3991850BE95",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30230_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30230_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "d837f03df32286d4ef1d4e36821c23d81a4f51eeab95c10104a3816e39c94547",
+      "tgi": "2F7D0004:00000000:5667D3991850BE96",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30230_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30230_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "f3c3832990b64bb9b76d26d9eee7a36b2db47ade299478e1157b3187f57f9e3a",
+      "tgi": "2F7D0004:00000000:5667D3991850BE97",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30260_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30260_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "c1137b71d94440b433e6144d492b03b4124d4b724d6d54d427de53fc814cc8de",
+      "tgi": "2F7D0004:00000000:5915E8589D7D4B70",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30260_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30260_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "af7fe2a966df367bb4582ec01a2c2f76c44cb6fa7db31f4766919231c7d0ccc7",
+      "tgi": "2F7D0004:00000000:5915E8589D7D4B71",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30260_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30260_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "762525c134314244e48c07a4363fdeee8073a8e51bbf3db12b7e0973c810d770",
+      "tgi": "2F7D0004:00000000:5915E8589D7D4B72",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30260_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30260_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "998643bae7cd4d6d4b6005b8192aa2620f6b75a32aafe481610eeb47250a37af",
+      "tgi": "2F7D0004:00000000:5915E8589D7D4B73",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/abba6015.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\abba6015.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "377961db35271ae4b70146efa8fbe8d00c0a146483df9739e33a5373490ecb5c",
+      "tgi": "2F7D0004:00000000:5FA06CFD5F9BAD92",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30250_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30250_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "92ea78c2186d6dc47d4e85ed93f7b1ed51232dcc37d4a8dd32f64c921a298d4e",
+      "tgi": "2F7D0004:00000000:6D949D7BC831A114",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30250_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30250_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "c513695cc451178afd2b100d7ee6baf55e9a9891194f703c7fceaa943e10f9f8",
+      "tgi": "2F7D0004:00000000:6D949D7BC831A115",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30250_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30250_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "8a42352e1eb85ba7ee1001acbd256a21d19600119579b97932cb1adcbccad875",
+      "tgi": "2F7D0004:00000000:6D949D7BC831A116",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30250_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30250_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "473b42e332e5a41d607e968d827e2fac0a003c99e8584b3fe5e3779c8aeb5baa",
+      "tgi": "2F7D0004:00000000:6D949D7BC831A117",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/8e900035.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\8e900035.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "543303a42cbb854639605d4ead77fe42697cc4ac6a1f6123b565c93cf824aa35",
+      "tgi": "2F7D0004:00000000:A238C0F0063219FE",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/8e900040.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\8e900040.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "4ceaad3a06045af906b514cdc5e9f99bea5de6fc72aaafee58f6d41de41996b2",
+      "tgi": "2F7D0004:00000000:A238C5F00632227A",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30265_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30265_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "427e9f44c268e6379b7b2b46afdde9a8d90cfa400f74a6de4564425ea1bab374",
+      "tgi": "2F7D0004:00000000:A5FA209296E550BC",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30265_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30265_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "4d8d5e66b88609f88baf211d41ed9b97f04cd106a1dfa8f700f2e05baa982e78",
+      "tgi": "2F7D0004:00000000:A5FA209296E550BD",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30265_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30265_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "1ec16f4896279d442014bf1421f918898841fb8ed9c6877995676ec851d8347b",
+      "tgi": "2F7D0004:00000000:A5FA209296E550BE",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30265_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30265_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "f2ef006f907b3f77cb547ed620a041a31adf03f34b341a545b6b0e11990dc0d5",
+      "tgi": "2F7D0004:00000000:A5FA209296E550BF",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30240_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30240_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "55a4b1fc2deae75572e7653cd36d97e475a02889e7c9a50dbc856117d53f3026",
+      "tgi": "2F7D0004:00000000:DC5DF3E6A0EF331C",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30240_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30240_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "f5792937ee108c2b5dcb5b9e4a90b33ccae398d0a26c0f015f30d860b05b4146",
+      "tgi": "2F7D0004:00000000:DC5DF3E6A0EF331D",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30240_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30240_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "47c2b996ec0a858ee86752752e800f2d9daf492282dd66ae609d70b6963c4ceb",
+      "tgi": "2F7D0004:00000000:DC5DF3E6A0EF331E",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30240_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30240_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "5b2165fbdb585a69f245452ebc796aa3e4b40743e7450603b8edf1dc5a1cf75b",
+      "tgi": "2F7D0004:00000000:DC5DF3E6A0EF331F",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30235_state1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30235_state1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "9c2237c2d782c462200ff8d02179190b4fc9b7f16f0a817b0e77cd792158e5ea",
+      "tgi": "2F7D0004:00000000:DEDF1BA0967FF53C",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30235_state0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30235_state0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "064c5e2235cd82fca27b946b58e26cae46fc970245c12cd8fee36788d46b4218",
+      "tgi": "2F7D0004:00000000:DEDF1BA0967FF53D",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30235_state3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30235_state3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "cb8d198da04122a9db5d94399aa538be49bf56d7ea9c0f5cf8e77caac7965c26",
+      "tgi": "2F7D0004:00000000:DEDF1BA0967FF53E",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/textures/a9b30235_state2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30235_state2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "e1cb80ed4b41ec54ddf9cf851d51715ed77908cff512a399486a85a8785aec02",
+      "tgi": "2F7D0004:00000000:DEDF1BA0967FF53F",
+      "evidence": [
+        "layout:ClothingBuy"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/layouts/packaged/Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_5\\Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "bc18775e8cc54335394a2470b366d7020ec3a6f20af91d4cac42cb173779f1a1",
+      "tgi": "025C95B6:00000000:56525849922CA1E8",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/clothing/buy/layouts/source/Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "clothing/buy"
+      ],
+      "sha256": "bc18775e8cc54335394a2470b366d7020ec3a6f20af91d4cac42cb173779f1a1",
+      "legacy": "assets/Elanvr.OpenForBusiness.ClothingBuy.xml"
+    }
+  ]
+}

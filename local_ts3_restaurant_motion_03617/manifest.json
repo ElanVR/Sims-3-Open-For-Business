@@ -1,0 +1,484 @@
+{
+  "version": "0.36.17",
+  "purpose": "Restaurant customer body clips (podium menu, seated menu, water glass; adult/child, table/bar): elbows swivelled out of the torso (native TS3 body meshes), forearm hinges, legs and twist helpers as 0.36.16.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "1e1c468480a61ffe96a8eecf11646022a488593c0e38cc2d0fe96a28cf8675f6",
+      "replaces_sha256": "c632142ee23d7079e254d4fe2ffa0c8831d9e1c665e5e805c8fe986f69ea4fb2",
+      "frames": 41,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 64.5,
+          "upper_max": 66.4
+        },
+        "R": {
+          "hand_max": 48.5,
+          "upper_max": 65.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 39.123
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 48.483
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 93.49082069944612,
+          "depth_after_mm": 2.919045774356971,
+          "psi_max": 133.86704598261957,
+          "pole_out_before": -0.9131930499184777,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 93.43136009967023,
+          "depth_after_mm": 13.075976253227317,
+          "psi_max": 132.40283997227573,
+          "pole_out_before": -0.9657755704792756,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7074825748757682966,
+      "name": "a_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "3b03ec2e9f6b2bf4540571d19861003259d94433a3010b0a7890e97461e1f89a",
+      "replaces_sha256": "c59b2729d3c18c99debb160ffec58dae63dedacf1ef00a4b992eaad889f01dbc",
+      "frames": 49,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 63.3,
+          "upper_max": 66.5
+        },
+        "R": {
+          "hand_max": 50.8,
+          "upper_max": 67.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 38.962
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 54.835
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 95.77605763599625,
+          "depth_after_mm": 2.32259005842809,
+          "psi_max": 132.61117044027628,
+          "pole_out_before": -0.8899111813378642,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 93.40645214620726,
+          "depth_after_mm": 2.905385960791665,
+          "psi_max": 142.48313354889527,
+          "pole_out_before": -0.9891387707833504,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4790243768497469643,
+      "name": "a_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "4f442db8e9936913e5f141b03f0e86312045e159a79df60a64f10a3e5b53b991",
+      "replaces_sha256": "043ec00df70be40563090c421b4ec23548a30621ff003f8185a66f0dafc8619c",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 64.8,
+          "upper_max": 7.0
+        },
+        "R": {
+          "hand_max": 42.6,
+          "upper_max": 2.4
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 6.384
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 2.488
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 68.31991835975349,
+          "depth_after_mm": 2.597746610119691,
+          "psi_max": 58.91012978001304,
+          "pole_out_before": -0.3140567895235797,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 81.98938426561678,
+          "depth_after_mm": 0.5269166253079448,
+          "psi_max": 51.12036194770143,
+          "pole_out_before": -0.24525550438313456,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "e0ae4dfda679c8b6b637ed52f7b516f16962c93cd37edabd8932aacf839a44af",
+      "replaces_sha256": "8cb4d3d7d3a8c98c071060a7407eaf7293bb25c4cb76c9d31d7a2c8f05652e87",
+      "frames": 41,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 67.3,
+          "upper_max": 24.3
+        },
+        "R": {
+          "hand_max": 34.1,
+          "upper_max": 36.5
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 39.046
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 48.624
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 46.59995009362479,
+          "depth_after_mm": 0.0,
+          "psi_max": 91.20291501781273,
+          "pole_out_before": -0.9133734921154412,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 85.84233912513757,
+          "depth_after_mm": 2.762608378702228,
+          "psi_max": 102.47139500302666,
+          "pole_out_before": -0.9658940248675343,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16226140191574530838,
+      "name": "c_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "cc2d07d7e2b5fe6acda32ba90da718b0c4eec63097ad30c9a3f0b7132983c84b",
+      "replaces_sha256": "d9acc65c95f362092ea3883e60d1a117a08f6c94aa83ac906b5116a179397fe6",
+      "frames": 49,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 66.1,
+          "upper_max": 22.8
+        },
+        "R": {
+          "hand_max": 30.4,
+          "upper_max": 36.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 38.963
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 55.042
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 49.15316700274794,
+          "depth_after_mm": 0.0,
+          "psi_max": 87.36842352229293,
+          "pole_out_before": -0.8901784787962249,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 92.75762256211925,
+          "depth_after_mm": 2.6451106276003884,
+          "psi_max": 110.24746884665883,
+          "pole_out_before": -0.9890643719382421,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13941558211314317515,
+      "name": "c_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "fcc1afcf25c4dc525ccef3a4f6d5842bba2691231ee1ffee09834f015df1c108",
+      "replaces_sha256": "131ae799a1b8fe99ee10d96ca917e65c765806102f8abdc04c7ee0a0868c9a0b",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 78.6,
+          "upper_max": 9.7
+        },
+        "R": {
+          "hand_max": 32.3,
+          "upper_max": 7.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 6.582
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 2.475
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 2.5045775434700546,
+          "depth_after_mm": 0.0,
+          "psi_max": 47.472112509668946,
+          "pole_out_before": -0.3165273883332655,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 0.0,
+          "depth_after_mm": 0.0,
+          "psi_max": 42.287066885219396,
+          "pole_out_before": -0.24619808213401276,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13796945466744243496,
+      "name": "c_elanvrOFB_restaurantMenu_pullout_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_pullout_bar_x.clip",
+      "sha256": "c897e2e434a5c43fa7dc41d058ddee070869ae4a8f4d38c7039774c9d63c84a6",
+      "replaces_sha256": "92119f5e249843a7abf40910569d4e8cbad64b652b9fd19eff8ad3c245bb3297",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 56.2,
+          "upper_max": 27.9
+        },
+        "R": {
+          "hand_max": 73.4,
+          "upper_max": 32.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 11.037
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 9.369
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel_ramped",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 0.0,
+          "depth_after_mm": 0.0,
+          "psi_max": 27.428898380064325,
+          "pole_out_before": 0.011931164498100723,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 11.925729683289278,
+          "depth_after_mm": 0.0,
+          "psi_max": 27.303661122025776,
+          "pole_out_before": 0.0722095551531738,
+          "bent": true,
+          "needed": true
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16684915175550378252,
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "sha256": "1dc28db3b4cb1ecb865c8fd8aba68aa32e37c27ac252fbb71784a768d8a40dc7",
+      "replaces_sha256": "b12942040cd714601a94255bd36296c2e34bd776a3e2da58f24cc2f7a5b01810",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 57.0,
+          "upper_max": 27.7
+        },
+        "R": {
+          "hand_max": 72.7,
+          "upper_max": 32.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 52.851
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 59.155
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers",
+        "elbow_pole_swivel_ramped",
+        "twist_helpers"
+      ],
+      "swivel": {
+        "L": {
+          "depth_before_mm": 0.0,
+          "depth_after_mm": 0.0,
+          "psi_max": 25.51329633887037,
+          "pole_out_before": 0.024618488499795844,
+          "bent": true,
+          "needed": true
+        },
+        "R": {
+          "depth_before_mm": 7.544535792345708,
+          "depth_after_mm": 0.0,
+          "psi_max": 23.612627920204638,
+          "pole_out_before": 0.07972773668526187,
+          "bent": true,
+          "needed": true
+        }
+      }
+    }
+  ],
+  "builder": [
+    "tools/fix_customer_elbows_03617.py",
+    "tools/fix_customer_limbs_03616.py",
+    "tools/twist_helpers_03615.py"
+  ],
+  "in_game_tested": "bench 20261203_011200 (podium,seated, side views): PASS"
+}

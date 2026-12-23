@@ -1,0 +1,52 @@
+{
+  "role": "documentation_index",
+  "geometry_recipe": "resources/generated/retail/commercial_objects/Awning086.json",
+  "subsets": [
+    {
+      "name": "awningstorybookwhitehcap_surface",
+      "material": "awningstorybookwhitehcap_surface",
+      "properties": {
+        "deprecatedStdMatInvDiffuseCoeffMultiplier": "1.2",
+        "forceHighQualitySkinning": "0",
+        "reflectivity": "0",
+        "stdMatAlphaBlendMode": "none",
+        "stdMatAlphaMultiplier": "1.000000",
+        "stdMatAlphaRefValue": "127",
+        "stdMatAlphaTestEnabled": "0",
+        "stdMatBaseTextureAddressingU": "tile",
+        "stdMatBaseTextureAddressingV": "tile",
+        "stdMatBaseTextureAlphaReplicate": "0",
+        "stdMatBaseTextureEnabled": "true",
+        "stdMatBaseTextureName": "awningstorybookwhite-storybook",
+        "stdMatCullMode": "cullClockwise",
+        "stdMatDiffCoef": "0.8,0.8,0.8",
+        "stdMatEmissiveCoef": "0,0,0",
+        "stdMatEnvCubeBlurFactor": "0.000000",
+        "stdMatEnvCubeCoef": "0,0,0",
+        "stdMatEnvCubeLockedToCamera": "0",
+        "stdMatEnvCubeMode": "none",
+        "stdMatFillMode": "solid",
+        "stdMatLayer": "0",
+        "stdMatLightingEnabled": "1",
+        "stdMatMinLightRangeHint": "4",
+        "stdMatSpecCoef": "0,0,0",
+        "stdMatTextureCoordAnimMode": "none",
+        "stdMatTextureCoordAnimNumTiles": "1.000000,1.000000",
+        "stdMatTextureCoordTfAnimOrigin": "0.500000,0.500000",
+        "stdMatTextureCoordTfAnimRotSpeed": "0.000000",
+        "stdMatTextureCoordTfAnimRotStartEnd": "0.000000,1.000000",
+        "stdMatTextureCoordTfAnimRotWaveform": "triangular",
+        "stdMatTextureCoordTfAnimScaleSpeed": "0.000000",
+        "stdMatTextureCoordTfAnimScaleStartEnd": "1.000000,2.000000",
+        "stdMatTextureCoordTfAnimScaleWaveform": "triangular",
+        "stdMatTextureCoordTfAnimTransEnd": "0.000000,0.000000",
+        "stdMatTextureCoordTfAnimTransSpeed": "0.000000",
+        "stdMatTextureCoordTfAnimTransStart": "0.000000,0.000000",
+        "stdMatTextureCoordTfAnimTransWaveform": "triangular",
+        "stdMatTextureCoordTileAnimSpeed": "0.000000",
+        "stdMatUntexturedDiffAlpha": "1",
+        "stdMatSpecPower": "20"
+      }
+    }
+  ]
+}

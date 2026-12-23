@@ -1,0 +1,47 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.rig",
+      "sha256": "6d24fde0c2c4eeda917f9bd2222dcc3368aa78fda69bde1f9ab75123bdb011d4"
+    },
+    {
+      "tgi": "01661233:18000001:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.modl",
+      "sha256": "0ddbf75aa041305a5b1b8e03995bfb7fb115127f5a0f24eb39310ede5367975d"
+    },
+    {
+      "tgi": "01D10F34:18000000:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.mlod",
+      "sha256": "2479946ca1820eee14237cc676bea3a9dd3bb215d72d2d54d79b3574d9854393"
+    },
+    {
+      "tgi": "D382BF57:00000000:B7FD5AD5CAD3F5D3",
+      "file": "assets/FoodShrine.ftpt",
+      "sha256": "1e2dcc3d954d664646d2d4f5125458403f00fd8118cd9b7b92dd1a74cd53429a"
+    },
+    {
+      "tgi": "D3044521:00000000:FB17FE7BCFB6E689",
+      "file": "assets/FoodShrine.rslt",
+      "sha256": "26ac4260910160439d9d6a3aba807ced17d60191cbdb1f3d8bd4af2240099394"
+    },
+    {
+      "tgi": "736884F1:18000001:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.vpxy",
+      "sha256": "f3cae591d35697abce23acdafa38ab050045ee36307cd1abd6145fc5f563f8f5"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1D588C733C41F9B3",
+      "file": "assets/o_elanvrOFB_food_freezer_a.clip",
+      "sha256": "f4aa5a8ac4d50b475712e474b1527befeb5037d572c60b29ba3b2a43d3edf47a"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1D588C733C41F9B1",
+      "file": "assets/o_elanvrOFB_food_freezer_c.clip",
+      "sha256": "8728f28d18bc2a37d0b0550b92033403f634e9eb771fb3455b579d6e2b489637"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

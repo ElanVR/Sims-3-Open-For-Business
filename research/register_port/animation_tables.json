@@ -1,0 +1,263 @@
+[
+  {
+    "group": 2145288668,
+    "instance": 129,
+    "strings": [
+      "a2a-cashRegister-purchaseItem-cashier",
+      "a2a-cashRegister-purchaseItem-purchaser",
+      "",
+      "a2a-cashRegister-ringUp-ringeeLow-loopEnterItems1",
+      "a2a-cashRegister-ringUp-ringeeLow-loopEnterItems2",
+      "a2a-cashRegister-ringUp-ringeeHigh-loopEnterItems1",
+      "a2a-cashRegister-ringUp-ringeeHigh-loopEnterItems2",
+      "a2a-cashRegister-ringUp-ringeeHigh-start",
+      "a2a-cashRegister-ringUp-ringeeHigh-transToGiveMoney",
+      "a2a-cashRegister-ringUp-ringeeLow-start",
+      "a2a-cashRegister-ringUp-ringeeLow-transToGiveMoney",
+      "",
+      "a2a-cashRegister-ringUp-ringerLow-loopEnterItems1",
+      "a2a-cashRegister-ringUp-ringerLow-loopEnterItems2",
+      "a2a-cashRegister-ringUp-ringerHigh-loopEnterItems1",
+      "a2a-cashRegister-ringUp-ringerHigh-loopEnterItems2",
+      "a2a-cashRegister-ringUp-ringerHigh-start",
+      "a2a-cashRegister-ringUp-ringerLow-start",
+      "a2a-cashRegister-ringUp-ringerLow-openDrawer",
+      "a2a-cashRegister-ringUp-ringerHigh-openDrawer",
+      "",
+      "a-idle-wait-loop1",
+      "a-idle-wait-loop2",
+      "a-idle-wait-breathe-loop",
+      "",
+      "a-idle-wait-low-loop1",
+      "a-idle-wait-low-loop2",
+      "",
+      "a-idle-wait-med-loop1",
+      "a-idle-wait-med-loop2",
+      "",
+      "a-idle-wait-high-loop1",
+      "a-idle-wait-high-loop2",
+      "",
+      "a-shoppingBag-throwDown"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 129,
+    "strings": [
+      "a2o-flamingo-kick",
+      "",
+      "a2o-clipboard-setPrice-loop1",
+      "a2o-clipboard-setPrice-loop2",
+      "a2o-clipboard-setPrice-loop3",
+      "a2o-clipboard-setPrice-start",
+      "a2o-clipboard-setPrice-stop"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 130,
+    "strings": [
+      "c2a-cashRegister-purchaseItem-cashier",
+      "c2a-cashRegister-purchaseItem-purchaser",
+      "",
+      "c2a-cashRegister-ringUp-ringeeLow-loopEnterItems1",
+      "c2a-cashRegister-ringUp-ringeeLow-loopEnterItems2",
+      "c2a-cashRegister-ringUp-ringeeHigh-loopEnterItems1",
+      "c2a-cashRegister-ringUp-ringeeHigh-loopEnterItems2",
+      "c2a-cashRegister-ringUp-ringeeHigh-start",
+      "c2a-cashRegister-ringUp-ringeeHigh-transToGiveMoney",
+      "c2a-cashRegister-ringUp-ringeeLow-start",
+      "c2a-cashRegister-ringUp-ringeeLow-transToGiveMoney",
+      "",
+      "c2a-cashRegister-ringUp-ringerLow-loopEnterItems1",
+      "c2a-cashRegister-ringUp-ringerLow-loopEnterItems2",
+      "c2a-cashRegister-ringUp-ringerHigh-loopEnterItems1",
+      "c2a-cashRegister-ringUp-ringerHigh-loopEnterItems2",
+      "c2a-cashRegister-ringUp-ringerHigh-start",
+      "c2a-cashRegister-ringUp-ringerLow-start",
+      "c2a-cashRegister-ringUp-ringerLow-openDrawer",
+      "c2a-cashRegister-ringUp-ringerHigh-openDrawer",
+      "",
+      "c-idle-wait-loop1",
+      "c-idle-wait-loop2",
+      "c-idle-wait-breathe-loop",
+      "",
+      "c-idle-wait-low-loop1",
+      "c-idle-wait-low-loop2",
+      "",
+      "c-idle-wait-med-loop1",
+      "c-idle-wait-med-loop2",
+      "",
+      "c-idle-wait-high-loop1",
+      "c-idle-wait-high-loop2",
+      "",
+      "c-shoppingBag-throwDown"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 133,
+    "strings": [
+      "",
+      "signOutOfStockFloor",
+      "signOutOfStockShelf",
+      "signOutOfStockWall",
+      "signOutOfStockCeiling",
+      "signOutOfStockCounter"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 134,
+    "strings": [
+      "o2a-cashregister-anim",
+      "o2a-cashregister-purchaseItem-book-pose",
+      "o2a-cashregistar-purchaser-pose",
+      "o2a-cashregistar-purchasee-pose",
+      "",
+      "o2a-cashRegister-ringUp-ringeeLow-openDrawer",
+      "o2a-cashRegister-ringUp-ringerHigh-openDrawer",
+      "",
+      "o2a-cash-ringee",
+      "o2a-cashRegister-ringee-cashInLeftHand-pose",
+      "o2a-cashRegister-ringer-cashInRigtHand-pose"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 134,
+    "strings": [
+      "o2a-clipboard-setPrice-pen-start ",
+      "o2a-clipboard-setPrice-pen-loop1",
+      "o2a-clipboard-setPrice-pen-loop2",
+      "o2a-clipboard-setPrice-pen-loop3",
+      "o2a-clipboard-setPrice-pen-stop",
+      "",
+      "",
+      "o2a-clipboard-setPrice-clipboard-start ",
+      "o2a-clipboard-setPrice-clipboard-loop1",
+      "o2a-clipboard-setPrice-clipboard-loop2",
+      "o2a-clipboard-setPrice-clipboard-loop3",
+      "o2a-clipboard-setPrice-clipboard-stop",
+      "",
+      "o-generic-resetToZero-pose"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 256,
+    "strings": [
+      "Cashier State",
+      "Customer State",
+      "Cashier ID",
+      "Cashier Badge Level",
+      "Current Anim"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 256,
+    "strings": [
+      "My Object's ID",
+      "Delete Me?",
+      "Hidden Update?",
+      "Restock Disabled",
+      "Restock Timer"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 301,
+    "strings": [
+      "$Me can't afford that!",
+      "Eureka! Finally figuring out what some of those cash register keys do has earned $NameLocal:4 a Bronze Cash Register Talent Badge!",
+      "All that time taking change and making change has made $NameLocal:4 pretty smooth with those coins and bills! This kind of effort wins a Silver Cash Register Talent Badge!",
+      "It looks like $NameLocal:4 has learned to play that money drawer just like ringing a bell\u2026that's what it takes to finally earn a Gold Cash Register Talent Badge!"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 301,
+    "strings": [
+      "The Owner of a shop must be present to restock Crafted Items.",
+      "There are no more crafted items in the owner's inventory. Make some more items and the out of stock products will be replaced.",
+      "",
+      "$NameLocal:1 needs to be restocked and you can't currently afford it. You'll need to earn more money before this item can be restocked."
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 302,
+    "strings": [
+      "Be Cashier",
+      "Assign Cashier",
+      "Assign Cashier.../$Object"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 303,
+    "strings": [
+      "CT - Create Clerk",
+      "CT - Add to Inventory",
+      "CT - Get Object Price",
+      "Interaction - Throw Down",
+      "Interaction - Set Price - Everything",
+      "Interaction - Set Price - Everything TE",
+      "Interaction - Set Price - Every",
+      "Interaction - Set Price - Every TEST",
+      "CT - Handle Shopping Inventory"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 303,
+    "strings": [
+      "CT - Custom Route",
+      "CT - Badge Gain Dialog",
+      "CT - Restock - Handle Light",
+      "CT - Is Craftable?",
+      "CT - Restock Replacement",
+      "CT - Set Pose",
+      "CT - For Sale - Custom Table Override",
+      "CT - Custom Value"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 304,
+    "strings": [
+      "ShoppingInventory",
+      "GetShoppingCount",
+      "FindBestRegister",
+      "Shopping - Get Purchase Type",
+      "Money - Subtract"
+    ]
+  },
+  {
+    "group": 2140167776,
+    "instance": 304,
+    "strings": [
+      "HideObjectsInMe",
+      "ShowObjectsInMe",
+      "Business - Calculate Restock Value"
+    ]
+  },
+  {
+    "group": 2145288668,
+    "instance": 402,
+    "strings": [
+      "o2c-cashregister-anim",
+      "o2c-cashregister-purchaseItem-book-pose",
+      "o2c-cashregistar-purchaser-pose",
+      "o2c-cashregistar-purchasee-pose",
+      "",
+      "o2c-cashRegister-ringUp-ringeeLow-openDrawer",
+      "o2c-cashRegister-ringUp-ringerHigh-openDrawer",
+      "",
+      "o2c-cash-ringee",
+      "o2c-cashRegister-ringee-cashInLeftHand-pose",
+      "o2c-cashRegister-ringer-cashInRigtHand-pose"
+    ]
+  }
+]

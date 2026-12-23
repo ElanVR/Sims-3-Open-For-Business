@@ -1,0 +1,69 @@
+{
+  "label": "ClothingStepStool",
+  "folder": "modules/clothing/objects/step_stool",
+  "business": "clothing",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingStepStool",
+  "scripts": [
+    "modules/clothing/logic/ClothingInteractions.cs",
+    "modules/clothing/logic/ClothingRetail.cs",
+    "modules/clothing/object_adapters/ClothingObjects.cs",
+    "modules/clothing/objects/step_stool/scripts/ClothingChildStool.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:9EC356DBE837A2C1",
+      "category": "textures/diffuse",
+      "sha256": "ee02e25fdef05a8591eea846787cfb2502de3ad75ebc62e6859f4049ed874df9",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.dds"
+    },
+    {
+      "tgi": "01661233:18000001:D478371545288F27",
+      "category": "models/render",
+      "sha256": "a89a571c91a9abf6692dbfc7fcb6c4424a91b3f315275a8f2df4e1ae16f9eeb7",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingStepStool_D478371545288F27.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:D478371545288F27",
+      "category": "models/render",
+      "sha256": "6b1a9a4458b9f0c23572c697a726e6dccc7a2396a46734ff3b3957200960bfbc",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingStepStool_D478371545288F27.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:1670ABE3D7AE21C6",
+      "category": "catalog/bindings",
+      "sha256": "892c2ba1d84330694edc613850f5e03b909c254d0d4bb62ad26cc8afcefdf8a3",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:1670ABE3D7AE21C9",
+      "category": "catalog/definitions",
+      "sha256": "8f253cc3c9008071e65a5f21c4ddd47b564f26cf834326185f1e0c901e131c74",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:D478371545288F27",
+      "category": "models/references",
+      "sha256": "4c8a504ab625343531b8674e7d61791011767e89e2f3bbca42ea9e50c4329cf7",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:D478371545288F27",
+      "category": "models/rig",
+      "sha256": "11990b8c5b954ee643ea21f57f9e9dbadf556e9501acb83142cd97c43d711287",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:7CD03CC26A0CC017",
+      "category": "models/placement",
+      "sha256": "ee9e38e0dc445a1d1299546942ba79cfa9bc635a4a54fa2df74161ed480338f0",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:425DB8EA9109DDF9",
+      "category": "models/placement",
+      "sha256": "e6d772030435c8a08020726ff462e70a162b5c6a11114c3dc91ea1856dcf7a81",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingStepStool.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/clothing/clothing_objects"
+}

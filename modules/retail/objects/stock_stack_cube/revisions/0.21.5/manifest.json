@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.rig",
+      "sha256": "1c5440b3b1b71b6a60773a1f9de047a56523cd29b4c39688084af36021d94d38"
+    },
+    {
+      "tgi": "01661233:18000001:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.modl",
+      "sha256": "a23f453736b8c9dc84b790f508f43da9da5c18c02a24e5585d77a13bfdd178f3"
+    },
+    {
+      "tgi": "01D10F34:18000000:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.mlod",
+      "sha256": "8608a750ea5d3124c076775f311279154d512b5bae2f2fa95736d8073404bf47"
+    },
+    {
+      "tgi": "D382BF57:00000000:C3541B3CC6C3348B",
+      "file": "assets/StockStackCube.ftpt",
+      "sha256": "1914f13c1aa41b67e9d53dc2b3a6477c308e033f567e18994de3fd0446d113c1"
+    },
+    {
+      "tgi": "D3044521:00000000:9A3C58883631A301",
+      "file": "assets/StockStackCube.rslt",
+      "sha256": "e6a0c27077f3601c533057364414e55b36c46bc8790a42fef74f73615b7daf82"
+    },
+    {
+      "tgi": "736884F1:18000001:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.vpxy",
+      "sha256": "fa8eaefe1702d33bc0727e5ee4922b268e2ae67eb114600e870ba01c7470965d"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

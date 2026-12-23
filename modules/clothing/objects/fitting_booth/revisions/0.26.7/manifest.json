@@ -1,0 +1,177 @@
+{
+  "version": "0.26.7",
+  "role": "active_clothing_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:A2201EA5B19E222D",
+      "file": "assets/8EAF13DE_00000000_A2201EA5B19E222D.rig",
+      "sha256": "a4eb35e782a7d74249c631cdce8edd9852f01b401fe8743f7ed36438c7e41005"
+    },
+    {
+      "tgi": "D3044521:00000000:3FD6682E5AA0682D",
+      "file": "assets/D3044521_00000000_3FD6682E5AA0682D.rslt",
+      "sha256": "eeb32121f3086f3d86794cdd4c5904fe5353b58dd3f9ed011c35234dd60fc9b7"
+    },
+    {
+      "tgi": "01661233:18000001:A2201EA5B19E222D",
+      "file": "assets/01661233_18000001_A2201EA5B19E222D.modl",
+      "sha256": "4bc86027152d350521a6128eefec4b065fa3428d620e03b564040ce8c92fa044"
+    },
+    {
+      "tgi": "01D10F34:18000000:A2201EA5B19E222D",
+      "file": "assets/01D10F34_18000000_A2201EA5B19E222D.mlod",
+      "sha256": "623e5f4a3c5a798b5769662adbfa26aee8c78e6f3809e64911b7e7fbd9f5ecca"
+    },
+    {
+      "tgi": "D382BF57:00000000:3F8695354FEF03EF",
+      "file": "assets/D382BF57_00000000_3F8695354FEF03EF.ftpt",
+      "sha256": "c15803a1e0758cde47e6044c2b4eb312f44abb3fd3f94a67c235d473c33c9570"
+    },
+    {
+      "tgi": "736884F1:18000001:A2201EA5B19E222D",
+      "file": "assets/736884F1_18000001_A2201EA5B19E222D.vpxy",
+      "sha256": "ff7bef89c4b46b24d5b42b65df599e6f10582d94cb190f29d26d8ae4738d8f6d"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:0429DF5DE5739DD0",
+      "file": "assets/6B20C4F3_00000000_0429DF5DE5739DD0.clip",
+      "sha256": "111e7f3f312dda440662886178821e2674fdc1fc96e37cad8b3d293b8a3dfd9b"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:8729DF5DE5739DD0",
+      "file": "assets/6B20C4F3_00000000_8729DF5DE5739DD0.clip",
+      "sha256": "281dbe9bbcf40b9f5db92ba5bbd0bcd9110df20f3002111a493b98ca488e6ecc"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:543D5D8CC73EFCD3",
+      "file": "assets/6B20C4F3_00000000_543D5D8CC73EFCD3.clip",
+      "sha256": "bca3228918f96404ec0b9531dbb02a79410cf682ec56f4916c7703c3f6a7aa8a"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:D73D5D8CC73EFCD3",
+      "file": "assets/6B20C4F3_00000000_D73D5D8CC73EFCD3.clip",
+      "sha256": "d453775b8bbd25299b74aa49c3d2ac2125d730f75b62584761e03955df4e348d"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:8729DF5DE5739DD2",
+      "file": "assets/6B20C4F3_00000000_8729DF5DE5739DD2.clip",
+      "sha256": "cb3a9f2ceacbc01ca6bb2b5caa3fbbad9cac0e05c4691f8331f0043130a8bafa"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:0429DF5DE5739DD2",
+      "file": "assets/6B20C4F3_00000000_0429DF5DE5739DD2.clip",
+      "sha256": "7b96f9f39a561f554e469a878ebfc949955d130ca92795114cd26f0efe77ea05"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:D73D5D8CC73EFCD1",
+      "file": "assets/6B20C4F3_00000000_D73D5D8CC73EFCD1.clip",
+      "sha256": "7d1f059e4406326e191044d12c493113b9406c72562da62c59bef990b2c9fe84"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:543D5D8CC73EFCD1",
+      "file": "assets/6B20C4F3_00000000_543D5D8CC73EFCD1.clip",
+      "sha256": "1a70de8978aff2da8f3cd37608b8d1dec084dcb0674e68233beacd2d04c07830"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1602B7F7D24F9547",
+      "file": "assets/6B20C4F3_00000000_1602B7F7D24F9547.clip",
+      "sha256": "6c334620b78ddf08a9933bbae3286ddcf40b8a7f1d67b782e78c0f59be1d0e77"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:9502B7F7D24F9547",
+      "file": "assets/6B20C4F3_00000000_9502B7F7D24F9547.clip",
+      "sha256": "10e1560b18e0f3414ad02122ca5e861c45243c2bb1075c39b27495cab7b6866f"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:4FF83A282CCFA51D",
+      "file": "assets/6B20C4F3_00000000_4FF83A282CCFA51D.clip",
+      "sha256": "f85bf53773d0dc08a2f25f3ea118dfb272fb54d60fd9ef109b890bee41924f54"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CCF83A282CCFA51D",
+      "file": "assets/6B20C4F3_00000000_CCF83A282CCFA51D.clip",
+      "sha256": "c2b145f65d91697169ee8529bb8dbdeeb3dd296f7f6adffe2a0b54c92f177b7d"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:24755FCD695649AD",
+      "file": "assets/6B20C4F3_00000000_24755FCD695649AD.clip",
+      "sha256": "2ee0ad060311788c8d56986117d64adad26b8e68efe805785a2503c3ee2e7427"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:A7755FCD695649AD",
+      "file": "assets/6B20C4F3_00000000_A7755FCD695649AD.clip",
+      "sha256": "0cb523dc77d2b2cad1c90f11aeb4e25da6f918aa165c092334e3739b3ae7da8c"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:1831FDC3994555FB",
+      "file": "assets/6B20C4F3_00000000_1831FDC3994555FB.clip",
+      "sha256": "25a0a8d613e8c2bb1e3d0389726b8df4edb8e0cb3bcf879db359c8dc68ade8cc"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:9B31FDC3994555FB",
+      "file": "assets/6B20C4F3_00000000_9B31FDC3994555FB.clip",
+      "sha256": "66bc1d8ff7da12f380e0cd78d1d7365ee921992d38f4a3511282646550b45717"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:49CF7C09FDAFE2F4",
+      "file": "assets/6B20C4F3_00000000_49CF7C09FDAFE2F4.clip",
+      "sha256": "e3a76620f68f00f0891158f9f5ca1c25e34f3f2987fffaf77b04e32ed9986047"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CACF7C09FDAFE2F4",
+      "file": "assets/6B20C4F3_00000000_CACF7C09FDAFE2F4.clip",
+      "sha256": "ec073e53ad7127936f4ef2f996112cd3c39446f48c9877897e033be05f6a5131"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:6233175D70BE9616",
+      "file": "assets/6B20C4F3_00000000_6233175D70BE9616.clip",
+      "sha256": "7256ab7c5860358f92efbcb6117e979fa9627ce3393ee0472e139db50299649b"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:E133175D70BE9616",
+      "file": "assets/6B20C4F3_00000000_E133175D70BE9616.clip",
+      "sha256": "cffe651b802ab4b9bb978f2c0052eecb9ba2e4945763a2ce6ca32ba90fcdc9ee"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:5F9B244BB7BD578C",
+      "file": "assets/6B20C4F3_00000000_5F9B244BB7BD578C.clip",
+      "sha256": "609805cb9a9e97102294a8d2de36626998ea3813fd7444db1f4ad05311863093"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:DC9B244BB7BD578C",
+      "file": "assets/6B20C4F3_00000000_DC9B244BB7BD578C.clip",
+      "sha256": "468a11bdf5aa2ec8e3baffc8a2f1bdaf012732b17b0d38c2d69791f69422f05d"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:4F841A0ECBF52110",
+      "file": "assets/6B20C4F3_00000000_4F841A0ECBF52110.clip",
+      "sha256": "0b456b51f0dc79500570ee88f6a839b043a17ab106ff460e6ebb6ac271170c38"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CC841A0ECBF52110",
+      "file": "assets/6B20C4F3_00000000_CC841A0ECBF52110.clip",
+      "sha256": "05f05489045a4a2ac3322ca304b38da16c914a5c83b0fd24678c5ef714a99048"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:4F841A0ECBF52113",
+      "file": "assets/6B20C4F3_00000000_4F841A0ECBF52113.clip",
+      "sha256": "24410af9f89f38b2d6e10e61e08805f88d7a41db8e9fe4f63a9488dae5f8d5bd"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CC841A0ECBF52113",
+      "file": "assets/6B20C4F3_00000000_CC841A0ECBF52113.clip",
+      "sha256": "ac7bf07cc965a250a197ed203987452cb252e7c7757a63e61bc880cb622aa7b2"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:4F841A0ECBF52112",
+      "file": "assets/6B20C4F3_00000000_4F841A0ECBF52112.clip",
+      "sha256": "80e9efd207f27b33b4191e99c44114f9b5b881fcd26bd193970905d8a202b878"
+    },
+    {
+      "tgi": "6B20C4F3:00000000:CC841A0ECBF52112",
+      "file": "assets/6B20C4F3_00000000_CC841A0ECBF52112.clip",
+      "sha256": "18459df6e5cde5ccdda7c22193ff9e1ef676c18b58cbf0784224ff4e8c4795fd"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

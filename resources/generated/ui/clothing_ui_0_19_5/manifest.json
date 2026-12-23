@@ -1,0 +1,58 @@
+{
+  "version": "0.19.5",
+  "baseline_sha256": "1afbdd7bded2da2475484dfc3e8d22b1e60d23c0d1a19b853e6e88fd489ffe4f",
+  "resources": [
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 6237284589268645451,
+      "file": "Elanvr.OpenForBusiness.ClothingTry.xml",
+      "previous_sha256": "977ddd9f97ee8c73ceeaa6f7f0018d83d2b79557239028159355d6e88ff555be",
+      "sha256": "8c1a0d3e0217011c8e96f92d5f7a86353cc5567fb66b7a3598b9ec630b2534e5",
+      "button_drawables": 23,
+      "toggles": 19
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 6220131108360331752,
+      "file": "Elanvr.OpenForBusiness.ClothingBuy.xml",
+      "previous_sha256": "0752b2549fdd8a55eac7f12ccfc9a7e555bee2e87d743fae709cee63dc7d4678",
+      "sha256": "bc18775e8cc54335394a2470b366d7020ec3a6f20af91d4cac42cb173779f1a1",
+      "button_drawables": 34,
+      "toggles": 28
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 2879183681344168335,
+      "file": "Elanvr.OpenForBusiness.ClothingStyle.xml",
+      "previous_sha256": "f02f6240bc415ac7dc5b2d351a9dbd8bb87057bba121832bea95cba1d39662a3",
+      "sha256": "1a9cc64f42cb7ffd671413c5979ed2d5bff85f45d3718c795a85326671f03903",
+      "button_drawables": 23,
+      "toggles": 19
+    }
+  ],
+  "ts3_control_order": [
+    "Normal",
+    "Disabled",
+    "Highlighted",
+    "Active",
+    "CheckedNormal",
+    "CheckedDisabled",
+    "CheckedHighlighted",
+    "CheckedActive"
+  ],
+  "ts2_states": [
+    1,
+    0,
+    3,
+    2,
+    2,
+    0,
+    2,
+    2
+  ],
+  "changed_images": 0,
+  "native_game_executed": false
+}

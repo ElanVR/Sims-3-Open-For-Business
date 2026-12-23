@@ -1,0 +1,266 @@
+{
+  "version": "0.32.0",
+  "source": "Los Sims 3™ Abren Negocios",
+  "id": "F71CC700FCF95ECF",
+  "private_stbl_key": "57C8A5257AFB8A27",
+  "subtitle_source": "existing TS2-derived Abren Negocios localization entry 1E3F58D6EA3BC7E6",
+  "brand_prefix": "explicit TS3 adaptation; original TS2 expansion subtitle preserved",
+  "values": {
+    "en-US": "The Sims 3™ Open for Business",
+    "zh-CHS": "模拟人生3™ 我要开店",
+    "zh-TW": "模擬市民3™ 開店達人",
+    "cs-CZ": "The Sims 3™ Ve světě podnikání",
+    "da-DK": "The Sims 3™ Open for Business",
+    "nl-NL": "De Sims 3™ Gaan het Maken",
+    "fi-FI": "The Sims 3™ Kauppa auki",
+    "fr-FR": "Les Sims 3™ La bonne affaire",
+    "de-DE": "Die Sims 3™ Open For Business",
+    "el-GR": "The Sims 3™ Ανοιχτές Επιχειρήσεις",
+    "hu-HU": "The Sims 3™ Megnyitottunk – Vár az üzlet!",
+    "it-IT": "The Sims 3™ Funky Business",
+    "ja-JP": "ザ・シムズ3™ ハッピーショップライフ！",
+    "ko-KR": "심즈 3™ 나도 사장님",
+    "no-NO": "The Sims 3™ Forretningsliv",
+    "pl-PL": "The Sims 3™ Własny biznes",
+    "pt-PT": "Os Sims 3™ Aberto para Negócios",
+    "pt-BR": "The Sims 3™ Aberto Para Negócios",
+    "ru-RU": "The Sims 3™ Бизнес",
+    "es-ES": "Los Sims 3™ Abren Negocios",
+    "es-MX": "Los Sims 3™ Abren Negocios",
+    "sv-SE": "The Sims 3™ Arbetsliv",
+    "th-TH": "เดอะซิมส์ 3™ เปิดโลกธุรกิจ เนรมิตฝัน"
+  },
+  "resources": [
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 29050224212812415,
+      "file": "strings/00.stbl",
+      "size": 131711,
+      "sha256": "0e4449884364ee7530881ce20646932fc5ba32c3765f66977a8bdf74a557107c",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 101107818250740351,
+      "file": "strings/01.stbl",
+      "size": 59901,
+      "sha256": "a46e92184a918f1afa3cde90e3de5f65b45d4ab338cc40e5817c1affea72d48c",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 173165412288668287,
+      "file": "strings/02.stbl",
+      "size": 60045,
+      "sha256": "50960fddf9c8bc58717ee5011edc5d94d984929196095a1e6be8c0578780c9c6",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 245223006326596223,
+      "file": "strings/03.stbl",
+      "size": 133423,
+      "sha256": "85884168c173fc10d8c494c4ac79d37688aad6c37308ee457b685cb4b62c802f",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 317280600364524159,
+      "file": "strings/04.stbl",
+      "size": 133413,
+      "sha256": "43e772e6e5d95e13e680acaa03c8172381e9ffed90609c0a6f72b7687a57887c",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 389338194402452095,
+      "file": "strings/05.stbl",
+      "size": 139737,
+      "sha256": "3502a5dfb317ff7773ae12211a96c30ed09dccb1350714bc0fb00bfa6469ff75",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 461395788440380031,
+      "file": "strings/06.stbl",
+      "size": 134269,
+      "sha256": "d55840e7cb367328a16eea98ba2d8e2832604601af56e40d693ca3c5210cfdd4",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 533453382478307967,
+      "file": "strings/07.stbl",
+      "size": 153821,
+      "sha256": "04638e88166b5f400df3a31cf97e8e7b6abbfe6b2cd92aa8438217df55560e02",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 605510976516235903,
+      "file": "strings/08.stbl",
+      "size": 152007,
+      "sha256": "3c91fdb96658bc7f4681652a993a8fd555a1e9595c8ea8dd69557e29c347a1f9",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 677568570554163839,
+      "file": "strings/09.stbl",
+      "size": 156565,
+      "sha256": "f842c607a0fafc529ab3d8f12854149d2f50a056a18ba48a2bb6ba5c58b4c134",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 749626164592091775,
+      "file": "strings/0a.stbl",
+      "size": 152269,
+      "sha256": "2eed891b0d3563b6b4aee7f62bb912375cd8195b12bf4e6033a87fcc4f4e9899",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 821683758630019711,
+      "file": "strings/0b.stbl",
+      "size": 150865,
+      "sha256": "efb7f06e0c50cb1e6ee3eb05f3739071f52ce654e345cc7448dcff5d5db42557",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 893741352667947647,
+      "file": "strings/0c.stbl",
+      "size": 81319,
+      "sha256": "f8b5a0dcdfc9ad4333dfa5caff5f6227826f06c9e0c1a03596184f4c2a99b40c",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 965798946705875583,
+      "file": "strings/0d.stbl",
+      "size": 79501,
+      "sha256": "5885c88faf858bd9505ff173bebfe9f15691d91635f33f37898e4d001bc05e5b",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1037856540743803519,
+      "file": "strings/0e.stbl",
+      "size": 131443,
+      "sha256": "f655ef0e5277ef1c8520aaf6fa99c9d8b18465eeedb424c0ac9dd7f0e8244f64",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1109914134781731455,
+      "file": "strings/0f.stbl",
+      "size": 141801,
+      "sha256": "4118f60ed0860a615be8ecbabe17e8c907648752840e57c60c29e2c5d6f4b7d8",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1181971728819659391,
+      "file": "strings/10.stbl",
+      "size": 140617,
+      "sha256": "96387543a5e66b20725b10450a313b11b85c914e04268a52f0a31d5e00a241ff",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1254029322857587327,
+      "file": "strings/11.stbl",
+      "size": 141095,
+      "sha256": "0db6b15fda059e96f5fcfff19a6b8cb2cbf8c39dc7d76b100f3b1069ca366cc8",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1326086916895515263,
+      "file": "strings/12.stbl",
+      "size": 138815,
+      "sha256": "9f72056cc4774ae5acb130dd12557e940043ab1484c30f20e92cd328f7f2818e",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1398144510933443199,
+      "file": "strings/13.stbl",
+      "size": 139415,
+      "sha256": "c879b0caaef95e8da8b12a6c09b93d40a33a55635448afc4ab95ffe5278ddb65",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1470202104971371135,
+      "file": "strings/14.stbl",
+      "size": 139419,
+      "sha256": "2f179d68b075aba73c5d0acd398b1005400d1f8d8481be295e4156b205f3614b",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1542259699009299071,
+      "file": "strings/15.stbl",
+      "size": 129171,
+      "sha256": "55328202b6b482f7aa4d074c430255c0051d443420d1065177fc11c5e0ab46ad",
+      "preserved": 1358,
+      "added": 1
+    },
+    {
+      "type": 570775514,
+      "group": 0,
+      "instance": 1614317293047227007,
+      "file": "strings/16.stbl",
+      "size": 122687,
+      "sha256": "304c2e6025a0247b122f5852b64d089c2433002c53475e36592e90eca10dd4c5",
+      "preserved": 1358,
+      "added": 1
+    }
+  ],
+  "native_helper_prefix_preserved": true
+}

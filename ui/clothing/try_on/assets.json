@@ -1,0 +1,41 @@
+{
+  "component": "clothing/try_on",
+  "assets": [
+    {
+      "path": "ui/clothing/try_on/textures/a9b30300.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_1\\a9b30300.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "clothing/try_on"
+      ],
+      "sha256": "79230169dd0eafa14fc7a35976b84c0189bdde0f2fc9b6704a13023fc9784923",
+      "tgi": "2F7D0004:00000000:3A13C4F25AC013E8",
+      "evidence": [
+        "layout:ClothingTry"
+      ]
+    },
+    {
+      "path": "ui/clothing/try_on/layouts/packaged/Elanvr.OpenForBusiness.ClothingTry.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\ui\\clothing_ui_0_19_5\\Elanvr.OpenForBusiness.ClothingTry.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "clothing/try_on"
+      ],
+      "sha256": "8c1a0d3e0217011c8e96f92d5f7a86353cc5567fb66b7a3598b9ec630b2534e5",
+      "tgi": "025C95B6:00000000:568F49499260364B",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/clothing/try_on/layouts/source/Elanvr.OpenForBusiness.ClothingTry.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.ClothingTry.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "clothing/try_on"
+      ],
+      "sha256": "8c1a0d3e0217011c8e96f92d5f7a86353cc5567fb66b7a3598b9ec630b2534e5",
+      "legacy": "assets/Elanvr.OpenForBusiness.ClothingTry.xml"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/revisions/0.25.1",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:973B2528972552A1",
+      "file": "assets/TicketScreenoff_0333406C_00000000_973B2528972552A1.xml",
+      "sha256": "8d48a2281712591e3e4fb65664e7294cafeef010677ca4deed20242040bf4674"
+    },
+    {
+      "tgi": "319E4F1D:00000000:7D5B75DD5C2F1DFF",
+      "file": "assets/TicketScreenoff_319E4F1D_00000000_7D5B75DD5C2F1DFF.objd",
+      "sha256": "6a498c9a04431c0bccd945a67757da8b64eb31b8841e9ca9a6a00b74f0ccc956"
+    },
+    {
+      "tgi": "033A1435:8361B389:AD1DB2D404A95E44",
+      "file": "assets/TicketScreenoff_033A1435_8361B389_AD1DB2D404A95E44.txtc",
+      "sha256": "5c184c1e00fdd7fd5958462251e04a749970dbd96cc81c93d8525af4225f549b"
+    },
+    {
+      "tgi": "0341ACC9:8361B389:1365013473CBE4AE",
+      "file": "assets/TicketScreenoff_0341ACC9_8361B389_1365013473CBE4AE.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

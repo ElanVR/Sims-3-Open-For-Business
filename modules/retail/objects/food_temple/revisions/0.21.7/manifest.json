@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.modl",
+      "sha256": "a8d8d4d69621dcfa8e4efc335c9d1bb7cb0f316ea62d471dbbe3a1f598508dea"
+    },
+    {
+      "tgi": "01D10F34:18000000:F9EB05FCC24AEA9B",
+      "file": "assets/FoodTemple.mlod",
+      "sha256": "c0f90308613ad67dad81976c056a0f5d3be318805588af55b50d2178826d3143"
+    },
+    {
+      "tgi": "0333406C:00000000:5BEC81C4BFB39A81",
+      "file": "assets/FoodTemple.xml",
+      "sha256": "9a4a949b1c35025fa69260abfa36660a739c43d8b37a4906a033bb7b53493ca4"
+    },
+    {
+      "tgi": "D382BF57:00000000:D3D9DF1E8C66CB95",
+      "file": "assets/FoodTemple.ftpt",
+      "sha256": "f7b1a5af9a9352ef3cecc9c30b6f460aced42e61e6f6509bcd54ae8fa309c3db"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

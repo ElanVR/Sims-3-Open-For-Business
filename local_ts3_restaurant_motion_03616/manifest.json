@@ -1,0 +1,1505 @@
+{
+  "version": "0.36.16",
+  "purpose": "Restaurant customer body clips (podium menu, seated menu, water glass; adult/child, table/bar): elbows as pure TS3 hinges, seated menu legs on the chair, bar putaway and child bar glass rebuilt; 0.36.15 twist helpers kept.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6943041013005750872,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "sha256": "8b156b80864c81a0f162c19135fdbab77f53c4be75c193f180b336fd5471e76d",
+      "replaces_sha256": "5e114ad5de5550bc74a73abd17a6ff6655612c85522ff11e127979d1c81a3a95",
+      "frames": 86,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 85.3,
+          "upper_max": 20.2
+        },
+        "R": {
+          "hand_max": 6.6,
+          "upper_max": 5.7
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 42.959
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.742
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7385697757982855390,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "sha256": "7a48c1ac0b1a6d230365132641e1416bf8c61af4a54c2067392acd627a5cc71b",
+      "replaces_sha256": "7192f036d1f302575e9a9554edce0c47d4ba576d7d912a9553f60cbba10dc177",
+      "frames": 86,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 82.3,
+          "upper_max": 17.2
+        },
+        "R": {
+          "hand_max": 6.9,
+          "upper_max": 6.4
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 40.008
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 4.482
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1094738949746096652,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x.clip",
+      "sha256": "c3b5eb86b3478f8e4761347a15311201e91eea47f516745a5d867ae4e613a6b4",
+      "replaces_sha256": "a1d0618591e2c0272a05d79256a86e32f4d3b07c37c4d6027a4ce7d398c2802a",
+      "frames": 92,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.3,
+          "upper_max": 3.7
+        },
+        "R": {
+          "hand_max": 55.7,
+          "upper_max": 28.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 4.926
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 7.08
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6234669803541943370,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x.clip",
+      "sha256": "ba0c367a15646525352d58ab2942c53505c9314a1c5ba0522892fbe5ad642300",
+      "replaces_sha256": "dd8c9cce00bbd98e20bb8469cd62ded1ec8698e27744debe94f0cc73f07fa74c",
+      "frames": 92,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 53.8,
+          "upper_max": 8.3
+        },
+        "R": {
+          "hand_max": 61.9,
+          "upper_max": 28.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.3
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 12.378
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3992002492308312495,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x.clip",
+      "sha256": "b40a5176bc4617054d56f87c8163b9f3f7b6460df68cd6e5996e39c2f5a8a3b9",
+      "replaces_sha256": "ba9c63d623c4aa46249405611aedc4544846807005b16135b13f756fc93c2cfc",
+      "frames": 108,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.2,
+          "upper_max": 4.5
+        },
+        "R": {
+          "hand_max": 62.0,
+          "upper_max": 45.2
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.213
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 10.99
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6231855053774290901,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x.clip",
+      "sha256": "3f3e97624d4111734a7cf389b5347afc7963a2e8e00a046352ca091ca7d5765d",
+      "replaces_sha256": "e802199638488d9bf140f2d0f4f8a13dd720189ae5251682c2afc75a5112c817",
+      "frames": 108,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 53.6,
+          "upper_max": 9.3
+        },
+        "R": {
+          "hand_max": 69.7,
+          "upper_max": 45.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.728
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 16.771
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5137624890034812299,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x.clip",
+      "sha256": "b9066e48815c6cc79b9f03ce1c8ddfc297905130011cbd28ed4808dfd2f80add",
+      "replaces_sha256": "69c1ec92c9d5df048ec3993c97069d1f41d763ad842133f399c3bd6f209530c5",
+      "frames": 23,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.3,
+          "upper_max": 7.2
+        },
+        "R": {
+          "hand_max": 52.0,
+          "upper_max": 22.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.476
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 12.97
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1652496621496840553,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_x.clip",
+      "sha256": "5f3dc07fa1d71cd3e4b7a05ad13597c24dc03c93bd30a0c80d7c85e26e23917e",
+      "replaces_sha256": "e59df8f81dee214b0d3743ac43f6bacd65a8d8f17c909ac992ab515dc8eb5741",
+      "frames": 23,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 54.1,
+          "upper_max": 11.3
+        },
+        "R": {
+          "hand_max": 48.5,
+          "upper_max": 25.0
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 10.48
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 14.81
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3226671932861362175,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x.clip",
+      "sha256": "b1441776df69e282fe7c168e6c47371a41d5bbcefa824467c9a22541db96e181",
+      "replaces_sha256": "5592266994e9e0dcd2e84f6537244e346ad7dccb759d9f1d91e4cd6a3b414109",
+      "frames": 34,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.3,
+          "upper_max": 7.2
+        },
+        "R": {
+          "hand_max": 83.7,
+          "upper_max": 22.5
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.476
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 11.97
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2236111113483815845,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x.clip",
+      "sha256": "c68cecdb802b9034b0ed20c2f6221af9d4d260421819fcac92287068c1075be2",
+      "replaces_sha256": "d7f7bec08f37686a0fbc9236a7da58e0d1d8060eec3080220f767d4b270715a9",
+      "frames": 34,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 54.1,
+          "upper_max": 11.3
+        },
+        "R": {
+          "hand_max": 66.3,
+          "upper_max": 25.0
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 10.488
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 13.896
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "0d00f46a3c1f0e3fd13b1901f3a290265a5d965efd770d145bf23e6bf5e1c8fc",
+      "replaces_sha256": "750cc9162a0f2c7fbe71512c6f88aab4b7b1c360188e35dc7de9c59345561c58",
+      "frames": 41,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 101.5,
+          "upper_max": 63.2
+        },
+        "R": {
+          "hand_max": 111.5,
+          "upper_max": 75.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 39.123
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 48.483
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7074825748757682966,
+      "name": "a_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "8a3f03e1626f3350d32221464eaa745a508fd0013cfee852d4f64cbc89cd43fe",
+      "replaces_sha256": "747b7e308b039c9cf6618ff69833cf98e8dad6d3a7ccfc7b828ea3cfea21fcd0",
+      "frames": 49,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 100.1,
+          "upper_max": 61.8
+        },
+        "R": {
+          "hand_max": 107.2,
+          "upper_max": 87.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 38.962
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 54.835
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4790243768497469643,
+      "name": "a_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "3d54e2b6d5cf01747c135ad958b034adedd2a6d54e3fb264fef2272bf937fe67",
+      "replaces_sha256": "db5bb0365ea18b9543b8179ae31fea57c5feba008512b9552c46e93e54bbfa6e",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 104.5,
+          "upper_max": 27.4
+        },
+        "R": {
+          "hand_max": 1.2,
+          "upper_max": 33.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 6.384
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 2.488
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5366922061369145125,
+      "name": "a_elanvrOFB_restaurantMenu_loop_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_loop_bar_x.clip",
+      "sha256": "2b6089db179acdb4550b31208c7a5946d4b5bf2f62ec3ad9351cc95bd418a7d7",
+      "replaces_sha256": "ebe42ce9d5f1763c025157e3fab8fd8db68cfd897a00bdd1635fa0b002aca78b",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 32.1,
+          "upper_max": 8.5
+        },
+        "R": {
+          "hand_max": 1.9,
+          "upper_max": 0.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.83
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 4.37
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2204843843070375031,
+      "name": "a_elanvrOFB_restaurantMenu_loop_x",
+      "file": "a_elanvrOFB_restaurantMenu_loop_x.clip",
+      "sha256": "7974cae0a298cfbe19e1d2a90173b532c77b58fa296dbf4a4c028e2e3dbd7c78",
+      "replaces_sha256": "46adae78c4fa91a97a4678810a5705de9acc7fd6920b91b53a304102f35e1329",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 32.6,
+          "upper_max": 7.9
+        },
+        "R": {
+          "hand_max": 0.2,
+          "upper_max": 7.4
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 1.214
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 0.853
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4357400647775683880,
+      "name": "a_elanvrOFB_restaurantMenu_pullout_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_pullout_bar_x.clip",
+      "sha256": "3d6db8d1bba06893ee81307848430db087b202b958c3c60c58933e228b5a6e61",
+      "replaces_sha256": "41a7c3e8432c6946a701dc8e2d3e249d5ed2c17abf317351babdd8ae593a1c80",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 62.8,
+          "upper_max": 8.4
+        },
+        "R": {
+          "hand_max": 58.8,
+          "upper_max": 9.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 8.819
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.825
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2674649151427940846,
+      "name": "a_elanvrOFB_restaurantMenu_pullout_x",
+      "file": "a_elanvrOFB_restaurantMenu_pullout_x.clip",
+      "sha256": "5da83b03c60a40243d1a1d91e2fd65544a7d9daadbf4f42ce18386c7c2202267",
+      "replaces_sha256": "3821448f1b2f6a6c84fb5e5e852cc506c801db3c3fe56b90db4084a6df6b715c",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 71.0,
+          "upper_max": 16.0
+        },
+        "R": {
+          "hand_max": 62.5,
+          "upper_max": 15.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 1.344
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 0.964
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7245370356581818636,
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "sha256": "ac40ffe741b377864c1ac4ceef0eac04ba86167ccc928ec1ea085473906e6100",
+      "replaces_sha256": "36b6c3da9460f456ff776800a7c9ffede73205edfe91844cb049f4c0c53ffada",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 62.8,
+          "upper_max": 8.4
+        },
+        "R": {
+          "hand_max": 58.8,
+          "upper_max": 9.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.824
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.825
+        }
+      },
+      "steps": [
+        "reversed_pullout_bar",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5226160398720813898,
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "sha256": "9fbd3c02be1090114600ee0938b61ec90fc77869cae18e55eabf771916af6bfc",
+      "replaces_sha256": "a0d21292ec4504a2e6cc6b6a19acb072df72c6b9a160d09e7c8a5d6cfcbaf2fe",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 71.3,
+          "upper_max": 16.0
+        },
+        "R": {
+          "hand_max": 62.5,
+          "upper_max": 15.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 1.339
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 0.974
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16382585831974310488,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "sha256": "8ccea61d9d952aab161ad18017fef9f5b9070c19bc958ed8a0b428eeb79ca7d7",
+      "replaces_sha256": "82bbd28e826d8540b6c097b152f0bc028fa338e626c752cdb1ee227d438b2286",
+      "frames": 40,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 43.7,
+          "upper_max": 7.7
+        },
+        "R": {
+          "hand_max": 44.8,
+          "upper_max": 17.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 19.187
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 24.128
+        }
+      },
+      "steps": [
+        "child_bar_from_table_glass",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16537012200799703262,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "sha256": "c72340268dec4d535aa73891065b44bd990664271e7095a7294008e177f778c1",
+      "replaces_sha256": "25a651acac1f4e01261fb6efd46dc8eae6ee2e1a5a09c089e03da71cabade379",
+      "frames": 40,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 43.6,
+          "upper_max": 7.7
+        },
+        "R": {
+          "hand_max": 44.8,
+          "upper_max": 17.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 19.181
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 24.118
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10101938204487088652,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x.clip",
+      "sha256": "2046ce0cf564ebe2348f2bec46bf88c44658bdf5089082f5722b7e0094123d88",
+      "replaces_sha256": "d0e0fc73f84c333fbdda0bccb6c42a41014355b4a5bf84abacc41c45c16e9d1e",
+      "frames": 61,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 47.6,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 47.5,
+          "upper_max": 21.0
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 3.514
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.22
+        }
+      },
+      "steps": [
+        "child_bar_from_table_glass",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 15385984246358791242,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x.clip",
+      "sha256": "8beb95fc75bb5c1e272f7b4782ef126ad0c8c47175cb48b28563d023234805c8",
+      "replaces_sha256": "93b543f13403a06764f9bab0e1e574d3e0d4ef6e63b81f0f27fe58dd3a52cc74",
+      "frames": 61,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 47.5,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 47.5,
+          "upper_max": 21.0
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 3.513
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.217
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12999201747049304495,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x.clip",
+      "sha256": "4bcb0b0f3ad14e6a2225b3c2b57385c0329d678ac7b5882cd59b3ab6ecb2a0ca",
+      "replaces_sha256": "f4a18c8d9ffc66fe09cc9ccb00882e1d44a9eeb30da5ee610b48a33982077998",
+      "frames": 76,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 44.1,
+          "upper_max": 18.5
+        },
+        "R": {
+          "hand_max": 50.2,
+          "upper_max": 19.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 13.614
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.379
+        }
+      },
+      "steps": [
+        "child_bar_from_table_glass",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 15383169496591138773,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x.clip",
+      "sha256": "ebde59f00f806f6442714501700554dc6b56dec2f7b94727cf97ea39fe489c99",
+      "replaces_sha256": "450aec3d436c559a3f6bd28b6bdaf962d88fbff5890b7a7415b51f7a947deb62",
+      "frames": 76,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 44.1,
+          "upper_max": 18.5
+        },
+        "R": {
+          "hand_max": 50.2,
+          "upper_max": 19.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 13.611
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 7.373
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14144824144775804299,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x.clip",
+      "sha256": "1efccbe94fd063815f399abea24fca868081ef01e3c50d73f5f3ed00540a5633",
+      "replaces_sha256": "1d009686977c00b3db85b60ad5bc75b24cefb48529b988d76728db677a39e266",
+      "frames": 24,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.3,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 56.7,
+          "upper_max": 17.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.967
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 12.963
+        }
+      },
+      "steps": [
+        "child_bar_from_table_glass",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10803811064313688425,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_x.clip",
+      "sha256": "716c943e60cc365a49afe2c37c0c4a2a3b4ecad84b9bfa7a284023473f1b0050",
+      "replaces_sha256": "9ac299548393d00d8f61cec3b53915883d568ca2c00f06695283c6cfb50a70cd",
+      "frames": 24,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.3,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 56.8,
+          "upper_max": 17.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.979
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 12.953
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12666216751829921791,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x.clip",
+      "sha256": "19a8e9346cab7ec19d19d178bd35d5d2a9672732a103472d00157eff8d9629e5",
+      "replaces_sha256": "c1597af2e00fa688ba83de6902b8cbe8071afe9e7d00be8f894334dbb27d6266",
+      "frames": 33,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.7,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 63.2,
+          "upper_max": 25.3
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.973
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 15.814
+        }
+      },
+      "steps": [
+        "child_bar_from_table_glass",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11243310368224807845,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x.clip",
+      "sha256": "79b0351731e80a87fc3e23ee56b5afc0e79f3128262ed9c5927bc8ecd9ffba81",
+      "replaces_sha256": "8e502b2dc5726ae945ab11e928414d9ccd71355487051c24f19dc7a67bedfb39",
+      "frames": 31,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 58.7,
+          "upper_max": 7.8
+        },
+        "R": {
+          "hand_max": 63.4,
+          "upper_max": 25.3
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 5.987
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 15.898
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "69b9053660432c26364de7552a6fa083d30b701ec5eccbc405d95d458907a1e1",
+      "replaces_sha256": "80cb5c524fab8fefe07cbbadc1d31136733dd7253d9a8a9c33dd44b94408ddf4",
+      "frames": 41,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 104.9,
+          "upper_max": 65.6
+        },
+        "R": {
+          "hand_max": 114.9,
+          "upper_max": 78.9
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 39.046
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 48.624
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16226140191574530838,
+      "name": "c_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "9c13b6830aa3913022dd4f8b0063f4bfafc349b1676db7ef2c7145b5c7e29fc6",
+      "replaces_sha256": "fe5a60f7d3717a9b0e9c04fba9b2888c1f3b5fa8a42b2c13cbce70c3bf3bd079",
+      "frames": 49,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 103.5,
+          "upper_max": 64.3
+        },
+        "R": {
+          "hand_max": 110.8,
+          "upper_max": 91.1
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 38.963
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 55.042
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13941558211314317515,
+      "name": "c_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "cb1d364f4483281803cb9d24d0d3e25ad62d61836ab806f108016436f9681daf",
+      "replaces_sha256": "db8a3799a9300be54019235b8e0b83f1ae866239e8923ce203fc392ab95d6244",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 108.0,
+          "upper_max": 31.0
+        },
+        "R": {
+          "hand_max": 2.7,
+          "upper_max": 36.2
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 6.582
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 2.475
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14518236504185992997,
+      "name": "c_elanvrOFB_restaurantMenu_loop_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_loop_bar_x.clip",
+      "sha256": "8b04e1a8c81fa89a7e944f6afaed2c51b2496d78513a422198fa2ea8afccb09d",
+      "replaces_sha256": "6f70a0c03aa2c39ee39ed17406685d2513153abc7f34d5c9bfd9f2718dd2bd3b",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 41.5,
+          "upper_max": 28.4
+        },
+        "R": {
+          "hand_max": 68.4,
+          "upper_max": 33.2
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 6.58
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.771
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11356158285887222903,
+      "name": "c_elanvrOFB_restaurantMenu_loop_x",
+      "file": "c_elanvrOFB_restaurantMenu_loop_x.clip",
+      "sha256": "774631667db1406d57e1979f5ef78fea1c2361d10cc47ce7c9f08fce0e782459",
+      "replaces_sha256": "67d6505d3f1bba70b57a6bc799a5a0aba0151b64afaf0902ae1d89c34795ad58",
+      "frames": 91,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 57.1,
+          "upper_max": 24.9
+        },
+        "R": {
+          "hand_max": 78.1,
+          "upper_max": 28.7
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 8.386
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 10.502
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13796945466744243496,
+      "name": "c_elanvrOFB_restaurantMenu_pullout_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_pullout_bar_x.clip",
+      "sha256": "d371de278dca03fce65b13535263886e89be9b34f9692d1813e4a67f1fdddbd6",
+      "replaces_sha256": "528e8375fcaf8794ed198e8aa3b51728957e333943686ed5d300af361fefcfa0",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 64.1,
+          "upper_max": 31.6
+        },
+        "R": {
+          "hand_max": 73.2,
+          "upper_max": 35.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 11.037
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 9.369
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11970078782320644590,
+      "name": "c_elanvrOFB_restaurantMenu_pullout_x",
+      "file": "c_elanvrOFB_restaurantMenu_pullout_x.clip",
+      "sha256": "3c1cf356faa099b1c48e5f9b2ccc6fa8567f6fa2a50976513499477d19ab13cf",
+      "replaces_sha256": "35b6c9ec5dc641095ff42c44ea660bd1d935955435ce910d864a265c189575c1",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 63.0,
+          "upper_max": 27.6
+        },
+        "R": {
+          "hand_max": 78.4,
+          "upper_max": 30.8
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 10.4
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 11.921
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16684915175550378252,
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "sha256": "e6d2aa2818b5fef78dd1059e8cdd0495bd1ff29734cd3eedd826276b308f3d45",
+      "replaces_sha256": "c44f68a392afb7396c196d24bd102ea76f873afbb03cf47521b48635a0854e4d",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 68.0,
+          "upper_max": 29.9
+        },
+        "R": {
+          "hand_max": 75.7,
+          "upper_max": 34.6
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 52.851
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0.0,
+          "alpha": 59.155
+        }
+      },
+      "steps": [
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14665705217689373514,
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "sha256": "15fc3a802f99a3e2e49d846b3970debd6f8e870d54657756b8cdc081a450521a",
+      "replaces_sha256": "66ba30a7f01243c1d7073d46322daff41d962ea8b35a881bb52bf4c4b8afbc47",
+      "frames": 21,
+      "added_tracks": [],
+      "twist": {
+        "L": {
+          "hand_max": 62.0,
+          "upper_max": 25.9
+        },
+        "R": {
+          "hand_max": 75.8,
+          "upper_max": 29.4
+        }
+      },
+      "hinge": {
+        "L": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 44.967
+        },
+        "R": {
+          "wrist_mm": 0.0,
+          "elbow_mm": 0.0,
+          "hand_deg": 0,
+          "alpha": 50.715
+        }
+      },
+      "steps": [
+        "legs_from_glass_start",
+        "hinge_elbows",
+        "twist_helpers"
+      ]
+    }
+  ],
+  "builder": [
+    "tools/fix_customer_limbs_03616.py",
+    "tools/twist_helpers_03615.py"
+  ],
+  "in_game_tested": "bench 20261202_163729/164629/170236 (podium,seated, side views): PASS"
+}

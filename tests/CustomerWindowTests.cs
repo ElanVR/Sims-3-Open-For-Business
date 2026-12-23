@@ -1,0 +1,9 @@
+using System;using System.IO;using System.Collections.Generic;using System.Globalization;using Elanvr.OpenForBusiness;
+class CustomerWindowTests
+{
+ static int checks;static void Check(bool v,string why){if(!v)throw new Exception(why);checks++;}
+ static void Main(string[] args){foreach(string line in File.ReadAllLines(args[0])){string[] halves=line.Split('\t');List<WindowProduct> products=new List<WindowProduct>();foreach(string part in halves[0].Split(';')){string[] v=part.Split(',');products.Add(new WindowProduct{Id=ulong.Parse(v[0]),Room=int.Parse(v[1]),SaleFlags=int.Parse(v[2]),Distance=double.Parse(v[3],CultureInfo.InvariantCulture),Valid=true});}List<ulong> actual=CustomerWindowRules.Candidates(10,products);List<ulong> expected=new List<ulong>();if(halves[1]!="")foreach(string id in halves[1].Split(','))expected.Add(ulong.Parse(id));Check(actual.Count==expected.Count&&string.Join(",",actual.ConvertAll(delegate(ulong x){return x.ToString();}).ToArray())==halves[1],"original Lua candidate mismatch: "+line);}
+ for(int n=0;n<100;n++){Check(CustomerWindowRules.Look(false,true,n)==(n<75),"original look chance");Check(CustomerWindowRules.Enter(n)==(n<65),"original browse-after-look chance");}
+ Check(!CustomerWindowRules.Look(true,true,0)&&!CustomerWindowRules.Look(false,false,0),"home business and unregistered lot excluded");Check(CustomerWindowRules.Candidates(0,new WindowProduct[]{new WindowProduct{Id=1,Room=0,Valid=true,SaleFlags=1}}).Count==0,"outdoor-only window has no indoor merchandise");Check(CustomerWindowRules.Candidates(10,new WindowProduct[]{new WindowProduct{Id=1,Room=10,Valid=false,SaleFlags=1}}).Count==0,"invalid object excluded");
+ Console.WriteLine(checks+" window-shopping assertions passed (original Lua fixtures and original BCON boundary branches)");}
+}

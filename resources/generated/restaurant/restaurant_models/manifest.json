@@ -1,0 +1,205 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 14135561897465628931,
+      "file": "HostStand.rig",
+      "sha256": "9d941e7238054280d33325f380f0e80a8bdd6d2e7e8b5a3ba54846b67251fe95"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 16999871688494739069,
+      "file": "HostStand.dds",
+      "sha256": "d3d9f8ee7d0f64d94b36fd0b0cc29ac5ca46f4d7ff57d4518f0fc37635d282e6"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 14135561897465628931,
+      "file": "HostStand.modl",
+      "sha256": "d8c5ef31e45d5ee8a74712e8a7a27c9d573a4e97d6f17a68f5bc84532858717b"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 14135561897465628931,
+      "file": "HostStand.mlod",
+      "sha256": "4816294acd0702128257ca8ce250f62588525890a74a74702c1e41478ad88c68"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 8647676001110235303,
+      "file": "HostStand.footprint0.ftpt",
+      "sha256": "73046c664f063cb5ffc80993ff78e393f53c30b0f08ceb4c05893ada0657ea76"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 8647676001110235302,
+      "file": "HostStand.footprint1.ftpt",
+      "sha256": "bdf3376070490a84ff89d636555a3d8a1ee44b1c992024e991c3fe5d1ef57177"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 14135561897465628931,
+      "file": "HostStand.vpxy",
+      "sha256": "a9ed81f2891b581d2f804043ec778ab869c707b0e311ff1768251fd57ec9527b"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 14135914417936821753,
+      "file": "Stove.rig",
+      "sha256": "727d9517eb65042b062f77fbc56d56ebce6d3f887a4cf12d6b149b64cfa33081"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8392752790611076124,
+      "file": "Stove.dds",
+      "sha256": "967cdf598d8fce30934470b5dc05f99e19cfae3f7a3f859b113e39e1c5494c8e"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 14135914417936821753,
+      "file": "Stove.modl",
+      "sha256": "e19e0651c1113f88ca1f9446403eec1ea3b3abac0967cf75e2422905cb60959f"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 14135914417936821753,
+      "file": "Stove.mlod",
+      "sha256": "31c4634c5d0a2ae6267394869021cca677ad528c06b20f14efedc066394c2df2"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 12846699529323068932,
+      "file": "Stove.footprint0.ftpt",
+      "sha256": "51e1c2e1a40f2b8e6ef3eec76c757acc16d2ef9ea1e0eb4e96c3eb17795506fc"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 12846699529323068933,
+      "file": "Stove.footprint1.ftpt",
+      "sha256": "7f7389489a67fbfbdad3016f18beed2907fea7f795136e99a9c43f5d9a0eea5c"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 14135914417936821753,
+      "file": "Stove.vpxy",
+      "sha256": "c9f3d0d6a377ce2870eefa6a2aee5ee7aa0aa0e417cdac448f2977a56e236cc2"
+    }
+  ],
+  "objects": [
+    {
+      "label": "HostStand",
+      "model": 14135561897465628931,
+      "texture": 16999871688494739069,
+      "native_bones": 5,
+      "original_bones": 6,
+      "source_cres_sha256": "7a36bb1082e1f6bf8e105dadce8f45eba55e6c5cd53aa3a3559591e497c59e42",
+      "source_mesh_sha256": "833a3d2399a0d986a2c44af300430ee08e6323183de16e785ba8852f501e3f15",
+      "atlas": [
+        512,
+        512
+      ],
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_models\\assets\\AC4F8687_1C0532FA_0E213661FF68D9F3.bin",
+      "placement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "footprints": [
+        8647676001110235303,
+        8647676001110235302
+      ],
+      "groups": [
+        {
+          "name": "podiumintl_glass",
+          "material": "podiumintl_glass",
+          "faces": 44
+        },
+        {
+          "name": "podium",
+          "material": "podiumintl_podium_brasseriedkwood",
+          "faces": 850
+        },
+        {
+          "name": "handset",
+          "material": "podiumintl_handset_on",
+          "faces": 152
+        }
+      ],
+      "limitations": [
+        "Native shader lighting approximates the original material; TS2 reflection cube not imported",
+        "Original object motion tracks not yet connected; native cooking slots retained"
+      ]
+    },
+    {
+      "label": "Stove",
+      "model": 14135914417936821753,
+      "texture": 8392752790611076124,
+      "native_bones": 23,
+      "original_bones": 70,
+      "source_cres_sha256": "1d7ec75611e834cb992dc0d9fd0d3086345a490f7d389ca5c53b440d9c7151ec",
+      "source_mesh_sha256": "515c684f09dc7e95569c85b70b3e4c60df2715a36eeb13d413828cc9d95e2d6a",
+      "atlas": [
+        2048,
+        4096
+      ],
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_models\\assets\\AC4F8687_1C0532FA_CC86A761FFD167DC.bin",
+      "placement": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "footprints": [
+        12846699529323068932,
+        12846699529323068933
+      ],
+      "groups": [
+        {
+          "name": "stoverestaurant_reflective",
+          "material": "stoverestaurant_reflective",
+          "faces": 1590
+        },
+        {
+          "name": "stoverestaurant_chrome",
+          "material": "stoverestaurant_chrome",
+          "faces": 300
+        },
+        {
+          "name": "stoverestaurant_matte",
+          "material": "stoverestaurant_matte",
+          "faces": 1110
+        }
+      ],
+      "limitations": [
+        "Native shader lighting approximates the original material; TS2 reflection cube not imported",
+        "Original object motion tracks not yet connected; native cooking slots retained"
+      ]
+    }
+  ],
+  "in_game_tested": false
+}

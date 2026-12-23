@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:72633488E813AE34",
+      "file": "assets/JustShelves.rig",
+      "sha256": "89cc4610ab87607d6f26c653d02284de6721b85a1436a6354cb69eb952449721"
+    },
+    {
+      "tgi": "01661233:18000001:72633488E813AE34",
+      "file": "assets/JustShelves.modl",
+      "sha256": "e14a77c16042d90f128a48c4cd7381e31939491e38b593c4bb7f804b6faffc1f"
+    },
+    {
+      "tgi": "01D10F34:18000000:72633488E813AE34",
+      "file": "assets/JustShelves.mlod",
+      "sha256": "266c1c0fdb739fc59e2992fcbfd4458bb4323e3560442188b6618f9221e60042"
+    },
+    {
+      "tgi": "D382BF57:00000000:282AC6BCD2CF054A",
+      "file": "assets/JustShelves.ftpt",
+      "sha256": "ca41e11e07b91c8b36a8e08f13b5d8bbefa7683a2730ad94bcbf5cd9551e830b"
+    },
+    {
+      "tgi": "D3044521:00000000:E57A9A5821AACFA0",
+      "file": "assets/JustShelves.rslt",
+      "sha256": "ea0be3c63e5f69841d3276c54b9b378b82bb3d67cf076d7a59e88ca073e0f395"
+    },
+    {
+      "tgi": "736884F1:18000001:72633488E813AE34",
+      "file": "assets/JustShelves.vpxy",
+      "sha256": "eff3ff9d74667eb2dfe5d7e6d25b387f37131914e169b151109dec0fa3cb68c9"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

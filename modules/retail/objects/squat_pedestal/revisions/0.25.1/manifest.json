@@ -1,0 +1,37 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/retail/objects/squat_pedestal/revisions/0.21.7",
+    "manifest": "modules/retail/objects/squat_pedestal/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:094323B80119E64E",
+      "file": "assets/SquatPedestal_01661233_18000001_094323B80119E64E.modl",
+      "sha256": "69d197681d4a3e04c7d916f0a9581596c4a7e788c5a9aa86df05d31a4e19d2b1"
+    },
+    {
+      "tgi": "01D10F34:18000000:094323B80119E64E",
+      "file": "assets/SquatPedestal_01D10F34_18000000_094323B80119E64E.mlod",
+      "sha256": "6e9cd3ad33a7533bd69c46c28699a5c329bafcd61ae7c433958cf939d21eb7f8"
+    },
+    {
+      "tgi": "319E4F1D:00000000:606B38CF0795C54E",
+      "file": "assets/SquatPedestal_319E4F1D_00000000_606B38CF0795C54E.objd",
+      "sha256": "3156e07e9ceb11c6502dee9bc7e45ce5f984457a83f4e37deebff4a65875c1f8"
+    },
+    {
+      "tgi": "033A1435:0119E64E:E13FC014689477A8",
+      "file": "assets/SquatPedestal_033A1435_0119E64E_E13FC014689477A8.txtc",
+      "sha256": "51b6630b4a43726bdadb9a5d952604a1d061c11a75af82fb41e4b647d6c2ff1d"
+    },
+    {
+      "tgi": "033A1435:0119E64E:EB7D2FA2BA6C5CD9",
+      "file": "assets/SquatPedestal_033A1435_0119E64E_EB7D2FA2BA6C5CD9.txtc",
+      "sha256": "ea744e883dcb7a16bdb8d3b04b19699e578c5bc26a93a3682eaff44bb01eb3cc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

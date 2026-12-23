@@ -1,0 +1,66 @@
+{
+  "status": "PASS_LOCAL_GAME_TEST_PENDING",
+  "version": "0.21.5",
+  "installed_sha256": "adaf5c8aba2d48026cb6583c648e21cf69a3fd4f11ce255f660aa6090ba3880d",
+  "objects_and_variants": 126,
+  "orientation_audit": {
+    "status": "PASS",
+    "checks": 52273,
+    "objects": 126,
+    "resources": 526,
+    "native_resources": 624,
+    "native_geometry": {
+      "vertices": 108664,
+      "materials": 1080,
+      "immutable_chunks": 3060,
+      "skins": 576
+    },
+    "object_clips": 13,
+    "native_hand_ticket_contact_samples": 668,
+    "vehicle_rotation_samples": 983,
+    "vehicle_height_range": [
+      0.7395636439307598,
+      0.7395636439307607
+    ],
+    "native_counter_slots_preserved": 6,
+    "materials_and_presets_byte_identical": true,
+    "game_executed": false
+  },
+  "regressions": {
+    "status": "PASS",
+    "regression_suites": 59,
+    "collection_assertions": 56,
+    "removal_checks": 22,
+    "runs": [
+      {
+        "script": "tools/verify_ticket_0_21_2.py",
+        "exit_code": 0,
+        "log": "verify_ticket_0_21_2.log"
+      },
+      {
+        "script": "tests/run_fixture_runtime_tests.py",
+        "exit_code": 0,
+        "log": "run_fixture_runtime_tests.log"
+      },
+      {
+        "script": "tests/run_mod_removal_tests.py",
+        "exit_code": 0,
+        "log": "run_mod_removal_tests.log"
+      }
+    ],
+    "native_game_executed": false
+  },
+  "factories": {
+    "status": "PASS",
+    "fresh_export_cases": 5,
+    "original_bone_positions": 32,
+    "fresh_vertices_matching_verified_overlay": 3032,
+    "clothing_axis_restored": true,
+    "original_snapshots_overwritten": false,
+    "game_executed": false
+  },
+  "backup": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.21.5\\Installed_0.21.4_before_0.21.5.package",
+  "native_game_executed": false,
+  "saves_changed": false,
+  "caches_changed": false
+}

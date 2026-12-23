@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/ticket_venues/objects/electron_ticket/revisions/0.25.1",
+    "manifest": "modules/ticket_venues/objects/electron_ticket/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:F920B687C05F7DB5",
+      "file": "assets/TicketMachine_0333406C_00000000_F920B687C05F7DB5.xml",
+      "sha256": "5d96d0bbe0102b99c50a295506b87256c1a569882feda5c838ffff9bc82d56cc"
+    },
+    {
+      "tgi": "319E4F1D:00000000:835C74CFB56E28DB",
+      "file": "assets/TicketMachine_319E4F1D_00000000_835C74CFB56E28DB.objd",
+      "sha256": "e090bd84431db19f62bd6feddf83e312294db967b59190aa2208996cef40779f"
+    },
+    {
+      "tgi": "033A1435:0312C885:5483E315664955BB",
+      "file": "assets/TicketMachine_033A1435_0312C885_5483E315664955BB.txtc",
+      "sha256": "c8fce1c2abe01d11b097b9999a4ef9425f9024c989ca47dc86689eabfc43af52"
+    },
+    {
+      "tgi": "033A1435:0312C885:6B05DABF6E007902",
+      "file": "assets/TicketMachine_033A1435_0312C885_6B05DABF6E007902.txtc",
+      "sha256": "c8fce1c2abe01d11b097b9999a4ef9425f9024c989ca47dc86689eabfc43af52"
+    },
+    {
+      "tgi": "0341ACC9:0312C885:1B4A8BE9DBF8E5CA",
+      "file": "assets/TicketMachine_0341ACC9_0312C885_1B4A8BE9DBF8E5CA.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

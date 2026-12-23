@@ -1,0 +1,31 @@
+{
+  "rotation": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "position": [
+    -0.009999999776482582,
+    0.02853124588727951,
+    -0.004999999422580004
+  ],
+  "mesh_axes_rotation": [
+    -0.7071067811865476,
+    0.0,
+    0.0,
+    0.7071067811865476
+  ],
+  "slot_delta_position": [
+    -0.009999999776482582,
+    0.04100000113248825,
+    0.008999999612569809
+  ],
+  "slot_delta_rotation": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "note": "Carry GMDC is relative to actual CAS right-hand slot, including normal BOND offset. Pile unchanged."
+}

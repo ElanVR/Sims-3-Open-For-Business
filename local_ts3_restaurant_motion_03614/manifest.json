@@ -1,0 +1,107 @@
+{
+  "version": "0.36.14",
+  "purpose": "Cook v1-v3: both arms on the accepted legacy hand path (no T-pose), legacy wrist/forearm roll/hand orientation.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2715100536102631417,
+      "name": "a_elanvrOFB_industrialStove_cook_version1_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version1_x.clip",
+      "sha256": "4a79f6d4848099c57384a6516e08e35a14fa2f5e2e05bd54e38b41e827482ef1",
+      "replaces_sha256": "e849ab862ada5077ae4b3d45a56c6faaf95b0271e43c59048eb676fc9ce55a8c",
+      "rebuild": {
+        "name": "a_elanvrOFB_industrialStove_cook_version1_x",
+        "base": "local_ts3_restaurant_motion_0369/a_elanvrOFB_industrialStove_cook_version1_x.clip",
+        "legacy": "local_ts3_restaurant_completion/a_elanvrOFB_industrialStove_cook_version1_x.clip",
+        "sha256": "4a79f6d4848099c57384a6516e08e35a14fa2f5e2e05bd54e38b41e827482ef1",
+        "max_reach": 0.9630486965423795,
+        "max_miss_mm": 4.871083751574258e-13,
+        "worst": {
+          "frame": 23,
+          "side": "L",
+          "reach": 0.6040520902038967,
+          "miss_mm": 4.871083751574258e-13
+        },
+        "p95_miss_mm": 2.989366980140908e-13
+      },
+      "jitter": {
+        "before": 46.0,
+        "after": 34.34
+      },
+      "left_pan_grip_cm": {
+        "before": 2.1,
+        "after": 2.3
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2717915285870283902,
+      "name": "a_elanvrOFB_industrialStove_cook_version2_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version2_x.clip",
+      "sha256": "326105561c366b8208c386475bab3acfde0747c706f210a88543c761da199438",
+      "replaces_sha256": "8afb3137540c22cf5ca759e75848938d875f553dbbeb8a84b73ac25ddf8481e8",
+      "rebuild": {
+        "name": "a_elanvrOFB_industrialStove_cook_version2_x",
+        "base": "local_ts3_restaurant_motion_0369/a_elanvrOFB_industrialStove_cook_version2_x.clip",
+        "legacy": "local_ts3_restaurant_completion/a_elanvrOFB_industrialStove_cook_version2_x.clip",
+        "sha256": "326105561c366b8208c386475bab3acfde0747c706f210a88543c761da199438",
+        "max_reach": 0.9959036723125968,
+        "max_miss_mm": 5.23691153334427e-13,
+        "worst": {
+          "frame": 52,
+          "side": "L",
+          "reach": 0.9445683971797233,
+          "miss_mm": 5.23691153334427e-13
+        },
+        "p95_miss_mm": 3.2368285245694687e-13
+      },
+      "jitter": {
+        "before": 57.4,
+        "after": 49.92
+      },
+      "left_pan_grip_cm": {
+        "before": 43.3,
+        "after": 42.0
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2717000492195801367,
+      "name": "a_elanvrOFB_industrialStove_cook_version3_x",
+      "file": "a_elanvrOFB_industrialStove_cook_version3_x.clip",
+      "sha256": "d56a19c9904397f806a4e3ae1a0f98833ab62070a889e5281df0d585a1aa39c7",
+      "replaces_sha256": "eabe4f6fa3b39545d4be2d07c75cea095f5af30bde5ce277a0788c045ebeb3f8",
+      "rebuild": {
+        "name": "a_elanvrOFB_industrialStove_cook_version3_x",
+        "base": "local_ts3_restaurant_motion_0370/a_elanvrOFB_industrialStove_cook_version3_x.clip",
+        "legacy": "local_ts3_restaurant_completion/a_elanvrOFB_industrialStove_cook_version3_x.clip",
+        "sha256": "d56a19c9904397f806a4e3ae1a0f98833ab62070a889e5281df0d585a1aa39c7",
+        "max_reach": 1.3302128167754228,
+        "max_miss_mm": 200.77039598479857,
+        "worst": {
+          "frame": 147,
+          "side": "R",
+          "reach": 1.3302128167754228,
+          "miss_mm": 200.77039598479857
+        },
+        "p95_miss_mm": 3.3306690738754696e-13
+      },
+      "jitter": {
+        "before": 51.3,
+        "after": 50.29
+      },
+      "left_pan_grip_cm": {
+        "before": 1.5,
+        "after": 1.5
+      }
+    }
+  ],
+  "builder": [
+    "tools/rebuild_cook_arms_03614.py",
+    "tools/restore_hand_orientation_0369.py"
+  ],
+  "in_game_tested": "bench 20261202_125402 PASS (prepare,cook2,cook3); full service pending"
+}

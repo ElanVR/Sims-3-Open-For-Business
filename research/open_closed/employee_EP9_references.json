@@ -1,0 +1,4341 @@
+[
+  {
+    "name": "Business - Manager AI Tuning",
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      370,
+      480,
+      1,
+      1,
+      2,
+      1,
+      390,
+      490,
+      1,
+      1,
+      1,
+      1,
+      380,
+      470,
+      1,
+      1,
+      4,
+      1,
+      465,
+      500,
+      1,
+      1,
+      3,
+      1,
+      360,
+      450,
+      1,
+      50,
+      0,
+      1,
+      90,
+      460,
+      1,
+      75,
+      50,
+      300,
+      360,
+      450,
+      1,
+      75,
+      50,
+      280,
+      350,
+      440,
+      1,
+      1,
+      1,
+      20,
+      300,
+      399,
+      1,
+      6,
+      12,
+      290,
+      395,
+      495,
+      1,
+      12,
+      25,
+      100,
+      340,
+      405,
+      1,
+      1,
+      1,
+      1,
+      190,
+      375,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330,
+      10,
+      0,
+      2,
+      1,
+      430,
+      330
+    ],
+    "type": "42434F4E",
+    "group": "7FD46CD0",
+    "instance": "0000000000000162",
+    "resource_sha256": "2fa381c1ad5b44ce13d20a11a3feaf7dbc20294881c22aeeaac0ff442d73995c"
+  },
+  {
+    "name": "Business - Employee Bob - Update",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7FD46CD0",
+    "instance": "000000000000050D",
+    "resource_sha256": "b7b8b11854f390902ab4e807267f70bb6366ce3e5f5a7a312a009b22627223dc"
+  },
+  {
+    "name": "Greet Employees And Set Plumb Bob",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000810a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "1",
+        "node_version": 0,
+        "operands": "200016420002131a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "220097470005131a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 42,
+        "true": "5",
+        "false": "7",
+        "node_version": 0,
+        "operands": "a1919d10060000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 113,
+        "true": "7",
+        "false": "8",
+        "node_version": 0,
+        "operands": "0a0000190100000e0b04000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 18,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "01000200000000000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 32,
+        "true": "13",
+        "false": "1",
+        "node_version": 0,
+        "operands": "6fdcbbec020010000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a100000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 32,
+        "true": "7",
+        "false": "4",
+        "node_version": 0,
+        "operands": "a1919d1000000a000000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a100000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 1269,
+        "true": "1",
+        "false": "16",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 15,
+        "opcode": 1303,
+        "true": "14",
+        "false": "1",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 126,
+        "true": "6",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30012600f9ff131f00060a0007000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7FC67B8C",
+    "instance": "000000000000100B",
+    "resource_sha256": "fe5c8511f0ecb3a5648f5ac7c416e83eef89a4b0d206e8ca5b34d8de361a6a1f"
+  },
+  {
+    "name": "Social - Business - Manage - Get Back To Work",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "bd23517006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002356",
+    "resource_sha256": "ae3858ad82ada4b3f1e3e8b36981bceca71c1251239f4be9c7662d5bb7d569b7"
+  },
+  {
+    "name": "Social - Business - Manage - Get Back To Work - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32749,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000069c30005191a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1088,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000900000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "14",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c6000000000013070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000308080000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000d01000508070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00004100000308130000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100c600000508130000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000608070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 50,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000190000198de62f00010a0000ffff"
+      },
+      {
+        "index": 10,
+        "opcode": 766,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c60010cd0002131a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000308070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "c50005cf0008131a0000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002357",
+    "resource_sha256": "9a5dad775f4829ec6cde5431b662e921426acdfc9f2086116e2675cd27ea62ca"
+  },
+  {
+    "name": "Social - Business - Manage - You're Fired",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "8ffa5b9006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002365",
+    "resource_sha256": "088583697615796510d4628c6efec2c063d90e0f98b2ef755a4125429cbf5be2"
+  },
+  {
+    "name": "Social - Business - Manage - You're Fired - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006dc30005191a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1088,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000900000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002366",
+    "resource_sha256": "2d5c39f58bbcb57a7df6468deffbd53eecbac16234da9edfede8da47883be0c9"
+  },
+  {
+    "name": "Social - Business - Manage - Change Wage",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "11b15f1006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002368",
+    "resource_sha256": "b3c141b1d36b020d09761d6670f607398fcb2fc46f9b5e67eb7d314a5bab18cf"
+  },
+  {
+    "name": "Social - Business - Manage - Change Wage - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006ec30005191a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1088,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000900000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002369",
+    "resource_sha256": "9b4ee7a07040493bcaf585712e78a0da1ec53970917db3f140733c5b9b533a62"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 8,
+    "version": -32732,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "106",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006fc30005191a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1088,
+        "true": "83",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000900000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01004100000519130000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "104",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200c600000519130000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "8",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "9",
+        "false": "10",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 50,
+        "true": "85",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000e800"
+      },
+      {
+        "index": 8,
+        "opcode": 50,
+        "true": "85",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000e900"
+      },
+      {
+        "index": 9,
+        "opcode": 50,
+        "true": "86",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000ea00"
+      },
+      {
+        "index": 10,
+        "opcode": 50,
+        "true": "86",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000eb00"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000519070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "03000000001019070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 9068,
+        "true": "21",
+        "false": "84",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 9069,
+        "true": "13",
+        "false": "85",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 9070,
+        "true": "14",
+        "false": "86",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "19",
+        "false": "20",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 50,
+        "true": "84",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000e600"
+      },
+      {
+        "index": 20,
+        "opcode": 50,
+        "true": "84",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000e700"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "29",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 9114,
+        "true": "23",
+        "false": "87",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "33",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "34",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000005cd00050a1a0000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 9115,
+        "true": "25",
+        "false": "88",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000003cd00050a1a0000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000002cd00050a1a0000000000000000"
+      },
+      {
+        "index": 29,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000001cd00050a1a0000000000000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "31",
+        "false": "32",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 50,
+        "true": "87",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f000"
+      },
+      {
+        "index": 32,
+        "opcode": 50,
+        "true": "87",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f100"
+      },
+      {
+        "index": 33,
+        "opcode": 2,
+        "true": "30",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000004cd00050a1a0000000000000000"
+      },
+      {
+        "index": 34,
+        "opcode": 2,
+        "true": "35",
+        "false": "36",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 35,
+        "opcode": 50,
+        "true": "88",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f200"
+      },
+      {
+        "index": 36,
+        "opcode": 50,
+        "true": "88",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f300"
+      },
+      {
+        "index": 37,
+        "opcode": 2,
+        "true": "39",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000007cd00050a1a0000000000000000"
+      },
+      {
+        "index": 38,
+        "opcode": 2,
+        "true": "37",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 39,
+        "opcode": 2,
+        "true": "40",
+        "false": "41",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 40,
+        "opcode": 50,
+        "true": "90",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f600"
+      },
+      {
+        "index": 41,
+        "opcode": 50,
+        "true": "90",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f700"
+      },
+      {
+        "index": 42,
+        "opcode": 9136,
+        "true": "38",
+        "false": "90",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 43,
+        "opcode": 2,
+        "true": "45",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000006cd00050a1a0000000000000000"
+      },
+      {
+        "index": 44,
+        "opcode": 2,
+        "true": "43",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 45,
+        "opcode": 2,
+        "true": "46",
+        "false": "47",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 46,
+        "opcode": 50,
+        "true": "89",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f400"
+      },
+      {
+        "index": 47,
+        "opcode": 50,
+        "true": "89",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f500"
+      },
+      {
+        "index": 48,
+        "opcode": 9135,
+        "true": "44",
+        "false": "89",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 49,
+        "opcode": 2,
+        "true": "51",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000008cd00050a1a0000000000000000"
+      },
+      {
+        "index": 50,
+        "opcode": 2,
+        "true": "49",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 51,
+        "opcode": 2,
+        "true": "52",
+        "false": "53",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 52,
+        "opcode": 50,
+        "true": "91",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f800"
+      },
+      {
+        "index": 53,
+        "opcode": 50,
+        "true": "91",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000f900"
+      },
+      {
+        "index": 54,
+        "opcode": 9137,
+        "true": "50",
+        "false": "91",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 55,
+        "opcode": 2,
+        "true": "57",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000009cd00050a1a0000000000000000"
+      },
+      {
+        "index": 56,
+        "opcode": 2,
+        "true": "55",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 57,
+        "opcode": 2,
+        "true": "58",
+        "false": "59",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 58,
+        "opcode": 50,
+        "true": "92",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000fa00"
+      },
+      {
+        "index": 59,
+        "opcode": 50,
+        "true": "92",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000fb00"
+      },
+      {
+        "index": 60,
+        "opcode": 9139,
+        "true": "63",
+        "false": "93",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 61,
+        "opcode": 9138,
+        "true": "56",
+        "false": "92",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 62,
+        "opcode": 2,
+        "true": "64",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000acd00050a1a0000000000000000"
+      },
+      {
+        "index": 63,
+        "opcode": 2,
+        "true": "62",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 64,
+        "opcode": 2,
+        "true": "65",
+        "false": "66",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 65,
+        "opcode": 50,
+        "true": "93",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000fc00"
+      },
+      {
+        "index": 66,
+        "opcode": 50,
+        "true": "93",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000fd00"
+      },
+      {
+        "index": 67,
+        "opcode": 2,
+        "true": "69",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000bcd00050a1a0000000000000000"
+      },
+      {
+        "index": 68,
+        "opcode": 2,
+        "true": "67",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 69,
+        "opcode": 2,
+        "true": "70",
+        "false": "71",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 70,
+        "opcode": 50,
+        "true": "94",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000fe00"
+      },
+      {
+        "index": 71,
+        "opcode": 50,
+        "true": "94",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a0000ff00"
+      },
+      {
+        "index": 72,
+        "opcode": 9140,
+        "true": "68",
+        "false": "94",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 73,
+        "opcode": 2,
+        "true": "75",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000ccd00050a1a0000000000000000"
+      },
+      {
+        "index": 74,
+        "opcode": 2,
+        "true": "73",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 75,
+        "opcode": 2,
+        "true": "110",
+        "false": "111",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 76,
+        "opcode": 9141,
+        "true": "74",
+        "false": "105",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 77,
+        "opcode": 2,
+        "true": "81",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 78,
+        "opcode": 2,
+        "true": "82",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 79,
+        "opcode": 2,
+        "true": "108",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 80,
+        "opcode": 9142,
+        "true": "77",
+        "false": "81",
+        "node_version": 1,
+        "operands": "1904001905001906000a000001000000"
+      },
+      {
+        "index": 81,
+        "opcode": 9143,
+        "true": "78",
+        "false": "82",
+        "node_version": 1,
+        "operands": "1904001905001906000a000001000000"
+      },
+      {
+        "index": 82,
+        "opcode": 9144,
+        "true": "79",
+        "false": "108",
+        "node_version": 1,
+        "operands": "1904001905001906000a000001000000"
+      },
+      {
+        "index": 83,
+        "opcode": 2,
+        "true": "15",
+        "false": "84",
+        "node_version": 0,
+        "operands": "020001cd0010191a0000000000000000"
+      },
+      {
+        "index": 84,
+        "opcode": 2,
+        "true": "16",
+        "false": "85",
+        "node_version": 0,
+        "operands": "020002cd0010191a0000000000000000"
+      },
+      {
+        "index": 85,
+        "opcode": 2,
+        "true": "17",
+        "false": "86",
+        "node_version": 0,
+        "operands": "020003cd0010191a0000000000000000"
+      },
+      {
+        "index": 86,
+        "opcode": 2,
+        "true": "22",
+        "false": "87",
+        "node_version": 0,
+        "operands": "020004cd0010191a0000000000000000"
+      },
+      {
+        "index": 87,
+        "opcode": 2,
+        "true": "26",
+        "false": "88",
+        "node_version": 0,
+        "operands": "020005cd0010191a0000000000000000"
+      },
+      {
+        "index": 88,
+        "opcode": 2,
+        "true": "48",
+        "false": "89",
+        "node_version": 0,
+        "operands": "020006cd0010191a0000000000000000"
+      },
+      {
+        "index": 89,
+        "opcode": 2,
+        "true": "42",
+        "false": "90",
+        "node_version": 0,
+        "operands": "020007cd0010191a0000000000000000"
+      },
+      {
+        "index": 90,
+        "opcode": 2,
+        "true": "54",
+        "false": "91",
+        "node_version": 0,
+        "operands": "020008cd0010191a0000000000000000"
+      },
+      {
+        "index": 91,
+        "opcode": 2,
+        "true": "61",
+        "false": "92",
+        "node_version": 0,
+        "operands": "020009cd0010191a0000000000000000"
+      },
+      {
+        "index": 92,
+        "opcode": 2,
+        "true": "60",
+        "false": "93",
+        "node_version": 0,
+        "operands": "02000acd0010191a0000000000000000"
+      },
+      {
+        "index": 93,
+        "opcode": 2,
+        "true": "72",
+        "false": "94",
+        "node_version": 0,
+        "operands": "02000bcd0010191a0000000000000000"
+      },
+      {
+        "index": 94,
+        "opcode": 2,
+        "true": "76",
+        "false": "105",
+        "node_version": 0,
+        "operands": "02000ccd0010191a0000000000000000"
+      },
+      {
+        "index": 95,
+        "opcode": 2,
+        "true": "80",
+        "false": "81",
+        "node_version": 0,
+        "operands": "02000dcd0010191a0000000000000000"
+      },
+      {
+        "index": 96,
+        "opcode": 2,
+        "true": "81",
+        "false": "82",
+        "node_version": 0,
+        "operands": "02000ecd0010191a0000000000000000"
+      },
+      {
+        "index": 97,
+        "opcode": 2,
+        "true": "82",
+        "false": "108",
+        "node_version": 0,
+        "operands": "02000fcd0010191a0000000000000000"
+      },
+      {
+        "index": 98,
+        "opcode": 1228,
+        "true": "99",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a80c9131f000a00000a000001000000"
+      },
+      {
+        "index": 99,
+        "opcode": 2,
+        "true": "100",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000519080000000000000000"
+      },
+      {
+        "index": 100,
+        "opcode": 1228,
+        "true": "101",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a81c9131f000a00000a000001000000"
+      },
+      {
+        "index": 101,
+        "opcode": 2,
+        "true": "102",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000000000519080000000000000000"
+      },
+      {
+        "index": 102,
+        "opcode": 1228,
+        "true": "103",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a82c9131f000a00000a000001000000"
+      },
+      {
+        "index": 103,
+        "opcode": 2,
+        "true": "80",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000000000519080000000000000000"
+      },
+      {
+        "index": 104,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "070000000005190a0000000000000000"
+      },
+      {
+        "index": 105,
+        "opcode": 2,
+        "true": "98",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000070000050a190000000000000000"
+      },
+      {
+        "index": 106,
+        "opcode": 766,
+        "true": "FALSE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 107,
+        "opcode": 2,
+        "true": "108",
+        "false": "118",
+        "node_version": 0,
+        "operands": "020010cd0010191a0000000000000000"
+      },
+      {
+        "index": 108,
+        "opcode": 9185,
+        "true": "109",
+        "false": "118",
+        "node_version": 1,
+        "operands": "1907000a00000a00000a000001000000"
+      },
+      {
+        "index": 109,
+        "opcode": 2,
+        "true": "118",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 110,
+        "opcode": 50,
+        "true": "105",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a00000001"
+      },
+      {
+        "index": 111,
+        "opcode": 50,
+        "true": "105",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a00000101"
+      },
+      {
+        "index": 112,
+        "opcode": 2,
+        "true": "114",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 113,
+        "opcode": 9420,
+        "true": "112",
+        "false": "118",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 114,
+        "opcode": 2,
+        "true": "115",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000ccd00050a1a0000000000000000"
+      },
+      {
+        "index": 115,
+        "opcode": 2,
+        "true": "116",
+        "false": "117",
+        "node_version": 0,
+        "operands": "01000000000219070000000000000000"
+      },
+      {
+        "index": 116,
+        "opcode": 50,
+        "true": "118",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a00004101"
+      },
+      {
+        "index": 117,
+        "opcode": 50,
+        "true": "118",
+        "false": "ERROR",
+        "node_version": 4,
+        "operands": "0000090000198de62f00010a00004201"
+      },
+      {
+        "index": 118,
+        "opcode": 9480,
+        "true": "119",
+        "false": "120",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 119,
+        "opcode": 2,
+        "true": "120",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 120,
+        "opcode": 9521,
+        "true": "121",
+        "false": "12",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 121,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000519070000000000000000"
+      },
+      {
+        "index": 122,
+        "opcode": 2,
+        "true": "118",
+        "false": "120",
+        "node_version": 0,
+        "operands": "020012cd0010191a0000000000000000"
+      },
+      {
+        "index": 123,
+        "opcode": 2,
+        "true": "120",
+        "false": "12",
+        "node_version": 0,
+        "operands": "020013cd0010191a0000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000236A",
+    "resource_sha256": "aa4be79d8ebb2d6d0714a246bdbe9c6ec0bccd1fc7a6622af3b85797f79e9136"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job",
+    "signature": "8009",
+    "args": 4,
+    "locals": 2,
+    "version": -32751,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "1eeb5bf006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "15000000000501092a0003ffcfa91733"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "16000100000501092a0003ffcfa91733"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "17000200000501092a0003ffcfa91733"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "11",
+        "node_version": 0,
+        "operands": "02002cce0002091a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000519090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000509090000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000509190000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "6",
+        "false": "1",
+        "node_version": 0,
+        "operands": "000013cd0002091a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "1",
+        "node_version": 0,
+        "operands": "02002dce0002091a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000509090000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000300000509090000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000236B",
+    "resource_sha256": "3fe5a6ad707a3423d6e00b82283fad704345341db31e4f14e165ff9fe1524803"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Chef",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "fabd620f840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 31,
+        "true": "6",
+        "false": "7",
+        "node_version": 1,
+        "operands": "fabd620f810a00000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "5",
+        "node_version": 0,
+        "operands": "2f000000000201190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000236C",
+    "resource_sha256": "39ef79da60c0dff32429f33e70b7837296df497233398845dc288ed10912d57c"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Host",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 31,
+        "true": "5",
+        "false": "9",
+        "node_version": 1,
+        "operands": "fabd620f810a00000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "2f000000000201190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "9b0026590002131a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "b0312bef8c0a00000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000078430005081a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000236D",
+    "resource_sha256": "89675e1dc03e59d5a1ebc2f27dc5b735ba879029925528b2b018b80bb9f8c471"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Server",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 31,
+        "true": "5",
+        "false": "12",
+        "node_version": 1,
+        "operands": "fabd620f810a00000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "2f000000000201190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "8",
+        "false": "4",
+        "node_version": 0,
+        "operands": "9b0027590002131a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "01000300000b19070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "b0312bef8c0a00000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000078430005081a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000236E",
+    "resource_sha256": "a4665f7a00c09f55a0bd02500ad4fe017ce23d1028d835115fd9de3f56f26d51"
+  },
+  {
+    "name": "Social - Business - Manage - Lay Off",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "276e6ab006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002378",
+    "resource_sha256": "c062fc489cd1b146c8b721d15521a257bb63d2ad4d18d1db9b3b3072ee5b599b"
+  },
+  {
+    "name": "Social - Business - Manage - Lay Off - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000073c30005191a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1088,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000900000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002379",
+    "resource_sha256": "6aed9098bcb66222175f2cf9509081cffb2e44c6e8adc04610d579a518da5ec6"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Cashier",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "604905998c0a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00002c430005081a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000239A",
+    "resource_sha256": "3c7c7ffc6cce68694fa52e9479fee2b635ec09f26b4646e11d4c8bf8306562d4"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Bartender",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 31,
+        "true": "9",
+        "false": "11",
+        "node_version": 1,
+        "operands": "fabd620f810a00000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00003c430005081a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 31,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "3d88930e8c0a00000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "7",
+        "false": "2",
+        "node_version": 0,
+        "operands": "4c006a430010151a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 26,
+        "true": "5",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0101190100040b000800000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01001300000519040000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "000000000000239B",
+    "resource_sha256": "460f53fc5736cbabf0ccdc1ad4db783a4bbc639b083cc0182ec969740e6b1aaf"
+  },
+  {
+    "name": "Social - Business - Manage - Set Outfit - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1248,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900001901000900000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000510000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "2",
+        "false": "5",
+        "node_version": 0,
+        "operands": "3bdc7cd000000a040000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 15,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 1204,
+        "true": "FALSE",
+        "false": "9",
+        "node_version": 1,
+        "operands": "0a00000700000a00000a000001000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 700,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1507,
+        "true": "FALSE",
+        "false": "8",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023A0",
+    "resource_sha256": "a5b980e3e36edff46a9b09829a8639909f51ba357e2b537227fa068f49079290"
+  },
+  {
+    "name": "Social - Business - Manage - Set Outfit",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3bdc7cd006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023A1",
+    "resource_sha256": "74ae7c7690d4cc299580c85a7abceed6aa29f55b20635291f1de1137b8256a96"
+  },
+  {
+    "name": "Social - Business - Manage - Change Into Outfit - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 5,
+    "version": -32745,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "26",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1248,
+        "true": "29",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900001901000900000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000510000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "2",
+        "false": "5",
+        "node_version": 0,
+        "operands": "6a8a7fb000000a040000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 15,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000005500050a1a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "6",
+        "false": "15",
+        "node_version": 0,
+        "operands": "030000550010191a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "22",
+        "false": "7",
+        "node_version": 0,
+        "operands": "03000a550010191a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000800000519130000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a5500050a1a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 50,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000090000198de62f00010a00000901"
+      },
+      {
+        "index": 12,
+        "opcode": 50,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000090000198de62f00010a00000801"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000519070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000519070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "27",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000000001019070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 1,
+        "true": "21",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "20000000000000000000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a550005081a0000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01003a00000508130000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0300ffff000508070000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02004100000508130000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "21",
+        "false": "21",
+        "node_version": 0,
+        "operands": "01000100000e08070000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 2,
+        "true": "10",
+        "false": "7",
+        "node_version": 0,
+        "operands": "04000000000019070000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000519080000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 1299,
+        "true": "23",
+        "false": "25",
+        "node_version": 1,
+        "operands": "131f000700000700000a000001000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000519070000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 1204,
+        "true": "FALSE",
+        "false": "28",
+        "node_version": 1,
+        "operands": "0a00000700000a00000a000001000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 700,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 29,
+        "opcode": 9442,
+        "true": "30",
+        "false": "24",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "10",
+        "false": "31",
+        "node_version": 0,
+        "operands": "00000100000208070000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 2,
+        "true": "6",
+        "false": "24",
+        "node_version": 0,
+        "operands": "00000200000208070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023A2",
+    "resource_sha256": "dadf48f7f40eacfb2183c351418f5c0156db9659eaa9211808c8ab705a5c306b"
+  },
+  {
+    "name": "Social - Business - Manage - Change Into Outfit",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "6a8a7fb006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "15000000000501092a0003ffcfa91733"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023A3",
+    "resource_sha256": "45b81ca82f292c866fd4d570b35719b12f32d99010f3d1570383e0a0313ff90f"
+  },
+  {
+    "name": "Social - Business - Manage - Send Home",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "a8c5a49006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023A8",
+    "resource_sha256": "7b5757c257c05d230f72cea36a321ac818263f85a5bba79008635995b701f633"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Barista",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "bccba8ce840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023AF",
+    "resource_sha256": "a88eab4aea7bbf2969548e0731b9b1dbba6da1f6e2e7c38f9db1b86c1fd67810"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - DJ",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "60fc56ef840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B0",
+    "resource_sha256": "1dc6905dfa52b34db797c5d7e1a2229470f2e5eb188996075e8c0f3c0215d456"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Sell Lemonade",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "e7f757b0840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "3",
+        "node_version": 0,
+        "operands": "09000000000010070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000200001004070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B1",
+    "resource_sha256": "7aed7acaf1fc37034674999dcaa73768a0fc071768397c6aca3b0ed1826b2f32"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Stylist",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "bacf88b0840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B2",
+    "resource_sha256": "c74d146fa7765dd05b0b2a51527e5c4c5f5fd089b2e3c96633ccf40f1022d1a9"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Tidy",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B3",
+    "resource_sha256": "61aa26985d8f32f3f431d56a2665e52a0bd0485c54ecbc2d8744ed4a66f33954"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Restock",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B4",
+    "resource_sha256": "ee0aa0f85c517c523a3be4ad42a16ae9ec0ff7cdb1c3966e6b921bc3764c48ff"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Sell",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 31,
+        "true": "3",
+        "false": "4",
+        "node_version": 1,
+        "operands": "604459508c0a0000006a000300000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 31,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "bacf88b0840a0000006a000300000000"
+      },
+      {
+        "index": 5,
+        "opcode": 126,
+        "true": "3",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30016e00f9ff121f0007000007000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B5",
+    "resource_sha256": "086adce11a98c2b080502c3b4c8f67ea647afd78b8924e3fa142b972a0b20ef9"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Make Toys",
+    "signature": "8009",
+    "args": 3,
+    "locals": 3,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 9178,
+        "true": "3",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a77430700001901000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000219070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000519080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00002600740300000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 31,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "b33b65b0840a00000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B6",
+    "resource_sha256": "88b00ac0d2183187ad940149229f802f1e4812809131954122985359989b56d9"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Arrange Flowers",
+    "signature": "8009",
+    "args": 3,
+    "locals": 3,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 9178,
+        "true": "3",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a77430701001901000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000219070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000519080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00002600740300000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 31,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "a1d78c50840a00000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B7",
+    "resource_sha256": "f39db7797e9202b4e73015a1438a85ca1b91434238606760331d242e32b0c1fc"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Build Robots",
+    "signature": "8009",
+    "args": 3,
+    "locals": 3,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 9178,
+        "true": "3",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a77430702001901000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000219070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000519080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00002600740300000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 31,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "dd3e8db0840a00000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023B8",
+    "resource_sha256": "470d472c3f920f6db4bc35006596dd26a10f11024fac490b53ec53a8a7f3425a"
+  },
+  {
+    "name": "Social - Business - Manage - Promote To Manager",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "2e7a8f9006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D2",
+    "resource_sha256": "3dacd49e9e23abbc019e1e322042141fc6448431e9683e2a771e90885e54d1a2"
+  },
+  {
+    "name": "Social - Business - Manage - Promote To Manager - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 380,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1269,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 9179,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 1248,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "2e7a8f90500013040000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 1281,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "131f00060a000a00000a000001000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D3",
+    "resource_sha256": "3470ee89b9bbefec112436d90815177dce4db2adec4680978be9154604cff5b4"
+  },
+  {
+    "name": "Social - Business - Manage - Demote Manager - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1245,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "131f000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1269,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 1248,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "588d8f90500013040000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D4",
+    "resource_sha256": "84568aa1d963f23cb0957ef88efe7d8f8805cb8c9aa41ea1f8561cdaaa2030f5"
+  },
+  {
+    "name": "Social - Business - Manage - Demote Manager",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "588d8f9006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D5",
+    "resource_sha256": "eeebf4437b806805a22d07421acd7f3c3f3d75eedeaf61b486b8b3bd31acaccb"
+  },
+  {
+    "name": "Social - Business - Manage - Take A Break",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "7fb390d006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D8",
+    "resource_sha256": "38ecfca26f1a052528422c74a1560390842d221cdc1d61995ef3ffa23cad111d"
+  },
+  {
+    "name": "Social - Business - Manage - Take A Break - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c6000000000013070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1248,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 32,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "7fb390d0500013040000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c50005cf0008131a0000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023D9",
+    "resource_sha256": "d002ab2f23206b28bb7b6cebf6cf932ebe8cfa809549af087ea4c7b37bfeab02"
+  },
+  {
+    "name": "Social - Business - Manage - TEST - Common",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "12",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "14000400000806070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 126,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012600f9ff131f00060a0007000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "200016420002131a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 1245,
+        "true": "TRUE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 1269,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c3000a00000212060000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3a0001480000131a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3a0001480000121a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1269,
+        "true": "10",
+        "false": "2",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "7",
+        "false": "2",
+        "node_version": 0,
+        "operands": "c3000a00000213060000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "9",
+        "false": "2",
+        "node_version": 0,
+        "operands": "00000100000209070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 462,
+        "true": "11",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b001a02480a00000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023DB",
+    "resource_sha256": "de6e2ed5fc615e1e8a6b2dbd6c10a925727446c2dfe1cef5303035d938824ff7"
+  },
+  {
+    "name": "Social - Business - Manage - Mind The Store - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1245,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "131f000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1269,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 1248,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "efdba0b0500013040000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "9",
+        "node_version": 0,
+        "operands": "c50004cf0008131a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 50,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000090000198de62f00010a00002d01"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000400000503070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023DE",
+    "resource_sha256": "47fff90f6d535fdd32a7ce766740d5463923ccdc2ac3d6a8dc2815a4d810e2b2"
+  },
+  {
+    "name": "Social - Business - Manage - Mind The Store",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "efdba0b006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "1",
+        "false": "5",
+        "node_version": 0,
+        "operands": "c50004cf0008131a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000702000703000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "efdba0b006000000020004fd00000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023DF",
+    "resource_sha256": "dc6c6946135866cc2c6d984bc0e0859609f900687655530d6000b73de520f8b1"
+  },
+  {
+    "name": "Social - Business - Manage - Send Home - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1248,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 32,
+        "true": "1",
+        "false": "1",
+        "node_version": 0,
+        "operands": "a8c5a490500013040000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023E0",
+    "resource_sha256": "532d7ec5efa38a2aae2c3e90d88ba5d4e3ffd37914e1f17ae56a6ef4c4646264"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Make Food",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00002600740200000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 628,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1a1843030b000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023E1",
+    "resource_sha256": "04040116298969095ad44650cff38cb4142136e0a652a79c6f27eed098f9bf77"
+  },
+  {
+    "name": "Social - Business - Manage - Unassign",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a2a0003ffcfa91733"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "5308d0b006000000020004fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8239,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1900000700000701000a000001000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023EB",
+    "resource_sha256": "01d4c562ae05f8f9923010190f0fe1180a2b38bb148804bbc2345234089744cc"
+  },
+  {
+    "name": "Social - Business - Manage - Unassign - TEST",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 9179,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c6000000000013070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1248,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0703100700000900000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 32,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "5308d0b0500013040000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "c50005cf0008131a0000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000023EC",
+    "resource_sha256": "0c6ba4e00b11069e3a40a3eb4c0a04e2c36070c7b77ffa0c73cb31a6b0192194"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Masseuse",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1af3c9f2840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "00000000000024CC",
+    "resource_sha256": "18449fefdab0823a0e9e7fa2d9b5a4246b371c33077c75cc8789d26f2c69d174"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Make Pottery",
+    "signature": "8009",
+    "args": 4,
+    "locals": 3,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 9178,
+        "true": "3",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a77430703001901000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000219070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000519080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "4",
+        "false": "10",
+        "node_version": 0,
+        "operands": "00001600740309030009030009030000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 31,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "19b3d953840a00000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 1228,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a89c9131f000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000509080000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002508",
+    "resource_sha256": "a45686e902f3e5c5a0f6d2cc5f7fd77de1428a0273c98c4187c485438e158f81"
+  },
+  {
+    "name": "Social - Business - Manage - Assign Job - TEST - Sew",
+    "signature": "8009",
+    "args": 3,
+    "locals": 4,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 9178,
+        "true": "3",
+        "false": "2",
+        "node_version": 1,
+        "operands": "1a77430704001901000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000219070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000519080000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "4",
+        "false": "10",
+        "node_version": 0,
+        "operands": "00001600740319030019030019030000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 31,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "2344ec73840a00000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "68000500000503070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 1228,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a8ac9131f000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000519080000000000000000"
+      }
+    ],
+    "type": "42484156",
+    "group": "7F01EC29",
+    "instance": "0000000000002531",
+    "resource_sha256": "0f2434d3f8c100db3c6262bc100d706fefac431de1d384ef57a29c13c02eb82f"
+  }
+]

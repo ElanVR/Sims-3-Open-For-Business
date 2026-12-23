@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:094323B80119E64E",
+      "file": "assets/SquatPedestal.modl",
+      "sha256": "dae63d2ce34b9dd04dabb21bd07b1f0eb6bcbb53ce1ad16b47e1bf6a063eb6dd"
+    },
+    {
+      "tgi": "01D10F34:18000000:094323B80119E64E",
+      "file": "assets/SquatPedestal.mlod",
+      "sha256": "55f0fdfe71c4e102bd517d1e70bf8624cf979b778cdd935be971f896d80c1455"
+    },
+    {
+      "tgi": "0333406C:00000000:3151A23DEB541F50",
+      "file": "assets/SquatPedestal.xml",
+      "sha256": "28b6919364a0cfc47ec83c8e8340d938977d0cb561837a4d106342882c179116"
+    },
+    {
+      "tgi": "D382BF57:00000000:E3573B7560845E8C",
+      "file": "assets/SquatPedestal.ftpt",
+      "sha256": "a7929f0ce7efcd8c73c75d0b246a5e4d49628db8d272c167493a4944e718a26c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

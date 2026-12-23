@@ -1,0 +1,661 @@
+{
+  "component": "perks",
+  "assets": [
+    {
+      "path": "ui/perks/textures/2a37ea8eb23ccea5.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2a37ea8eb23ccea5.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5033220a85ba3cfc223efba3c3730389f204fb68fce6a38aae6ab38143fe2146",
+      "tgi": "2F7D0004:00000000:2A37EA8EB23CCEA5",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/2fcb332d30840a20.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2fcb332d30840a20.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "a4258ff9e2b28b496ced3be1398e1fcc9b8f6190ca246001c19bf88dd6def9d6",
+      "tgi": "2F7D0004:00000000:2FCB332D30840A20",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/2fcb332d30840a21.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2fcb332d30840a21.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "d43f0314b4a4b12b774c3ecb0f93bf5701003fa26aee0303a65c2727c9b03481",
+      "tgi": "2F7D0004:00000000:2FCB332D30840A21",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/2fcb332d30840a22.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2fcb332d30840a22.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "7b6f2770ef80083dfa59f98be2522f6118d256c768c188de10e282de5556b1bc",
+      "tgi": "2F7D0004:00000000:2FCB332D30840A22",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/2fcb332d30840a23.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\2fcb332d30840a23.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "c4ba2878a6dd7715dd26ca4751efbc45160440d52c4ce6a30aa271b5a7287095",
+      "tgi": "2F7D0004:00000000:2FCB332D30840A23",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307530.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307530.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "8c59decc6cdec27f761f1307f37eb41f6ce96670ce5c5923e138010ec8991bdf",
+      "tgi": "2F7D0004:00000000:8C87F6564A307530",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307532.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307532.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "16a2bdc4148e6525a1441ea31b4f4fa590b18814fd15d5d6f6008cc15dcf5406",
+      "tgi": "2F7D0004:00000000:8C87F6564A307532",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307533.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307533.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "ef615544885277b73bb18188f63ad297dda592f36e83b07a3e12abbbfb872d0a",
+      "tgi": "2F7D0004:00000000:8C87F6564A307533",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307534.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307534.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5ee06670d32503bcb87eb86d4e25a6a27813d05a6dd68092da1fc0bf384ad4aa",
+      "tgi": "2F7D0004:00000000:8C87F6564A307534",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307535.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307535.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "0ed1b1e0aa244f9b931badbd0c2e661f6b07f1deb9eb43b3ad0c2b8d676d1530",
+      "tgi": "2F7D0004:00000000:8C87F6564A307535",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307537.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307537.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "54ce4c8a10a8306647f55be2d4d936af9f4ac0dedb60cc909897e0e426b67c9a",
+      "tgi": "2F7D0004:00000000:8C87F6564A307537",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307560.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307560.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "eb400295bad0ec23dddedcb64fee79fe1e2c7889e4f50d9b4a4d588c5b61b0d6",
+      "tgi": "2F7D0004:00000000:8C87F6564A307560",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307561.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307561.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "8db25d4e23bc2531410988ed064e4e7556449a913e061590c3f58f40527a0bbc",
+      "tgi": "2F7D0004:00000000:8C87F6564A307561",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307562.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307562.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "da3f7d5c94f11b2b928541a62879163bf575ca82d980b662d8a0326036c98fbc",
+      "tgi": "2F7D0004:00000000:8C87F6564A307562",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307563.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307563.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "1305a00be63e4b615f1f0320a5c64bbb5d8de2d2f6b09a98ee5a96d1bf7fdcd5",
+      "tgi": "2F7D0004:00000000:8C87F6564A307563",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307564.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307564.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "52f14f4460655edb74ffddac1b17401a340eb559f7888887da5bc14849f54319",
+      "tgi": "2F7D0004:00000000:8C87F6564A307564",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a307565.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a307565.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "f6b73d7b32f1829ccc04806e66e4d8132c5588b6527350162881f1af69d98edf",
+      "tgi": "2F7D0004:00000000:8C87F6564A307565",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a30756e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a30756e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "a97781457bc729a4d5ff76bee8cb47318534c85b92f5f98713d4c87cfd8df521",
+      "tgi": "2F7D0004:00000000:8C87F6564A30756E",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f6564a30756f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f6564a30756f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "fb931308beaf96fb25fd54829473b218dd938cd67d7a69c14fad4ad80e92c4d9",
+      "tgi": "2F7D0004:00000000:8C87F6564A30756F",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a307730.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a307730.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "6f5fc62d3582cea56dd40c7ad5c9f662df348652a479e7598ecb2ae6354087ec",
+      "tgi": "2F7D0004:00000000:8C87F7564A307730",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a307731.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a307731.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "489b1e6fb2444c32412ffe657e7409aba9606fef3b3f0b3476bad0393e76722a",
+      "tgi": "2F7D0004:00000000:8C87F7564A307731",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a307738.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a307738.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5a8911375da4dae4a1272bfc2f66aa18c0b61022f2ceb481f498440aa2184718",
+      "tgi": "2F7D0004:00000000:8C87F7564A307738",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a307739.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a307739.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "3c43f8f0de3eb087c4cec7792bc8aa797892b256f7c28ca60ee52a3eb79650cb",
+      "tgi": "2F7D0004:00000000:8C87F7564A307739",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773a.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "0251ede60e0abb8a8fa4f13f81d2ed02c1033617f5d15136b254629bfbddcc4a",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773A",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "80e4ab1749e534ae9edfd54329e4126baa5fae7ac9949ecdb3906383724ff8b1",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773B",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773c.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "1e57ed73e82886ca022b321cd5b19c4f12fb86dbaab87b53b85490a40f320a1b",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773C",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "fe3e9cc1c69e77de26cf29a6107d23105dd3087985556ca4eb9183e935847c20",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773D",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "69c43f873e010e0fb00076ddec253f9c7754be6ac2664f6eeecbb245c33ffe46",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773E",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a30773f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a30773f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "44e55f91e43779116f8954f1dff4a40c708cecd050217703060af4db4c332e16",
+      "tgi": "2F7D0004:00000000:8C87F7564A30773F",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/textures/8c87f7564a307768.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\converted\\8c87f7564a307768.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "03e82c271d223d5be76723b164bee424b377c4ad6dcd1245448525797865f64b",
+      "tgi": "2F7D0004:00000000:8C87F7564A307768",
+      "evidence": [
+        "layout:Panel"
+      ]
+    },
+    {
+      "path": "ui/perks/layouts/packaged/Elanvr.OpenForBusiness.Panel.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Panel.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "e9a044e340ebcc1d920ce684db52e4f00a766415968677e1233394ed292c327a",
+      "tgi": "025C95B6:00000000:0774BF8C7F027986",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/perks/layouts/source/Elanvr.OpenForBusiness.Panel.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.Panel.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "e9a044e340ebcc1d920ce684db52e4f00a766415968677e1233394ed292c327a",
+      "legacy": "assets/Elanvr.OpenForBusiness.Panel.xml"
+    },
+    {
+      "path": "ui/perks/source/atlases/499db772_abba5100.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba5100.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "a4a2ae6a1a7e4596d573fed66a881bee3fddd9a566de633ad6bdf3321ac15060"
+    },
+    {
+      "path": "ui/perks/source/atlases/499db772_abba5150.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\499db772_abba5150.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5033220a85ba3cfc223efba3c3730389f204fb68fce6a38aae6ab38143fe2146"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000002.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000002.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "52f14f4460655edb74ffddac1b17401a340eb559f7888887da5bc14849f54319"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000003.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000003.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "f6b73d7b32f1829ccc04806e66e4d8132c5588b6527350162881f1af69d98edf"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000004.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000004.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "da3f7d5c94f11b2b928541a62879163bf575ca82d980b662d8a0326036c98fbc"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000005.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000005.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "1305a00be63e4b615f1f0320a5c64bbb5d8de2d2f6b09a98ee5a96d1bf7fdcd5"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000006.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000006.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "eb400295bad0ec23dddedcb64fee79fe1e2c7889e4f50d9b4a4d588c5b61b0d6"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000007.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000007.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "8db25d4e23bc2531410988ed064e4e7556449a913e061590c3f58f40527a0bbc"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000008.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000008.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "a97781457bc729a4d5ff76bee8cb47318534c85b92f5f98713d4c87cfd8df521"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000009.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000009.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "fb931308beaf96fb25fd54829473b218dd938cd67d7a69c14fad4ad80e92c4d9"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000a.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "54ce4c8a10a8306647f55be2d4d936af9f4ac0dedb60cc909897e0e426b67c9a"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000b.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5ee06670d32503bcb87eb86d4e25a6a27813d05a6dd68092da1fc0bf384ad4aa"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000c.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "0ed1b1e0aa244f9b931badbd0c2e661f6b07f1deb9eb43b3ad0c2b8d676d1530"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000d.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "16a2bdc4148e6525a1441ea31b4f4fa590b18814fd15d5d6f6008cc15dcf5406"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000e.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "ef615544885277b73bb18188f63ad297dda592f36e83b07a3e12abbbfb872d0a"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000000f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000000f.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "8c59decc6cdec27f761f1307f37eb41f6ce96670ce5c5923e138010ec8991bdf"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000010.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000010.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "3c43f8f0de3eb087c4cec7792bc8aa797892b256f7c28ca60ee52a3eb79650cb"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000011.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000011.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "5a8911375da4dae4a1272bfc2f66aa18c0b61022f2ceb481f498440aa2184718"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000012.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000012.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "80e4ab1749e534ae9edfd54329e4126baa5fae7ac9949ecdb3906383724ff8b1"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000013.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000013.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "0251ede60e0abb8a8fa4f13f81d2ed02c1033617f5d15136b254629bfbddcc4a"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000014.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000014.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "fe3e9cc1c69e77de26cf29a6107d23105dd3087985556ca4eb9183e935847c20"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000015.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000015.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "1e57ed73e82886ca022b321cd5b19c4f12fb86dbaab87b53b85490a40f320a1b"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000016.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000016.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "44e55f91e43779116f8954f1dff4a40c708cecd050217703060af4db4c332e16"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000017.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000017.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "69c43f873e010e0fb00076ddec253f9c7754be6ac2664f6eeecbb245c33ffe46"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000018.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000018.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "489b1e6fb2444c32412ffe657e7409aba9606fef3b3f0b3476bad0393e76722a"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_00000019.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_00000019.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "6f5fc62d3582cea56dd40c7ad5c9f662df348652a479e7598ecb2ae6354087ec"
+    },
+    {
+      "path": "ui/perks/source/atlases/7ffd6d58_0000001a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\original\\ts2_ui\\7ffd6d58_0000001a.png",
+      "kind": "original_atlas",
+      "owners": [
+        "perks"
+      ],
+      "sha256": "03e82c271d223d5be76723b164bee424b377c4ad6dcd1245448525797865f64b"
+    }
+  ]
+}

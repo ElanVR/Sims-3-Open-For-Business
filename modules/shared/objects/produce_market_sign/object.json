@@ -1,0 +1,92 @@
+{
+  "label": "ProduceMarketSign",
+  "folder": "modules/shared/objects/produce_market_sign",
+  "business": "shared",
+  "script_class": "ProduceMarketSign",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:439304A14A6AD3D9",
+      "category": "textures/specular",
+      "sha256": "2e541204280abb467aad04321b3a91a1f302a2821813f5268b4dd76b54dc8082",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_439304A14A6AD3D9.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D6AE4F1B6FA64647",
+      "category": "textures/diffuse",
+      "sha256": "875562a78792502fda3cd4b6c6bcd5b5a64e0e0162f9f0bea47964ffd02e2ccc",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.dds"
+    },
+    {
+      "tgi": "01661233:18000001:C8B84046AA32B295",
+      "category": "models/render",
+      "sha256": "cf46185e289fbeacdb1af2d251e0fa1fb991cfaf0812da7a0ddd896f8dce0fc3",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSign.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C8B84046AA32B295",
+      "category": "models/render",
+      "sha256": "1cca046f434a1ff1dd14c4d3bf2429564c3f39700d46eaf68c84fc6ef31aab54",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSign.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:9930B4B2705DA8C4",
+      "category": "catalog/bindings",
+      "sha256": "201cf70e3b019014ce2ff8607c18f385dec3bd05f8f8db45f6f94fdd0e92ad4f",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:4295FD574E13C0B9",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:9930B4B2705DA8CB",
+      "category": "catalog/definitions",
+      "sha256": "5a9e232a6832484629122f92cd510b4fc97f71cbb01a06891c65248bad5dab15",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/ProduceMarketSign.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:C8B84046AA32B295",
+      "category": "models/references",
+      "sha256": "eea3503d6feacf59add4014915e7f68c2194ea4a0668a8feee77f1f78e6597cf",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:C8B84046AA32B295",
+      "category": "models/rig",
+      "sha256": "5d4f68c270029ef03ab1496ab8271ea2bc4b3be1b387c1d1597c082130235b68",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:D22DE94D021CCCC5",
+      "category": "models/placement",
+      "sha256": "6d4fa4ebdf293965db6c301de901af42f08703e12310d435589ef1606ad65337",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:65B728357D90D887",
+      "category": "models/placement",
+      "sha256": "c4676d217e58ba9f230c3dfa204e7ebaf9602618eb28f0f55e0c4ca5b6508358",
+      "package_source": "resources/generated/retail/commercial_objects/ProduceMarketSign.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "D6AE4F1B6FA64647",
+      "specular_texture": "439304A14A6AD3D9"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/shared/objects/produce_market_sign/revisions/0.25.2",
+    "manifest": "modules/shared/objects/produce_market_sign/revisions/0.25.2/manifest.json"
+  }
+}

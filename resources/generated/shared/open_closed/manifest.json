@@ -1,0 +1,234 @@
+{
+  "name": "ElanvrOFBOpenClosedSign",
+  "keys": {
+    "OBJD": 7847402629469529311,
+    "OBJK": 7847402629469529296,
+    "Name": 4529462132665128414,
+    "Description": 6237074173389869991
+  },
+  "models": {
+    "Open": 5405248922074170353,
+    "Closed": 872664978597528769
+  },
+  "resources": [
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 16196027244156999099,
+      "file": "Open.dds",
+      "sha256": "e283a7b5969fcf06723c4c36f793868c155f8f45f1ab7ddfb78e87e0d95502b0"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 5405248922074170353,
+      "file": "Open.vpxy",
+      "sha256": "ca0d9ac49d95adf4ef3a721c34cf4baec5fd10f5c0416d8edf354dd9f0d3033c"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 5405248922074170353,
+      "file": "Open.modl",
+      "sha256": "ad84b34b967ac7541453f1b617da41bb628d1dc887d6ec57ec4d9a4cea49d090"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 5405248922074170353,
+      "file": "Open.mlod",
+      "sha256": "84b1f25ca82145ae64342345321f58a7977b56e9aa415a43a0e5c1934388ec1d"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 12976027054556257359,
+      "file": "Closed.dds",
+      "sha256": "53c027d1a65f8112e3ae4d61210a168c4579455cf533a40be8070751a0d5aca0"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 872664978597528769,
+      "file": "Closed.vpxy",
+      "sha256": "ea21275c5fa3bc0c793b91fcfd2a7dd2620dfc6c4adf06902eda2aa85603c0df"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 872664978597528769,
+      "file": "Closed.modl",
+      "sha256": "40fcea7a48cb44bec6f18816b9a6926ab2cf96c478cdf6e6ee4f910bc181e32c"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 872664978597528769,
+      "file": "Closed.mlod",
+      "sha256": "3968c00bcfb2b74d62cf741d02d30e6d8e508a04c494eae0781c77f39cfac717"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 7847402629469529311,
+      "file": "OpenClosedSign.objd",
+      "sha256": "b1338fc562d90c9bc6283074f6444bd2593631e5cb3cf80fc2e845edd4b90acd"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 7847402629469529296,
+      "file": "OpenClosedSign.objk",
+      "sha256": "e34ed143e3abc89830ee98f6d4fbae3061f34fc6994af30e26a10d8257dd5a20"
+    }
+  ],
+  "catalog": {
+    "version": 22,
+    "name": "ElanvrOFBOpenClosedSign",
+    "common_name": "Elanvr.OpenForBusiness.OpenClosedSign.Name",
+    "common_desc": "Elanvr.OpenForBusiness.OpenClosedSign.Description",
+    "common_version": 12,
+    "name_guid": 4529462132665128414,
+    "desc_guid": 6237074173389869991,
+    "price": 20,
+    "status": 97,
+    "png": 0,
+    "rooms": 134,
+    "function": 128,
+    "subcategory": 1342177280,
+    "objk_index": 15,
+    "tgi": [
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 11304189700245769179
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 12185165525747822636
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 11304189700245769177
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 11304189700245769159
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 8500810507577736364
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 8468866696885035193
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 8468866696885035195
+      },
+      {
+        "type": 796721156,
+        "group": 0,
+        "instance": 12556873814666998494
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 7999730169898550508
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 18762677654586462
+      },
+      {
+        "type": 53690476,
+        "group": 0,
+        "instance": 10418978592295610411
+      },
+      {
+        "type": 53690476,
+        "group": 0,
+        "instance": 18085216634903632073
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 336503239520786081
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 17443525665669063763
+      },
+      {
+        "type": 53690476,
+        "group": 0,
+        "instance": 336503239520786147
+      },
+      {
+        "type": 47985727,
+        "group": 0,
+        "instance": 7847402629469529296
+      },
+      {
+        "type": 0,
+        "group": 0,
+        "instance": 0
+      },
+      {
+        "type": 11720834,
+        "group": 0,
+        "instance": 0
+      }
+    ],
+    "placement": 1,
+    "wall": 52226,
+    "object_type": 64
+  },
+  "mesh_sources": [
+    {
+      "file": "AC4F8687_1C0532FA_0B133949FF7087B7.bin",
+      "sha256": "c6058337928abbfa0add7a59d4d6d765863b77b422b3bdb6dd0d6b30c7f3bd43",
+      "cres_node": 5,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "file": "AC4F8687_1C0532FA_1DC18978FFF38F8F.bin",
+      "sha256": "a8459e304351e946e070878167ca9fa0420823a2f1f230087046740a2eb7b0dd",
+      "cres_node": 9,
+      "translation": [
+        0.0,
+        -0.3784241868124809,
+        1.2006542086601257
+      ]
+    }
+  ],
+  "cres_sha256": "bd79eddd22136b9b372d511cf5352e28f488cdeb974ff1c177742f69e679c49b",
+  "wall_transform": {
+    "rotation_y_degrees": 180,
+    "translation_z": 0.0071754216194152565,
+    "wall_plane_z": -0.4176
+  },
+  "runtime_model_type": 23466547,
+  "provenance": "Original TS2 EP3 wall sign assembled with original CRES transforms, rotated to the native TS3 min-Z wall edge and attached by its bracket. Original open/closed DXT1 pixels. Native TS3 rig and packed geometry layout. No native objects overridden.",
+  "dynamic_shadows": false,
+  "wall_profile": {
+    "donor": "PaintingHomeSweetHome",
+    "wall_plane_z": -0.4176,
+    "vpxy_sha256": "f9129014e4a69cf6daa5b36170ffc8b746a64dae961ad5349a6a87623098d90b",
+    "footprint": 13598712818634106472,
+    "rig": 11484759644705157142
+  }
+}

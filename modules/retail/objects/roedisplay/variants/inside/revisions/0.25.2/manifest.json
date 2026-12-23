@@ -1,0 +1,32 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/roedisplay/variants/inside/revisions/0.25.1",
+    "manifest": "modules/retail/objects/roedisplay/variants/inside/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:8C071A7BDECD3398",
+      "file": "assets/RoedisplayInside_0333406C_00000000_8C071A7BDECD3398.xml",
+      "sha256": "56f11033c60e9bd3b09bf19184f9f0760c86abf76bc69e6b19d235d2af35aa60"
+    },
+    {
+      "tgi": "319E4F1D:00000000:F257CFD4542F3CD0",
+      "file": "assets/RoedisplayInside_319E4F1D_00000000_F257CFD4542F3CD0.objd",
+      "sha256": "cd38813f92104fd7f982293ebd919bd1a2e4a3ff69b1021cd6aa2ce67dda8844"
+    },
+    {
+      "tgi": "033A1435:F6208854:19F60CED3B2BFA2C",
+      "file": "assets/RoedisplayInside_033A1435_F6208854_19F60CED3B2BFA2C.txtc",
+      "sha256": "37aa2c55c272f950ed7f46e2f0cca8e6073537470396cb714bb4b0d9aac88301"
+    },
+    {
+      "tgi": "0341ACC9:F6208854:E15B0C948CB7F1AF",
+      "file": "assets/RoedisplayInside_0341ACC9_F6208854_E15B0C948CB7F1AF.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

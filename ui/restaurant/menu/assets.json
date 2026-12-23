@@ -1,0 +1,369 @@
+{
+  "component": "restaurant/menu",
+  "assets": [
+    {
+      "path": "ui/restaurant/menu/textures/2e1057766b49c428.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\2e1057766b49c428.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "ee77c570b7d0af3131651b67569a955edf1e25a2782997fbc8c156abdd3400ac",
+      "tgi": "2F7D0004:00000000:2E1057766B49C428",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/352e73f280efb361.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\352e73f280efb361.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "85faedc346817bf81de308cddc88177dd658f986081b2531f0557ce9b5f7d832",
+      "tgi": "2F7D0004:00000000:352E73F280EFB361",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/7295995bc29c77b4.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\7295995bc29c77b4.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "59e02f84e6f092525c2e4ee35bc3ee4d7ed63039f61cbc77d983b78db16e18ec",
+      "tgi": "2F7D0004:00000000:7295995BC29C77B4",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/a3d3519368a360c8.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\a3d3519368a360c8.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "70a128a28c509732844606f7c770e978cec14afbdc3effe32cc5bd4a76a5a30a",
+      "tgi": "2F7D0004:00000000:A3D3519368A360C8",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b056014db634393b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b056014db634393b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "24bced2a54ea93ab62eadf8dd551d9a72abbb4b98e1eeaa60fcc88c53dd5aa32",
+      "tgi": "2F7D0004:00000000:B056014DB634393B",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b366c904c8b10a5c.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b366c904c8b10a5c.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "f5a5945f02ae02d0d3208a11c28e7eb91cb2b6e184f2fbe466fefcf4f20b5633",
+      "tgi": "2F7D0004:00000000:B366C904C8B10A5C",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b366c904c8b10a5d.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b366c904c8b10a5d.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "9a4c32a4c88accf957abe7f66fb53b8939df4e71c1d6abc754f240571333aac8",
+      "tgi": "2F7D0004:00000000:B366C904C8B10A5D",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b366c904c8b10a5e.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b366c904c8b10a5e.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "5bf7d7ad5a87fbe7318c0c2b6dfb024cfb8529c6987c4fd9ef5185e5ab09ace9",
+      "tgi": "2F7D0004:00000000:B366C904C8B10A5E",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b366c904c8b10a5f.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b366c904c8b10a5f.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "ae851fd0afd6d9150b4050006b61c3c6630132eff6092ae3d04de65fafe1f29d",
+      "tgi": "2F7D0004:00000000:B366C904C8B10A5F",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/b55b0451ae06bef6.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\b55b0451ae06bef6.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "53a490fd852673c5e4598516e9c28673b82ece70b3aa2e26a38214cd60e06fa2",
+      "tgi": "2F7D0004:00000000:B55B0451AE06BEF6",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5901904d3375bac.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5901904d3375bac.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "e0d7b26ea09a44023bda02a7906402e2286f0d5817bb88486154ae87f955ae6a",
+      "tgi": "2F7D0004:00000000:C5901904D3375BAC",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5901904d3375bad.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5901904d3375bad.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "bc1ae484e8507f6593d29294025830bf47eae630808831c7a7235abfe7c99922",
+      "tgi": "2F7D0004:00000000:C5901904D3375BAD",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5901904d3375bae.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5901904d3375bae.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "515ab6df21a09032d2b85bbd4e667106d91b61ebbda5bf0d054ea21e6a373933",
+      "tgi": "2F7D0004:00000000:C5901904D3375BAE",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5901904d3375baf.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5901904d3375baf.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "83a27fa47528c260de9d2b538f4b3db490b65d5cc0ce494b674a518be2c72148",
+      "tgi": "2F7D0004:00000000:C5901904D3375BAF",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5937b04d33a37c8.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5937b04d33a37c8.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "17b556b56f13ddffefc428b1777e07f97313608f8fde35db5d2a630597b258f3",
+      "tgi": "2F7D0004:00000000:C5937B04D33A37C8",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5937b04d33a37c9.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5937b04d33a37c9.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "cea02620ab73d565e2ff7ec7a1b43ee3d2261e191f5610fdc252773dab15eb34",
+      "tgi": "2F7D0004:00000000:C5937B04D33A37C9",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5937b04d33a37ca.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5937b04d33a37ca.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "ac11654504c576db22a9a9553e6836e3d9cc25d647fcb57fbd7072b39bd182b9",
+      "tgi": "2F7D0004:00000000:C5937B04D33A37CA",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/c5937b04d33a37cb.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\c5937b04d33a37cb.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "84f7173deba54b8f51c336588a1764c1f4b6ab4812e640d485358cfc59e5c973",
+      "tgi": "2F7D0004:00000000:C5937B04D33A37CB",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f590fd04400c20d0.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f590fd04400c20d0.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "6347cfb4ea28f98af08cc599c3fbf1e85a4521f873fba42853ab7b8aade929b8",
+      "tgi": "2F7D0004:00000000:F590FD04400C20D0",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f590fd04400c20d1.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f590fd04400c20d1.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "1430c0e201521b2dde8ab5513626a6cfb70952f4db83c1fbba2e67fb78bbb022",
+      "tgi": "2F7D0004:00000000:F590FD04400C20D1",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f590fd04400c20d2.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f590fd04400c20d2.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "124d96634bb0588e59465a4b8a32cb80b1dfc2f25c73f99d17d0bd1c664e9c4d",
+      "tgi": "2F7D0004:00000000:F590FD04400C20D2",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f590fd04400c20d3.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f590fd04400c20d3.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "bc4d5b127cdc0174cfeaa325f3d930b98bbb8b4199d0ff802eafa27a7abb9063",
+      "tgi": "2F7D0004:00000000:F590FD04400C20D3",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f5a1ff04401a9748.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f5a1ff04401a9748.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "8ac278009dede9181449ea80328e05e865dfd964c2c7daa66b6879dd39454268",
+      "tgi": "2F7D0004:00000000:F5A1FF04401A9748",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f5a1ff04401a9749.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f5a1ff04401a9749.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "0aa420eb3ecea88c3efbe9661eb6ed4173e765898cf2777a4305a385d281e471",
+      "tgi": "2F7D0004:00000000:F5A1FF04401A9749",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f5a1ff04401a974a.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f5a1ff04401a974a.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "88fa3d1cacb90da7cbe608398c2e031961c946a526de004b579280b3faa7f5dd",
+      "tgi": "2F7D0004:00000000:F5A1FF04401A974A",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f5a1ff04401a974b.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f5a1ff04401a974b.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "8be8e3c947d4c84e38774e4540faca6c810e199fbf57de9637e9d07d47cffc8e",
+      "tgi": "2F7D0004:00000000:F5A1FF04401A974B",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/textures/f8d3bfe96915d5e8.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\f8d3bfe96915d5e8.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "622bb22d03bc1671dcc78a98196c0295d24b784d2b532421bc5e9b57a19ee537",
+      "tgi": "2F7D0004:00000000:F8D3BFE96915D5E8",
+      "evidence": [
+        "layout:RestaurantMenu"
+      ]
+    },
+    {
+      "path": "ui/restaurant/menu/layouts/packaged/Elanvr.OpenForBusiness.RestaurantMenu.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\resources\\generated\\restaurant\\restaurant\\ui\\Elanvr.OpenForBusiness.RestaurantMenu.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "restaurant/menu"
+      ],
+      "sha256": "ad5df6093f0c1d558d17a29f6e21f86206b4b9cafb57ca0d2584b5acc253eb27",
+      "tgi": "025C95B6:00000000:33B24CA8B20886AC",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    }
+  ]
+}

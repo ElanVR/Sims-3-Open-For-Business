@@ -1,0 +1,3121 @@
+{
+  "catalogued": 158,
+  "decoded": 158,
+  "failed": [],
+  "resources": [
+    {
+      "name": "a2a-cashRegister-purchaseItem-cashier_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "187335E4FF08E5E8"
+      ],
+      "decoded": true,
+      "duration_ms": 6083,
+      "channels": 93,
+      "component_kinds": {
+        "1": 66,
+        "2": 34,
+        "0": 110
+      },
+      "ik_chains": 4,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-aquarium-restock-removeDead-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9A04641CFF6618F2"
+      ],
+      "decoded": true,
+      "duration_ms": 866,
+      "channels": 87,
+      "component_kinds": {
+        "1": 69,
+        "2": 4,
+        "0": 123
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-cashRegister-purchaseItem-item_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4860CBF0FF53B897"
+      ],
+      "decoded": true,
+      "duration_ms": 6600,
+      "channels": 11,
+      "component_kinds": {
+        "0": 33
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "book"
+    },
+    {
+      "name": "o2a-aquarium-restock-aquariumNet-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "FF026A99FFB7815C"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 2,
+      "component_kinds": {
+        "0": 6
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "aquariumnet"
+    },
+    {
+      "name": "a2o-aquarium-restock-removeDead-stop_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "58845909FF60511E"
+      ],
+      "decoded": true,
+      "duration_ms": 1600,
+      "channels": 87,
+      "component_kinds": {
+        "1": 67,
+        "2": 12,
+        "0": 115
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-cashRegister-purchaseItem-purchaser_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A3CA97E8FF3C52FA"
+      ],
+      "decoded": true,
+      "duration_ms": 6433,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "o2a-aquarium-restock-addLive_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F841B47FFFD1F7D6"
+      ],
+      "decoded": true,
+      "duration_ms": 2433,
+      "channels": 3,
+      "component_kinds": {
+        "0": 9
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "fishbag"
+    },
+    {
+      "name": "o2a-cashRegister-purchaseItem-purchasee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "54537FB7FFDEE96F"
+      ],
+      "decoded": true,
+      "duration_ms": 6100,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "a2o-aquarium-restock-dumpFish_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "943388ECFF87E7BD"
+      ],
+      "decoded": true,
+      "duration_ms": 3041,
+      "channels": 82,
+      "component_kinds": {
+        "1": 43,
+        "2": 6,
+        "0": 142
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o-aquarium-chestOpenClose-loop_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7DA1DD35FF20C9E0"
+      ],
+      "decoded": true,
+      "duration_ms": 3475,
+      "channels": 9,
+      "component_kinds": {
+        "0": 26,
+        "2": 1
+      },
+      "ik_chains": 0,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "aquarium"
+    },
+    {
+      "name": "o2a-cashRegister-anim_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "68FA64A2FF6DDED7"
+      ],
+      "decoded": true,
+      "duration_ms": 5800,
+      "channels": 4,
+      "component_kinds": {
+        "0": 11,
+        "2": 1
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cashregister"
+    },
+    {
+      "name": "o2a-aquarium-restock-addLive-bagPose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6306B619FFDA48BE"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 3,
+      "component_kinds": {
+        "0": 9
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "fishbag"
+    },
+    {
+      "name": "a2a-cashRegister-purchaseItem-purchaser_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F5FF90E8FFD4D976"
+      ],
+      "decoded": true,
+      "duration_ms": 6408,
+      "channels": 93,
+      "component_kinds": {
+        "1": 78,
+        "2": 14,
+        "0": 118
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-aquarium-restock-removeDead-loopScoop_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6210F28FF9D299F"
+      ],
+      "decoded": true,
+      "duration_ms": 2900,
+      "channels": 81,
+      "component_kinds": {
+        "1": 61,
+        "2": 4,
+        "0": 115
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-aquarium-restock-addLive_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8ED4A41EFF1D4C15"
+      ],
+      "decoded": true,
+      "duration_ms": 2316,
+      "channels": 87,
+      "component_kinds": {
+        "1": 49,
+        "2": 13,
+        "0": 134
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-aquarium-restock-removeDead-loopDip_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1A71E4AFFA0F189"
+      ],
+      "decoded": true,
+      "duration_ms": 1450,
+      "channels": 81,
+      "component_kinds": {
+        "1": 53,
+        "0": 127
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c-shoppingBag-throwDown_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "73FE0660FF149871"
+      ],
+      "decoded": true,
+      "duration_ms": 3333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 44,
+        "1": 69,
+        "0": 65
+      },
+      "ik_chains": 4,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeLow-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "87673DD5FF3758DD"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 81,
+      "component_kinds": {
+        "0": 129,
+        "1": 49
+      },
+      "ik_chains": 4,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeLow-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "324A96BBFFDB8BA3"
+      ],
+      "decoded": true,
+      "duration_ms": 8333,
+      "channels": 81,
+      "component_kinds": {
+        "0": 140,
+        "1": 38,
+        "2": 4
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeHigh-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C8DCD481FF84F333"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 81,
+      "component_kinds": {
+        "0": 150,
+        "1": 32
+      },
+      "ik_chains": 2,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2o-shoppingBag-carry_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E0355A0CFF28F6A2"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 14,
+      "component_kinds": {
+        "0": 42
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeHigh-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D46D9866FF321343"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 81,
+      "component_kinds": {
+        "0": 119,
+        "1": 59
+      },
+      "ik_chains": 4,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerLow-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9BDCC562FF4D7B17"
+      ],
+      "decoded": true,
+      "duration_ms": 4834,
+      "channels": 81,
+      "component_kinds": {
+        "2": 6,
+        "1": 24,
+        "0": 150
+      },
+      "ik_chains": 3,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-cashRegister-ringUp-ringeeLow-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "44DCBEAEFF2D69F6"
+      ],
+      "decoded": true,
+      "duration_ms": 10000,
+      "channels": 4,
+      "component_kinds": {
+        "0": 11,
+        "2": 1
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cashregister"
+    },
+    {
+      "name": "o2c-shoppingBag-hold-throwdown_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "5F134493FFDDC8D0"
+      ],
+      "decoded": true,
+      "duration_ms": 2133,
+      "channels": 4,
+      "component_kinds": {
+        "2": 6,
+        "0": 6
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "accessoryshoppingbag"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeLow-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1F328133FF80B6E4"
+      ],
+      "decoded": true,
+      "duration_ms": 4834,
+      "channels": 81,
+      "component_kinds": {
+        "0": 153,
+        "1": 29
+      },
+      "ik_chains": 2,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-shoppingBag-hold-throw_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6C8EF15EFFA60241"
+      ],
+      "decoded": true,
+      "duration_ms": 2133,
+      "channels": 4,
+      "component_kinds": {
+        "2": 6,
+        "0": 6
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "accessoryshoppingbag"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeLow-transToGiveMoney_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9DF13F64FFC6B686"
+      ],
+      "decoded": true,
+      "duration_ms": 5466,
+      "channels": 81,
+      "component_kinds": {
+        "2": 21,
+        "1": 68,
+        "0": 89
+      },
+      "ik_chains": 4,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-cashRegister-ringUp-ringerLow-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "200718AAFFC7BFC6"
+      ],
+      "decoded": true,
+      "duration_ms": 10000,
+      "channels": 93,
+      "component_kinds": {
+        "1": 50,
+        "2": 55,
+        "0": 105
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeHigh-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A397C2EFFFB44D4D"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "1": 47,
+        "0": 131
+      },
+      "ik_chains": 4,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerLow-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B6A4D2EAFF164650"
+      ],
+      "decoded": true,
+      "duration_ms": 8333,
+      "channels": 81,
+      "component_kinds": {
+        "1": 53,
+        "2": 3,
+        "0": 124
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2c-shoppingBag-carry_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "91630629FF24D941"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 4,
+      "component_kinds": {
+        "0": 12
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "accessoryshoppingbag"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerHigh-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "854C8E6AFF6FB846"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "2": 9,
+        "0": 145,
+        "1": 26
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeLow-transToGiveMoney_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "2F66B4D3FF4E7FD8"
+      ],
+      "decoded": true,
+      "duration_ms": 5466,
+      "channels": 87,
+      "component_kinds": {
+        "1": 57,
+        "2": 32,
+        "0": 107
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeHigh-transToGiveMoney_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "2177EC9FFEFAF59"
+      ],
+      "decoded": true,
+      "duration_ms": 3167,
+      "channels": 81,
+      "component_kinds": {
+        "2": 18,
+        "1": 62,
+        "0": 98
+      },
+      "ik_chains": 4,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeLow-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F79B3884FF4E19CC"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 81,
+      "component_kinds": {
+        "0": 161,
+        "1": 21
+      },
+      "ik_chains": 2,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerLow-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A22718BFF500E30"
+      ],
+      "decoded": true,
+      "duration_ms": 10000,
+      "channels": 93,
+      "component_kinds": {
+        "1": 48,
+        "2": 55,
+        "0": 107
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-cashRegister-ringee-cashInLeftHand-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "967B8DA1FF0243F6"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeHigh-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "11004958FF3C8413"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "0": 160,
+        "1": 22
+      },
+      "ik_chains": 2,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2c-cashRegister-ringer-cashInRigtHand-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "2658815AFF27DE50"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeLow-loopEnterItems1_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1E84D7A5FFF6F722"
+      ],
+      "decoded": true,
+      "duration_ms": 4834,
+      "channels": 81,
+      "component_kinds": {
+        "1": 55,
+        "0": 123
+      },
+      "ik_chains": 4,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeHigh-transToGiveMoney_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "21207FD9FFB437C4"
+      ],
+      "decoded": true,
+      "duration_ms": 3167,
+      "channels": 87,
+      "component_kinds": {
+        "1": 55,
+        "2": 11,
+        "0": 130
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerLow-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C053447FFA24700"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 87,
+      "component_kinds": {
+        "1": 39,
+        "2": 14,
+        "0": 143
+      },
+      "ik_chains": 3,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeLow-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "33FCC02DFFADCA65"
+      ],
+      "decoded": true,
+      "duration_ms": 8333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 14,
+        "0": 110,
+        "1": 54
+      },
+      "ik_chains": 4,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "o2c-cashRegister-ringee-cashInLeftHand-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "5E2A2AB5FF01D8DE"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "a-shoppingBag-throwDown_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "711CF8D6FF667FC7"
+      ],
+      "decoded": true,
+      "duration_ms": 3333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 45,
+        "1": 67,
+        "0": 66
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringeeHigh-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3C785ED0FF67B954"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "0": 172,
+        "1": 10
+      },
+      "ik_chains": 2,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-shoppingBag-carry_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3C3C3D4DFFBEA069"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 4,
+      "component_kinds": {
+        "0": 12
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "accessoryshoppingbag"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerHigh-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3CA59A40FFEA110B"
+      ],
+      "decoded": true,
+      "duration_ms": 4867,
+      "channels": 93,
+      "component_kinds": {
+        "1": 62,
+        "2": 40,
+        "0": 108
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "o2a-cashRegister-ringer-cashInRigtHand-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "EE09264EFF244578"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 6,
+      "component_kinds": {
+        "0": 18
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "cashregisterbills"
+    },
+    {
+      "name": "o2a-cashRegister-ringUp-ringerHigh-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F55D7913FF6C7B94"
+      ],
+      "decoded": true,
+      "duration_ms": 4867,
+      "channels": 4,
+      "component_kinds": {
+        "0": 11,
+        "2": 1
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cashregister"
+    },
+    {
+      "name": "o2c-shoppingBag-pose_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "FD043C22FF1FA270"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 4,
+      "component_kinds": {
+        "0": 12
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "accessoryshoppingbag"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerHigh-start_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F42321E9FFCE6D74"
+      ],
+      "decoded": true,
+      "duration_ms": 833,
+      "channels": 87,
+      "component_kinds": {
+        "1": 42,
+        "2": 15,
+        "0": 139
+      },
+      "ik_chains": 3,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-shppingBag-carry_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6F0A1C53FFCFCB26"
+      ],
+      "decoded": true,
+      "duration_ms": 0,
+      "channels": 14,
+      "component_kinds": {
+        "0": 42
+      },
+      "ik_chains": 0,
+      "events": 0,
+      "needs_tangent_validation": false,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-cashRegister-ringUp-ringeeHigh-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8EEFD567FFEF700A"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "0": 153,
+        "1": 25
+      },
+      "ik_chains": 4,
+      "events": 0,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-cashRegister-ringUp-ringerHigh-loopEnterItems2_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A83499E2FF348501"
+      ],
+      "decoded": true,
+      "duration_ms": 1667,
+      "channels": 81,
+      "component_kinds": {
+        "2": 12,
+        "0": 140,
+        "1": 28
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-cashRegister-ringUp-ringerHigh-openDrawer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "AE65DB76FF329131"
+      ],
+      "decoded": true,
+      "duration_ms": 4867,
+      "channels": 93,
+      "component_kinds": {
+        "1": 64,
+        "2": 40,
+        "0": 106
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-askForHelp-dontHave-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6AA91EC2FF575ECC"
+      ],
+      "decoded": true,
+      "duration_ms": 5900,
+      "channels": 81,
+      "component_kinds": {
+        "0": 92,
+        "2": 79,
+        "1": 11
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-infatuate-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "86042503FFED69C1"
+      ],
+      "decoded": true,
+      "duration_ms": 10866,
+      "channels": 81,
+      "component_kinds": {
+        "2": 36,
+        "0": 92,
+        "1": 54
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-mayIHelpYou-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F0E4B7DAFFE0E4A0"
+      ],
+      "decoded": true,
+      "duration_ms": 4233,
+      "channels": 81,
+      "component_kinds": {
+        "1": 62,
+        "0": 98,
+        "2": 22
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-sales-manipulate-seller-accept_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "25D424A3FF0F9AF6"
+      ],
+      "decoded": true,
+      "duration_ms": 10666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 29,
+        "0": 79,
+        "1": 74
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-hardSell-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3A1A221FF3A181D"
+      ],
+      "decoded": true,
+      "duration_ms": 8666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "0": 73,
+        "1": 58
+      },
+      "ik_chains": 2,
+      "events": 7,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-basic-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "94D8078BFF15E212"
+      ],
+      "decoded": true,
+      "duration_ms": 7366,
+      "channels": 91,
+      "component_kinds": {
+        "2": 70,
+        "1": 39,
+        "0": 97
+      },
+      "ik_chains": 3,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-askForHelp-imBusy-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "255E92E5FFD91A27"
+      ],
+      "decoded": true,
+      "duration_ms": 5066,
+      "channels": 81,
+      "component_kinds": {
+        "1": 26,
+        "2": 60,
+        "0": 96
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-imBusy-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "56A0D7B7FFE755EA"
+      ],
+      "decoded": true,
+      "duration_ms": 5633,
+      "channels": 101,
+      "component_kinds": {
+        "2": 124,
+        "0": 98,
+        "1": 8
+      },
+      "ik_chains": 4,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a-buyObject-high_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "24B5CEBFF22796C"
+      ],
+      "decoded": true,
+      "duration_ms": 2700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "0": 87,
+        "1": 44
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-dontHave-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "19575B90FF691101"
+      ],
+      "decoded": true,
+      "duration_ms": 6133,
+      "channels": 91,
+      "component_kinds": {
+        "2": 107,
+        "0": 87,
+        "1": 12
+      },
+      "ik_chains": 3,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-showObject-showee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D8BFF6AAFF896DCA"
+      ],
+      "decoded": true,
+      "duration_ms": 3600,
+      "channels": 81,
+      "component_kinds": {
+        "1": 76,
+        "2": 28,
+        "0": 78
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-AskShowObject-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8B876615FF3FC946"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 81,
+      "component_kinds": {
+        "2": 34,
+        "0": 82,
+        "1": 66
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-dontKnow-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "EA35DD39FF979788"
+      ],
+      "decoded": true,
+      "duration_ms": 6833,
+      "channels": 81,
+      "component_kinds": {
+        "2": 81,
+        "0": 85,
+        "1": 16
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-sales-manipulate-sellee-reject_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F2877100FF7DE801"
+      ],
+      "decoded": true,
+      "duration_ms": 11166,
+      "channels": 81,
+      "component_kinds": {
+        "2": 24,
+        "0": 82,
+        "1": 76
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a-buyObject-med_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "CCE6FB1CFF8D5C27"
+      ],
+      "decoded": true,
+      "duration_ms": 2700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "0": 86,
+        "1": 45
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-basic-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A185DF57FFB1FB5F"
+      ],
+      "decoded": true,
+      "duration_ms": 6333,
+      "channels": 91,
+      "component_kinds": {
+        "2": 75,
+        "0": 99,
+        "1": 32
+      },
+      "ik_chains": 3,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-discount-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D1DB151BFFF7517B"
+      ],
+      "decoded": true,
+      "duration_ms": 6233,
+      "channels": 81,
+      "component_kinds": {
+        "1": 55,
+        "2": 38,
+        "0": 89
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-sales-manipulate-seller-accept_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "88FA2569FFC220C8"
+      ],
+      "decoded": true,
+      "duration_ms": 11066,
+      "channels": 81,
+      "component_kinds": {
+        "2": 37,
+        "0": 79,
+        "1": 66
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-mayIHelpYou-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "EA67E8FAFF187D53"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 91,
+      "component_kinds": {
+        "2": 67,
+        "1": 37,
+        "0": 102
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-askForHelp-imBusy-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4C9D8CC4FF8937E2"
+      ],
+      "decoded": true,
+      "duration_ms": 5633,
+      "channels": 101,
+      "component_kinds": {
+        "2": 124,
+        "0": 98,
+        "1": 8
+      },
+      "ik_chains": 4,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-weHave-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "BB68BF1FFF790F8E"
+      ],
+      "decoded": true,
+      "duration_ms": 5333,
+      "channels": 81,
+      "component_kinds": {
+        "0": 95,
+        "2": 72,
+        "1": 15
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-infatuate-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "5EFD4EF3FFC5A911"
+      ],
+      "decoded": true,
+      "duration_ms": 12466,
+      "channels": 91,
+      "component_kinds": {
+        "2": 85,
+        "1": 30,
+        "0": 91
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-sales-manipulate-seller-reject_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "CC8E735CFFFC064B"
+      ],
+      "decoded": true,
+      "duration_ms": 12200,
+      "channels": 81,
+      "component_kinds": {
+        "2": 32,
+        "0": 77,
+        "1": 73
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-mayIHelpYou-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "DF3A3026FFBC641E"
+      ],
+      "decoded": true,
+      "duration_ms": 5133,
+      "channels": 91,
+      "component_kinds": {
+        "1": 59,
+        "0": 104,
+        "2": 43
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-sales-manipulate-sellee-reject_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E8BA2A73FF138A09"
+      ],
+      "decoded": true,
+      "duration_ms": 11166,
+      "channels": 81,
+      "component_kinds": {
+        "2": 24,
+        "0": 85,
+        "1": 73
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-askForHelp-weHave-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C896FA4DFF474043"
+      ],
+      "decoded": true,
+      "duration_ms": 4700,
+      "channels": 81,
+      "component_kinds": {
+        "1": 12,
+        "2": 76,
+        "0": 94
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-basic-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D5A9F6F3FF294852"
+      ],
+      "decoded": true,
+      "duration_ms": 7366,
+      "channels": 91,
+      "component_kinds": {
+        "2": 33,
+        "1": 65,
+        "0": 108
+      },
+      "ik_chains": 3,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-mayIHelpYou-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6E0045F7FFC4890B"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 91,
+      "component_kinds": {
+        "2": 66,
+        "1": 38,
+        "0": 102
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-complain-reject-complainer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A6D36E12FFABDBEB"
+      ],
+      "decoded": true,
+      "duration_ms": 15100,
+      "channels": 80,
+      "component_kinds": {
+        "0": 96,
+        "1": 27,
+        "2": 54
+      },
+      "ik_chains": 4,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-soc-sell-cantAfford-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A75EBA27FFDC9A25"
+      ],
+      "decoded": true,
+      "duration_ms": 10400,
+      "channels": 79,
+      "component_kinds": {
+        "2": 63,
+        "0": 64,
+        "1": 53
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-complain-accept-complainer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "75D0F9A8FF24A8F1"
+      ],
+      "decoded": true,
+      "duration_ms": 12566,
+      "channels": 101,
+      "component_kinds": {
+        "1": 39,
+        "0": 118,
+        "2": 73
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-hardSell-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D81F6020FFBAF005"
+      ],
+      "decoded": true,
+      "duration_ms": 9333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 53,
+        "0": 72,
+        "1": 57
+      },
+      "ik_chains": 2,
+      "events": 8,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-cantAfford-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "26FF6F30FF7C6534"
+      ],
+      "decoded": true,
+      "duration_ms": 7200,
+      "channels": 78,
+      "component_kinds": {
+        "2": 50,
+        "0": 65,
+        "1": 60
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-cantAfford-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E072CDEFFF1E95E"
+      ],
+      "decoded": true,
+      "duration_ms": 9666,
+      "channels": 80,
+      "component_kinds": {
+        "2": 45,
+        "1": 49,
+        "0": 87
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-infatuate-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6BA0962FFF61B05C"
+      ],
+      "decoded": true,
+      "duration_ms": 11033,
+      "channels": 81,
+      "component_kinds": {
+        "2": 64,
+        "0": 86,
+        "1": 32
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-complain-reject-complainer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "D62F6B43FFD29AFA"
+      ],
+      "decoded": true,
+      "duration_ms": 15100,
+      "channels": 81,
+      "component_kinds": {
+        "2": 57,
+        "0": 100,
+        "1": 25
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-discount-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A33C41E3FF5ACA18"
+      ],
+      "decoded": true,
+      "duration_ms": 6233,
+      "channels": 81,
+      "component_kinds": {
+        "2": 56,
+        "0": 85,
+        "1": 41
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-basic-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "22301EACFFCBF3C7"
+      ],
+      "decoded": true,
+      "duration_ms": 7366,
+      "channels": 91,
+      "component_kinds": {
+        "2": 70,
+        "1": 39,
+        "0": 97
+      },
+      "ik_chains": 3,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-getBackToWork-accept-employee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4F4CC28EFFC1434B"
+      ],
+      "decoded": true,
+      "duration_ms": 6433,
+      "channels": 81,
+      "component_kinds": {
+        "2": 32,
+        "0": 78,
+        "1": 72
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-mayIHelpYou-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "28A3D879FF5EDF8B"
+      ],
+      "decoded": true,
+      "duration_ms": 4233,
+      "channels": 81,
+      "component_kinds": {
+        "0": 102,
+        "1": 58,
+        "2": 22
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2o-openClose-sign_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9CDA89BEFF05E1F1"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 91,
+      "component_kinds": {
+        "2": 35,
+        "1": 51,
+        "0": 120
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-hardSell-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "ED42B8FCFF1EE948"
+      ],
+      "decoded": true,
+      "duration_ms": 8666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "0": 73,
+        "1": 58
+      },
+      "ik_chains": 2,
+      "events": 7,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-infatuate-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "373E50D2FF9584D4"
+      ],
+      "decoded": true,
+      "duration_ms": 12466,
+      "channels": 85,
+      "component_kinds": {
+        "1": 39,
+        "2": 83,
+        "0": 66
+      },
+      "ik_chains": 4,
+      "events": 10,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-soc-sell-hardSell-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7146F6D9FF97837E"
+      ],
+      "decoded": true,
+      "duration_ms": 9666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "1": 57,
+        "0": 74
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-infatuate-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "719DCD5CFF0FD254"
+      ],
+      "decoded": true,
+      "duration_ms": 11033,
+      "channels": 81,
+      "component_kinds": {
+        "2": 60,
+        "0": 86,
+        "1": 36
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-basic-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E0F42E2FFF8D511F"
+      ],
+      "decoded": true,
+      "duration_ms": 6300,
+      "channels": 91,
+      "component_kinds": {
+        "2": 40,
+        "1": 60,
+        "0": 106
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-infatuate-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "263880EFF319D99"
+      ],
+      "decoded": true,
+      "duration_ms": 11200,
+      "channels": 81,
+      "component_kinds": {
+        "2": 46,
+        "1": 63,
+        "0": 69
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-sales-manipulate-sellee-accept_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1E07D8CFFE016B4"
+      ],
+      "decoded": true,
+      "duration_ms": 10666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 35,
+        "0": 83,
+        "1": 64
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-AskShowObject-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7C1E8E4AFFDD72D3"
+      ],
+      "decoded": true,
+      "duration_ms": 3500,
+      "channels": 81,
+      "component_kinds": {
+        "0": 110,
+        "1": 62,
+        "2": 10
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-mayIHelpYou-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "5B5D9D2BFF609046"
+      ],
+      "decoded": true,
+      "duration_ms": 5133,
+      "channels": 91,
+      "component_kinds": {
+        "1": 57,
+        "0": 104,
+        "2": 45
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-AskShowObject-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "53C009B6FF81F26D"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 81,
+      "component_kinds": {
+        "2": 34,
+        "0": 82,
+        "1": 66
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-basic-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7887F739FFE4F26C"
+      ],
+      "decoded": true,
+      "duration_ms": 7333,
+      "channels": 85,
+      "component_kinds": {
+        "2": 36,
+        "1": 70,
+        "0": 82
+      },
+      "ik_chains": 4,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a-buyObject-low_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E1E951ADFF6CA36A"
+      ],
+      "decoded": true,
+      "duration_ms": 2700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 53,
+        "0": 87,
+        "1": 42
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c-buyObject-high_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8DF9DBC4FF7B6056"
+      ],
+      "decoded": true,
+      "duration_ms": 3200,
+      "channels": 81,
+      "component_kinds": {
+        "0": 77,
+        "2": 63,
+        "1": 42
+      },
+      "ik_chains": 2,
+      "events": 7,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-weHave-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4CF15740FF9BB41B"
+      ],
+      "decoded": true,
+      "duration_ms": 4700,
+      "channels": 81,
+      "component_kinds": {
+        "0": 94,
+        "2": 77,
+        "1": 11
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-cantAfford-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "920362FBFF788368"
+      ],
+      "decoded": true,
+      "duration_ms": 7200,
+      "channels": 78,
+      "component_kinds": {
+        "2": 51,
+        "0": 76,
+        "1": 52
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-sales-manipulate-sellee-accept_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1BDD26FFFF8E74BC"
+      ],
+      "decoded": true,
+      "duration_ms": 10900,
+      "channels": 81,
+      "component_kinds": {
+        "2": 53,
+        "1": 49,
+        "0": 80
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-soc-sell-cantAfford-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "13A2B7ECFFD87C79"
+      ],
+      "decoded": true,
+      "duration_ms": 9666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 56,
+        "0": 69,
+        "1": 53
+      },
+      "ik_chains": 4,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-complain-accept-complainee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "824911F7FFC61364"
+      ],
+      "decoded": true,
+      "duration_ms": 11400,
+      "channels": 81,
+      "component_kinds": {
+        "2": 75,
+        "0": 71,
+        "1": 36
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-discount-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "E486CDC7FF534836"
+      ],
+      "decoded": true,
+      "duration_ms": 5666,
+      "channels": 81,
+      "component_kinds": {
+        "1": 50,
+        "0": 110,
+        "2": 22
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-soc-sell-AskShowObject-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "669DD16AFF25EB20"
+      ],
+      "decoded": true,
+      "duration_ms": 3333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 30,
+        "0": 88,
+        "1": 64
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-basic-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4DDA2FE5FF40EB21"
+      ],
+      "decoded": true,
+      "duration_ms": 6733,
+      "channels": 86,
+      "component_kinds": {
+        "2": 34,
+        "1": 73,
+        "0": 82
+      },
+      "ik_chains": 4,
+      "events": 2,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-imBusy-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A1393FE8FF05EE7F"
+      ],
+      "decoded": true,
+      "duration_ms": 5066,
+      "channels": 81,
+      "component_kinds": {
+        "2": 72,
+        "0": 90,
+        "1": 20
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-complain-accept-complainer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "52CFCF9FF5DE9E0"
+      ],
+      "decoded": true,
+      "duration_ms": 12566,
+      "channels": 88,
+      "component_kinds": {
+        "1": 44,
+        "0": 86,
+        "2": 67
+      },
+      "ik_chains": 4,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-soc-sell-hardSell-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "36FC7AFDFF9E0150"
+      ],
+      "decoded": true,
+      "duration_ms": 9333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 70,
+        "0": 68,
+        "1": 44
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-askForHelp-weHave-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A155E46CFF176D86"
+      ],
+      "decoded": true,
+      "duration_ms": 5333,
+      "channels": 81,
+      "component_kinds": {
+        "0": 95,
+        "2": 72,
+        "1": 15
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-complain-reject-complainee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3C13182EFF19B448"
+      ],
+      "decoded": true,
+      "duration_ms": 12933,
+      "channels": 81,
+      "component_kinds": {
+        "2": 54,
+        "1": 59,
+        "0": 69
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-askForHelp-dontKnow-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "99CB986BFFA9D845"
+      ],
+      "decoded": true,
+      "duration_ms": 6533,
+      "channels": 91,
+      "component_kinds": {
+        "2": 88,
+        "1": 20,
+        "0": 98
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-discount-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "8F1B6BBDFF389995"
+      ],
+      "decoded": true,
+      "duration_ms": 5800,
+      "channels": 81,
+      "component_kinds": {
+        "2": 14,
+        "1": 52,
+        "0": 116
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-discount-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "BA46B361FF9C80D8"
+      ],
+      "decoded": true,
+      "duration_ms": 5666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 17,
+        "1": 51,
+        "0": 114
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-askForHelp-dontKnow-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3272B29AFF29ACA3"
+      ],
+      "decoded": true,
+      "duration_ms": 6800,
+      "channels": 81,
+      "component_kinds": {
+        "2": 75,
+        "0": 86,
+        "1": 21
+      },
+      "ik_chains": 2,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-soc-sell-AskShowObject-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "60AFC2ADFF6B92A3"
+      ],
+      "decoded": true,
+      "duration_ms": 3500,
+      "channels": 81,
+      "component_kinds": {
+        "1": 76,
+        "0": 98,
+        "2": 8
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "c2a-soc-sell-AskShowObject-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "55F21A71FFCF8BEE"
+      ],
+      "decoded": true,
+      "duration_ms": 3366,
+      "channels": 81,
+      "component_kinds": {
+        "1": 68,
+        "0": 102,
+        "2": 12
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-hardSell-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1ADB50A3FFFC52DD"
+      ],
+      "decoded": true,
+      "duration_ms": 8166,
+      "channels": 81,
+      "component_kinds": {
+        "2": 39,
+        "1": 68,
+        "0": 75
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-getBackToWork-accept-employer_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B8D52AD1FF23F8DE"
+      ],
+      "decoded": true,
+      "duration_ms": 6700,
+      "channels": 82,
+      "component_kinds": {
+        "2": 54,
+        "0": 64,
+        "1": 67
+      },
+      "ik_chains": 3,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-sales-manipulate-seller-reject_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "61A07296FF31BC75"
+      ],
+      "decoded": true,
+      "duration_ms": 12200,
+      "channels": 81,
+      "component_kinds": {
+        "2": 34,
+        "0": 75,
+        "1": 73
+      },
+      "ik_chains": 2,
+      "events": 7,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-infatuate-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "44C01580FFABCB19"
+      ],
+      "decoded": true,
+      "duration_ms": 12466,
+      "channels": 91,
+      "component_kinds": {
+        "2": 88,
+        "1": 27,
+        "0": 91
+      },
+      "ik_chains": 3,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-mayIHelpYou-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C5B96F06FF44FDED"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 81,
+      "component_kinds": {
+        "1": 67,
+        "0": 85,
+        "2": 30
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-showObject-showee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "6E57EF8DFF577C1F"
+      ],
+      "decoded": true,
+      "duration_ms": 3600,
+      "channels": 81,
+      "component_kinds": {
+        "2": 27,
+        "0": 83,
+        "1": 72
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-hardSell-reject-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "441B2E05FF339A33"
+      ],
+      "decoded": true,
+      "duration_ms": 8200,
+      "channels": 81,
+      "component_kinds": {
+        "2": 40,
+        "0": 75,
+        "1": 67
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-showObject-shower_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "99CE07D2FFB5C78A"
+      ],
+      "decoded": true,
+      "duration_ms": 2700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 26,
+        "1": 74,
+        "0": 82
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-getBackToWork-reject-employee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "7905A21AFF139D95"
+      ],
+      "decoded": true,
+      "duration_ms": 6266,
+      "channels": 81,
+      "component_kinds": {
+        "0": 85,
+        "2": 19,
+        "1": 78
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-dontHave-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "EECEB3CFFF8BAA94"
+      ],
+      "decoded": true,
+      "duration_ms": 5866,
+      "channels": 81,
+      "component_kinds": {
+        "0": 92,
+        "2": 79,
+        "1": 11
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-infatuate-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "B359FDDFFF49708C"
+      ],
+      "decoded": true,
+      "duration_ms": 12466,
+      "channels": 91,
+      "component_kinds": {
+        "0": 93,
+        "2": 73,
+        "1": 40
+      },
+      "ik_chains": 3,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-askForHelp-dontKnow-askee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1DAC3566FF752C1D"
+      ],
+      "decoded": true,
+      "duration_ms": 6533,
+      "channels": 91,
+      "component_kinds": {
+        "2": 89,
+        "1": 19,
+        "0": 98
+      },
+      "ik_chains": 3,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-hardSell-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "2F86887FFF584B90"
+      ],
+      "decoded": true,
+      "duration_ms": 9666,
+      "channels": 81,
+      "component_kinds": {
+        "2": 37,
+        "1": 70,
+        "0": 75
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-AskShowObject-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "BEDABEC9FF9BD00B"
+      ],
+      "decoded": true,
+      "duration_ms": 3333,
+      "channels": 81,
+      "component_kinds": {
+        "2": 30,
+        "0": 88,
+        "1": 64
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-AskShowObject-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "49435696FF796B9E"
+      ],
+      "decoded": true,
+      "duration_ms": 3366,
+      "channels": 81,
+      "component_kinds": {
+        "0": 111,
+        "1": 59,
+        "2": 12
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c-buyObject-low_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "89EC4E01FFFB9305"
+      ],
+      "decoded": true,
+      "duration_ms": 2666,
+      "channels": 81,
+      "component_kinds": {
+        "1": 47,
+        "2": 48,
+        "0": 87
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2a-soc-sell-discount-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "4DDF5B3EFF7E3B4D"
+      ],
+      "decoded": true,
+      "duration_ms": 5700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 53,
+        "0": 88,
+        "1": 41
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-basic-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "176DC670FF6FEA8A"
+      ],
+      "decoded": true,
+      "duration_ms": 6000,
+      "channels": 91,
+      "component_kinds": {
+        "2": 76,
+        "0": 96,
+        "1": 34
+      },
+      "ik_chains": 3,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-mayIHelpYou-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "1DFE00A5FFFAC6C6"
+      ],
+      "decoded": true,
+      "duration_ms": 4000,
+      "channels": 81,
+      "component_kinds": {
+        "0": 87,
+        "1": 64,
+        "2": 31
+      },
+      "ik_chains": 2,
+      "events": 1,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-cantAfford-reject-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "F99EC481FF1352CB"
+      ],
+      "decoded": true,
+      "duration_ms": 9666,
+      "channels": 80,
+      "component_kinds": {
+        "2": 45,
+        "0": 85,
+        "1": 51
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-discount-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "788283E2FFDA2200"
+      ],
+      "decoded": true,
+      "duration_ms": 5700,
+      "channels": 81,
+      "component_kinds": {
+        "2": 63,
+        "0": 82,
+        "1": 37
+      },
+      "ik_chains": 2,
+      "events": 5,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-complain-reject-complainee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "21B6831CFF30216F"
+      ],
+      "decoded": true,
+      "duration_ms": 12933,
+      "channels": 81,
+      "component_kinds": {
+        "2": 51,
+        "1": 62,
+        "0": 69
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-cantAfford-accept-sellee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "3B5AF402FF55F013"
+      ],
+      "decoded": true,
+      "duration_ms": 7200,
+      "channels": 78,
+      "component_kinds": {
+        "2": 36,
+        "1": 43,
+        "0": 100
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c-buyObject-med_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "A4E3E4B0FF1A6C48"
+      ],
+      "decoded": true,
+      "duration_ms": 2700,
+      "channels": 81,
+      "component_kinds": {
+        "1": 46,
+        "2": 58,
+        "0": 78
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    },
+    {
+      "name": "a2c-soc-sell-discount-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9661993FFFFED355"
+      ],
+      "decoded": true,
+      "duration_ms": 6233,
+      "channels": 81,
+      "component_kinds": {
+        "2": 58,
+        "0": 83,
+        "1": 41
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2a-soc-sell-cantAfford-accept-seller_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "CCC31C5DFFB74B86"
+      ],
+      "decoded": true,
+      "duration_ms": 7200,
+      "channels": 78,
+      "component_kinds": {
+        "2": 37,
+        "0": 93,
+        "1": 49
+      },
+      "ik_chains": 2,
+      "events": 3,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "a2c-soc-sell-complain-accept-complainee_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "9FEC8AC5FFEF8643"
+      ],
+      "decoded": true,
+      "duration_ms": 11233,
+      "channels": 81,
+      "component_kinds": {
+        "2": 75,
+        "0": 71,
+        "1": 36
+      },
+      "ik_chains": 2,
+      "events": 4,
+      "needs_tangent_validation": true,
+      "skeleton": "auskel"
+    },
+    {
+      "name": "c2a-soc-sell-askForHelp-dontHave-asker_anim",
+      "tgi": [
+        "FB00791E",
+        "1C0532FA",
+        "C1103433FFD72A2A"
+      ],
+      "decoded": true,
+      "duration_ms": 6000,
+      "channels": 81,
+      "component_kinds": {
+        "2": 80,
+        "1": 25,
+        "0": 75
+      },
+      "ik_chains": 3,
+      "events": 6,
+      "needs_tangent_validation": true,
+      "skeleton": "cuskel"
+    }
+  ],
+  "in_game_tested": false
+}

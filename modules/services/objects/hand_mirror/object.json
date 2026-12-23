@@ -1,0 +1,70 @@
+{
+  "label": "SalonHandMirror",
+  "folder": "modules/services/objects/hand_mirror",
+  "business": "services",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.SalonProp",
+  "scripts": [
+    "modules/services/logic/SalonAnimation.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:C7EC1F822F7ACF5C",
+      "category": "models/rig",
+      "sha256": "af4805882bd42221464378d201738fe9b6ef7df1f916f284a7c37c8a19587140",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.rig"
+    },
+    {
+      "tgi": "00B2D882:00000000:0584D7EAA8B4A992",
+      "category": "textures/diffuse",
+      "sha256": "a52e151e77a82fb16170ae4b3d816260dc56c9584f83771dd815b7a518d35348",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.dds"
+    },
+    {
+      "tgi": "01661233:18000001:C7EC1F822F7ACF5C",
+      "category": "models/render",
+      "sha256": "d743666718add6bd6de5638a3b1a9573d80c8c8b59ff2d77200810d24bd58bdd",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C7EC1F822F7ACF5C",
+      "category": "models/render",
+      "sha256": "df583cf922218d90a6c1c6b7c63dbab9934ebba42c87b72f88f683901520ad75",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.mlod"
+    },
+    {
+      "tgi": "D382BF57:00000000:C4A79B74B1D729C2",
+      "category": "models/placement",
+      "sha256": "43afdd67b72fb5788c14ef7a47b3ab936f6dbe8d98d8e329e7691dcc1e77ff67",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.ftpt"
+    },
+    {
+      "tgi": "D3044521:00000000:E6D1A4C991E504D8",
+      "category": "models/placement",
+      "sha256": "fe6ab00b26bf0f4664678938def38ed0411aa6d96e7595f66af290ae7aa6e5c8",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.rslt"
+    },
+    {
+      "tgi": "736884F1:18000001:C7EC1F822F7ACF5C",
+      "category": "models/references",
+      "sha256": "cda09693fa1c0fcc9b09e523e9785b44fce3abbb9d274f96117942f27f07cdd1",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.vpxy"
+    },
+    {
+      "tgi": "319E4F1D:00000000:39FA9C24285B5958",
+      "category": "catalog/definitions",
+      "sha256": "ca5d3ec02d991e8066c1180494574fdd310d14642445e5ab9824cbd50186d5bb",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:39FA9C24285B5957",
+      "category": "catalog/bindings",
+      "sha256": "eb704169728a370c2805192244e5d07bc06b4f431d21bd1f322e3673ef6d0e9f",
+      "package_source": "resources/generated/overlays/salon_0_28_0/objects/SalonHandMirror.objk"
+    }
+  ],
+  "visible_in_catalog": false,
+  "price": 0,
+  "source_manifest": "resources/generated/overlays/salon_0_28_0/objects/manifest.json",
+  "swatches": null,
+  "version": "0.28.0"
+}

@@ -1,0 +1,16 @@
+{
+  "version_tested": "0.17.1",
+  "snapshot": "snapshot_0.txt",
+  "released": 3,
+  "paid_and_clean": 0,
+  "native_refusals": 9,
+  "observed_failures": [
+    "Cook variant1 Event111 attaches shaker to occupied spoon right hand",
+    "Blocking seated Loop1 JAZZ does not finish before native eating"
+  ],
+  "photo": "C:/Users/adaf2/AppData/Local/Temp/elanvr-clipboard-9c600d27-3dd5-4598-8384-82881e894f79.png",
+  "photo_object": "stove pot lid, not tray dome",
+  "crash_in_zip_precedes_0_17_1_installation": true,
+  "candidate": "0.17.2",
+  "in_game_validated": false
+}

@@ -1,0 +1,233 @@
+{
+  "name": "Business - Has Employee Rested Enough?",
+  "signature": "8009",
+  "args": 1,
+  "locals": 5,
+  "version": -32753,
+  "nodes": [
+    {
+      "index": 0,
+      "opcode": 51,
+      "true": "1",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "0309000003c749b87000190000000000"
+    },
+    {
+      "index": 1,
+      "opcode": 51,
+      "true": "2",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070300080000"
+    },
+    {
+      "index": 2,
+      "opcode": 51,
+      "true": "3",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070400080100"
+    },
+    {
+      "index": 3,
+      "opcode": 51,
+      "true": "4",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070500080200"
+    },
+    {
+      "index": 4,
+      "opcode": 51,
+      "true": "5",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070600080300"
+    },
+    {
+      "index": 5,
+      "opcode": 51,
+      "true": "6",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070700080400"
+    },
+    {
+      "index": 6,
+      "opcode": 2,
+      "true": "7",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "05000000000508070000000000000000"
+    },
+    {
+      "index": 7,
+      "opcode": 126,
+      "true": "8",
+      "false": "TRUE",
+      "node_version": 0,
+      "operands": "30016100f1ff07000007000007000000"
+    },
+    {
+      "index": 8,
+      "opcode": 2,
+      "true": "16",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "01000000000519080000000000000000"
+    },
+    {
+      "index": 9,
+      "opcode": 51,
+      "true": "11",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070200080000"
+    },
+    {
+      "index": 10,
+      "opcode": 924,
+      "true": "13",
+      "false": "ERROR",
+      "node_version": 1,
+      "operands": "07640019020007c8000a000001000000"
+    },
+    {
+      "index": 11,
+      "opcode": 2,
+      "true": "12",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "02006400000519070000000000000000"
+    },
+    {
+      "index": 12,
+      "opcode": 2,
+      "true": "10",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "02000000000419080000000000000000"
+    },
+    {
+      "index": 13,
+      "opcode": 2,
+      "true": "21",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "030082d50005191a0000000000000000"
+    },
+    {
+      "index": 14,
+      "opcode": 924,
+      "true": "23",
+      "false": "ERROR",
+      "node_version": 1,
+      "operands": "0801001903000764000a000001000000"
+    },
+    {
+      "index": 15,
+      "opcode": 126,
+      "true": "17",
+      "false": "19",
+      "node_version": 0,
+      "operands": "30013e00f9ff09000019040007000000"
+    },
+    {
+      "index": 16,
+      "opcode": 51,
+      "true": "24",
+      "false": "TRUE",
+      "node_version": 2,
+      "operands": "030900000fc719000000070100190400"
+    },
+    {
+      "index": 17,
+      "opcode": 2,
+      "true": "18",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "00000300000308070000000000000000"
+    },
+    {
+      "index": 18,
+      "opcode": 2,
+      "true": "19",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "030058430003192f0000000000000000"
+    },
+    {
+      "index": 19,
+      "opcode": 2,
+      "true": "TRUE",
+      "false": "20",
+      "node_version": 0,
+      "operands": "01000000000119070000000000000000"
+    },
+    {
+      "index": 20,
+      "opcode": 2,
+      "true": "TRUE",
+      "false": "FALSE",
+      "node_version": 0,
+      "operands": "01000300000e19190000000000000000"
+    },
+    {
+      "index": 21,
+      "opcode": 2,
+      "true": "22",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "01006400000508070000000000000000"
+    },
+    {
+      "index": 22,
+      "opcode": 2,
+      "true": "14",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "01000000000408080000000000000000"
+    },
+    {
+      "index": 23,
+      "opcode": 2,
+      "true": "15",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "03000000000519080000000000000000"
+    },
+    {
+      "index": 24,
+      "opcode": 2,
+      "true": "9",
+      "false": "25",
+      "node_version": 0,
+      "operands": "04000000000019070000000000000000"
+    },
+    {
+      "index": 25,
+      "opcode": 2,
+      "true": "26",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "0000000000050a090000000000000000"
+    },
+    {
+      "index": 26,
+      "opcode": 2,
+      "true": "27",
+      "false": "TRUE",
+      "node_version": 0,
+      "operands": "c3000000000020070000000000000000"
+    },
+    {
+      "index": 27,
+      "opcode": 2,
+      "true": "9",
+      "false": "ERROR",
+      "node_version": 0,
+      "operands": "0400c300000519200000000000000000"
+    }
+  ]
+}

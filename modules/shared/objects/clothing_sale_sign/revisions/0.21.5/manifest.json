@@ -1,0 +1,17 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:7990BCE322036446",
+      "file": "assets/ClothingSaleSign.modl",
+      "sha256": "86a896bb65fb3443e740fce5b13e8760954810fc2beceb246a8833a7a31f6475"
+    },
+    {
+      "tgi": "01D10F34:18000000:7990BCE322036446",
+      "file": "assets/ClothingSaleSign.mlod",
+      "sha256": "1e925bb86fd5d909824d5a5350ebd17ce27edb2c5194652e0452990ca7196a30"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

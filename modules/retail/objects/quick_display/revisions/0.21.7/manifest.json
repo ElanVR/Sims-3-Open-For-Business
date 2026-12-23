@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.modl",
+      "sha256": "8b260fe010e768d8a890b045d98e0392bff05c9823538b07a7eb934200be5da8"
+    },
+    {
+      "tgi": "01D10F34:18000000:70D06382FBD9D529",
+      "file": "assets/QuickDisplay.mlod",
+      "sha256": "32e351c1bf290f02f5a8cfedeffd2d111fbb617c22af7bf00d5da33096193ede"
+    },
+    {
+      "tgi": "0333406C:00000000:60981950AEE7361B",
+      "file": "assets/QuickDisplay.xml",
+      "sha256": "ae3c1bb9a014369e2ef8670a11924e3230a0d031330df24f37e76f419df1fdcc"
+    },
+    {
+      "tgi": "D382BF57:00000000:8389E0A87E71B413",
+      "file": "assets/QuickDisplay.ftpt",
+      "sha256": "5e1ffdad4e67cc18e6b74342068d3198b92c4d3e27c374941ae7df097e7cf2cb"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "sources": 140,
+  "objects_and_variants": 167,
+  "asset_file_links": 3674,
+  "protected_original_files": 8376,
+  "regression_suites": 59,
+  "package_sha256": "aac015fc27a3d8c9c5f28a4f96984b24185d3bead1b4d0bffd22798434f501a0",
+  "installed_mod_changed": false,
+  "game_executed": false,
+  "reports": [
+    "migration",
+    "build",
+    "regressions",
+    "documentation"
+  ],
+  "ui_refinement": {
+    "status": "PASS",
+    "layouts": 15,
+    "textures": 795,
+    "verified_layout_image_references": 1756,
+    "asset_paths": 941,
+    "source_compatibility_paths": 15,
+    "unchanged_csharp_files": 140,
+    "unchanged_package_resources": 3130,
+    "package_sha256": "aac015fc27a3d8c9c5f28a4f96984b24185d3bead1b4d0bffd22798434f501a0",
+    "installed_package_unchanged": true,
+    "shared_textures": 47,
+    "clothing_shared_textures": 40,
+    "game_executed": false,
+    "saves_changed": false,
+    "unassigned_preserved_images": 1,
+    "component_inventories_verified": 14,
+    "documentation_pages_verified": 40,
+    "collection_checks": 78,
+    "reproduced_package_byte_identical": true,
+    "reproduced_package": "D:/TS3_Modding_Build/OFB/project_organization_0_21_4/artifacts/reproduced_ui_0.21.4.package"
+  }
+}

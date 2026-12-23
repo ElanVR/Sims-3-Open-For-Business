@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/shared/objects/clothing_sale_sign/revisions/0.25.1",
+    "manifest": "modules/shared/objects/clothing_sale_sign/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:A9BCD686DA70CEEE",
+      "file": "assets/ClothingSaleSign_0333406C_00000000_A9BCD686DA70CEEE.xml",
+      "sha256": "e266f92e39bc53ef5cfd49e1dc454a4203d0ea72a0835a559090df209ec5fcb6"
+    },
+    {
+      "tgi": "319E4F1D:00000000:9A018CEE51A28766",
+      "file": "assets/ClothingSaleSign_319E4F1D_00000000_9A018CEE51A28766.objd",
+      "sha256": "e4c47664e660a89241783096b59062c54f51ed79feaea052955d78f15a5dea9f"
+    },
+    {
+      "tgi": "033A1435:22036446:F9FDCD5A77AEC888",
+      "file": "assets/ClothingSaleSign_033A1435_22036446_F9FDCD5A77AEC888.txtc",
+      "sha256": "a62c56a63fc7080c6a56874ed653c481771bc1aad621c61c55fe1d7f477870b9"
+    },
+    {
+      "tgi": "033A1435:22036446:26963C84D73C4A7F",
+      "file": "assets/ClothingSaleSign_033A1435_22036446_26963C84D73C4A7F.txtc",
+      "sha256": "a62c56a63fc7080c6a56874ed653c481771bc1aad621c61c55fe1d7f477870b9"
+    },
+    {
+      "tgi": "0341ACC9:22036446:1E4781228E10EA05",
+      "file": "assets/ClothingSaleSign_0341ACC9_22036446_1E4781228E10EA05.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

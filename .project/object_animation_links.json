@@ -1,0 +1,135 @@
+{
+  "project": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port",
+  "external_store": "D:\\TS3_Modding_Build\\OFB\\project_organization_0_21_4",
+  "junctions": [
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenoff/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate1/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate2/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket_screenstate3/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/ticket_venues/objects/electron_ticket/variants/ticket/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/standard_rack/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/standard_rack/variants/empty/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/premium_rack/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/premium_rack/variants/empty/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/dress_rack/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/dress_rack/variants/empty/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/premium_dress_rack/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/premium_dress_rack/variants/empty/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/fitting_booth/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/modern_fitting_booth/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/clothing_parcel/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/clothing/objects/step_stool/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\clothing\\animations"
+    },
+    {
+      "path": "modules/retail/objects/cash_register/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/retail/props/clipboard/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/retail/props/cash/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/retail/props/pen/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\retail\\animations"
+    },
+    {
+      "path": "modules/restaurant/objects/host_stand/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/objects/stove/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/tray/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/dome/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/spoon/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/shaker/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/water_glass/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/notepad/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/props/pen/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    },
+    {
+      "path": "modules/restaurant/objects/menu/animations/shared_library",
+      "target": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\modules\\restaurant\\animations"
+    }
+  ],
+  "files": []
+}

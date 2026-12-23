@@ -1,0 +1,34 @@
+{
+  "zip": "D:\\TS3_Modding_Diagnostics\\clothing_0_15_2\\20261014_062617_847.zip",
+  "zip_sha256": "2cc1dac4382ece3900ac4b027e8799da536a68b89591eea638f34be77f2d5fc9",
+  "version": "0.15.2",
+  "files": 12,
+  "crash_files": [],
+  "user_report": "Booth romance cancelled; no crash in this test",
+  "retained_failures": [
+    "CLOTHING_STAGE; action=romance; stage=end; success=False; last=finish linked; result=False; actor=1737; target=0x33f400f457fd2810; exit=Finished",
+    "CLOTHING_STAGE; action=romance; stage=end; success=False; last=finish linked; result=False; actor=29207; target=0x33f400f457fd2810; exit=Finished",
+    "CLOTHING_STAGE; action=wardrobe; stage=end; success=False; last=choose existing outfit; actor=29207; target=0x33f400f457fd2810; exit=None",
+    "CLOTHING_STAGE; action=wardrobe; stage=end; success=False; last=choose existing outfit; actor=29207; target=0x33f400f457fd2810; exit=None",
+    "CLOTHING_STAGE; action=romance; stage=end; success=False; last=finish linked; result=False; actor=1737; target=0x33f400f457fd2810; exit=Finished",
+    "CLOTHING_STAGE; action=romance; stage=end; success=False; last=finish linked; result=False; actor=29207; target=0x33f400f457fd2810; exit=Finished",
+    "CLOTHING_STAGE; action=try-on; stage=end; success=False; handoff=False; last=carry garments; actor=1737; target=0x33f400f457fd2810; exit=None",
+    "CLOTHING_STAGE; action=try-on; stage=end; success=False; handoff=False; last=carry garments; actor=1737; target=0x33f400f457fd2810; exit=None"
+  ],
+  "recent_completed_phases": 25,
+  "interpretation": {
+    "try_on": "Two failures immediately after collect garments, at carry garments",
+    "wardrobe": "Two failures at choose existing outfit; no picker return details retained",
+    "romance": "Two attempts return false; terminal linked finish overwrote the failed phase",
+    "unknown": "The exact wardrobe and romance cancellation causes are not recoverable from this ZIP"
+  },
+  "fixed_carry_contract": {
+    "runtime_role": "trashbag",
+    "old_serialized_role": "trashpile",
+    "native_code": "research/customer_audit/NativeCarrySystem.cs: EnterWhileHolding calls Enter, which calls SetActor(objectName,target)",
+    "regression_test": "Actual native carry methods and packed actor hashes; old role reproduces failure",
+    "new_serialized_role_hash": 2961431577,
+    "new_graph_sha256": "d97aa3bd9b0be8a346c9748a7f95226abb352559d72394a43b530fdbf817d8ac"
+  },
+  "runtime_fix_verified": false
+}

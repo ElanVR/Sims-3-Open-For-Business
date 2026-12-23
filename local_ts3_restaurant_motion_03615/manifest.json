@@ -1,0 +1,922 @@
+{
+  "version": "0.36.15",
+  "purpose": "Restaurant customer body clips (podium menu, seated menu, water glass; adult/child, table/bar): TS3 twist helpers Wrist (+0.5 hand twist) and ShoulderTwist (-0.5 upper-arm twist) animated as in native clips.",
+  "resources": [
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6943041013005750872,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "sha256": "c7bd76f5e7b276fef127ee74aeabfa634bdb6d03b0140558d6e5b7235649e3b9",
+      "replaces_sha256": "b5703617b67ef38cfdee507018dd357539711c8af0b8657745ac23ce322d184f",
+      "frames": 86,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 41.9,
+          "upper_max": 23.7
+        },
+        "R": {
+          "hand_max": 8.8,
+          "upper_max": 10.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7385697757982855390,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "sha256": "5eb8c34843d1669a63cad059471ec80f4f3f55503f6b250ee11277f750c004d1",
+      "replaces_sha256": "75be3b22f7630b55c84d7e6ce695c3b19458248a1e5614dc87cd2730c41b5f3b",
+      "frames": 86,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 41.8,
+          "upper_max": 23.7
+        },
+        "R": {
+          "hand_max": 9.0,
+          "upper_max": 10.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1094738949746096652,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x.clip",
+      "sha256": "4e68a4b157862ea306b772d4d46819057c27483f553cba8949b42a7bdf456f9d",
+      "replaces_sha256": "e2074ac1d587a7ebdb3e3084bda6cd86dd007c208d9cc5b9c51319cf8bd05e5e",
+      "frames": 92,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 34.7,
+          "upper_max": 1.8
+        },
+        "R": {
+          "hand_max": 97.6,
+          "upper_max": 21.0
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6234669803541943370,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x.clip",
+      "sha256": "5cf3fc6fe9a4f2099aa36a5dbc0c04a9af8483e47379187b4303dd8ad8ab29b8",
+      "replaces_sha256": "8f20273ef968d4d7aa71b659b3b3126cbf326b273f8bdfe2caabcae9b7e82aac",
+      "frames": 92,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 35.0,
+          "upper_max": 0.6
+        },
+        "R": {
+          "hand_max": 102.0,
+          "upper_max": 16.5
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3992002492308312495,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x.clip",
+      "sha256": "ee183853104827666dea33da46f9e9924ed9fce62d9413c35eb479e0b959dbb7",
+      "replaces_sha256": "7f13881bf42c0d3f4153aa40b44cf3679bf42cf50d80ef64d50d07d3a565fcaa",
+      "frames": 108,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.8,
+          "upper_max": 1.6
+        },
+        "R": {
+          "hand_max": 115.8,
+          "upper_max": 34.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6231855053774290901,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x.clip",
+      "sha256": "12d2e03cea26484d4a77aca04e76d00a6855f5ae1fb793b92d9db1298a2651fc",
+      "replaces_sha256": "0dcc63106ca3f2bdf92553739a0e9871f1c366d712990f32df007b523ec8f69c",
+      "frames": 108,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.9,
+          "upper_max": 0.6
+        },
+        "R": {
+          "hand_max": 115.2,
+          "upper_max": 28.4
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5137624890034812299,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x.clip",
+      "sha256": "0bcf7f711fbe9669779905b3f2ba0bb299b5bd1b1d543bae0f981eeb2f212480",
+      "replaces_sha256": "c8ad0698ef7586744f95c6d0e1c8704b017fac41893b71f0c7f5802b3dd223d7",
+      "frames": 23,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.4,
+          "upper_max": 1.3
+        },
+        "R": {
+          "hand_max": 59.8,
+          "upper_max": 11.8
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1652496621496840553,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_start_x.clip",
+      "sha256": "14d37511943dbac1c1623dac9c34f8fd2c0bd652b2d8a8aa018495b9f5d823e5",
+      "replaces_sha256": "e09451ef1f8bef95a774a4201ae582099936aff23ab42535aac69c08ec16c7a1",
+      "frames": 23,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.5,
+          "upper_max": 0.8
+        },
+        "R": {
+          "hand_max": 58.5,
+          "upper_max": 12.0
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3226671932861362175,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x.clip",
+      "sha256": "db9b64d4e6c8edd2c545b62cd945e13cc3da3d22cc5ea9f13a47906677bdb190",
+      "replaces_sha256": "847129f0faa7c4b6042d467b4f7fd2155c43a4d4e4034fe0049ebbf3d6578ba9",
+      "frames": 34,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.7,
+          "upper_max": 1.3
+        },
+        "R": {
+          "hand_max": 72.5,
+          "upper_max": 11.8
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2236111113483815845,
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x",
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x.clip",
+      "sha256": "7582f949eb2ae653974a30284a8c359d10272e4350740fa54fba29a68ec30d5c",
+      "replaces_sha256": "9ea60b5ca148795a20dd9289bcdbd6f7f3f62529be8709007e29e4ee41a49f15",
+      "frames": 34,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 38.8,
+          "upper_max": 0.8
+        },
+        "R": {
+          "hand_max": 60.7,
+          "upper_max": 11.9
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2654320803293892502,
+      "name": "a_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "cbfe82f7542861d0a18f8034c695c1b8b7cbc1f7d1a0513babb4684a5e487b4f",
+      "replaces_sha256": "d346fb9bf0ec719fb63756fb8caa753954d625aca95d1e08a6ea24d7f88e2957",
+      "frames": 41,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 45.0,
+          "upper_max": 34.0
+        },
+        "R": {
+          "hand_max": 64.9,
+          "upper_max": 38.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7074825748757682966,
+      "name": "a_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "8982659be15a42d9eca3e47a9d80dbe5b5ec5b19734d1cc66aa10da2bbe35fd3",
+      "replaces_sha256": "e3ced0d525b0319aebb107b91d4b10fb95a4ea31807507d4fb60a170031fe943",
+      "frames": 49,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 44.9,
+          "upper_max": 29.9
+        },
+        "R": {
+          "hand_max": 62.7,
+          "upper_max": 33.0
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4790243768497469643,
+      "name": "a_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "a_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "83ea9a46ca3af5960faab57c28f53949cd390f8ab97a22a779079be299f9dd2c",
+      "replaces_sha256": "32dc5400018681e7c9cf8e244a2de69105bc3cf0091844dbc9bc250920763dd0",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 51.7,
+          "upper_max": 30.0
+        },
+        "R": {
+          "hand_max": 65.4,
+          "upper_max": 30.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5366922061369145125,
+      "name": "a_elanvrOFB_restaurantMenu_loop_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_loop_bar_x.clip",
+      "sha256": "f5bc8a646b2b0bf1304ffe3bc3ff5796e26dcc8edef8b70400b489a682cfbd78",
+      "replaces_sha256": "a94206eb43c3c2eab4147916a101098b1f6fb5dab3d6893ea8dfa70dc20f019d",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 70.7,
+          "upper_max": 0.4
+        },
+        "R": {
+          "hand_max": 36.4,
+          "upper_max": 3.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2204843843070375031,
+      "name": "a_elanvrOFB_restaurantMenu_loop_x",
+      "file": "a_elanvrOFB_restaurantMenu_loop_x.clip",
+      "sha256": "fd658ebe88df91bf5c66420b3c55a31ea2f04344d89fdb77372d12bcb9465645",
+      "replaces_sha256": "7cd82a3f1c32a07d31c7ff5f5b4152ca044cf11b4faece8a8651bc49e354c8d4",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 33.0,
+          "upper_max": 6.7
+        },
+        "R": {
+          "hand_max": 0.5,
+          "upper_max": 6.5
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4357400647775683880,
+      "name": "a_elanvrOFB_restaurantMenu_pullout_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_pullout_bar_x.clip",
+      "sha256": "2a373109e8e18133fd1d0a13b9cd59f720a8f69116e44e15803df789bacda45e",
+      "replaces_sha256": "8d11fa9e9da3180baf7734ec9ced5ef17aebb1f8c2e1907bfb576d6994f9a87d",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 69.4,
+          "upper_max": 3.8
+        },
+        "R": {
+          "hand_max": 41.3,
+          "upper_max": 3.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2674649151427940846,
+      "name": "a_elanvrOFB_restaurantMenu_pullout_x",
+      "file": "a_elanvrOFB_restaurantMenu_pullout_x.clip",
+      "sha256": "6384f7aa52b877260469d9e810c356f838b5840aa22bd4d160ba919de83aec92",
+      "replaces_sha256": "c61cbe31332f2ceddab10fb09d8ab3574de836ce43253164a70371a0e3825562",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 70.9,
+          "upper_max": 15.5
+        },
+        "R": {
+          "hand_max": 62.5,
+          "upper_max": 15.9
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7245370356581818636,
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "sha256": "4532072dbf5499302c830779904e703c21744ff1c61c3af727a38e7e3af654b7",
+      "replaces_sha256": "ca806f68aefd8bbb3aa20e7fffd81f4be3f7b6cb651a2f81f3076706ed086f66",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 70.7,
+          "upper_max": 38.0
+        },
+        "R": {
+          "hand_max": 43.5,
+          "upper_max": 38.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5226160398720813898,
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "sha256": "d228c64cedfee5a4b46045277477083897c51f48d90680a61b54dc6a591328a4",
+      "replaces_sha256": "8b1cb45cde8845f044adc6d8d70672c837c9272ee793175e9e2395c89d81eb08",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 71.2,
+          "upper_max": 15.6
+        },
+        "R": {
+          "hand_max": 62.5,
+          "upper_max": 15.9
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16382585831974310488,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "sha256": "c4025e85d7dedd5c758f04a59e0103b70e248f9c10c1094cc280c9ddfa235418",
+      "replaces_sha256": "2343756d64a412f7a81d2e62bcc6d8311d7213e983f9fdceceb234f00b6c1d30",
+      "frames": 40,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 30.0,
+          "upper_max": 13.3
+        },
+        "R": {
+          "hand_max": 89.2,
+          "upper_max": 24.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16537012200799703262,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "sha256": "1519a420ffa8a1954514f3ea93fb21c27390fccbd999a6392d7d049b7d00225d",
+      "replaces_sha256": "783f3c05fde9178ffa69d6bc87e38fb3db830a7a2e1f22b53f8a47f897a762e1",
+      "frames": 40,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 26.1,
+          "upper_max": 11.5
+        },
+        "R": {
+          "hand_max": 67.5,
+          "upper_max": 6.4
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10101938204487088652,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_bar_x.clip",
+      "sha256": "ee8f4d9dcc682568e1617af4299c698a58bb7529eee7b92fb0fd50370e8938dc",
+      "replaces_sha256": "44ca5bd114d051ba21acb174d7aecaf48c8d58b6b7ecc81e4a164ff37d218d04",
+      "frames": 61,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 36.0,
+          "upper_max": 69.7
+        },
+        "R": {
+          "hand_max": 89.2,
+          "upper_max": 90.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 15385984246358791242,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop01_x.clip",
+      "sha256": "24aabdde89d5cbb9d0c3d848a3fb9ec2a11eb837c08f6cd965f2ed18c35f6e18",
+      "replaces_sha256": "4f7394aa3809ccc6d592e80c6052bd09e1170dc59e87645cc151ac9fc7b6c2aa",
+      "frames": 61,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 34.2,
+          "upper_max": 7.9
+        },
+        "R": {
+          "hand_max": 73.6,
+          "upper_max": 14.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12999201747049304495,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_bar_x.clip",
+      "sha256": "cdcee2bd7192b9f53c4c27333704b618a8223378f8c9e63c2e7e6569b248b3fc",
+      "replaces_sha256": "449a4500be6affa3a1d63f75b13f02135321d44bfac8b6a104648a969041544c",
+      "frames": 76,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 87.2,
+          "upper_max": 69.7
+        },
+        "R": {
+          "hand_max": 92.0,
+          "upper_max": 90.8
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 15383169496591138773,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_loop02_x.clip",
+      "sha256": "f4358849491db0b178ddde0b6fe5895a5ed5f96491d3b541ff33ce139c58f45d",
+      "replaces_sha256": "497ca75ff4918b79f78e496d7e40140f73fc4784ae586e460f854ba169abef2b",
+      "frames": 76,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 82.8,
+          "upper_max": 23.2
+        },
+        "R": {
+          "hand_max": 76.6,
+          "upper_max": 19.1
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14144824144775804299,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_bar_x.clip",
+      "sha256": "48322f2e8a8dcda96382ece27e18c3aaf048c85abef244b6ca1936edc3877719",
+      "replaces_sha256": "75e359abb907e5cbdbd1846e096fc9955629f38c5e46d9eb4a83c37caa4b29fd",
+      "frames": 24,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 28.3,
+          "upper_max": 74.4
+        },
+        "R": {
+          "hand_max": 87.3,
+          "upper_max": 90.4
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10803811064313688425,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_start_x.clip",
+      "sha256": "fc7a9ffa931fc1f80fbc83612d6157035adefb84fb556653b3d3ce8341366537",
+      "replaces_sha256": "1c4177d983ae40baec3ed279f766f457d31f284f87f8feb71f4b7834ca58797c",
+      "frames": 24,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 45.9,
+          "upper_max": 7.9
+        },
+        "R": {
+          "hand_max": 73.6,
+          "upper_max": 11.8
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12666216751829921791,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_bar_x.clip",
+      "sha256": "b1b571a9f52aa39b2545082f402d14f5df27ed37beb82c527cd88c3cc3d2e108",
+      "replaces_sha256": "719d3356f79ce96ca0421e0bc31d9381f89646a21c7844647077f4417d8d32c2",
+      "frames": 33,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 28.2,
+          "upper_max": 70.7
+        },
+        "R": {
+          "hand_max": 87.3,
+          "upper_max": 90.1
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11243310368224807845,
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x",
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_stop_x.clip",
+      "sha256": "72c5cfd4227b72ceeacda96f22eec98d62b82c4dad4db4bd527e07522a66697a",
+      "replaces_sha256": "0f36f031097096dfb3616c31e353f5198b22bf01e802c8fd1b5cdfeec2df27e3",
+      "frames": 31,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 46.0,
+          "upper_max": 7.9
+        },
+        "R": {
+          "hand_max": 82.1,
+          "upper_max": 11.8
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12093865622262452118,
+      "name": "c_elanvrOFB_podium_browse_menu_general_begin_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_begin_x.clip",
+      "sha256": "28171bcc19b732f374484274bc675cc7940425f3bbb6523dba83ae156a47d3e0",
+      "replaces_sha256": "e2500c6281c096134db5a85afe42c87bcbcb1cd543466c099603daaf7104082c",
+      "frames": 41,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 46.3,
+          "upper_max": 37.9
+        },
+        "R": {
+          "hand_max": 64.8,
+          "upper_max": 41.3
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16226140191574530838,
+      "name": "c_elanvrOFB_podium_browse_menu_general_end_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_end_x.clip",
+      "sha256": "97861cc7f40b1ae56da83dd95c724d07aa011129ec12b84883558e8ee0abb2b2",
+      "replaces_sha256": "4d7f500297e100f8c425836e187ea2f089d3d880a1faa19c8d9a02a740ebbb1a",
+      "frames": 49,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 46.1,
+          "upper_max": 33.8
+        },
+        "R": {
+          "hand_max": 62.5,
+          "upper_max": 36.1
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13941558211314317515,
+      "name": "c_elanvrOFB_podium_browse_menu_general_loop_x",
+      "file": "c_elanvrOFB_podium_browse_menu_general_loop_x.clip",
+      "sha256": "169824db295874a67b3ac8efab9428b278d864826a52ca66f99890733b305de6",
+      "replaces_sha256": "172a2c03197e7eee36ed675fa167b60dda7c9f9e8b3e2a7296740dbb00a89fde",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 52.0,
+          "upper_max": 33.8
+        },
+        "R": {
+          "hand_max": 65.5,
+          "upper_max": 33.7
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14518236504185992997,
+      "name": "c_elanvrOFB_restaurantMenu_loop_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_loop_bar_x.clip",
+      "sha256": "a8364920ee2e45dc73b10538a114499f0c4f1942f04b0d79e031df1090c2fe2c",
+      "replaces_sha256": "ec97272e1e12ca55421e6e58ebd36fe5640d8f63303c6880ad4e5c097113d817",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 83.6,
+          "upper_max": 21.8
+        },
+        "R": {
+          "hand_max": 118.5,
+          "upper_max": 24.5
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11356158285887222903,
+      "name": "c_elanvrOFB_restaurantMenu_loop_x",
+      "file": "c_elanvrOFB_restaurantMenu_loop_x.clip",
+      "sha256": "bdfb3de51c806ff1ee078e6c57d3a8ccdd05493e4ca2d34a0506cad95eb6b418",
+      "replaces_sha256": "afee89a15a97ad36d82215bff86418f848c898e7b35665031ff2c34159b2ddfb",
+      "frames": 91,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 94.5,
+          "upper_max": 16.6
+        },
+        "R": {
+          "hand_max": 122.0,
+          "upper_max": 18.2
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13796945466744243496,
+      "name": "c_elanvrOFB_restaurantMenu_pullout_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_pullout_bar_x.clip",
+      "sha256": "a3f337df9e75a4fcf2d57e9c535d959ee1cbd88c494f25db3a482d9de5179550",
+      "replaces_sha256": "08829ac538df198b05dc0cc2a75ce3f0133c1e6a378dc352c7a298facfd9ca07",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 86.6,
+          "upper_max": 24.2
+        },
+        "R": {
+          "hand_max": 118.3,
+          "upper_max": 26.4
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11970078782320644590,
+      "name": "c_elanvrOFB_restaurantMenu_pullout_x",
+      "file": "c_elanvrOFB_restaurantMenu_pullout_x.clip",
+      "sha256": "607d16866ce77780a83ec12a9fe10f25151a8d26ca5a0640643723dce6e5ad9b",
+      "replaces_sha256": "54c31f8f496b3451e1028f12fcbf5e01da7fbccfe57372055550a1f9d61085e6",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 97.4,
+          "upper_max": 17.2
+        },
+        "R": {
+          "hand_max": 120.9,
+          "upper_max": 18.9
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16684915175550378252,
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "sha256": "c5168d3cc45779323935d409348d686120027c08e63137089fe5f14f429a1966",
+      "replaces_sha256": "d1ee9835ffa624f4d9c35f1374a6141781014f816a8e5f944388cf353ccb65bf",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 86.3,
+          "upper_max": 23.0
+        },
+        "R": {
+          "hand_max": 116.7,
+          "upper_max": 24.6
+        }
+      }
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14665705217689373514,
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "sha256": "4c3351ed8892d486c05f29343505edda7b280c4a537a136e8bf36474750bfadf",
+      "replaces_sha256": "d18587fb37be3cae3b195b3d5e78e44560bc9d6bbb03495a0c7f393c951b4927",
+      "frames": 21,
+      "added_tracks": [
+        "b__L_ShoulderTwist__",
+        "b__R_ShoulderTwist__"
+      ],
+      "twist": {
+        "L": {
+          "hand_max": 96.9,
+          "upper_max": 19.1
+        },
+        "R": {
+          "hand_max": 119.6,
+          "upper_max": 21.4
+        }
+      }
+    }
+  ],
+  "builder": [
+    "tools/twist_helpers_03615.py"
+  ],
+  "in_game_tested": "bench 20261202_150205 (podium,seated): PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "zip": "D:\\TS3_Modding_Diagnostics\\clothing_0_19_2\\20261019_101245_620.zip",
+  "sha256": "379b395b40a1efead73fe72195f9b1b0e3d74658511e77654474bdf17a64a741",
+  "candidate": "0.19.2",
+  "xml_files": 11,
+  "all_xml_checkout": true,
+  "contains_clothing_selection": false,
+  "native_game_executed": false,
+  "conclusion": "ZIP cannot identify the precise outfit-selection failure; use 0.19.3 CLOTHING_OUTFITS diagnostics after reproducing"
+}

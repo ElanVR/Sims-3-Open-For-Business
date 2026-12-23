@@ -1,0 +1,59 @@
+{
+  "label": "Register",
+  "folder": "modules/retail/objects/cash_register",
+  "business": "retail",
+  "script_class": null,
+  "scripts": [
+    "modules/retail/logic/animations/TradeAnimationSession.cs",
+    "modules/retail/logic/checkout/Checkout.cs",
+    "modules/retail/objects/cash_register/scripts/BusinessRegister.cs",
+    "modules/retail/objects/cash_register/scripts/RegisterInteractions.cs",
+    "modules/retail/objects/cash_register/scripts/RegisterRouting.cs",
+    "modules/retail/objects/cash_register/scripts/RegisterRules.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:62F1D6ED30F09DF8",
+      "category": "textures/diffuse",
+      "sha256": "351484f0a5b12e60d5a78a77e7eacef29ddf1aabb46e3625dd0b71f419aaa6b3",
+      "package_source": "resources/generated/retail/trade_objects/Register.dds"
+    },
+    {
+      "tgi": "01661233:18000001:6052D435DEE67FFA",
+      "category": "models/render",
+      "sha256": "de3d72779df215b6f371c09dd1ceefbd0e3b182c8fb150604ca71f0265af9ae8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Register_6052D435DEE67FFA.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:6052D435DEE67FFA",
+      "category": "models/render",
+      "sha256": "d0d78b3c36605106eb7f8f5f3e83b400fd4009b357484a5041ad90631415dcc1",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Register_6052D435DEE67FFA.mlod"
+    },
+    {
+      "tgi": "736884F1:18000001:6052D435DEE67FFA",
+      "category": "models/references",
+      "sha256": "491d38638f595845c62c54630a3f311ccb8372aa2486023a098b6680ebe19684",
+      "package_source": "resources/generated/retail/trade_objects/Register.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:6052D435DEE67FFA",
+      "category": "models/rig",
+      "sha256": "29a5118a858f89c051a923a4e7109ca91c7307324d690fd872ad41fa56430fe2",
+      "package_source": "resources/generated/retail/trade_objects/Register.rig"
+    },
+    {
+      "tgi": "319E4F1D:00000000:CA216BABA0CF1E4D",
+      "category": "catalog/definitions",
+      "sha256": "0854cb356c51570402c0149f619ebe827081e1221baab871f51e71b804c1e15f",
+      "package_source": "resources/generated/retail/register/BusinessRegister.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:CA216BABA0CF1E42",
+      "category": "catalog/bindings",
+      "sha256": "06403900d368a557385db082628adb9065ab02cc7d9e9d36e0b5492b59d9a6f2",
+      "package_source": "resources/generated/retail/register/BusinessRegister.objk"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/trade_objects"
+}

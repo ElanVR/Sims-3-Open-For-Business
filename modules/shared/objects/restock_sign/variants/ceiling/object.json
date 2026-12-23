@@ -1,0 +1,42 @@
+{
+  "label": "Ceiling",
+  "folder": "modules/shared/objects/restock_sign/variants/ceiling",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/restock_sign/scripts/RestockSign.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:AC891B80FE8BD7C7",
+      "category": "models/render",
+      "sha256": "1d0da611ae8347d49b0d89696e2a59a23eed089cde3ebb7026e30e5081daf2f9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Ceiling_AC891B80FE8BD7C7.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:AC891B80FE8BD7C7",
+      "category": "models/render",
+      "sha256": "7152592959b991f143a75c7531fa3ac40cb05feb510130a998db7df2587181da",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Ceiling_AC891B80FE8BD7C7.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:EE0E56BAF8ECCD4D",
+      "category": "catalog/bindings",
+      "sha256": "b194adbeafb947bc5e5d3e656cbc7613b2d993885537730cd5067c7c71363ab5",
+      "package_source": "resources/generated/shared/restock_signs/Ceiling.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:EE0E56BAF8ECCD42",
+      "category": "catalog/definitions",
+      "sha256": "6ed8c7f6f300913401cf9710a5b85c4ef13a5dc3fce2b7491e730cb0bb60cc8c",
+      "package_source": "resources/generated/shared/restock_signs/Ceiling.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:AC891B80FE8BD7C7",
+      "category": "models/references",
+      "sha256": "c99fd1405533fd8842c2de2a9915a6f7fc08ac302c50a797957a2f9a247f6905",
+      "package_source": "resources/generated/shared/restock_signs/Ceiling.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/restock_signs"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:094323B80119E64E",
+      "file": "assets/SquatPedestal.rig",
+      "sha256": "a801e62560c40f482103a3022af05f4121aad3e20e103738f69b4a2ecab9f5af"
+    },
+    {
+      "tgi": "01661233:18000001:094323B80119E64E",
+      "file": "assets/SquatPedestal.modl",
+      "sha256": "aecb169ddbd86507c2867e2d86c21c9f65bf7e53f8a1f67efb470390ae743731"
+    },
+    {
+      "tgi": "01D10F34:18000000:094323B80119E64E",
+      "file": "assets/SquatPedestal.mlod",
+      "sha256": "a89acae42300e8196f1e38ff943dcee366a3414b5cfdab7cf1b4a9edd55e2fdb"
+    },
+    {
+      "tgi": "D382BF57:00000000:E3573B7560845E8C",
+      "file": "assets/SquatPedestal.ftpt",
+      "sha256": "68584ff21f96ec2fd039e84088196765a99e884880de14f07df808503f6a999f"
+    },
+    {
+      "tgi": "D3044521:00000000:65736D236BD0A0F2",
+      "file": "assets/SquatPedestal.rslt",
+      "sha256": "7f16f2a6a4e61b4fc2ad3cbbc814d7dc02403a99ec6d73a969ec83fd0270b0df"
+    },
+    {
+      "tgi": "736884F1:18000001:094323B80119E64E",
+      "file": "assets/SquatPedestal.vpxy",
+      "sha256": "a88adbb5aa85c457318cf3e26a9273bd4776d642cb07998a92d7bb048cdac818"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

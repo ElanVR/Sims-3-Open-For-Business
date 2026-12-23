@@ -1,0 +1,27 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:CBB6CD5D79E895BD",
+      "file": "assets/Awning023.modl",
+      "sha256": "f1f2123547d45f44cff093855a2c9ea7375ccc45792dbd68d8d8ce8d2aa3e6dc"
+    },
+    {
+      "tgi": "01D10F34:18000000:CBB6CD5D79E895BD",
+      "file": "assets/Awning023.mlod",
+      "sha256": "38cbe506fa3fbcd59357d9c5dc234a2a61f8f5e39cc2c55778edfadf3a8abaed"
+    },
+    {
+      "tgi": "D382BF57:00000000:F2145F7E3E249F7F",
+      "file": "assets/Awning023.ftpt",
+      "sha256": "31103e0576560d8b2121d5ca563d9cddec3f349338c5e5f29e587f825f5a0228"
+    },
+    {
+      "tgi": "736884F1:18000001:CBB6CD5D79E895BD",
+      "file": "assets/Awning023.vpxy",
+      "sha256": "6f0c565789a42c2c0aa655794cbe4533a47e3ed7c704540c3ac4b88fd4aec3b4"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

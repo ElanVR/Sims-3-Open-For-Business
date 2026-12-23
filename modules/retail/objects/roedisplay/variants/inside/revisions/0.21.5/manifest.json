@@ -1,0 +1,37 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:6BB6FBDCF6208854",
+      "file": "assets/RoedisplayInside.rig",
+      "sha256": "3a103feb917c93e24bc5df23fc431013fcd114af9e857402d526f71d3f18e39c"
+    },
+    {
+      "tgi": "01661233:18000001:6BB6FBDCF6208854",
+      "file": "assets/RoedisplayInside.modl",
+      "sha256": "41300dbfdf2ed6b2d08946ea7a6ef40171ba594f1559ca54a4285e11d76d60e2"
+    },
+    {
+      "tgi": "01D10F34:18000000:6BB6FBDCF6208854",
+      "file": "assets/RoedisplayInside.mlod",
+      "sha256": "1aeef5ca18bedd5786a2b9f7222a7dea5a381ce8d90b75355cc8f5831bc219c3"
+    },
+    {
+      "tgi": "D382BF57:00000000:8EE06A4525E2626A",
+      "file": "assets/RoedisplayInside.ftpt",
+      "sha256": "9faadcb7c40376bae942c440fb362e490473821d3b2a99d1b5ad86840f24d48f"
+    },
+    {
+      "tgi": "D3044521:00000000:DECD61AC2FB5F6C0",
+      "file": "assets/RoedisplayInside.rslt",
+      "sha256": "b1123ecb63ecda132d9d2ed0b68ffe18da6a7b6b0c9bd4f14259ca29f5eb5697"
+    },
+    {
+      "tgi": "736884F1:18000001:6BB6FBDCF6208854",
+      "file": "assets/RoedisplayInside.vpxy",
+      "sha256": "c4eee61af3a1740d5ffca28e1e2d13a8b21bef9093f00ff4fe810ee591a1fafc"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:72633488E813AE34",
+      "file": "assets/JustShelves.modl",
+      "sha256": "02fd17332e8f327cf8b916866ad828150bffac811a35c9d6e133edcba3891b17"
+    },
+    {
+      "tgi": "01D10F34:18000000:72633488E813AE34",
+      "file": "assets/JustShelves.mlod",
+      "sha256": "a531a5dc8616dc3f998db29f94b6c0a50478c2dc6c26ce799f9af49429a837bd"
+    },
+    {
+      "tgi": "0333406C:00000000:55C9626D1A039552",
+      "file": "assets/JustShelves.xml",
+      "sha256": "8fa092879165f4d9504c0b93bcb7a3abea17755c86fe71e12855afb5413abdcc"
+    },
+    {
+      "tgi": "D382BF57:00000000:282AC6BCD2CF054A",
+      "file": "assets/JustShelves.ftpt",
+      "sha256": "aab279b29776fe9797a09ec079f8a17119f77b3407204dcca68afe3a73c705e9"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

@@ -1,0 +1,11 @@
+# Regresión de movimiento de robots — 0.35.18
+
+La sesión52481C2A de0.35.17 tiene22arranques nativos,20finales cancelados y ningún final satisfactorio. Se registran32avisos de plazo vencido (no equivalen a32rutas distintas). Los cuerpos avanzan parcialmente y se detienen. Además,19planes son rechazados porque una puerta nativa abierta y desbloqueada aparece como PortalTraversalPath, frente al PortalPath admitido por el filtro. La activación de CreateSubPaths expuso ese caso sin implementar su ejecución. No confundirlo con el fallo original de0.35.15, que rechazaba iniciar.
+
+En0.35.17 también se elevó de Normal10000 a High20000 la prioridad de las cinco escenas originales, para corregir la representación de vuelo. El resultado nativo demuestra una regresión; los tests gestionados y el roundtrip de los grafos no podían certificar la mezcla y la acumulación de movimiento. No se ha aislado en el motor cuánto contribuye cada cambio: se retiran ambos como unidad y se vuelve al comportamiento documentado de0.35.16, que tuvo16recorridos satisfactorios y confirmación del usuario.
+
+La corrección restaura byte a byte los cinco JAZZ de0.35.16 y CreateSubPaths=false. Conserva World.SnapToFloor para puntos de destino, validación exacta de comida al llegar, alternativa cerca del robot, limpieza/pago y la pose estacionaria del Centinela. Conserva especialmente los cuatro OBJK con Steering/steeringInstance. No se modifican modelos, rigs, clips, traducciones ni el planificador global.
+
+La verificación compara directamente contra el paquete0.35.16 con hash conocido, rechaza los cinco grafos distintos de0.35.17 y pasa la lectura independiente de242chunks. Las pruebas dirigidas ejecutan el controlador actual y exigen explícitamente el modo sin subrutas, además de validar destinos al suelo y las entregas. Se ejecutan las59suites y los9gates antes del paquete.
+
+Alcance: recuperar la configuración que se movía, sin prometer que está resuelta la altura de los voladores. Esa altura queda pendiente de una solución que separe la representación original del controlador de locomoción, sin volver a elevar la prioridad de los actores que se desplazan. El movimiento de esta candidata necesita confirmación nativa después de instalarla. La validación de recursos no sustituye esa prueba.

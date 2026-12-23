@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "source_sha256": "4d3447f00bcd05054777c58383c190b616fd04b774251e86a3e5ff46a911393a",
+  "compiled_against_native_references": true,
+  "executed": false,
+  "game_modified": false,
+  "native_sources": {
+    "native\\BabyMakerSceneWindow.cs": "dbad96dcce16baab05f9e187eb5ac197abbcaf1ca004b94b45aaa59c4acec5e2",
+    "native\\CASGenetics.cs": "064c6cb23336c198095dbd46317aac5c57fb241036189e9ec11e8ad1b7a8d968",
+    "native\\CASGenetics.layout": "b2082f28638aea71516b77daf8322777a6c66a2e3d90b2b1a9a466957cbdbab4",
+    "native\\CASGeneticsPreviewSim.cs": "149732e4b39bff5dbffefe3c8a6802949012b3d7da90f26a685473800f4061ca",
+    "native\\CASGeneticsTask.cs": "e87c01884281e34242bdc1b75cca7acc2b41e5721e3896327b056be3ef75815b",
+    "native\\CASLogic.cs": "78b9f1a128dd466e6c141e2e3bc56e630bf65ba2da8265b06ae2bcc11947fdbf",
+    "native\\CASUtils.cs": "fd45719f2c8833aaddf9f2d26b6ccf5d4ea8397641b319bc721173edd83f91f1",
+    "native\\GeneticsPreviewControl.layout.xml": "386792b8ead77a80a50afe25efdbecda87f89cf4d77e2f5f8d748ed12d7b6ae0",
+    "native\\native_layouts.json": "2092b43d55909462efc66880d269f58ec26ba5bff320d684253a08ac7cab694c",
+    "native\\SimBuilder.cs": "78f1ad4493fc69bfe4331ebedeb63005c67b9d06067c65c6fd6f82da253c0806",
+    "native\\SimDisplay.cs": "12e17ca970dd3e514cf54a3d3763091f4e9152ee21ab3fdb7b1eb5aa139e95ab",
+    "native\\UIManager.cs": "61bda4756d9c2edaa84881e98672a4d616f45824907a957e48b67f404235686e",
+    "native\\UI_types.txt": "2bf4dfdbd595f72584f45db4f25b2b306a3aba39c3cd21054e83ea2793aba328"
+  },
+  "native_references": {
+    "UI.dll": "d38676dc2b953c03f3d764b7c2d531c1f2a08c0232580b40a8880c188f659b89",
+    "SimIFace.dll": "6ddedb668e1b6da037e346cd5cf6f500f37407dca633b428e7ec410daa00fcb2",
+    "Sims3GameplaySystems.dll": "f9b2e5ef2ebd09ff26ec5d173ff8b72752573f741430972edc8fdbb3c6bc93fd"
+  }
+}

@@ -1,0 +1,26 @@
+"""Record the verified installed correction and native limitations."""
+from pathlib import Path
+import json,hashlib,shutil,sys
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT));import project
+S=Path('D:/TS3_Modding_Build/OFB/robot_recovery_0_35_20');R=Path('D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.35.20');C=S/'checkpoint'
+def read(p):return json.loads(p.read_text(encoding='utf8'))
+def write(p,d):p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ i=read(S/'installation.json');m=read(R/'Elanvr_OpenForBusiness_TS3.manifest.json');assert i['installed_sha256']==m['package_sha256'] and i['game_was_closed'] and not i['saves_changed']
+ p=ROOT/'.project/current_release.json';d=read(p);d.update(version='0.35.20',candidate=True,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),sha256=m['package_sha256'],asset_manifest=str(R/'Elanvr_OpenForBusiness_TS3.manifest.json'),assembly_version='0.35.20.0',installation=i,in_game_tested=False,robot_experimental_visual_enabled=False,robot_navigation_status='03520 repairs stale internal world-lot cache using validated physical lot/level; native test pending',robot_presentation_status='03519 invisible-controller experiment withdrawn; original single actors/rigs restored; native visibility and hover still require validation',robot_delivery_status='03518 delivery/ownership rules restored',robot_recovery_report=str(S/'recovery_verification.json'),robot_task_evidence=str(S/'controller_verification.json'),robot_regression_report=str(S/'regression.json'),robot_native_failure_evidence=str(S/'native_trace_audit.json'),robot_rollback_package=i['stable_rollback']);write(p,d)
+ p=ROOT/'README.md';lines=p.read_text(encoding='utf8').splitlines();idx=next(n for n,l in enumerate(lines)if l.startswith('Entrega actual:'));lines[idx]='Entrega actual: **0.35.20 candidata instalada**, [recuperación de robots](docs/RECUPERACION_ROBOTS_0_35_20.md). Retira la representación experimental0.35.19, restaura los actores originales y corrige caché de solar/habitación y renovación de escenas al cambiar de Construir/Comprar a Vivir.48casos de recuperación/8negativos,76comprobaciones de IL,122casos dirigidos,9gates y59suites PASS. Solo cambia la DLL;6995recursos idénticos. Visibilidad/movimiento reales pendientes; la altura de vuelo sigue sin resolverse.';p.write_text('\n'.join(lines)+'\n',encoding='utf8')
+ p=ROOT/'AGENTS.md';s=p.read_text(encoding='utf8');bullet='- 0.35.20 retira el experimento0.35.19 tras rechazo visual del usuario.3B01FF8B:8VISUAL_ATTACHED no prueban render;391ROUTE_HOME_REJECTED de CleanBot con LotCurrent=ulong.MaxValue aunque la posición es del negocio; anterior93F16A48 tiene16Success. GameObject.LotCurrent hereda padre y oculta su caché propia; al UnParent se expone mLotCurrent viejo. WorkbenchRobotSpatial valida World.GetLotLocation contra solar/piso de la base y sincroniza InternalLotCurrent/room/level mediante API pública, sin mover ni forzar solar ajeno. Reframe finito Pre/Post balanceado; rutas To/ToDock/ToPoint refrescan contexto. Eventos Entering/ExitingBuildBuyMode difieren Suspend/Bind, protegidos por época/generación; no readquirir en mano ni fuera de Live. WorkbenchRobotVisuals solo limpia auxiliares privados19 y restaura rigs originales; no Create, proxy invisible ni rig humano. Se conservan7definiciones retiradas para leer saves; solo DLL cambia,6995recursos idénticos/6996total/274fuentes.48casos+8negativos/75IL/122dirigidos/9gates/59suites no prueban render nativo; altura sigue pendiente. Ver docs/RECUPERACION_ROBOTS_0_35_20.md.\n\n';p.write_text(s.replace('# Trabajo en este proyecto\n\n','# Trabajo en este proyecto\n\n'+bullet,1),encoding='utf8')
+ sources={}
+ for row in project.current_sources():
+  n=row['new'];assert sha(ROOT/n)==m['production_source_hashes'][n]==sha(C/'sources'/n);sources[n]=sha(ROOT/n)
+ files=['AGENTS.md','README.md','.project/current_release.json','.project/current_sources.json','docs/RECUPERACION_ROBOTS_0_35_20.md','build/Elanvr_OpenForBusiness.dll','build/compile_manifest.json','build/ticket_0_21_2_stamp.json','build/ticket_0_21_2_tests.json',*[str(p.relative_to(ROOT))for p in (ROOT/'tools').glob('*03520*')],*[str(p.relative_to(ROOT))for p in (ROOT/'tests').glob('*03520*')]];extra={}
+ for n in files:
+  dest=C/n;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(ROOT/n,dest);extra[n]=sha(dest)
+ for n in ['recovery_verification.json','controller_verification.json','regression.json','installation.json','frozen_inputs.json','native_trace_audit.json']:
+  shutil.copy2(S/n,C/n);shutil.copy2(S/n,R/n)
+ shutil.copy2(ROOT/'docs/RECUPERACION_ROBOTS_0_35_20.md',R/'CAMBIOS_Y_PRUEBA.md')
+ write(C/'checkpoint.json',dict(version='0.35.20',sources=sources,files=extra,package=str(R/'Elanvr_OpenForBusiness_TS3.package'),package_sha256=m['package_sha256'],native_game_executed=False))
+ write(Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/checkpoints/current_development.json'),dict(version='0.35.20',checkpoint=str(C),installed_package=i['installed_package'],sha256=i['installed_sha256']))
+ print('Installed correction recorded;274 source hashes match packaged checkpoint.')
+if __name__=='__main__':main()

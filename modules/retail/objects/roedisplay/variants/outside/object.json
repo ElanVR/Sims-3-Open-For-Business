@@ -1,0 +1,142 @@
+{
+  "label": "RoedisplayOutside",
+  "folder": "modules/retail/objects/roedisplay/variants/outside",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:5D540631CF2C7935",
+      "category": "textures/specular",
+      "sha256": "5e3a9235dae0431860c6e872cab5652bac2487c093f13eb50dedf7e21f7472a5",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_5D540631CF2C7935.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:79E69B88791C6964",
+      "category": "textures/diffuse",
+      "sha256": "8ab9a172f1da8860ece866aaa34c6f1417e6cb81c590e9eb097d104d6a7b60f3",
+      "package_source": "resources/generated/overlays/catalog_repairs/RoedisplayOutside.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:82256F29E21C1AC9",
+      "category": "textures/diffuse",
+      "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93",
+      "package_source": "resources/generated/retail/shop_fixtures/RoedisplayOutside.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:8379417DCC94FDA8",
+      "category": "textures/diffuse",
+      "sha256": "f03820b8b4c285ac996719673650532db530d624a86b7dbf914d2f4db0a697c9",
+      "package_source": "resources/generated/overlays/catalog_repairs/RoedisplayOutside.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:BBDB79494CD34F7A",
+      "category": "textures/diffuse",
+      "sha256": "4529516b6b1c6ba824f8da0560fa8c52d8ba5982532de83ff61ae5cb7583573d",
+      "package_source": "resources/generated/overlays/catalog_repairs/RoedisplayOutside.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C1C8E556359192DF",
+      "category": "textures/specular",
+      "sha256": "f1ba360870dad392584165be8cbfda89176f1edbb0edc2a3e847fd70580a7cc4",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_C1C8E556359192DF.dds"
+    },
+    {
+      "tgi": "01661233:18000001:FB1B443C71AD9E2F",
+      "category": "models/render",
+      "sha256": "1873e1931251acd78f1123f1e5eae0cc7579115fa1e31e1c6c77e1c0d8a88162",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/RoedisplayOutside.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:FB1B443C71AD9E2F",
+      "category": "models/render",
+      "sha256": "5def1299f98b75a762f30fc495ba17f476c81611518febefb299cca154cc8102",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/RoedisplayOutside.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:001CEDFF9491A0FE",
+      "category": "catalog/bindings",
+      "sha256": "9cdabfcf0cde2408ba2eaa02f3e6b8ca75501afea96d11eff0ffb4cca59baaf2",
+      "package_source": "resources/generated/retail/shop_fixtures/RoedisplayOutside.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:C675A606DFD1DA83",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:001CEDFF9491A0F1",
+      "category": "catalog/definitions",
+      "sha256": "36224f9307c6220a043f20105dce9a1d38313d6670bda9f7292f3dfba2df043f",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/RoedisplayOutside.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:FB1B443C71AD9E2F",
+      "category": "models/references",
+      "sha256": "2c5b9d36f8b4437c4425b4172bea215ca33d454da671a5af89e868a7a96c57af",
+      "package_source": "resources/generated/retail/shop_fixtures/RoedisplayOutside.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:FB1B443C71AD9E2F",
+      "category": "models/rig",
+      "sha256": "583168b640917b49286db0b79b5c003c3ccb3b328737d30c56aa20327d6969ea",
+      "package_source": "resources/generated/overlays/catalog_repairs/RoedisplayOutside.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:3C3229612433AACF",
+      "category": "models/placement",
+      "sha256": "f020099b81882b6bf310530878c39ba03ba0be8bf97c03e4ac4596a4c921b8fb",
+      "package_source": "resources/generated/overlays/catalog_repairs/RoedisplayOutside.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:DBB26E0CB570CEF1",
+      "category": "models/placement",
+      "sha256": "8192bd561f429070527dc969cbb21c1c47371f78d2a6cfd6d9b7d91f7aff9678",
+      "package_source": "resources/generated/retail/shop_fixtures/RoedisplayOutside.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "82256F29E21C1AC9",
+      "specular_texture": "5D540631CF2C7935"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displaycaseshelvingflooroutsidecornereuro_surface_green"
+      },
+      "diffuse_texture": "8379417DCC94FDA8",
+      "specular_texture": "C1C8E556359192DF"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displaycaseshelvingflooroutsidecornereuro_surface_red"
+      },
+      "diffuse_texture": "79E69B88791C6964",
+      "specular_texture": "C1C8E556359192DF"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displaycaseshelvingflooroutsidecornereuro_surface_white"
+      },
+      "diffuse_texture": "BBDB79494CD34F7A",
+      "specular_texture": "C1C8E556359192DF"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/roedisplay/variants/outside/revisions/0.25.2",
+    "manifest": "modules/retail/objects/roedisplay/variants/outside/revisions/0.25.2/manifest.json"
+  }
+}

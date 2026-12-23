@@ -1,0 +1,478 @@
+{
+  "label": "PetShopDogDisplay",
+  "folder": "modules/pets/objects/dog_display",
+  "business": "pets",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.PetShopDogDisplay",
+  "scripts": [
+    "modules/pets/objects/PetShopDisplay.cs",
+    "modules/pets/logic/PetShop.cs",
+    "modules/pets/logic/PetShopModel.cs",
+    "modules/pets/logic/PetOwnership.cs",
+    "modules/pets/logic/PetShopInteraction.cs",
+    "modules/pets/logic/PetShopCheckout.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:C7EA721A91847639",
+      "category": "models/rig",
+      "sha256": "a7c89afb329efa7957954e5f80eff118c22d3e4c49576a2f19ffdd063d4e3cd2",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.rig"
+    },
+    {
+      "tgi": "00B2D882:00000000:4A797175D7A3A16B",
+      "category": "textures/diffuse",
+      "sha256": "054612716deff17db8cb2946cb8e8cf82f883c62d1c56fbec317debea8bb7841",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.dds"
+    },
+    {
+      "tgi": "01661233:18000001:C7EA721A91847639",
+      "category": "models/render",
+      "sha256": "8aa947f0df78ea9519f01e3827dac2f0e0da313069f1db87dfcdc7e26737f82f",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C7EA721A91847639",
+      "category": "models/render",
+      "sha256": "e29463043c0394ec96b48caeda53982e9c4bac3610201d738314ba438eaa2597",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.mlod"
+    },
+    {
+      "tgi": "D382BF57:00000000:1B3F40974DECD923",
+      "category": "models/placement",
+      "sha256": "80a23d8198b00f502561ba79ba30e5bdaa0e37964c8bd56a5a8994e480c68846",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.ftpt"
+    },
+    {
+      "tgi": "D3044521:00000000:98DDCCF5E969EF39",
+      "category": "models/placement",
+      "sha256": "26af66518c206343cc6e9736778cfed303f92e6e736a33d0e626a6b07050cda7",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.rslt"
+    },
+    {
+      "tgi": "736884F1:18000001:C7EA721A91847639",
+      "category": "models/references",
+      "sha256": "426dd90c99fbff1f1be72d1291ea9a3b185d06b9c7bb47ea54f114a958d526dd",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.vpxy"
+    },
+    {
+      "tgi": "319E4F1D:48000000:D71A2486CC90E18F",
+      "category": "catalog/definitions",
+      "sha256": "dbfe8c1ab3227ed9ee9592a3cb651ac65de28111b5564ee442640aecba07c5ca",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.objd"
+    },
+    {
+      "tgi": "02DC343F:00000000:D71A2486CC90E180",
+      "category": "catalog/bindings",
+      "sha256": "4ccb89da2806f5f081d3e1d906e660d7d5e6838e598f036764b25626e6656a56",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.objk"
+    },
+    {
+      "tgi": "00B2D882:00000000:55962EBE4100F148",
+      "category": "textures/diffuse",
+      "sha256": "465ed4086d6c69813ffed823d73fee1da0cb37786caaf9b90435cdc08bbc906c",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:0A471446B66FBF5B",
+      "category": "textures/diffuse",
+      "sha256": "3108fd453d30cf2dccc4056c02d9572cc50b4649367c7ba1526959f3ceff671a",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:E48E55F1D20C796E",
+      "category": "textures/diffuse",
+      "sha256": "5619e95866879cf420a9c34ec6270f3421c743c5a43012ba534ad4beb273940e",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:64C9B85EE9642AA9",
+      "category": "textures/diffuse",
+      "sha256": "43724e95ec9d54835cb289aa3c450f37263daf627873b763b2780f0562960b34",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch4.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C4D6555D332D65F4",
+      "category": "textures/diffuse",
+      "sha256": "eeb719355a55e221fd3a6b5380bd81fa0b8cc2cf3f38e924e4459e0e46a3398c",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:6A025914B5AFB637",
+      "category": "textures/diffuse",
+      "sha256": "09cfda24b61741f290ea4ee88d3ad6b7847a2ec36881a63c5009e0b10929c989",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch6.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:98A9D0A32DF88C6A",
+      "category": "textures/diffuse",
+      "sha256": "b8ae5dea49ba9066b1a32e79dacca3293f34f13428c05ebf807c05d3efdcc304",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch7.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:2BC7DDCB7D6A95B5",
+      "category": "textures/diffuse",
+      "sha256": "a1f31396ec27d0e74fe65e83d27690ad99ddd0fafed6214e356ab07e953b13f2",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch8.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:AE2639218E37ACC0",
+      "category": "textures/diffuse",
+      "sha256": "8adaec5212c9e82096716049e31ba39f70df0736adfe3e6a078a1a834eef2672",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch9.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:ECDFB804B761B6AE",
+      "category": "textures/diffuse",
+      "sha256": "b1b47784ebcf5712f2950dbdd75c01fb239978758a9055ba4648b4ac7109fb3e",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch10.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:691D7654B3C6519B",
+      "category": "textures/diffuse",
+      "sha256": "344ab831c9f3c5d1118d4a21e60ae381b5c1d525192fde429acb1be0968caf8d",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch11.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:9DDBF6929D450E88",
+      "category": "textures/diffuse",
+      "sha256": "d5d5fc38a76a1cd9fe93a206515212538fd296e310d324d0b5a0755394460bc8",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch12.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:3773DD026D1FAF7D",
+      "category": "textures/diffuse",
+      "sha256": "83b810921d58ff0c31980b6df3438978595237648df397dbaaecbb50ee8e7ba3",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch13.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:914B659F1FFA33AA",
+      "category": "textures/diffuse",
+      "sha256": "9a738792fef15a9f2a6d6f2b87f98c4ba7d6c88cb8f40b9e55a66ae576648433",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch14.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:CC3EBB22B5E97277",
+      "category": "textures/diffuse",
+      "sha256": "bd1dd3fee08786dfb47db4a5952451d7e56c146b9abaac4aee1dfd7f2d3366bc",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.swatch15.dds"
+    },
+    {
+      "tgi": "0333406C:00000000:50BE4764143B9A13",
+      "category": "materials/compositors",
+      "sha256": "61e3f1efe49c3e25a78e3b5837e74bbcb557e0f47691c8ebdf31ccbb12f46a94",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.xml"
+    },
+    {
+      "tgi": "033A1435:91847639:F37B181AE392CD58",
+      "category": "materials/compositors",
+      "sha256": "2d9b283b7701a170670462d51ea592eb1650f4a8d03969310981cebab05ef190",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.0.txtc"
+    },
+    {
+      "tgi": "033A1435:91847639:F08B83527507238F",
+      "category": "materials/compositors",
+      "sha256": "2d9b283b7701a170670462d51ea592eb1650f4a8d03969310981cebab05ef190",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.1.txtc"
+    },
+    {
+      "tgi": "0341ACC9:91847639:BC4746AA54AB2D2A",
+      "category": "materials/compositors",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.pattern.txcp"
+    },
+    {
+      "tgi": "01D10F34:18010000:C7EA721A91847639",
+      "category": "models/render",
+      "sha256": "5b0f730eec9edfbcc140c5350b6895447cafbc73d52d6c6ef04daed9550dcdbd",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.sun402718720.mlod"
+    },
+    {
+      "tgi": "01D10F34:18010001:C7EA721A91847639",
+      "category": "models/render",
+      "sha256": "3d7009914e1e8d3a5cbdc8d01c1300b604912900af42bf4878c6293d36e63be1",
+      "package_source": "resources/generated/overlays/pet_shops_0_32_0/assets/PetShopDogDisplay.sun402718721.mlod"
+    }
+  ],
+  "visible_in_catalog": true,
+  "source_manifest": "resources/generated/overlays/pet_shops_0_32_0/assets/manifest.json",
+  "version": "0.32.0",
+  "requires_expansion": "EP5",
+  "native_game_tested": false,
+  "price": 222,
+  "swatches": {
+    "variants": [
+      {
+        "id": 0,
+        "texture": "4A797175D7A3A16B",
+        "file": "PetShopDogDisplay.swatch0.dds",
+        "sha256": "054612716deff17db8cb2946cb8e8cf82f883c62d1c56fbec317debea8bb7841",
+        "frame": "lightwood",
+        "pattern": "blue"
+      },
+      {
+        "id": 1,
+        "texture": "55962EBE4100F148",
+        "file": "PetShopDogDisplay.swatch1.dds",
+        "sha256": "465ed4086d6c69813ffed823d73fee1da0cb37786caaf9b90435cdc08bbc906c",
+        "frame": "lightwood",
+        "pattern": "red"
+      },
+      {
+        "id": 2,
+        "texture": "0A471446B66FBF5B",
+        "file": "PetShopDogDisplay.swatch2.dds",
+        "sha256": "3108fd453d30cf2dccc4056c02d9572cc50b4649367c7ba1526959f3ceff671a",
+        "frame": "lightwood",
+        "pattern": "yellow"
+      },
+      {
+        "id": 3,
+        "texture": "E48E55F1D20C796E",
+        "file": "PetShopDogDisplay.swatch3.dds",
+        "sha256": "5619e95866879cf420a9c34ec6270f3421c743c5a43012ba534ad4beb273940e",
+        "frame": "lightwood",
+        "pattern": "black"
+      },
+      {
+        "id": 4,
+        "texture": "64C9B85EE9642AA9",
+        "file": "PetShopDogDisplay.swatch4.dds",
+        "sha256": "43724e95ec9d54835cb289aa3c450f37263daf627873b763b2780f0562960b34",
+        "frame": "medwood",
+        "pattern": "blue"
+      },
+      {
+        "id": 5,
+        "texture": "C4D6555D332D65F4",
+        "file": "PetShopDogDisplay.swatch5.dds",
+        "sha256": "eeb719355a55e221fd3a6b5380bd81fa0b8cc2cf3f38e924e4459e0e46a3398c",
+        "frame": "medwood",
+        "pattern": "red"
+      },
+      {
+        "id": 6,
+        "texture": "6A025914B5AFB637",
+        "file": "PetShopDogDisplay.swatch6.dds",
+        "sha256": "09cfda24b61741f290ea4ee88d3ad6b7847a2ec36881a63c5009e0b10929c989",
+        "frame": "medwood",
+        "pattern": "yellow"
+      },
+      {
+        "id": 7,
+        "texture": "98A9D0A32DF88C6A",
+        "file": "PetShopDogDisplay.swatch7.dds",
+        "sha256": "b8ae5dea49ba9066b1a32e79dacca3293f34f13428c05ebf807c05d3efdcc304",
+        "frame": "medwood",
+        "pattern": "black"
+      },
+      {
+        "id": 8,
+        "texture": "2BC7DDCB7D6A95B5",
+        "file": "PetShopDogDisplay.swatch8.dds",
+        "sha256": "a1f31396ec27d0e74fe65e83d27690ad99ddd0fafed6214e356ab07e953b13f2",
+        "frame": "whitewood",
+        "pattern": "blue"
+      },
+      {
+        "id": 9,
+        "texture": "AE2639218E37ACC0",
+        "file": "PetShopDogDisplay.swatch9.dds",
+        "sha256": "8adaec5212c9e82096716049e31ba39f70df0736adfe3e6a078a1a834eef2672",
+        "frame": "whitewood",
+        "pattern": "red"
+      },
+      {
+        "id": 10,
+        "texture": "ECDFB804B761B6AE",
+        "file": "PetShopDogDisplay.swatch10.dds",
+        "sha256": "b1b47784ebcf5712f2950dbdd75c01fb239978758a9055ba4648b4ac7109fb3e",
+        "frame": "whitewood",
+        "pattern": "yellow"
+      },
+      {
+        "id": 11,
+        "texture": "691D7654B3C6519B",
+        "file": "PetShopDogDisplay.swatch11.dds",
+        "sha256": "344ab831c9f3c5d1118d4a21e60ae381b5c1d525192fde429acb1be0968caf8d",
+        "frame": "whitewood",
+        "pattern": "black"
+      },
+      {
+        "id": 12,
+        "texture": "9DDBF6929D450E88",
+        "file": "PetShopDogDisplay.swatch12.dds",
+        "sha256": "d5d5fc38a76a1cd9fe93a206515212538fd296e310d324d0b5a0755394460bc8",
+        "frame": "stainlesssteel",
+        "pattern": "blue"
+      },
+      {
+        "id": 13,
+        "texture": "3773DD026D1FAF7D",
+        "file": "PetShopDogDisplay.swatch13.dds",
+        "sha256": "83b810921d58ff0c31980b6df3438978595237648df397dbaaecbb50ee8e7ba3",
+        "frame": "stainlesssteel",
+        "pattern": "red"
+      },
+      {
+        "id": 14,
+        "texture": "914B659F1FFA33AA",
+        "file": "PetShopDogDisplay.swatch14.dds",
+        "sha256": "9a738792fef15a9f2a6d6f2b87f98c4ba7d6c88cb8f40b9e55a66ae576648433",
+        "frame": "stainlesssteel",
+        "pattern": "yellow"
+      },
+      {
+        "id": 15,
+        "texture": "CC3EBB22B5E97277",
+        "file": "PetShopDogDisplay.swatch15.dds",
+        "sha256": "bd1dd3fee08786dfb47db4a5952451d7e56c146b9abaac4aee1dfd7f2d3366bc",
+        "frame": "stainlesssteel",
+        "pattern": "black"
+      }
+    ],
+    "xml": {
+      "type": 53690476,
+      "group": 0,
+      "instance": 5818166263771011603,
+      "file": "PetShopDogDisplay.xml"
+    },
+    "exports": [
+      {
+        "type": 54137909,
+        "group": 2441377337,
+        "instance": 17544643277118164312,
+        "file": "PetShopDogDisplay.0.txtc",
+        "map": "OFBOriginalAtlas_ofbPart.PetShopDogDisplay.0_DiffuseMap",
+        "name": "ElanvrOFB_PetShopDogDisplayOFBOriginalAtlas_ofbPart.PetShopDogDisplay.0_DiffuseMap"
+      },
+      {
+        "type": 54137909,
+        "group": 2441377337,
+        "instance": 17333091981039444879,
+        "file": "PetShopDogDisplay.1.txtc",
+        "map": "OFBOriginalAtlas_ofbPart.PetShopDogDisplay.1_DiffuseMap",
+        "name": "ElanvrOFB_PetShopDogDisplayOFBOriginalAtlas_ofbPart.PetShopDogDisplay.1_DiffuseMap"
+      },
+      {
+        "type": 54635721,
+        "group": 2441377337,
+        "instance": 13566890099855797546,
+        "file": "PetShopDogDisplay.pattern.txcp",
+        "map": "Pattern A"
+      }
+    ],
+    "bindings": [
+      {
+        "ext": "modl",
+        "part": "ofbPart.PetShopDogDisplay.0",
+        "instance": 17544643277118164312,
+        "group": 2441377337,
+        "material_index": 12
+      },
+      {
+        "ext": "modl",
+        "part": "ofbPart.PetShopDogDisplay.1",
+        "instance": 17333091981039444879,
+        "group": 2441377337,
+        "material_index": 18
+      },
+      {
+        "ext": "mlod",
+        "part": "ofbPart.PetShopDogDisplay.0",
+        "instance": 17544643277118164312,
+        "group": 2441377337,
+        "material_index": 16
+      },
+      {
+        "ext": "mlod",
+        "part": "ofbPart.PetShopDogDisplay.1",
+        "instance": 17333091981039444879,
+        "group": 2441377337,
+        "material_index": 22
+      }
+    ],
+    "mutable_parts": [
+      "ofbPart.PetShopDogDisplay.0",
+      "ofbPart.PetShopDogDisplay.1"
+    ],
+    "invariant_parts": [
+      "displaycasepetcat_glass_2"
+    ],
+    "group": 2441377337,
+    "prefix": "ElanvrOFB_PetShopDogDisplay"
+  },
+  "routes": [
+    {
+      "slot_hash": 824351308,
+      "bone_hash": 824351308,
+      "matrix": [
+        -0.9999999999994582,
+        0.0,
+        -1.0410971071902987e-06,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4.440892098500626e-16,
+        1.0410971071902987e-06,
+        0.0,
+        -0.9999999999994582,
+        2.0000000000000004
+      ],
+      "position": [
+        0.0,
+        -4.440892098500626e-16,
+        2.0000000000000004
+      ],
+      "orientation": [
+        0.0,
+        0.9999999999998646,
+        0.0,
+        -5.205485535952199e-07
+      ],
+      "source": "route_displaycasepet_0_n",
+      "container": false
+    },
+    {
+      "slot_hash": 2820733094,
+      "bone_hash": 2820733094,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.7734193205833435,
+        0.0,
+        0.0,
+        1.0,
+        0.9624999165534973
+      ],
+      "position": [
+        0.0,
+        0.7734193205833435,
+        0.9624999165534973
+      ],
+      "orientation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source": "slot_displaycasepet_0",
+      "container": true
+    }
+  ],
+  "keys": {
+    "Model": 14405451816534046265,
+    "Texture": 5366445181931594091,
+    "Footprint": 1963358981148432675,
+    "Slots": 11015185620173188921,
+    "OBJD": 15499741228925247887,
+    "OBJK": 15499741228925247872,
+    "Name": 14694718397368158687,
+    "Description": 3548759288063245456
+  }
+}

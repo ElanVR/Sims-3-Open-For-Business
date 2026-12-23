@@ -1,0 +1,74 @@
+{
+  "label": "ClothingDressRackPremium",
+  "folder": "modules/clothing/objects/premium_dress_rack",
+  "business": "clothing",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingDressRackPremium",
+  "scripts": [
+    "modules/clothing/logic/ClothingInteractions.cs",
+    "modules/clothing/logic/ClothingRetail.cs",
+    "modules/clothing/object_adapters/ClothingObjects.cs",
+    "modules/clothing/objects/clothing_racks/scripts/ClothingRackUse.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:6DA2E13BD80D90EB",
+      "category": "textures/diffuse",
+      "sha256": "f5eff36a357be1d21770f3d101559ed40b2da714bdd0a0f3efaddbddbbe0d162",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.dds"
+    },
+    {
+      "tgi": "01661233:18000001:F6DC9954791859B9",
+      "category": "models/render",
+      "sha256": "8fc395fe379186fc74b2b20b05d2a74fcb5e3302a8eded6ba1bd068945f64a03",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingDressRackPremium_F6DC9954791859B9.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:F6DC9954791859B9",
+      "category": "models/render",
+      "sha256": "6ba9723f4766924d36dd224a9c6c9cdea648405447aa532769b1318a237698e4",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingDressRackPremium_F6DC9954791859B9.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:D494A2434108B000",
+      "category": "catalog/bindings",
+      "sha256": "697d2059df234bdaba9714ea82307a422cbb31dda2bd008d7c2c9f9908b6b96f",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:D494A2434108B00F",
+      "category": "catalog/definitions",
+      "sha256": "51a16666ea0201b4e0ad412929eae536002b306f165d8a727ebb61cd30c254ac",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:F6DC9954791859B9",
+      "category": "models/references",
+      "sha256": "a93bc16a56c4d732e34a671ce06222cd394013dd31f7840ec617d8b50839c62a",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:F6DC9954791859B9",
+      "category": "models/rig",
+      "sha256": "e780594418c8bd0badb4a25f639989d0e3a9e3e1563dbccaafe7cf73ca3df35f",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:C7CFF42FD0FDD2B9",
+      "category": "models/placement",
+      "sha256": "4a355e5369adfc52f11993942b938e32b99ceec9bb4cba73d5fb660fc1b6d844",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:5E77BA7F2D42B4A3",
+      "category": "models/placement",
+      "sha256": "e53c0c592ed38e2946b927e014de9138032df2f12c908af49e7c3d5c13f556d8",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingDressRackPremium.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/clothing/clothing_objects",
+  "active_revision": {
+    "version": "0.26.7",
+    "folder": "modules/clothing/objects/premium_dress_rack/revisions/0.26.7",
+    "manifest": "modules/clothing/objects/premium_dress_rack/revisions/0.26.7/manifest.json"
+  }
+}

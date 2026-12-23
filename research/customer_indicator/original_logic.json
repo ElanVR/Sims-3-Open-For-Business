@@ -1,0 +1,1982 @@
+[
+  {
+    "name": "Function - Main",
+    "signature": "8009",
+    "args": 0,
+    "locals": 4,
+    "version": 84,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 280,
+        "true": "40",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "03000000000000000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 105,
+        "true": "42",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000200310030b0000200000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 4101,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0001000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 4102,
+        "true": "57",
+        "false": "17",
+        "node_version": 1,
+        "operands": "19000000000000000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 4098,
+        "true": "43",
+        "false": "17",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 4104,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000500000519000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000600000519000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 280,
+        "true": "67",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a80000a00000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "17",
+        "false": "10",
+        "node_version": 0,
+        "operands": "07000100000200070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 4098,
+        "true": "11",
+        "false": "17",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "15",
+        "false": "12",
+        "node_version": 0,
+        "operands": "02000600000219000000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 105,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020000200310030b0000200000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 4105,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 4102,
+        "true": "72",
+        "false": "17",
+        "node_version": 1,
+        "operands": "14000000000000000000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "72",
+        "false": "16",
+        "node_version": 0,
+        "operands": "01000500000219000000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 4105,
+        "true": "29",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 4109,
+        "true": "5",
+        "false": "17",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 4108,
+        "true": "23",
+        "false": "17",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 112,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b000000002d140000000a000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "21",
+        "false": "25",
+        "node_version": 0,
+        "operands": "010081010002001a0000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 112,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b0001000076080000000a000000"
+      },
+      {
+        "index": 22,
+        "opcode": 4105,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 4098,
+        "true": "22",
+        "false": "17",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "20",
+        "false": "2",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "18",
+        "false": "19",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 4111,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0001000a00000a00000a000001000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "28",
+        "false": "1",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 105,
+        "true": "42",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "250000200310030b0000200000000000"
+      },
+      {
+        "index": 29,
+        "opcode": 2,
+        "true": "33",
+        "false": "46",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "31",
+        "false": "32",
+        "node_version": 0,
+        "operands": "05000100000000190000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00040001230f0000000a000000"
+      },
+      {
+        "index": 32,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00050001230f0000000a000000"
+      },
+      {
+        "index": 33,
+        "opcode": 2,
+        "true": "34",
+        "false": "35",
+        "node_version": 0,
+        "operands": "05006300000200070000000000000000"
+      },
+      {
+        "index": 34,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00060001230f0000000a000000"
+      },
+      {
+        "index": 35,
+        "opcode": 112,
+        "true": "37",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02030b00050001a40f0000000a000000"
+      },
+      {
+        "index": 36,
+        "opcode": 112,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00030001230f0000000a000000"
+      },
+      {
+        "index": 37,
+        "opcode": 112,
+        "true": "38",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02030b00040001230f0000000a000000"
+      },
+      {
+        "index": 38,
+        "opcode": 112,
+        "true": "39",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02030b00030001230f0000000a000000"
+      },
+      {
+        "index": 39,
+        "opcode": 280,
+        "true": "30",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0702000a00000a00000a000001000000"
+      },
+      {
+        "index": 40,
+        "opcode": 2,
+        "true": "26",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2200ffff000503070000000000000000"
+      },
+      {
+        "index": 41,
+        "opcode": 2,
+        "true": "56",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "22000000000503070000000000000000"
+      },
+      {
+        "index": 42,
+        "opcode": 280,
+        "true": "41",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "070f000a00000a00000a000001000000"
+      },
+      {
+        "index": 43,
+        "opcode": 4105,
+        "true": "45",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 44,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00040001230f0000000a000000"
+      },
+      {
+        "index": 45,
+        "opcode": 2,
+        "true": "44",
+        "false": "72",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 46,
+        "opcode": 2,
+        "true": "54",
+        "false": "53",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      },
+      {
+        "index": 47,
+        "opcode": 112,
+        "true": "48",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02030b00080000090f0000000a000000"
+      },
+      {
+        "index": 48,
+        "opcode": 112,
+        "true": "49",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02030b00090000090f0000000a000000"
+      },
+      {
+        "index": 49,
+        "opcode": 280,
+        "true": "62",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0702000a00000a00000a000001000000"
+      },
+      {
+        "index": 50,
+        "opcode": 2,
+        "true": "51",
+        "false": "52",
+        "node_version": 0,
+        "operands": "05000100000000190000000000000000"
+      },
+      {
+        "index": 51,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00090000090f0000000a000000"
+      },
+      {
+        "index": 52,
+        "opcode": 112,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b00080000090f0000000a000000"
+      },
+      {
+        "index": 53,
+        "opcode": 2,
+        "true": "54",
+        "false": "72",
+        "node_version": 0,
+        "operands": "010089010002001a0000000000000000"
+      },
+      {
+        "index": 54,
+        "opcode": 2,
+        "true": "47",
+        "false": "55",
+        "node_version": 0,
+        "operands": "05000100001000190000000000000000"
+      },
+      {
+        "index": 55,
+        "opcode": 280,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0702000a00000a00000a000001000000"
+      },
+      {
+        "index": 56,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "22000300000903070000000000000000"
+      },
+      {
+        "index": 57,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "22000300000a03070000000000000000"
+      },
+      {
+        "index": 58,
+        "opcode": 2,
+        "true": "60",
+        "false": "59",
+        "node_version": 0,
+        "operands": "05006300000200070000000000000000"
+      },
+      {
+        "index": 59,
+        "opcode": 2,
+        "true": "61",
+        "false": "50",
+        "node_version": 0,
+        "operands": "05000000000200070000000000000000"
+      },
+      {
+        "index": 60,
+        "opcode": 112,
+        "true": "64",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b000b0000b0100000000a000000"
+      },
+      {
+        "index": 61,
+        "opcode": 112,
+        "true": "65",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b000c0000b0100000000a000000"
+      },
+      {
+        "index": 62,
+        "opcode": 2,
+        "true": "58",
+        "false": "50",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      },
+      {
+        "index": 63,
+        "opcode": 23,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000020000000000000000000000"
+      },
+      {
+        "index": 64,
+        "opcode": 2,
+        "true": "63",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 65,
+        "opcode": 2,
+        "true": "66",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 66,
+        "opcode": 23,
+        "true": "72",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000020000000000000000000000"
+      },
+      {
+        "index": 67,
+        "opcode": 1463,
+        "true": "69",
+        "false": "9",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 68,
+        "opcode": 112,
+        "true": "70",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00030b000d00002d140000000a000000"
+      },
+      {
+        "index": 69,
+        "opcode": 2,
+        "true": "68",
+        "false": "71",
+        "node_version": 0,
+        "operands": "03000400000219070000000000000000"
+      },
+      {
+        "index": 70,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000519070000000000000000"
+      },
+      {
+        "index": 71,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000319070000000000000000"
+      },
+      {
+        "index": 72,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "22000000000503070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4096,
+    "file": "Meter_42484156_1000.bin"
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": 21,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 271,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0200fefd00000300"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1700010000050307020001fd08000500"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000500000903070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2b000400ff0a030702000dfd09000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2b000200ff0a030702000dfd09000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2b000100ff0a030702000dfd09000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000500070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000503070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "040085400009031a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2a000700000903070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2a000900000903070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "2a000a00000903070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "3c000100000503070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "44000100000503070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4097,
+    "file": "Meter_42484156_1001.bin"
+  },
+  {
+    "name": "Tuning",
+    "values": [
+      10
+    ],
+    "type": 1111707470,
+    "group": 2142061430,
+    "instance": 4097,
+    "file": "Meter_42434F4E_1001.bin"
+  },
+  {
+    "name": "Calculate Meter",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32749,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 376,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "6",
+        "node_version": 0,
+        "operands": "010080010002001a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005191f0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000e00000519040000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "21",
+        "false": "20",
+        "node_version": 0,
+        "operands": "010081010002001a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "19",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "010082010000001a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000000000500190000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000000000500190000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06006400000700070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000f6ff000719070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000319070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508000000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005191f0000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000719070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05006400000c00070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "18",
+        "false": "8",
+        "node_version": 0,
+        "operands": "00006400000219070000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006300000519070000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000519000000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "13",
+        "false": "23",
+        "node_version": 0,
+        "operands": "010082010002001a0000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "5",
+        "false": "22",
+        "node_version": 0,
+        "operands": "02000000000200070000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000f00000519040000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "24",
+        "false": "27",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000519000000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "26",
+        "false": "8",
+        "node_version": 0,
+        "operands": "00006400000219070000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006300000519070000000000000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "24",
+        "false": "7",
+        "node_version": 0,
+        "operands": "010089010002001a0000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4098,
+    "file": "Meter_42484156_1002.bin"
+  },
+  {
+    "name": "Tracked Value",
+    "values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "type": 1111707470,
+    "group": 2142061430,
+    "instance": 4099,
+    "file": "Meter_42434F4E_1003.bin"
+  },
+  {
+    "name": "Event - Animate Object Done",
+    "signature": "8007",
+    "args": 1,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "000002520002091a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 49,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000500070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4099,
+    "file": "Meter_42484156_1003.bin"
+  },
+  {
+    "name": "Function - Clean Up",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32762,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 42,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "e05a7ef3060000000000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4100,
+    "file": "Meter_42484156_1004.bin"
+  },
+  {
+    "name": "Set Materials",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 109,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000100000030b000a00000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000308070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000100100030b000a00000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000300000c08070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "9",
+        "node_version": 0,
+        "operands": "000089010002091a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 109,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0c00000100030b000a00000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0100000000030b000a00000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00008a010002091a0000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "2500000900030b000a00000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4101,
+    "file": "Meter_42484156_1005.bin"
+  },
+  {
+    "name": "Idle for Animation to Finish",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 280,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "2",
+        "node_version": 0,
+        "operands": "04000100000200070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 280,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0100000000000000000a000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000500070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "07000100000200070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4102,
+    "file": "Meter_42484156_1006.bin"
+  },
+  {
+    "name": "Event - Run Up",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000500000519000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "000002520002091a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 49,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "8",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000000000e09190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000500000719070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006500000319070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000500070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 108,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000030b0086030000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4103,
+    "file": "Meter_42484156_1007.bin"
+  },
+  {
+    "name": "Stop and Kill Meter",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 112,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "09030b00050000090f0000000a000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "12",
+        "false": "15",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 112,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00050001230f0000000a000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "07000100000500070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 105,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000200310030b0000200000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 4102,
+        "true": "6",
+        "false": "6",
+        "node_version": 1,
+        "operands": "19000000000000000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 18,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "00000000000000000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 280,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "01000000000000000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "4",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 105,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "260000200310030b0000200000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 112,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00040001230f0000000a000000"
+      },
+      {
+        "index": 11,
+        "opcode": 112,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00030001230f0000000a000000"
+      },
+      {
+        "index": 12,
+        "opcode": 112,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00050000090f0000000a000000"
+      },
+      {
+        "index": 13,
+        "opcode": 112,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00040000090f0000000a000000"
+      },
+      {
+        "index": 14,
+        "opcode": 112,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03030b00030000090f0000000a000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "2",
+        "false": "3",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4104,
+    "file": "Meter_42484156_1008.bin"
+  },
+  {
+    "name": "Run Meter Pose",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32751,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000500000509000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000500000709070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000004200000030b0000200000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000309070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "3",
+        "node_version": 0,
+        "operands": "01008b01000e001a0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00002800000309070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000110b00030b00030b000d0f000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0100000000030b000a00000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "8",
+        "false": "10",
+        "node_version": 0,
+        "operands": "05003200000000070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000000000030b000a00000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "8",
+        "false": "2",
+        "node_version": 0,
+        "operands": "010089010002001a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "2",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508090000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000500000308070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000110a00030b00030b000210000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00006300000e09070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000509070000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "16",
+        "false": "1",
+        "node_version": 0,
+        "operands": "01008a010002001a0000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4105,
+    "file": "Meter_42484156_1009.bin"
+  },
+  {
+    "name": "CT - Setup",
+    "signature": "8009",
+    "args": 4,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000501090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000501090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000501090000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "6",
+        "false": "5",
+        "node_version": 0,
+        "operands": "02000300000e09070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000501090000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03006400000501070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "4",
+        "node_version": 0,
+        "operands": "02000b00000e09070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03006400000501070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4106,
+    "file": "Meter_42484156_100A.bin"
+  },
+  {
+    "name": "CT - End",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "07000100000501070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4107,
+    "file": "Meter_42484156_100B.bin"
+  },
+  {
+    "name": "PlumbBob Dissappear",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "6fdcbbec00000a000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a030000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000210070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "e05a7ef300000a000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a100000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400020007050007000007000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4108,
+    "file": "Meter_42484156_100C.bin"
+  },
+  {
+    "name": "PlumbBob Appear",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "6fdcbbec00000a000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000020000050a030000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000210070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "e05a7ef300000a000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a100000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001400020007040007000007000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4109,
+    "file": "Meter_42484156_100D.bin"
+  },
+  {
+    "name": "CT - Update",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000501090000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4110,
+    "file": "Meter_42484156_100E.bin"
+  },
+  {
+    "name": "Set Graphic",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00008b01000e091a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000504070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000504070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "2",
+        "node_version": 0,
+        "operands": "00008a010002091a0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000300000504070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4111,
+    "file": "Meter_42484156_100F.bin"
+  },
+  {
+    "name": "Set Material - Buy Bar",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 109,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000100000030b000a00000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000a00000308070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000100100030b000a00000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000300000c08070000000000000000"
+      }
+    ],
+    "type": 1112031574,
+    "group": 2142061430,
+    "instance": 4112,
+    "file": "Meter_42484156_1010.bin"
+  }
+]

@@ -1,0 +1,301 @@
+Function args=0 stack=2 constants=4
+K0 = 'Shop2'
+K1 = 'OwnerEmployeeMultBonus'
+K2 = 'GetAverageMotiveBonus'
+K3 = 'GetLotAverageMotiveScore'
+0000 NEWTABLE     A=0 B=0 C=0 Bx=0 
+0001 SETGLOBAL    A=0 B=0 C=0 Bx=0 'Shop2'
+0002 GETGLOBAL    A=0 B=0 C=0 Bx=0 'Shop2'
+0003 CLOSURE      A=1 B=0 C=0 Bx=0 
+0004 SETTABLE     A=0 B=251 C=1 Bx=128513 
+0005 GETGLOBAL    A=0 B=0 C=0 Bx=0 'Shop2'
+0006 CLOSURE      A=1 B=0 C=1 Bx=1 
+0007 SETTABLE     A=0 B=252 C=1 Bx=129025 
+0008 GETGLOBAL    A=0 B=0 C=0 Bx=0 'Shop2'
+0009 CLOSURE      A=1 B=0 C=2 Bx=2 
+0010 SETTABLE     A=0 B=253 C=1 Bx=129537 
+0011 RETURN       A=0 B=1 C=0 Bx=512 
+Prototype 0
+  Function args=1 stack=12 constants=23
+  K0 = 'Neighborhood'
+  K1 = 'new'
+  K2 = 'GetSimulatorGlobal'
+  K3 = 'SimulatorGlobal'
+  K4 = 'Current House'
+  K5 = 'nBusiness'
+  K6 = 'LotHasBusiness'
+  K7 = 'SetScriptReturnValue'
+  K8 = 1.0
+  K9 = 'getLotOwner'
+  K10 = 'CachedPerson'
+  K11 = 'getPersonData'
+  K12 = 'PersonData'
+  K13 = 'neighbor id'
+  K14 = 0.0
+  K15 = 'Shop2Tuning'
+  K16 = 'OwnerMultBonus'
+  K17 = 'CachedNeighbor'
+  K18 = 'family number'
+  K19 = 'FamilyMemberMultBonus'
+  K20 = 'BusinessInfo'
+  K21 = 'isEmployee'
+  K22 = 'EmployeeMultBonus'
+  0000 GETGLOBAL    A=1 B=0 C=0 Bx=0 'Neighborhood'
+  0001 GETTABLE     A=1 B=1 C=251 Bx=763 
+  0002 CALL         A=1 B=1 C=2 Bx=514 
+  0003 GETGLOBAL    A=2 B=0 C=2 Bx=2 'GetSimulatorGlobal'
+  0004 GETGLOBAL    A=3 B=0 C=3 Bx=3 'SimulatorGlobal'
+  0005 GETTABLE     A=3 B=3 C=254 Bx=1790 
+  0006 CALL         A=2 B=2 C=2 Bx=1026 
+  0007 GETGLOBAL    A=3 B=0 C=5 Bx=5 'nBusiness'
+  0008 GETTABLE     A=3 B=3 C=256 Bx=1792 
+  0009 MOVE         A=4 B=2 C=0 Bx=1024 
+  0010 CALL         A=3 B=2 C=2 Bx=1026 
+  0011 TEST         A=3 B=3 C=1 Bx=1537 
+  0012 JMP          A=0 B=256 C=4 Bx=131076 jump 18
+  0013 GETGLOBAL    A=3 B=0 C=7 Bx=7 'SetScriptReturnValue'
+  0014 LOADBOOL     A=4 B=0 C=0 Bx=0 
+  0015 CALL         A=3 B=2 C=1 Bx=1025 
+  0016 LOADK        A=3 B=0 C=8 Bx=8 1.0
+  0017 RETURN       A=3 B=2 C=0 Bx=1024 
+  0018 SELF         A=3 B=1 C=259 Bx=771 
+  0019 MOVE         A=5 B=2 C=0 Bx=1024 
+  0020 CALL         A=3 B=3 C=2 Bx=1538 
+  0021 GETGLOBAL    A=4 B=0 C=10 Bx=10 'CachedPerson'
+  0022 GETTABLE     A=4 B=4 C=251 Bx=2299 
+  0023 MOVE         A=5 B=0 C=0 Bx=0 
+  0024 CALL         A=4 B=2 C=2 Bx=1026 
+  0025 SELF         A=5 B=4 C=261 Bx=2309 
+  0026 GETGLOBAL    A=7 B=0 C=12 Bx=12 'PersonData'
+  0027 GETTABLE     A=7 B=7 C=263 Bx=3847 
+  0028 CALL         A=5 B=3 C=2 Bx=1538 
+  0029 LT           A=0 B=264 C=3 Bx=135171 
+  0030 JMP          A=0 B=256 C=33 Bx=131105 jump 65
+  0031 EQ           A=0 B=5 C=3 Bx=2563 
+  0032 JMP          A=0 B=256 C=2 Bx=131074 jump 36
+  0033 GETGLOBAL    A=6 B=0 C=15 Bx=15 'Shop2Tuning'
+  0034 GETTABLE     A=6 B=6 C=266 Bx=3338 
+  0035 RETURN       A=6 B=2 C=0 Bx=1024 
+  0036 GETGLOBAL    A=6 B=0 C=17 Bx=17 'CachedNeighbor'
+  0037 GETTABLE     A=6 B=6 C=251 Bx=3323 
+  0038 MOVE         A=7 B=3 C=0 Bx=1536 
+  0039 CALL         A=6 B=2 C=2 Bx=1026 
+  0040 SELF         A=7 B=6 C=261 Bx=3333 
+  0041 GETGLOBAL    A=9 B=0 C=12 Bx=12 'PersonData'
+  0042 GETTABLE     A=9 B=9 C=268 Bx=4876 
+  0043 CALL         A=7 B=3 C=2 Bx=1538 
+  0044 SELF         A=8 B=4 C=261 Bx=2309 
+  0045 GETGLOBAL    A=10 B=0 C=12 Bx=12 'PersonData'
+  0046 GETTABLE     A=10 B=10 C=268 Bx=5388 
+  0047 CALL         A=8 B=3 C=2 Bx=1538 
+  0048 EQ           A=0 B=8 C=7 Bx=4103 
+  0049 JMP          A=0 B=256 C=2 Bx=131074 jump 53
+  0050 GETGLOBAL    A=8 B=0 C=15 Bx=15 'Shop2Tuning'
+  0051 GETTABLE     A=8 B=8 C=269 Bx=4365 
+  0052 RETURN       A=8 B=2 C=0 Bx=1024 
+  0053 GETGLOBAL    A=8 B=0 C=20 Bx=20 'BusinessInfo'
+  0054 GETTABLE     A=8 B=8 C=251 Bx=4347 
+  0055 MOVE         A=9 B=2 C=0 Bx=1024 
+  0056 CALL         A=8 B=2 C=2 Bx=1026 
+  0057 SELF         A=9 B=8 C=271 Bx=4367 
+  0058 MOVE         A=11 B=5 C=0 Bx=2560 
+  0059 CALL         A=9 B=3 C=2 Bx=1538 
+  0060 TEST         A=9 B=9 C=0 Bx=4608 
+  0061 JMP          A=0 B=256 C=2 Bx=131074 jump 65
+  0062 GETGLOBAL    A=9 B=0 C=15 Bx=15 'Shop2Tuning'
+  0063 GETTABLE     A=9 B=9 C=272 Bx=4880 
+  0064 RETURN       A=9 B=2 C=0 Bx=1024 
+  0065 LOADK        A=6 B=0 C=8 Bx=8 1.0
+  0066 RETURN       A=6 B=2 C=0 Bx=1024 
+  0067 RETURN       A=0 B=1 C=0 Bx=512 
+Prototype 1
+  Function args=2 stack=5 constants=16
+  K0 = 'ratingSkillFlags'
+  K1 = 0.6000000000000001
+  K2 = 'Shop2Tuning'
+  K3 = 'averageMotiveScoreMultiplier'
+  K4 = 'averageMotiveScoreTuning'
+  K5 = 10.0
+  K6 = 9.0
+  K7 = 8.0
+  K8 = 7.0
+  K9 = 6.0
+  K10 = 5.0
+  K11 = 4.0
+  K12 = 3.0
+  K13 = 2.0
+  K14 = 0.0
+  K15 = 1.0
+  0000 EQ           A=0 B=0 C=250 Bx=250 
+  0001 JMP          A=0 B=256 C=3 Bx=131075 jump 6
+  0002 GETGLOBAL    A=2 B=0 C=2 Bx=2 'Shop2Tuning'
+  0003 GETTABLE     A=2 B=2 C=253 Bx=1277 
+  0004 MUL          A=2 B=251 C=2 Bx=128514 
+  0005 RETURN       A=2 B=2 C=0 Bx=1024 
+  0006 GETGLOBAL    A=2 B=0 C=2 Bx=2 'Shop2Tuning'
+  0007 GETTABLE     A=2 B=2 C=254 Bx=1278 
+  0008 GETTABLE     A=2 B=2 C=0 Bx=1024 
+  0009 LOADNIL      A=3 B=3 C=0 Bx=1536 
+  0010 LE           A=0 B=255 C=1 Bx=130561 
+  0011 JMP          A=0 B=256 C=1 Bx=131073 jump 14
+  0012 GETTABLE     A=3 B=2 C=255 Bx=1279 
+  0013 JMP          A=0 B=256 C=37 Bx=131109 jump 52
+  0014 LE           A=0 B=256 C=1 Bx=131073 
+  0015 JMP          A=0 B=256 C=1 Bx=131073 jump 18
+  0016 GETTABLE     A=3 B=2 C=256 Bx=1280 
+  0017 JMP          A=0 B=256 C=33 Bx=131105 jump 52
+  0018 LE           A=0 B=257 C=1 Bx=131585 
+  0019 JMP          A=0 B=256 C=1 Bx=131073 jump 22
+  0020 GETTABLE     A=3 B=2 C=257 Bx=1281 
+  0021 JMP          A=0 B=256 C=29 Bx=131101 jump 52
+  0022 LE           A=0 B=258 C=1 Bx=132097 
+  0023 JMP          A=0 B=256 C=1 Bx=131073 jump 26
+  0024 GETTABLE     A=3 B=2 C=258 Bx=1282 
+  0025 JMP          A=0 B=256 C=25 Bx=131097 jump 52
+  0026 LE           A=0 B=259 C=1 Bx=132609 
+  0027 JMP          A=0 B=256 C=1 Bx=131073 jump 30
+  0028 GETTABLE     A=3 B=2 C=259 Bx=1283 
+  0029 JMP          A=0 B=256 C=21 Bx=131093 jump 52
+  0030 LE           A=0 B=260 C=1 Bx=133121 
+  0031 JMP          A=0 B=256 C=1 Bx=131073 jump 34
+  0032 GETTABLE     A=3 B=2 C=260 Bx=1284 
+  0033 JMP          A=0 B=256 C=17 Bx=131089 jump 52
+  0034 LE           A=0 B=261 C=1 Bx=133633 
+  0035 JMP          A=0 B=256 C=1 Bx=131073 jump 38
+  0036 GETTABLE     A=3 B=2 C=261 Bx=1285 
+  0037 JMP          A=0 B=256 C=13 Bx=131085 jump 52
+  0038 LE           A=0 B=262 C=1 Bx=134145 
+  0039 JMP          A=0 B=256 C=1 Bx=131073 jump 42
+  0040 GETTABLE     A=3 B=2 C=262 Bx=1286 
+  0041 JMP          A=0 B=256 C=9 Bx=131081 jump 52
+  0042 LE           A=0 B=263 C=1 Bx=134657 
+  0043 JMP          A=0 B=256 C=1 Bx=131073 jump 46
+  0044 GETTABLE     A=3 B=2 C=263 Bx=1287 
+  0045 JMP          A=0 B=256 C=5 Bx=131077 jump 52
+  0046 LT           A=0 B=264 C=1 Bx=135169 
+  0047 JMP          A=0 B=256 C=1 Bx=131073 jump 50
+  0048 GETTABLE     A=3 B=2 C=265 Bx=1289 
+  0049 JMP          A=0 B=256 C=1 Bx=131073 jump 52
+  0050 LOADK        A=4 B=0 C=14 Bx=14 0.0
+  0051 RETURN       A=4 B=2 C=0 Bx=1024 
+  0052 GETGLOBAL    A=4 B=0 C=2 Bx=2 'Shop2Tuning'
+  0053 GETTABLE     A=4 B=4 C=253 Bx=2301 
+  0054 MUL          A=4 B=3 C=4 Bx=1540 
+  0055 RETURN       A=4 B=2 C=0 Bx=1024 
+  0056 RETURN       A=0 B=1 C=0 Bx=512 
+Prototype 2
+  Function args=2 stack=16 constants=18
+  K0 = 0.0
+  K1 = 'pairs'
+  K2 = 'GetObjectData'
+  K3 = 'ObjData'
+  K4 = 'room'
+  K5 = 1.0
+  K6 = -1.0
+  K7 = 'lead tile object ID'
+  K8 = 'GlobalObjManager'
+  K9 = 'getObjectGUIDFromObjectId'
+  K10 = 'GetMasterSelector'
+  K11 = 'GetObjectDefinitionField'
+  K12 = None
+  K13 = 'Shop2Tuning'
+  K14 = 'DiminishingReturnsPenalty'
+  K15 = 'AllowedDupesBeforePenalty'
+  K16 = 'DiminishingReturnsMinimumDivisor'
+  K17 = 2.0
+  0000 LOADNIL      A=2 B=2 C=0 Bx=1024 
+  0001 LOADK        A=3 B=0 C=0 Bx=0 0.0
+  0002 LOADK        A=4 B=0 C=0 Bx=0 0.0
+  0003 LOADK        A=5 B=0 C=0 Bx=0 0.0
+  0004 LOADNIL      A=6 B=6 C=0 Bx=3072 
+  0005 NEWTABLE     A=7 B=0 C=0 Bx=0 
+  0006 LOADK        A=8 B=0 C=0 Bx=0 0.0
+  0007 GETGLOBAL    A=9 B=0 C=1 Bx=1 'pairs'
+  0008 MOVE         A=10 B=0 C=0 Bx=0 
+  0009 CALL         A=9 B=2 C=5 Bx=1029 
+  0010 TFORPREP     A=9 B=256 C=66 Bx=131138 jump 78
+  0011 GETGLOBAL    A=13 B=0 C=2 Bx=2 'GetObjectData'
+  0012 MOVE         A=14 B=12 C=0 Bx=6144 
+  0013 GETGLOBAL    A=15 B=0 C=3 Bx=3 'ObjData'
+  0014 GETTABLE     A=15 B=15 C=254 Bx=7934 
+  0015 CALL         A=13 B=3 C=2 Bx=1538 
+  0016 EQ           A=1 B=13 C=256 Bx=6912 
+  0017 JMP          A=0 B=256 C=59 Bx=131131 jump 78
+  0018 GETGLOBAL    A=13 B=0 C=2 Bx=2 'GetObjectData'
+  0019 MOVE         A=14 B=12 C=0 Bx=6144 
+  0020 GETGLOBAL    A=15 B=0 C=3 Bx=3 'ObjData'
+  0021 GETTABLE     A=15 B=15 C=257 Bx=7937 
+  0022 CALL         A=13 B=3 C=2 Bx=1538 
+  0023 EQ           A=0 B=13 C=12 Bx=6668 
+  0024 JMP          A=0 B=256 C=52 Bx=131124 jump 78
+  0025 GETGLOBAL    A=13 B=0 C=8 Bx=8 'GlobalObjManager'
+  0026 SELF         A=13 B=13 C=259 Bx=6915 
+  0027 MOVE         A=15 B=12 C=0 Bx=6144 
+  0028 CALL         A=13 B=3 C=2 Bx=1538 
+  0029 MOVE         A=2 B=13 C=0 Bx=6656 
+  0030 GETGLOBAL    A=13 B=0 C=10 Bx=10 'GetMasterSelector'
+  0031 MOVE         A=14 B=2 C=0 Bx=1024 
+  0032 CALL         A=13 B=2 C=2 Bx=1026 
+  0033 MOVE         A=6 B=13 C=0 Bx=6656 
+  0034 GETGLOBAL    A=13 B=0 C=11 Bx=11 'GetObjectDefinitionField'
+  0035 MOVE         A=14 B=6 C=0 Bx=3072 
+  0036 MOVE         A=15 B=1 C=0 Bx=512 
+  0037 CALL         A=13 B=3 C=2 Bx=1538 
+  0038 MOVE         A=5 B=13 C=0 Bx=6656 
+  0039 LT           A=0 B=250 C=5 Bx=128005 
+  0040 JMP          A=0 B=256 C=36 Bx=131108 jump 78
+  0041 GETTABLE     A=8 B=7 C=6 Bx=3590 
+  0042 EQ           A=0 B=8 C=262 Bx=4358 
+  0043 JMP          A=0 B=256 C=3 Bx=131075 jump 48
+  0044 GETGLOBAL    A=13 B=0 C=13 Bx=13 'Shop2Tuning'
+  0045 GETTABLE     A=13 B=13 C=264 Bx=6920 
+  0046 SETTABLE     A=7 B=6 C=13 Bx=3085 
+  0047 JMP          A=0 B=256 C=27 Bx=131099 jump 76
+  0048 GETGLOBAL    A=13 B=0 C=13 Bx=13 'Shop2Tuning'
+  0049 GETTABLE     A=13 B=13 C=264 Bx=6920 
+  0050 ADD          A=8 B=8 C=13 Bx=4109 
+  0051 SETTABLE     A=7 B=6 C=8 Bx=3080 
+  0052 GETGLOBAL    A=13 B=0 C=13 Bx=13 'Shop2Tuning'
+  0053 GETTABLE     A=13 B=13 C=264 Bx=6920 
+  0054 GETGLOBAL    A=14 B=0 C=13 Bx=13 'Shop2Tuning'
+  0055 GETTABLE     A=14 B=14 C=265 Bx=7433 
+  0056 MUL          A=13 B=13 C=14 Bx=6670 
+  0057 LE           A=0 B=8 C=13 Bx=4109 
+  0058 JMP          A=0 B=256 C=1 Bx=131073 jump 61
+  0059 LOADK        A=8 B=0 C=0 Bx=0 0.0
+  0060 JMP          A=0 B=256 C=5 Bx=131077 jump 67
+  0061 GETGLOBAL    A=13 B=0 C=13 Bx=13 'Shop2Tuning'
+  0062 GETTABLE     A=13 B=13 C=264 Bx=6920 
+  0063 GETGLOBAL    A=14 B=0 C=13 Bx=13 'Shop2Tuning'
+  0064 GETTABLE     A=14 B=14 C=265 Bx=7433 
+  0065 MUL          A=13 B=13 C=14 Bx=6670 
+  0066 SUB          A=8 B=8 C=13 Bx=4109 
+  0067 SUB          A=13 B=5 C=8 Bx=2568 
+  0068 GETGLOBAL    A=14 B=0 C=13 Bx=13 'Shop2Tuning'
+  0069 GETTABLE     A=14 B=14 C=266 Bx=7434 
+  0070 DIV          A=14 B=5 C=14 Bx=2574 
+  0071 LT           A=0 B=13 C=14 Bx=6670 
+  0072 JMP          A=0 B=256 C=1 Bx=131073 jump 75
+  0073 DIV          A=5 B=5 C=267 Bx=2827 
+  0074 JMP          A=0 B=256 C=0 Bx=131072 jump 76
+  0075 SUB          A=5 B=5 C=8 Bx=2568 
+  0076 ADD          A=4 B=4 C=255 Bx=2303 
+  0077 ADD          A=3 B=3 C=5 Bx=1541 
+  0078 TFORLOOP     A=9 B=0 C=1 Bx=1 
+  0079 JMP          A=0 B=255 C=442 Bx=131002 jump 11
+  0080 EQ           A=1 B=4 C=250 Bx=2298 
+  0081 JMP          A=0 B=256 C=6 Bx=131078 jump 89
+  0082 NEWTABLE     A=9 B=3 C=0 Bx=1536 
+  0083 MOVE         A=10 B=4 C=0 Bx=2048 
+  0084 MOVE         A=11 B=3 C=0 Bx=1536 
+  0085 DIV          A=12 B=3 C=4 Bx=1540 
+  0086 SETLIST      A=9 B=0 C=2 Bx=2 
+  0087 RETURN       A=9 B=2 C=0 Bx=1024 
+  0088 JMP          A=0 B=256 C=5 Bx=131077 jump 95
+  0089 NEWTABLE     A=9 B=3 C=0 Bx=1536 
+  0090 MOVE         A=10 B=4 C=0 Bx=2048 
+  0091 MOVE         A=11 B=3 C=0 Bx=1536 
+  0092 LOADK        A=12 B=0 C=0 Bx=0 0.0
+  0093 SETLIST      A=9 B=0 C=2 Bx=2 
+  0094 RETURN       A=9 B=2 C=0 Bx=1024 
+  0095 RETURN       A=0 B=1 C=0 Bx=512 

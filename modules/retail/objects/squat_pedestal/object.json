@@ -1,0 +1,156 @@
+{
+  "label": "SquatPedestal",
+  "folder": "modules/retail/objects/squat_pedestal",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:1B64E2B868E1CED5",
+      "category": "textures/specular",
+      "sha256": "ca917b7cd10bec8ed096ed5cf37f66dc4b323b50550205555cfabd4b76f1ee07",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_1B64E2B868E1CED5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:36FF1F133991272C",
+      "category": "textures/specular",
+      "sha256": "8e5a1b4e593f617f045407853cdbce9f844dbe2a84bb77081c6dd5a5c69cde7e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_36FF1F133991272C.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:3EB7AC611CE851E9",
+      "category": "textures/diffuse",
+      "sha256": "a42ba8bbc8c892ea957a378506c83f61cb4e9bf88447b523b09147bfcc503fba",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:4B4A934849A2639B",
+      "category": "textures/diffuse",
+      "sha256": "ffdedc4fd7f1ae115c972158b410f0cd24768d62fd41e07719c6beeb821b1897",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.swatch4.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:790B1C5CF2EDC2EE",
+      "category": "textures/diffuse",
+      "sha256": "0ac593ab543edc8067260f03a8cb6f716d3a26fdcb6006595bb10190362e5874",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D30F0C5C3A19E3CC",
+      "category": "textures/diffuse",
+      "sha256": "80d3e635047c9343d15910d9e9448e08bde1b088251f036203c58ae88d711586",
+      "package_source": "resources/generated/retail/shop_fixtures/SquatPedestal.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:ED923000D97EF8AE",
+      "category": "textures/diffuse",
+      "sha256": "324f84b7177cce444ca0405b6a135502f57518c3e8447d6bcc4f1c8ea324652d",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.swatch3.dds"
+    },
+    {
+      "tgi": "01661233:18000001:094323B80119E64E",
+      "category": "models/render",
+      "sha256": "ee76db70b0e4e8a6565a16c4594198056cfad11be31fabe1a1c9d3f374643ff3",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SquatPedestal.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:094323B80119E64E",
+      "category": "models/render",
+      "sha256": "46de968ec23a7df2d89bdb0223b233f1dcc148366c19faad509e0358dfe064fc",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SquatPedestal.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:606B38CF0795C541",
+      "category": "catalog/bindings",
+      "sha256": "6b9741c3a09fbaa4594b51be4bf3270f90979eed7368430ee6f4b16f8824cb52",
+      "package_source": "resources/generated/retail/shop_fixtures/SquatPedestal.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:3151A23DEB541F50",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:606B38CF0795C54E",
+      "category": "catalog/definitions",
+      "sha256": "9b207513b409d1bd5133346fe1329cf3ab5a9993d7a7c9ca8323a15e595df226",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/SquatPedestal.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:094323B80119E64E",
+      "category": "models/references",
+      "sha256": "cb4ae030552d9e48c88920f8e72d219a7ce17f4c760333007447d1414f9efb24",
+      "package_source": "resources/generated/retail/shop_fixtures/SquatPedestal.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:094323B80119E64E",
+      "category": "models/rig",
+      "sha256": "e21f7596f5b773827b0898a66f07ff1a6444153ace6f98709d716df2890eddce",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:65736D236BD0A0F2",
+      "category": "models/placement",
+      "sha256": "5b2bc5f0b93c554451812d3ca0e8b497ce9fb3cf125a995e6b10a48f2fef1fef",
+      "package_source": "resources/generated/overlays/catalog_repairs/SquatPedestal.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:E3573B7560845E8C",
+      "category": "models/placement",
+      "sha256": "de4df2cef5a01967660df28f29081314a84f44efa302df4aa1c79d63cac19fed",
+      "package_source": "resources/generated/retail/shop_fixtures/SquatPedestal.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "D30F0C5C3A19E3CC",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displaypedestalintl_pedestal_black"
+      },
+      "diffuse_texture": "3EB7AC611CE851E9",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displaypedestalintl_pedestal_primaryblue"
+      },
+      "diffuse_texture": "790B1C5CF2EDC2EE",
+      "specular_texture": "36FF1F133991272C"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displaypedestalintl_pedestal_primaryyellow"
+      },
+      "diffuse_texture": "ED923000D97EF8AE",
+      "specular_texture": "1B64E2B868E1CED5"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "0": "displaypedestalintl_pedestal_white"
+      },
+      "diffuse_texture": "4B4A934849A2639B",
+      "specular_texture": "36FF1F133991272C"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/squat_pedestal/revisions/0.25.2",
+    "manifest": "modules/retail/objects/squat_pedestal/revisions/0.25.2/manifest.json"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "label": "Shelf",
+  "folder": "modules/shared/objects/restock_sign/variants/shelf",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/restock_sign/scripts/RestockSign.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "01661233:18000001:C9DDA27EEC794432",
+      "category": "models/render",
+      "sha256": "c896808fc83c896bcc7a9de6d83bbd59bf91010939f3f9478d2184c0d7744eff",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Shelf_C9DDA27EEC794432.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:C9DDA27EEC794432",
+      "category": "models/render",
+      "sha256": "ac3f283229f941bfe5ac6123ca5e663a7b520e9dd3579249b8453eabbce0342b",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Shelf_C9DDA27EEC794432.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:E354A624FB2E1EDE",
+      "category": "catalog/bindings",
+      "sha256": "ccc47f78986b5b2ebad4dd93d802149b4ecb6226408aebbee187f8f7c9a06d48",
+      "package_source": "resources/generated/shared/restock_signs/Shelf.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E354A624FB2E1ED1",
+      "category": "catalog/definitions",
+      "sha256": "b3a65b4164dcc8340a40a483783584cdc4f3e86e1a193f01b5f3fb9f9cca6620",
+      "package_source": "resources/generated/shared/restock_signs/Shelf.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:C9DDA27EEC794432",
+      "category": "models/references",
+      "sha256": "50b7b39b1a4b4ef45e7bf896feb2989899d7ad281ea3cc167f67a043ba1a2f73",
+      "package_source": "resources/generated/shared/restock_signs/Shelf.vpxy"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/restock_signs"
+}

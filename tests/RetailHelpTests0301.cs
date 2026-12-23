@@ -1,0 +1,85 @@
+using System;
+using System.Collections.Generic;
+using Elanvr.OpenForBusiness;
+using Sims3.Gameplay.Abstracts;
+using Sims3.Gameplay.Actors;
+using Sims3.Gameplay.Autonomy;
+using Sims3.Gameplay.Interactions;
+using Sims3.Gameplay.Objects.ElanvrBusiness;
+using Sims3.Gameplay.Utilities;
+using Sims3.SimIFace;
+class RetailHelpTests0301
+{
+ static int checks;
+ static void Check(bool condition,string message){if(!condition)throw new Exception(message);checks++;}
+ static VisitData NewVisit(){Bootstrap.Ready=true;Bootstrap.Generation=1;Bootstrap.Now=100;RandomUtil.Roll=50;RandomUtil.Coin=false;RandomUtil.ObjectIndex=0;Market.RegisterObject=null;Market.Current=new BusinessSession();Registry.Stocks.Clear();CustomerProductSelection.Upgrade=null;RetailConsideration.Calls=0;RetailConsideration.Queued=true;InteractionInstance.Timed=null;CustomerIndicators.Hides=0;VisitData v=new VisitData();v.Business.Open=true;v.Sim=new Sim();v.SimId=10;v.Shopping.NeedsHelp=true;v.Shopping.HelpStarted=-1;v.Stock=new StockData{Display=new GameObject{LotCurrent=v.Sim.LotCurrent},Available=true,CatalogKey=12};Registry.Stocks.Add(v.Stock);Market.ActiveVisit=v;return v;}
+ static WaitForHelp Action(VisitData v){WaitForHelp i=(WaitForHelp)new WaitForHelp.Definition(v).CreateInstance(v.Stock.Display,v.Sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true);v.Sim.CurrentInteraction=i;return i;}
+ static void Main(){
+  VisitData v=NewVisit();WaitForHelp a=Action(v);bool routeSawReady=true;v.Sim.OnRoute=delegate(GameObject target){routeSawReady=a.Ready;Check(!CustomerBehaviour.HelpReady(v),"customer is not awaiting service before route completes");return true;};
+  InteractionInstance.Timed=delegate(){Check(a.Ready&&CustomerBehaviour.HelpReady(v),"positioned customer owns help readiness");Check(v.Stock.Display.UseCount==0,"self help wait does not claim destination product in native use list");Check(v.Shopping.Interest==-1&&CustomerIndicators.Hides==1,"help waits without initializing purchase interest");Check(v.Shopping.HelpStarted==100,"help timer begins after route");v.Shopping.NeedsHelp=false;return true;};
+  Check(a.Execute()&&!routeSawReady&&!a.Ready,"route precedes ready and finally clears it");Check(!CustomerBehaviour.HelpReady(v),"completed help wait cannot authorize sales");Check(v.Sim.RouteMin==2&&v.Sim.RouteMax==5,"native radial range preserves original global9 minimum2 maximum5");Check(v.Sim.RouteCalls==1&&v.Sim.AutonomyCalls==0,"wait uses a dedicated route and does not enable unrelated autonomy");
+  v=NewVisit();a=Action(v);GameObject destination=v.Stock.Display;BusinessRegister register=new BusinessRegister{LotCurrent=v.Sim.LotCurrent};Market.RegisterObject=register;v.Sim.OnRoute=delegate(GameObject target){return target==register;};InteractionInstance.Timed=delegate(){v.Shopping.NeedsHelp=false;return true;};
+  Check(a.Execute()&&v.Sim.RouteCalls==2,"blocked merchandise route retains original valid register fallback");Check(v.Sim.RouteTargets[0]==destination&&v.Sim.RouteTargets[1]==register,"fallback follows merchandise failure");
+  v=NewVisit();a=Action(v);v.Sim.OnRoute=delegate(GameObject target){return false;};Check(!a.Execute()&&!v.Shopping.NeedsHelp&&v.Stock==null,"failed route without fallback clears unreachable help intention");Check(v.Business.Loyalty==0&&!v.Shopping.WantsToLeave,"routing failure does not issue abandonment penalty");
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){Bootstrap.Now=145;Check(v.Business.Loyalty==0,"no timeout penalty at exact45minutes");InteractionInstance.Timed=delegate(){Bootstrap.Now=146;return true;};return true;};Check(a.Execute(),"help wait reaches strictly greater than45minute deadline");Check(v.Business.Loyalty==-50&&!v.Shopping.NeedsHelp&&!v.Shopping.WantsToLeave&&v.Stock==null,"timeout penalizes once and returns shopping without forcing departure");Check(v.NextAction==148,"timeout leaves future shopping deadline");Check(!a.Execute()&&v.Business.Loyalty==-50,"old help callback cannot penalize twice");
+  v=NewVisit();a=Action(v);CustomerProductSelection.Upgrade=v.Stock;v.Sim.Visible=true;v.Stock.Display.Position=new Vector3(3,0,0);Check(a.Execute()&&RetailConsideration.Calls==1&&RetailConsideration.Stock==v.Stock,"visible independently selected sale GUID within4meters queues browse");Check(!v.Shopping.NeedsHelp&&v.Shopping.Interest==-1,"rediscovery defers purchase interest until browse route completes");
+  v=NewVisit();a=Action(v);v.Business.CustomerData.OwnedProducts.Add(new CustomerProduct{Key=v.Stock.CatalogKey});v.Stock.Clothing=true;v.Sim.Visible=true;Check(a.Execute()&&RetailConsideration.Stock.Clothing,"previously purchased clothing uses same handoff API for clothingbrowse");
+  v=NewVisit();a=Action(v);CustomerProductSelection.Upgrade=v.Stock;v.Sim.Visible=true;v.Stock.Display.Position=new Vector3(4.01f,0,0);InteractionInstance.Timed=delegate(){Check(RetailConsideration.Calls==0,"desired item farther than4meters remains help not purchase");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);StockData routed=v.Stock;StockData desired=new StockData{Available=true,CatalogKey=27,Display=new GameObject{LotCurrent=v.Sim.LotCurrent,Position=new Vector3(3,0,0)}};Registry.Stocks.Add(desired);RandomUtil.ObjectIndex=1;v.Sim.Visible=true;Check(a.Execute()&&a.WantedProduct==27&&RetailConsideration.Stock==desired&&v.Sim.RouteTargets[0]==routed.Display,"101E desired random choice is independent from1052 initial route destination");
+  v=NewVisit();a=Action(v);Registry.Stocks.Clear();v.Business.CustomerData.OwnedProducts.Add(new CustomerProduct{Key=88});InteractionInstance.Timed=delegate(){Check(a.WantedProduct==88,"desired GUID falls back to purchased history only when no available sale object");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);CustomerProductSelection.Upgrade=v.Stock;v.Sim.Visible=false;InteractionInstance.Timed=delegate(){Check(RetailConsideration.Calls==0,"item through wall or outside vision cannot start consideration");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);CustomerProductSelection.Upgrade=v.Stock;v.Stock.Display.UseCount=1;InteractionInstance.Timed=delegate(){Check(RetailConsideration.Calls==0,"in-use desired product remains help");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);CustomerProductSelection.Upgrade=v.Stock;Market.Current.Reserved=true;InteractionInstance.Timed=delegate(){Check(RetailConsideration.Calls==0,"another customer's reserved product cannot be browsed");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);RandomUtil.Roll=9;InteractionInstance.Timed=delegate(){Check(v.Sim.Wanders==1&&v.Shopping.NeedsHelp&&v.Shopping.Interest==-1,"10percent wander remains business help without buying");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);RandomUtil.Coin=true;InteractionInstance.Timed=delegate(){Check(v.Sim.IdleManager.Shrugs==1,"native TS3 shrug adapter occurs inside help wait");v.Shopping.NeedsHelp=false;return true;};a.Execute();
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){v.Sim.CurrentInteraction=new InteractionInstance();return false;};Check(!a.Execute()&&!CustomerBehaviour.HelpReady(v)&&v.Shopping.NeedsHelp,"sales handoff cancels wait without deleting successor help context");
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){Bootstrap.Generation++;return true;};Check(a.Execute()&&!a.Ready,"generation change releases old ready flag");
+  v=NewVisit();a=Action(v);Receipt old=v.Receipt;InteractionInstance.Timed=delegate(){v.Receipt=new Receipt();return true;};Check(a.Execute()&&!a.Ready&&v.Receipt!=old&&v.Business.Loyalty==0,"receipt replacement ends old help without mutating new receipt");
+  v=NewVisit();a=Action(v);v.Receipt=new Receipt();Check(!a.Execute()&&v.Sim.RouteCalls==0,"replacement before queued help starts rejects obsolete action");
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){Market.ActiveVisit=new VisitData();return true;};Check(a.Execute()&&!a.Ready&&v.Business.Loyalty==0,"visit replacement ends old wait without continuing shopping");
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){v.Completed=true;return true;};Check(a.Execute()&&!a.Ready&&RetailConsideration.Calls==0,"completed receipt cannot start a new purchase");
+  v=NewVisit();a=Action(v);InteractionInstance.Timed=delegate(){v.Business.Open=false;return true;};Check(a.Execute()&&!a.Ready,"business closure ends help state ownership");
+  v=NewVisit();Check(CustomerBehaviour.QueueHelp(Market.Current,v)&&v.Sim.InteractionQueue.Actions.Count==1,"dispatcher queues customer help interaction");Check(!CustomerBehaviour.QueueHelp(Market.Current,v)&&v.Sim.InteractionQueue.Actions.Count==1,"already queued help is not duplicated");
+  v=NewVisit();v.Stock=null;Market.RegisterObject=new BusinessRegister{LotCurrent=v.Sim.LotCurrent};Check(CustomerBehaviour.QueueHelp(Market.Current,v),"no merchandise can still queue original near-register confusion flow");a=(WaitForHelp)v.Sim.InteractionQueue.Actions[0];v.Sim.CurrentInteraction=a;InteractionInstance.Timed=delegate(){Check(CustomerBehaviour.HelpReady(v)&&v.Shopping.Interest==-1,"no-stock register wait is help without buying");v.Shopping.NeedsHelp=false;return true;};Check(a.Execute(),"register-only wait completes safely");
+  v=NewVisit();a=Action(v);v.Sim.OnRoute=delegate(GameObject obj){v.Receipt=new Receipt();return true;};Check(!a.Execute()&&!a.Ready&&v.Shopping.HelpStarted==-1,"replacement during native route cannot activate obsolete wait or timer");
+  v=NewVisit();v.Sim.InteractionQueue.Accept=false;Check(!CustomerBehaviour.QueueHelp(Market.Current,v)&&!v.Shopping.NeedsHelp&&v.Stock==null,"queue rejection releases selected product and help flag");
+  Console.WriteLine(checks+" retail help assertions passed; production wait/queue methods, native routing and reactions doubled");
+ }
+}
+namespace Sims3.SimIFace{
+ public enum ExitReason{Default} public enum RouteDistancePreference{NoPreference}
+ public struct Vector3{public float X,Y,Z;public Vector3(float x,float y,float z){X=x;Y=y;Z=z;}public static Vector3 operator-(Vector3 a,Vector3 b){return new Vector3(a.X-b.X,a.Y-b.Y,a.Z-b.Z);}public float LengthSqr(){return X*X+Y*Y+Z*Z;}}
+}
+namespace Sims3.Gameplay.Autonomy{public enum InteractionPriorityLevel{UserDirected}public struct InteractionPriority{public InteractionPriority(InteractionPriorityLevel level){}}}
+namespace Sims3.Gameplay.ActorSystems{public enum ReactionTypes{Shrug}public class IdleManager{public int Shrugs;public void PlayReactionAnimation(ReactionTypes r){Shrugs++;}}}
+namespace Sims3.Gameplay.Abstracts{public class GameObject{public bool HasBeenDestroyed;public int UseCount;public object LotCurrent;public Vector3 Position;}}
+namespace Sims3.Gameplay.Objects.ElanvrBusiness{public class BusinessRegister:GameObject{}}
+namespace Sims3.Gameplay.Utilities{public static class RandomUtil{public static int Roll,ObjectIndex;public static bool Coin;public static int GetInt(int min,int max){return Roll;}public static bool RandomChance(int chance){return Coin;}public static T GetRandomObjectFromList<T>(List<T> list){return list[ObjectIndex%list.Count];}}}
+namespace Sims3.Gameplay.Actors{
+ public class Sim:GameObject{public Sim(){LotCurrent=new object();}public int RoomId,RouteCalls,Wanders,AutonomyCalls;public float RouteMin,RouteMax;public bool Visible=false;public InteractionInstance CurrentInteraction;public Queue InteractionQueue=new Queue();public Sims3.Gameplay.ActorSystems.IdleManager IdleManager=new Sims3.Gameplay.ActorSystems.IdleManager();public Func<GameObject,bool> OnRoute;public List<GameObject> RouteTargets=new List<GameObject>();public bool RouteToObjectRadialRange(GameObject target,float min,float max){RouteMin=min;RouteMax=max;RouteCalls++;RouteTargets.Add(target);return OnRoute==null||OnRoute(target);}public bool CanSeeObject(GameObject obj){return Visible;}public bool Wander(float min,float max,RouteDistancePreference preference,int[] rooms,bool routeFail){Wanders++;return true;}}
+ public class Queue{public bool Accept=true;public List<InteractionInstance> Actions=new List<InteractionInstance>();public bool Add(InteractionInstance i){if(!Accept)return false;Actions.Add(i);return true;}}
+}
+namespace Sims3.Gameplay.Interactions{
+ public delegate string GreyedOutTooltipCallback();public class InteractionObjectPair{} public class DoesntRequireTuningAttribute:Attribute{}
+ public class InteractionInstance{public object InteractionDefinition;public static Func<bool> Timed;public virtual bool Execute(){return false;}}
+ public class Interaction<A,T>:InteractionInstance{public A Actor;public T Target;protected virtual bool Run(){return true;}public override bool Execute(){return Run();}protected bool DoTimedLoop(int minutes,ExitReason reasons){return Timed!=null&&Timed();}protected void StandardEntry(){StandardEntry(true);}protected void StandardEntry(bool use){if(use){GameObject o=Target as GameObject;if(o!=null)o.UseCount++;}}protected void StandardExit(){StandardExit(true);}protected void StandardExit(bool use){if(use){GameObject o=Target as GameObject;if(o!=null)o.UseCount--;}}protected void BeginCommodityUpdates(){}protected void EndCommodityUpdates(bool done){}}
+ public abstract class InteractionDefinition<A,T,I> where I:Interaction<A,T>,new(){public InteractionInstance CreateInstance(T target,A actor,InteractionPriority priority,bool autonomous,bool cancel){return new I{Actor=actor,Target=target,InteractionDefinition=this};}protected abstract string GetInteractionName(A a,T t,InteractionObjectPair p);protected abstract bool Test(A a,T t,bool auto,ref GreyedOutTooltipCallback tip);}
+}
+namespace Elanvr.OpenForBusiness{
+ public enum VisitPhase{Browsing,WaitingForCheckout}public class Receipt{public bool Completed;} public class VisitData{public BusinessData Business=new BusinessData();public Sim Sim;public ulong SimId;public StockData Stock;public CustomerBrain Shopping=new CustomerBrain();public Receipt Receipt=new Receipt();public bool Completed{get{return Receipt.Completed;}set{Receipt.Completed=value;}}public VisitPhase Phase=VisitPhase.Browsing;public double NextAction;}
+ public class CustomerBrain{public bool NeedsHelp,WantsToLeave;public double HelpStarted,Interest=-1;public void NewProduct(int price,int value){Interest=-1;}}
+ public class BusinessData{public bool Open;public int Loyalty;public CustomerData CustomerData=new CustomerData();public CustomerData Customer(ulong id){return CustomerData;}}
+ public class CustomerData{public List<CustomerProduct> OwnedProducts=new List<CustomerProduct>();}public class CustomerProduct{public ulong Key;}
+ public class StockData{public bool Pets;public bool Available,Clothing;public GameObject Display;public ulong CatalogKey;public int Value;}
+ public class BusinessSession{public bool Reserved;public bool IsReserved(StockData s,VisitData v){return Reserved;}public static bool HasPendingInteraction(Sim s){return s.InteractionQueue.Actions.Count>0;}}
+ public static class Bootstrap{public static bool Ready;public static int Generation;public static double Now;public static void Trace(string text){}}
+ public static class Market{public static VisitData ActiveVisit;public static VisitData Visit(Sim s,BusinessData b){return ActiveVisit;}public static BusinessSession Current;public static BusinessRegister RegisterObject;public static BusinessRegister Register(BusinessData b){return RegisterObject;}public static BusinessSession Session(BusinessData b,bool create){return Current;}}
+ public static class Registry{public static List<StockData> Stocks=new List<StockData>();public static IEnumerable<StockData> StockAt(BusinessData b){return Stocks;}}
+ public static class CustomerOffer{public static List<StockData> Available(VisitData v){List<StockData> available=new List<StockData>();foreach(StockData s in Registry.Stocks)if(s.Available&&s.Display!=null&&s.Display.UseCount==0)available.Add(s);return available;}}
+ public static class CustomerProductSelection{public static StockData Upgrade;public static StockData Better(VisitData v,List<StockData> list){return Upgrade;}public static void Describe(StockData s){}}
+ public static partial class CustomerBehaviour{public static CustomerBrain Brain(VisitData v){return v.Shopping;}public static int OfferedPrice(VisitData v,StockData s){return s.Value;}}
+ public static class CustomerIndicators{public static int Hides;public static void Hide(VisitData v){Hides++;}}
+ public static class CustomerReview{public static void Change(VisitData v,int amount){v.Business.Loyalty+=amount;}}
+ public static class RetailConsideration{public static bool Queued;public static int Calls;public static StockData Stock;public static bool Continue(VisitData v,StockData s,InteractionInstance owner,int bonus){Calls++;Stock=s;return Queued;}}
+ public static class OFBLocalization{public static string Text(string text){return text;}}
+}

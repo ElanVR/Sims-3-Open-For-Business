@@ -1,0 +1,37 @@
+{
+  "version": "0.25.3",
+  "role": "motion_and_bulbs",
+  "inherits": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/car_display/revisions/0.25.2",
+    "manifest": "modules/retail/objects/car_display/revisions/0.25.2/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "6B20C4F3:00000000:779A9E6F6DC4FA91",
+      "file": "assets/CarDisplayRotation_6B20C4F3_00000000_779A9E6F6DC4FA91.clip",
+      "sha256": "2b74e15f137b358598f570d9eeb808d72a036a608ea8491122985e63da4ba833"
+    },
+    {
+      "tgi": "02D5DF13:00000000:A11F228BEA59294F",
+      "file": "assets/CarDisplayRotation_02D5DF13_00000000_A11F228BEA59294F.jazz",
+      "sha256": "ef0946710634dc509b8f2ed146184f740a51170f883e14ff060b9c6b6b0da5ae"
+    },
+    {
+      "tgi": "01661233:18000001:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay_01661233_18000001_F20A7B1EDFF6870C.modl",
+      "sha256": "d4f6f4af8d109a5334c36ad6c345386c01a3467ebcdfc9796042eb214cd71307"
+    },
+    {
+      "tgi": "01D10F34:18000000:F20A7B1EDFF6870C",
+      "file": "assets/CarDisplay_01D10F34_18000000_F20A7B1EDFF6870C.mlod",
+      "sha256": "cc70ed488ea9560fcf764ff5f568af05a173e8eb7a9d26bb8d18407dd4107039"
+    },
+    {
+      "tgi": "00B2D882:00000000:886C25440CC8BA62",
+      "file": "assets/CarDisplayBulbs_00B2D882_00000000_886C25440CC8BA62.dds",
+      "sha256": "56995ee84f58b2129ee009c20be5d1382030d931fd29ed24372ac89b2df6104b"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

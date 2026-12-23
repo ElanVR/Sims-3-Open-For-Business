@@ -1,0 +1,262 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 9,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "GetPrimitiveParameter",
+    0.0,
+    "pairs",
+    "gShopsSocialSTRGains",
+    1.0,
+    "gShopsSocialBuyBarGains",
+    "SetTemp"
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 1,
+      "op": "LOADK",
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 2,
+      "op": "CALL",
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 3,
+      "op": "LOADK",
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 4,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": "pairs"
+    },
+    {
+      "pc": 5,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": "gShopsSocialSTRGains"
+    },
+    {
+      "pc": 6,
+      "op": "CALL",
+      "A": 2,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 7,
+      "op": "TFORPREP",
+      "A": 2,
+      "B": 256,
+      "C": 9,
+      "Bx": 131081,
+      "sBx": 10,
+      "jump": 18
+    },
+    {
+      "pc": 8,
+      "op": "LE",
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "Bx": 2560,
+      "sBx": -128511
+    },
+    {
+      "pc": 9,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 7,
+      "Bx": 131079,
+      "sBx": 8,
+      "jump": 18
+    },
+    {
+      "pc": 10,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": "gShopsSocialSTRGains"
+    },
+    {
+      "pc": 11,
+      "op": "ADD",
+      "A": 7,
+      "B": 4,
+      "C": 254,
+      "Bx": 2302,
+      "sBx": -128769
+    },
+    {
+      "pc": 12,
+      "op": "GETTABLE",
+      "A": 6,
+      "B": 6,
+      "C": 7,
+      "Bx": 3079,
+      "sBx": -127992
+    },
+    {
+      "pc": 13,
+      "op": "LT",
+      "A": 0,
+      "B": 0,
+      "C": 6,
+      "Bx": 6,
+      "sBx": -131065
+    },
+    {
+      "pc": 14,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 2,
+      "Bx": 131074,
+      "sBx": 3,
+      "jump": 18
+    },
+    {
+      "pc": 15,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": "gShopsSocialBuyBarGains"
+    },
+    {
+      "pc": 16,
+      "op": "GETTABLE",
+      "A": 1,
+      "B": 6,
+      "C": 4,
+      "Bx": 3076,
+      "sBx": -127995
+    },
+    {
+      "pc": 17,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 20
+    },
+    {
+      "pc": 18,
+      "op": "TFORLOOP",
+      "A": 2,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 19,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 499,
+      "Bx": 131059,
+      "sBx": -12,
+      "jump": 8
+    },
+    {
+      "pc": 20,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 6,
+      "Bx": 6,
+      "sBx": -131065,
+      "constant": "SetTemp"
+    },
+    {
+      "pc": 21,
+      "op": "LOADK",
+      "A": 3,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070,
+      "constant": 0.0
+    },
+    {
+      "pc": 22,
+      "op": "MOVE",
+      "A": 4,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 23,
+      "op": "CALL",
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "Bx": 1537,
+      "sBx": -129534
+    },
+    {
+      "pc": 24,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

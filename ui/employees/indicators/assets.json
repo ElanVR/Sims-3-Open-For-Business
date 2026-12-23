@@ -1,0 +1,51 @@
+{
+  "component": "employees/indicators",
+  "assets": [
+    {
+      "path": "ui/employees/indicators/textures/EmployeeSphere.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\EmployeeSphere.png",
+      "kind": "packaged_texture",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "7a465571dbdf5c49e30cccc7c21a2907843807552712c8796e7a71dd3b32810d",
+      "tgi": "2F7D0004:00000000:D04D5C83BFA3CD2A",
+      "evidence": [
+        "layout:EmployeeMarker"
+      ]
+    },
+    {
+      "path": "ui/employees/indicators/layouts/packaged/Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "kind": "packaged_layout",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "510814809bd91ff63ac4ffb305bac961448a6f84cf38b75d33ba701385da691a",
+      "tgi": "025C95B6:00000000:A3CADDE1927899CA",
+      "evidence": [
+        "frozen 0.21.4 resource"
+      ]
+    },
+    {
+      "path": "ui/employees/indicators/layouts/source/Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\Elanvr.OpenForBusiness.EmployeeMarker.xml",
+      "kind": "authored_layout",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "510814809bd91ff63ac4ffb305bac961448a6f84cf38b75d33ba701385da691a",
+      "legacy": "assets/Elanvr.OpenForBusiness.EmployeeMarker.xml"
+    },
+    {
+      "path": "ui/employees/indicators/textures/source/EmployeeSphere.png",
+      "source": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\assets\\EmployeeSphere.png",
+      "kind": "authored_texture",
+      "owners": [
+        "employees/indicators"
+      ],
+      "sha256": "7a465571dbdf5c49e30cccc7c21a2907843807552712c8796e7a71dd3b32810d",
+      "legacy": "assets/EmployeeSphere.png"
+    }
+  ]
+}

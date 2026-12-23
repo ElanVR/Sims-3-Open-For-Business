@@ -1,0 +1,33 @@
+namespace ScriptCore
+{
+	internal enum PersistedTypeCode : byte
+	{
+		Null,
+		ObjectRef,
+		Boolean,
+		Byte,
+		Char,
+		DateTime,
+		Decimal,
+		Double,
+		Int16,
+		Int32,
+		Int64,
+		SByte,
+		Single,
+		UInt16,
+		UInt32,
+		UInt64,
+		ObjectInst,
+		ArrayInst,
+		TypeInstZeroBased,
+		BrokenProtectedObjectInst,
+		ExternalObject,
+		BrokenEnumInst,
+		ProtectedObjectInst,
+		EnumInst,
+		MethodInst,
+		ResourceKeyInst,
+		TypeInstOneBased
+	}
+}

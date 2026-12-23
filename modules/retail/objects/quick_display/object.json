@@ -1,0 +1,136 @@
+{
+  "label": "QuickDisplay",
+  "folder": "modules/retail/objects/quick_display",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:13EC7653A787DBBB",
+      "category": "textures/diffuse",
+      "sha256": "f6ca53e47dce772bf04729c03fb0dd45055ac2593feabe9189700ccf6aa1c93b",
+      "package_source": "resources/generated/retail/shop_fixtures/QuickDisplay.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:33D24F3F3AB6453F",
+      "category": "textures/diffuse",
+      "sha256": "50240e826125f0124c003ac7503820522f42fe2b56cd7110c01ea06a0a5a4e36",
+      "package_source": "resources/generated/overlays/catalog_repairs/QuickDisplay.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:4CC5EC72FEFD7A1B",
+      "category": "textures/diffuse",
+      "sha256": "8377990ab2865d91ef2a65fd21d6fb894d49190ce38cdd121a78a1cd76d5a41b",
+      "package_source": "resources/generated/overlays/catalog_repairs/QuickDisplay.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:59BF0AB3D2AF67E1",
+      "category": "textures/specular",
+      "sha256": "e01b5bc242f048f29403a42bcfd19849844c54d74bf51ed8cfaa6c2c76fd1f13",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_59BF0AB3D2AF67E1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:EE0CCA814218DF90",
+      "category": "textures/diffuse",
+      "sha256": "b868036a2e8f17eba282a16314adaf828b9ad42f402f79089cbb40bc2a80ac1e",
+      "package_source": "resources/generated/overlays/catalog_repairs/QuickDisplay.swatch3.dds"
+    },
+    {
+      "tgi": "01661233:18000001:70D06382FBD9D529",
+      "category": "models/render",
+      "sha256": "32c4317f5a33a0fbe84abd81116b312a812e3f23cba31e92105ee908d6163fca",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/QuickDisplay.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:70D06382FBD9D529",
+      "category": "models/render",
+      "sha256": "56df22f0230feecd4fa0c152ae0a975e0c3c23db473158c9e140b03c9807bcbc",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/QuickDisplay.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:BC04B514DB925310",
+      "category": "catalog/bindings",
+      "sha256": "a7b2b72923891c0b398b63288bed5d8377df5d734db248714e4983b8016458f3",
+      "package_source": "resources/generated/retail/shop_fixtures/QuickDisplay.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:60981950AEE7361B",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:BC04B514DB92531F",
+      "category": "catalog/definitions",
+      "sha256": "28f135baf3911fb47405606ff27278e9d4db03710ac1529a2ab606a82f0ff278",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/QuickDisplay.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:70D06382FBD9D529",
+      "category": "models/references",
+      "sha256": "0b6a9d9cfa1b97021d18d2da691d3a816610447fd40015c982a6f0cba197f1b4",
+      "package_source": "resources/generated/retail/shop_fixtures/QuickDisplay.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:70D06382FBD9D529",
+      "category": "models/rig",
+      "sha256": "efbfc0d94c35d16aa822efd0addcd0cb00bb551d5990adcae09264c547ef7884",
+      "package_source": "resources/generated/overlays/catalog_repairs/QuickDisplay.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:98F41D4EA50A8DC9",
+      "category": "models/placement",
+      "sha256": "a65922c952dbc4025175e6d54d12a8e4218365163778078b503dab567328f1a3",
+      "package_source": "resources/generated/overlays/catalog_repairs/QuickDisplay.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:8389E0A87E71B413",
+      "category": "models/placement",
+      "sha256": "7885335708764300a1339c2b9d1152fd31810ea631e9d8f9197da9821e366f9c",
+      "package_source": "resources/generated/retail/shop_fixtures/QuickDisplay.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "13EC7653A787DBBB",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "displaypedestalshorteuro_colors_ep2darkgreen"
+      },
+      "diffuse_texture": "33D24F3F3AB6453F",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "displaypedestalshorteuro_colors_ultramarine"
+      },
+      "diffuse_texture": "4CC5EC72FEFD7A1B",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "displaypedestalshorteuro_colors_white"
+      },
+      "diffuse_texture": "EE0CCA814218DF90",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/quick_display/revisions/0.25.2",
+    "manifest": "modules/retail/objects/quick_display/revisions/0.25.2/manifest.json"
+  }
+}

@@ -1,0 +1,19 @@
+using System;using System.Collections.Generic;using Elanvr.OpenForBusiness;using Sims3.Gameplay.Objects.ElanvrBusiness;using Sims3.SimIFace;
+namespace Sims3.SimIFace{public class PersistableAttribute:Attribute{public PersistableAttribute(){}public PersistableAttribute(bool v){}}public enum ScriptExecuteType{None,Threaded}public enum ePickup{A}public enum HiddenFlags{Nothing}public class ResetException:Exception{}public static class Simulator{public static int CurrentTask;public static List<uint> Sleeps=new List<uint>();public static void Sleep(uint t){Sleeps.Add(t);}}public static class Objects{public static void EnableDropShadow(int i,bool v){}}}
+namespace Sims3.Gameplay.Interfaces{public interface IActor{}public interface ICanHavePuddlesUnderMe{}}
+namespace Sims3.Gameplay.Autonomy{public class InteractionObjectPair{}}
+namespace Sims3.Gameplay.Abstracts{public class GameObject{
+ public bool HasBeenDestroyed;public int ObjectId=7;public object RoutingComponent;
+ public virtual ScriptExecuteType GetScriptExecuteType(){return ScriptExecuteType.None;}public virtual void Simulate(){}public virtual void OnStartup(){}public virtual void Dispose(){}public virtual bool HandToolAllowUserPickup(){return true;}public virtual bool CanBeSold(){return true;}public virtual string GetLocalizedName(){return "native";}
+ public virtual List<Sims3.Gameplay.Autonomy.InteractionObjectPair> GetAllInteractionsForActor(Sims3.Gameplay.Interfaces.IActor a){return new List<Sims3.Gameplay.Autonomy.InteractionObjectPair>();}public uint[] GetFootprintNameHashes(){return new uint[0];}public void DisableFootprint(uint i){}public void RemoveComponent<T>(){}public bool AddComponent<T>(object[] args){return true;}
+}}
+namespace Sims3.Gameplay.Objects.ElanvrBusiness{public class WorkbenchRobotDock:Sims3.Gameplay.Abstracts.GameObject{}}
+namespace Elanvr.OpenForBusiness{public static class Bootstrap{public static int Errors;public static void Error(string n,Exception ex){Errors++;}public static void Trace(string t){}}public class WorkbenchRobotRouting{}public static class WorkbenchRobots{public static void Release(WorkbenchRobotBody b){}}public static class WorkbenchRobotWorker{public static Action<WorkbenchRobotBody> Hook;public static int Ticks;public static void BodyTick(WorkbenchRobotBody b){Ticks++;if(Hook!=null)Hook(b);}}}
+class BodyThreadTests{static int Checks;static void Check(bool b,string m){Checks++;if(!b)throw new Exception("FAIL: "+m);}static void Main(){
+ var body=new WorkbenchRobotBody();Check(new Sims3.Gameplay.Abstracts.GameObject().GetScriptExecuteType()==ScriptExecuteType.None,"native generic object is static");Check(body.GetScriptExecuteType()==ScriptExecuteType.Threaded,"robot requests its native object thread");Simulator.CurrentTask=body.ObjectId;
+ WorkbenchRobotWorker.Hook=delegate(WorkbenchRobotBody b){Check(Simulator.CurrentTask==b.ObjectId,"owned native task passed to worker");if(WorkbenchRobotWorker.Ticks==3)b.HasBeenDestroyed=true;};body.Simulate();Check(WorkbenchRobotWorker.Ticks==3&&Simulator.Sleeps.Count==3,"body loop runs and yields until disposed");
+ body.HasBeenDestroyed=false;WorkbenchRobotWorker.Ticks=0;WorkbenchRobotWorker.Hook=delegate{throw new ResetException();};body.Simulate();Check(WorkbenchRobotWorker.Ticks==1,"native reset ends owned loop");
+ WorkbenchRobotWorker.Ticks=0;Simulator.Sleeps.Clear();WorkbenchRobotWorker.Hook=delegate(WorkbenchRobotBody b){if(WorkbenchRobotWorker.Ticks==1)throw new InvalidOperationException();b.HasBeenDestroyed=true;};body.Simulate();Check(Bootstrap.Errors==1&&WorkbenchRobotWorker.Ticks==2,"transient script error does not kill body task");Check(Simulator.Sleeps.Contains(30u),"error retry backs off");
+ Console.WriteLine("PASS: "+Checks+" actual body lifecycle checks; native scheduler boundary simulated");}}
+
+namespace Sims3.Gameplay.ObjectComponents{public class RoutingComponent{}}

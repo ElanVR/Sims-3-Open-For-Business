@@ -1,0 +1,36 @@
+s3pi.GenericRCOLResource.FTPT
+Tag : System.String
+ResourceType : System.UInt32
+Version : System.UInt32
+FootprintAreas : s3pi.GenericRCOLResource.FTPT+AreaList
+SlotAreas : s3pi.GenericRCOLResource.FTPT+AreaList
+Value : System.String
+ParentTGIBlocks : s3pi.Interfaces.DependentList`1[[s3pi.Interfaces.TGIBlock, s3pi.Interfaces, Version=1705.20.1719.31187, Culture=neutral, PublicKeyToken=null]]
+ContentFields : System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+RecommendedApiVersion : System.Int32
+Stream : System.IO.Stream
+AsBytes : System.Byte[]
+Data : System.IO.BinaryReader
+RequestedApiVersion : System.Int32
+Item : s3pi.Interfaces.TypedValue
+Version: 0x00000006
+--- AreaList: FootprintAreas (0x0) ---
+---
+--- AreaList: SlotAreas (0x1) ---
+--- SlotAreas[0] ---
+   Name: 0x98A7748D
+   Priority: 0x00
+   AreaTypeFlags: 0x00000003 (ForPlacement, ForPathing)
+   --- PolygonPointList: ClosedPolygon (0x4) ---
+      [0]: [X: -0.25] [Z: 0.655152]
+      [1]: [X: -0.25] [Z: 1.155152]
+      [2]: [X: 0.25] [Z: 1.155152]
+      [3]: [X: 0.25] [Z: 0.655152]
+   ---
+   AllowIntersectionFlags: 0x00000008 (Sims)
+   SurfaceTypeFlags: 0x00000003 (Terrain, Floor)
+   SurfaceAttributeFlags: 0x00000003 (Inside, Outside)
+   LevelOffset: 0x00
+   Lower: [X: -0.25] [Z: 0.655152]
+   Upper: [X: 0.25] [Z: 1.155152]
+---

@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:DEA96E002CC394B0",
+      "file": "assets/PoleAir.modl",
+      "sha256": "935d4ef16104969112c3f96b20a89d62927899682740fa19e2486e55d33b771f"
+    },
+    {
+      "tgi": "01D10F34:18000000:DEA96E002CC394B0",
+      "file": "assets/PoleAir.mlod",
+      "sha256": "f08f2b46aa82304b88e2c609bd0111bb79825dd2e3fc04b73b7e25d0a0aaae72"
+    },
+    {
+      "tgi": "0333406C:00000000:246BAE8086B9CE92",
+      "file": "assets/PoleAir.xml",
+      "sha256": "388792cf13be47c5cde423db88de596b155ab31f1a4fb69365bd744b788b60b0"
+    },
+    {
+      "tgi": "D382BF57:00000000:2751374B2EBA1E9E",
+      "file": "assets/PoleAir.ftpt",
+      "sha256": "2b88efb2abcadb136f12c5f53a3be7c63c80fba57779326fca7f120dc0cd6ece"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

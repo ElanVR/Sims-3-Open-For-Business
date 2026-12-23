@@ -1,0 +1,146 @@
+{
+  "version": "0.27.1",
+  "role": "awning_tool_native_frame",
+  "previous_active_revision": {
+    "version": "0.22.0",
+    "folder": "modules/shared/objects/awnings/variants/awning068/revisions/0.22.0",
+    "manifest": "modules/shared/objects/awnings/variants/awning068/revisions/0.22.0/manifest.json"
+  },
+  "tool_parts": [
+    "HCapPole",
+    "HCross",
+    "HT",
+    "Isolated",
+    "QCross",
+    "QT"
+  ],
+  "resources": [
+    {
+      "label": "AwningTool09QCross",
+      "piece": "QCross",
+      "tgi": "01661233:18000001:98AB97D62EFF83F6",
+      "file": "assets/QCross/01661233_18000001_98AB97D62EFF83F6.modl",
+      "sha256": "06cfed5a2f9f2d754d9f5fcf765c23a72deb0deab6174d376f7691f5ccb24791"
+    },
+    {
+      "label": "AwningTool09QCross",
+      "piece": "QCross",
+      "tgi": "01D10F34:18000000:98AB97D62EFF83F6",
+      "file": "assets/QCross/01D10F34_18000000_98AB97D62EFF83F6.mlod",
+      "sha256": "599540181350280ba1d7d675ec56401bf7f3639555cd0c6c02ec3c8582e2c90a"
+    },
+    {
+      "label": "AwningTool09QT",
+      "piece": "QT",
+      "tgi": "01661233:18000001:AB8486BA7BC270D2",
+      "file": "assets/QT/01661233_18000001_AB8486BA7BC270D2.modl",
+      "sha256": "44ae95d32533738f2a9af2cd5549ac4f90108d04657fe068e95f716aec255791"
+    },
+    {
+      "label": "AwningTool09QT",
+      "piece": "QT",
+      "tgi": "01D10F34:18000000:AB8486BA7BC270D2",
+      "file": "assets/QT/01D10F34_18000000_AB8486BA7BC270D2.mlod",
+      "sha256": "56013865ff328745f85d001e4e60ed2d751ef03ff772630a21d9b66e88541974"
+    },
+    {
+      "label": "AwningTool09HCross",
+      "piece": "HCross",
+      "tgi": "01661233:18000001:342B7850F3FC05FD",
+      "file": "assets/HCross/01661233_18000001_342B7850F3FC05FD.modl",
+      "sha256": "f566e93413bf6e31122894fbd5c57162b176574463e90be83fbb1d1b2a199fa1"
+    },
+    {
+      "label": "AwningTool09HCross",
+      "piece": "HCross",
+      "tgi": "01D10F34:18000000:342B7850F3FC05FD",
+      "file": "assets/HCross/01D10F34_18000000_342B7850F3FC05FD.mlod",
+      "sha256": "2c1f30ac857e72aab9cc06575b86b170d999cb1a699cfd8814cc058530288717"
+    },
+    {
+      "label": "AwningTool09HT",
+      "piece": "HT",
+      "tgi": "01661233:18000001:18470F0E01AFA3A9",
+      "file": "assets/HT/01661233_18000001_18470F0E01AFA3A9.modl",
+      "sha256": "052478c3ecf5a222c4d0ba288fbc64c923442cc323dc10e686f7a7b6eb0f508e"
+    },
+    {
+      "label": "AwningTool09HT",
+      "piece": "HT",
+      "tgi": "01D10F34:18000000:18470F0E01AFA3A9",
+      "file": "assets/HT/01D10F34_18000000_18470F0E01AFA3A9.mlod",
+      "sha256": "1528438165df5635b6560b48720c8854e1a3989fea421f348a424dcb15e9ea92"
+    },
+    {
+      "label": "AwningTool09HCapPole",
+      "piece": "HCapPole",
+      "tgi": "01661233:18000001:2EF34AA715663D7B",
+      "file": "assets/HCapPole/01661233_18000001_2EF34AA715663D7B.modl",
+      "sha256": "6335168e40d1ebd3e7e1147ffc6512f61c07d1239fb5c8663bd79b59c6c6dba5"
+    },
+    {
+      "label": "AwningTool09HCapPole",
+      "piece": "HCapPole",
+      "tgi": "01D10F34:18000000:2EF34AA715663D7B",
+      "file": "assets/HCapPole/01D10F34_18000000_2EF34AA715663D7B.mlod",
+      "sha256": "ed937f6d8ae25583ac58d356c21cb1f020fd039b94729b2ac1db0a230d823b28"
+    },
+    {
+      "label": "AwningTool09Isolated",
+      "piece": "Isolated",
+      "tgi": "01661233:18000001:5392248BAD218F80",
+      "file": "assets/Isolated/01661233_18000001_5392248BAD218F80.modl",
+      "sha256": "736a6b10776ff5639c703154a42a4894752702f1d10f8703593f18a26dd68106"
+    },
+    {
+      "label": "AwningTool09Isolated",
+      "piece": "Isolated",
+      "tgi": "01D10F34:18000000:5392248BAD218F80",
+      "file": "assets/Isolated/01D10F34_18000000_5392248BAD218F80.mlod",
+      "sha256": "3f6fff0a0dbfa9e3670327999026f108192b046a1a4b43bfc139292c5250f7ad"
+    },
+    {
+      "label": "AwningTool09QCross",
+      "piece": "QCross",
+      "tgi": "736884F1:18000001:98AB97D62EFF83F6",
+      "file": "assets/QCross/736884F1_18000001_98AB97D62EFF83F6.vpxy",
+      "sha256": "c9fea127245ba00fc43ccc0f76d766820f41df64bb7a82e882995f7f6485f2b5"
+    },
+    {
+      "label": "AwningTool09QT",
+      "piece": "QT",
+      "tgi": "736884F1:18000001:AB8486BA7BC270D2",
+      "file": "assets/QT/736884F1_18000001_AB8486BA7BC270D2.vpxy",
+      "sha256": "0ff0effeb7674608fe910208358f768f69dad9f76be63273efe343977d95f2ff"
+    },
+    {
+      "label": "AwningTool09HCross",
+      "piece": "HCross",
+      "tgi": "736884F1:18000001:342B7850F3FC05FD",
+      "file": "assets/HCross/736884F1_18000001_342B7850F3FC05FD.vpxy",
+      "sha256": "ac6d8006d0019855f81d0d34506b91a75dff9c0f7a8bf5715736bfd988d9411c"
+    },
+    {
+      "label": "AwningTool09HT",
+      "piece": "HT",
+      "tgi": "736884F1:18000001:18470F0E01AFA3A9",
+      "file": "assets/HT/736884F1_18000001_18470F0E01AFA3A9.vpxy",
+      "sha256": "c48e0d1d27142baf281d4c389d6abb24aa5d4715a69e9495dcfde6c381054276"
+    },
+    {
+      "label": "AwningTool09HCapPole",
+      "piece": "HCapPole",
+      "tgi": "736884F1:18000001:2EF34AA715663D7B",
+      "file": "assets/HCapPole/736884F1_18000001_2EF34AA715663D7B.vpxy",
+      "sha256": "5800585d9aa696b8535737b24700ab29172bc6fb27bf68e3d8956467ea92d397"
+    },
+    {
+      "label": "AwningTool09Isolated",
+      "piece": "Isolated",
+      "tgi": "736884F1:18000001:5392248BAD218F80",
+      "file": "assets/Isolated/736884F1_18000001_5392248BAD218F80.vpxy",
+      "sha256": "d6971824e0acd35b38386b3a38f13e3ddc0dc42e9a244a113376192bfb4f653d"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

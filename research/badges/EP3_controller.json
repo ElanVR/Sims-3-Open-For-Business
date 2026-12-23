@@ -1,0 +1,3226 @@
+[
+  {
+    "type": 1398034979,
+    "group": 2139921429,
+    "instance": 256,
+    "name": "Attributes"
+  },
+  {
+    "type": 1398034979,
+    "group": 2139921429,
+    "instance": 301,
+    "name": "Dialog prim string set"
+  },
+  {
+    "type": 1398034979,
+    "group": 2139921429,
+    "instance": 303,
+    "name": "Call Named Tree prim string set"
+  },
+  {
+    "type": 1398034979,
+    "group": 2139921429,
+    "instance": 304,
+    "name": "Lua Scripts"
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4096,
+    "name": "Function - Init",
+    "disassembly": {
+      "name": "Function - Init",
+      "signature": "8009",
+      "args": 0,
+      "locals": 0,
+      "version": -32759,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "28000800000903070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "28000e00000903070000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "03000000000500070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "05000000000500070000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4097,
+    "name": "Function - Main",
+    "disassembly": {
+      "name": "Function - Main",
+      "signature": "8009",
+      "args": 0,
+      "locals": 5,
+      "version": -32734,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "2",
+          "false": "1",
+          "node_version": 0,
+          "operands": "03000000000200070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000040000050a000000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 280,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0500000000000000000a000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 330,
+          "true": "5",
+          "false": "5",
+          "node_version": 1,
+          "operands": "0a00000000000a00000a000001000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "5",
+          "false": "3",
+          "node_version": 0,
+          "operands": "07000100000200070000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 4109,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "7",
+          "false": "1",
+          "node_version": 0,
+          "operands": "03000000000200070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 18,
+          "true": "8",
+          "false": "8",
+          "node_version": 0,
+          "operands": "00000200000000000000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 280,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "d007000000000000000a000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4097,
+    "name": "Tuning - Ticks per 1% skill gain",
+    "constants": {
+      "name": "Tuning - Ticks per 1% skill gain",
+      "values": [
+        64,
+        128,
+        256,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4098,
+    "name": "Tuning - Other",
+    "constants": {
+      "name": "Tuning - Other",
+      "values": [
+        200,
+        1000,
+        10,
+        10,
+        10,
+        5,
+        2
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4098,
+    "name": "CT - Start",
+    "disassembly": {
+      "name": "CT - Start",
+      "signature": "8009",
+      "args": 0,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "04000b00000501030000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "03000100000501070000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000501080000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000100000501080000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "02000200000501080000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4099,
+    "name": "CT - End",
+    "disassembly": {
+      "name": "CT - End",
+      "signature": "8009",
+      "args": 0,
+      "locals": 0,
+      "version": -32761,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "05000100000501070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 49,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "ffffffffffffffff0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4099,
+    "name": "Tuning - Ticks per 1% skill gain - Personality",
+    "constants": {
+      "name": "Tuning - Ticks per 1% skill gain - Personality",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4100,
+    "name": "Calculate Ticks in Temp 0",
+    "disassembly": {
+      "name": "Calculate Ticks in Temp 0",
+      "signature": "8009",
+      "args": 1,
+      "locals": 2,
+      "version": -32756,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000008000005192f0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000000000519190000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01006400000c19070000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00006400000719070000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000100000619000000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01006400000719070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "8",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000619000000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "9",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319190000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508190000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4100,
+    "name": "Food States",
+    "constants": {
+      "name": "Food States",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4101,
+    "name": "Sub - Continue Loop?",
+    "disassembly": {
+      "name": "Sub - Continue Loop?",
+      "signature": "8009",
+      "args": 1,
+      "locals": 1,
+      "version": -32747,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "FALSE",
+          "false": "1",
+          "node_version": 0,
+          "operands": "05000100000200070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "7",
+          "false": "10",
+          "node_version": 0,
+          "operands": "1d000000000e04070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00005000000519130000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "6",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "00000000000019070000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 32,
+          "true": "TRUE",
+          "false": "12",
+          "node_version": 0,
+          "operands": "a35418ac000019000000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 270,
+          "true": "TRUE",
+          "false": "5",
+          "node_version": 1,
+          "operands": "1900000002000a00000a000001000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "FALSE",
+          "false": "4",
+          "node_version": 0,
+          "operands": "44000100000813070000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 28,
+          "true": "11",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "00000400020200000000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "8",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a190000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "9",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "00000000000019070000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 32,
+          "true": "TRUE",
+          "false": "13",
+          "node_version": 0,
+          "operands": "3cfe6cf0000019000000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "c50005cf0008131a0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4101,
+    "name": "Tuning - Badge",
+    "constants": {
+      "name": "Tuning - Badge",
+      "values": [
+        500
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4102,
+    "name": "Get in Temp 0 - Personality Mod",
+    "disassembly": {
+      "name": "Get in Temp 0 - Personality Mod",
+      "signature": "8009",
+      "args": 0,
+      "locals": 2,
+      "version": -32756,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "11",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000519000000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "4",
+          "false": "2",
+          "node_version": 0,
+          "operands": "000082c90002191a0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "9",
+          "false": "3",
+          "node_version": 0,
+          "operands": "000080c90002191a0000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "10",
+          "false": "13",
+          "node_version": 0,
+          "operands": "000085c90002191a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000600000508130000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000f401000408070000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000a00000708070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "8",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000200000608070000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "12",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000002010006081a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000700000508130000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000300000508130000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000040000050a000000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "17",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00006400000708070000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "14",
+          "false": "15",
+          "node_version": 0,
+          "operands": "000084c90002191a0000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000500000508130000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "14",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000086c90002191a0000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000100000519070000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 2,
+          "true": "20",
+          "false": "19",
+          "node_version": 0,
+          "operands": "01000000000019070000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000ffff000608070000000000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000ffff000608070000000000000000"
+        },
+        {
+          "index": 20,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000001408080000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1111707470,
+    "group": 2139921429,
+    "instance": 4102,
+    "name": "Badges - Effect Index",
+    "constants": {
+      "name": "Badges - Effect Index",
+      "values": [
+        301,
+        303,
+        305,
+        307,
+        309,
+        311,
+        313
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4103,
+    "name": "Memory - Max Skill",
+    "disassembly": {
+      "name": "Memory - Max Skill",
+      "signature": "8007",
+      "args": 3,
+      "locals": 2,
+      "version": -32754,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "a373b6ed060000000000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00001f00000519130000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 28,
+          "true": "17",
+          "false": "17",
+          "node_version": 0,
+          "operands": "00001d00550219000009010000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "12",
+          "false": "5",
+          "node_version": 0,
+          "operands": "0200804d0002091a0000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "13",
+          "false": "6",
+          "node_version": 0,
+          "operands": "0200814d0002091a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "11",
+          "false": "7",
+          "node_version": 0,
+          "operands": "0200824d0002091a0000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "16",
+          "false": "8",
+          "node_version": 0,
+          "operands": "0200834d0002091a0000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "14",
+          "false": "9",
+          "node_version": 0,
+          "operands": "0200844d0002091a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "1",
+          "false": "10",
+          "node_version": 0,
+          "operands": "0200854d0002091a0000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "15",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0200864d0002091a0000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "d073b68d060000000000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "5874b68d060000000000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "b072b64d060000000000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "ef73b64d060000000000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "4074b6cd060000000000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 42,
+          "true": "3",
+          "false": "17",
+          "node_version": 0,
+          "operands": "8373b62d060000000000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 4104,
+          "true": "23",
+          "false": "22",
+          "node_version": 1,
+          "operands": "0900000a00000a00000a000001000000"
+        },
+        {
+          "index": 18,
+          "opcode": 28,
+          "true": "20",
+          "false": "20",
+          "node_version": 0,
+          "operands": "00001d00550219000009010000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 42,
+          "true": "18",
+          "false": "20",
+          "node_version": 0,
+          "operands": "b745c24d060000000000000000000000"
+        },
+        {
+          "index": 20,
+          "opcode": 42,
+          "true": "21",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "a4b7b82e060000000000000000000000"
+        },
+        {
+          "index": 21,
+          "opcode": 28,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "00001d00550219000009010019010000"
+        },
+        {
+          "index": 22,
+          "opcode": 2,
+          "true": "20",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000000000519080000000000000000"
+        },
+        {
+          "index": 23,
+          "opcode": 2,
+          "true": "19",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000000000519080000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4104,
+    "name": "Memory - Check for Max All",
+    "disassembly": {
+      "name": "Memory - Check for Max All",
+      "signature": "8007",
+      "args": 1,
+      "locals": 3,
+      "version": -32758,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01001f00000519130000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "00000700000208070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 4118,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1901000a00000a00000a000001000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4105,
+    "name": "CT - Disable",
+    "disassembly": {
+      "name": "CT - Disable",
+      "signature": "8009",
+      "args": 0,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "07000100000501070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 332,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 1,
+          "operands": "0104000a00000a00000a000001000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4106,
+    "name": "TNS - Sales Badge",
+    "disassembly": {
+      "name": "TNS - Sales Badge",
+      "signature": "8009",
+      "args": 1,
+      "locals": 1,
+      "version": -32756,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000400000519000000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "4",
+          "false": "2",
+          "node_version": 0,
+          "operands": "000001ca0002091a0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "5",
+          "false": "3",
+          "node_version": 0,
+          "operands": "000002ca0002091a0000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "6",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000003ca0002091a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 36,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "00000000000800000000140001040000"
+        },
+        {
+          "index": 5,
+          "opcode": 36,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "00000000000800000000140001050000"
+        },
+        {
+          "index": 6,
+          "opcode": 36,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "00000000000800000000140001060000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a190000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4107,
+    "name": "Headline - Show Badge Gain Headline",
+    "disassembly": {
+      "name": "Headline - Show Badge Gain Headline",
+      "signature": "8009",
+      "args": 1,
+      "locals": 0,
+      "version": -32758,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "7",
+          "false": "1",
+          "node_version": 0,
+          "operands": "000086c90002001a0000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "8",
+          "false": "2",
+          "node_version": 0,
+          "operands": "000081c90002001a0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "9",
+          "false": "3",
+          "node_version": 0,
+          "operands": "000084c90002001a0000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "10",
+          "false": "4",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "11",
+          "false": "5",
+          "node_version": 0,
+          "operands": "000082c90002001a0000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "12",
+          "false": "6",
+          "node_version": 0,
+          "operands": "000083c90002001a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "13",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000080c90002001a0000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004401000508070000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004501000508070000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004601000508070000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004701000508070000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004801000508070000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004901000508070000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004a01000508070000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "18",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000001ca0002091a0000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "17",
+          "false": "14",
+          "node_version": 0,
+          "operands": "000002ca0002091a0000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "20",
+          "false": "15",
+          "node_version": 0,
+          "operands": "000003ca0002091a0000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 2,
+          "true": "20",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000700000308070000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 2,
+          "true": "20",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000e00000308070000000000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 112,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000040055010421140289000a000000"
+        },
+        {
+          "index": 20,
+          "opcode": 2,
+          "true": "21",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "020086cd0005081a0000000000000000"
+        },
+        {
+          "index": 21,
+          "opcode": 2,
+          "true": "19",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "030087cd0005081a0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4108,
+    "name": "Function - Main - End Tracker",
+    "disassembly": {
+      "name": "Function - Main - End Tracker",
+      "signature": "8009",
+      "args": 0,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 332,
+          "true": "1",
+          "false": "1",
+          "node_version": 1,
+          "operands": "0004000a00000a00000a000001000000"
+        },
+        {
+          "index": 1,
+          "opcode": 18,
+          "true": "2",
+          "false": "2",
+          "node_version": 0,
+          "operands": "00000200000000000000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 280,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0500000000000000000a000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4109,
+    "name": "Function - Main - Gain Loop",
+    "disassembly": {
+      "name": "Function - Main - Gain Loop",
+      "signature": "8009",
+      "args": 0,
+      "locals": 4,
+      "version": -32755,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 331,
+          "true": "1",
+          "false": "7",
+          "node_version": 1,
+          "operands": "0004000a00000a00000a000001000000"
+        },
+        {
+          "index": 1,
+          "opcode": 4101,
+          "true": "12",
+          "false": "7",
+          "node_version": 1,
+          "operands": "0a00000a00000a00000a000001000000"
+        },
+        {
+          "index": 2,
+          "opcode": 4100,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1901000a00000a00000a000001000000"
+        },
+        {
+          "index": 3,
+          "opcode": 280,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0800000a00000a00000a000001000000"
+        },
+        {
+          "index": 4,
+          "opcode": 280,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "32000000000000000000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "9",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000300000519190000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "7",
+          "false": "10",
+          "node_version": 0,
+          "operands": "05000100000200070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 4108,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 4110,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1901000a00000a00000a000001000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01004d01000719070000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 331,
+          "true": "8",
+          "false": "7",
+          "node_version": 1,
+          "operands": "0004000a00000a00000a000001000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "26",
+          "false": "5",
+          "node_version": 0,
+          "operands": "0300e803000e19070000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "19",
+          "false": "13",
+          "node_version": 0,
+          "operands": "000080c90002001a0000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "20",
+          "false": "14",
+          "node_version": 0,
+          "operands": "000081c90002001a0000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "21",
+          "false": "15",
+          "node_version": 0,
+          "operands": "000082c90002001a0000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "22",
+          "false": "16",
+          "node_version": 0,
+          "operands": "000083c90002001a0000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "23",
+          "false": "17",
+          "node_version": 0,
+          "operands": "000084c90002001a0000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 2,
+          "true": "24",
+          "false": "18",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 2,
+          "true": "25",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000086c90002001a0000000000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f000691db5fd000190200190300"
+        },
+        {
+          "index": 20,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f0006b5db5f9000190200190300"
+        },
+        {
+          "index": 21,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f0006c6db5f5000190200190300"
+        },
+        {
+          "index": 22,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f00061bdc5fb000190200190300"
+        },
+        {
+          "index": 23,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f000628dc5f5000190200190300"
+        },
+        {
+          "index": 24,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f000652dc5f1000190200190300"
+        },
+        {
+          "index": 25,
+          "opcode": 51,
+          "true": "11",
+          "false": "5",
+          "node_version": 2,
+          "operands": "0b131f00068fdc5f7000190200190300"
+        },
+        {
+          "index": 26,
+          "opcode": 4112,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1903000a00000a00000a000001000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4110,
+    "name": "Function - Main - Increment Badge Points",
+    "disassembly": {
+      "name": "Function - Main - Increment Badge Points",
+      "signature": "8009",
+      "args": 1,
+      "locals": 4,
+      "version": -32753,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000000000508000000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "33",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000300000519190000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00004d01000719070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "4",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "00000000000019090000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 4111,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1900000a00000a00000a000001000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01001c00000519050000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01006400000319070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "8",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01006400000719070000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "16",
+          "false": "9",
+          "node_version": 0,
+          "operands": "000080c90002001a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "17",
+          "false": "10",
+          "node_version": 0,
+          "operands": "000081c90002001a0000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "18",
+          "false": "11",
+          "node_version": 0,
+          "operands": "000082c90002001a0000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "19",
+          "false": "12",
+          "node_version": 0,
+          "operands": "000083c90002001a0000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "20",
+          "false": "13",
+          "node_version": 0,
+          "operands": "000084c90002001a0000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "21",
+          "false": "14",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "23",
+          "false": "15",
+          "node_version": 0,
+          "operands": "000086c90002001a0000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "22",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000087c90002001a0000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 51,
+          "true": "24",
+          "false": "24",
+          "node_version": 2,
+          "operands": "0b131f000091db5fd000190100190100"
+        },
+        {
+          "index": 17,
+          "opcode": 51,
+          "true": "25",
+          "false": "25",
+          "node_version": 2,
+          "operands": "0b131f0000b5db5f9000190100190100"
+        },
+        {
+          "index": 18,
+          "opcode": 51,
+          "true": "26",
+          "false": "26",
+          "node_version": 2,
+          "operands": "0b131f0000c6db5f5000190100190100"
+        },
+        {
+          "index": 19,
+          "opcode": 51,
+          "true": "27",
+          "false": "27",
+          "node_version": 2,
+          "operands": "0b131f00001bdc5fb000190100190100"
+        },
+        {
+          "index": 20,
+          "opcode": 51,
+          "true": "28",
+          "false": "28",
+          "node_version": 2,
+          "operands": "0b131f000028dc5f5000190100190100"
+        },
+        {
+          "index": 21,
+          "opcode": 51,
+          "true": "29",
+          "false": "29",
+          "node_version": 2,
+          "operands": "0b131f000052dc5f1000190100190100"
+        },
+        {
+          "index": 22,
+          "opcode": 51,
+          "true": "31",
+          "false": "31",
+          "node_version": 2,
+          "operands": "0b131f00009fdc5f3000190100190100"
+        },
+        {
+          "index": 23,
+          "opcode": 51,
+          "true": "30",
+          "false": "30",
+          "node_version": 2,
+          "operands": "0b131f00008fdc5f7000190100190100"
+        },
+        {
+          "index": 24,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f000691db5fd000190200190300"
+        },
+        {
+          "index": 25,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f0006b5db5f9000190200190300"
+        },
+        {
+          "index": 26,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f0006c6db5f5000190200190300"
+        },
+        {
+          "index": 27,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f00061bdc5fb000190200190300"
+        },
+        {
+          "index": 28,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f000628dc5f5000190200190300"
+        },
+        {
+          "index": 29,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f000652dc5f1000190200190300"
+        },
+        {
+          "index": 30,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f00068fdc5f7000190200190300"
+        },
+        {
+          "index": 31,
+          "opcode": 51,
+          "true": "1",
+          "false": "1",
+          "node_version": 2,
+          "operands": "0b131f00069fdc5f3000190200190300"
+        },
+        {
+          "index": 32,
+          "opcode": 4119,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1903000a00000a00000a000001000000"
+        },
+        {
+          "index": 33,
+          "opcode": 4112,
+          "true": "32",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1903000a00000a00000a000001000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4111,
+    "name": "Function - Main - On Badge Gain",
+    "disassembly": {
+      "name": "Function - Main - On Badge Gain",
+      "signature": "8009",
+      "args": 1,
+      "locals": 2,
+      "version": -32727,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 1131,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1a23c50a00000a00000a000001000000"
+        },
+        {
+          "index": 1,
+          "opcode": 28,
+          "true": "30",
+          "false": "30",
+          "node_version": 0,
+          "operands": "00001400030209000000000000040000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000040000050a000000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 4113,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 4103,
+          "true": "8",
+          "false": "8",
+          "node_version": 1,
+          "operands": "0004000002000000000a000001000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "12",
+          "false": "6",
+          "node_version": 0,
+          "operands": "000003010002091a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 376,
+          "true": "8",
+          "false": "TRUE",
+          "node_version": 1,
+          "operands": "0002000a00000a00000a000001000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "11",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000020000050a000000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "9",
+          "false": "7",
+          "node_version": 0,
+          "operands": "0a000000000000070000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "10",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000a0000050a000000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 287,
+          "true": "20",
+          "false": "TRUE",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 287,
+          "true": "20",
+          "false": "TRUE",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "05000100000500070000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 975,
+          "true": "3",
+          "false": "3",
+          "node_version": 1,
+          "operands": "131f000700000a00000a000001000000"
+        },
+        {
+          "index": 14,
+          "opcode": 124,
+          "true": "15",
+          "false": "15",
+          "node_version": 0,
+          "operands": "000400a97476d0000400070000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 124,
+          "true": "24",
+          "false": "24",
+          "node_version": 0,
+          "operands": "000400736e7610070000070000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01001f00000519130000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000400000519000000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 1281,
+          "true": "19",
+          "false": "17",
+          "node_version": 1,
+          "operands": "190100060a000a00000a000001000000"
+        },
+        {
+          "index": 19,
+          "opcode": 1131,
+          "true": "17",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "1a29c50a00000a00000a000001000000"
+        },
+        {
+          "index": 20,
+          "opcode": 2,
+          "true": "21",
+          "false": "25",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 21,
+          "opcode": 2,
+          "true": "22",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a070000000000000000"
+        },
+        {
+          "index": 22,
+          "opcode": 31,
+          "true": "32",
+          "false": "23",
+          "node_version": 1,
+          "operands": "3b24ca0c840a00000000000000000000"
+        },
+        {
+          "index": 23,
+          "opcode": 15,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000700010000000000000000000000"
+        },
+        {
+          "index": 24,
+          "opcode": 1306,
+          "true": "27",
+          "false": "27",
+          "node_version": 1,
+          "operands": "0000000900001900000a000001000000"
+        },
+        {
+          "index": 25,
+          "opcode": 2,
+          "true": "32",
+          "false": "31",
+          "node_version": 0,
+          "operands": "000083c90010001a0000000000000000"
+        },
+        {
+          "index": 26,
+          "opcode": 4106,
+          "true": "30",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0900000a00000a00000a000001000000"
+        },
+        {
+          "index": 27,
+          "opcode": 4107,
+          "true": "29",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0900000a00000a00000a000001000000"
+        },
+        {
+          "index": 28,
+          "opcode": 126,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "30010100f3ff07000007000007000000"
+        },
+        {
+          "index": 29,
+          "opcode": 2,
+          "true": "28",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508190000000000000000"
+        },
+        {
+          "index": 30,
+          "opcode": 4120,
+          "true": "14",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0900000000000a00000a000001000000"
+        },
+        {
+          "index": 31,
+          "opcode": 1303,
+          "true": "26",
+          "false": "30",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 32,
+          "opcode": 1303,
+          "true": "1",
+          "false": "33",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 33,
+          "opcode": 990,
+          "true": "1",
+          "false": "30",
+          "node_version": 1,
+          "operands": "ffffffffffffffff0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4112,
+    "name": "Prevent Overflow",
+    "disassembly": {
+      "name": "Prevent Overflow",
+      "signature": "8009",
+      "args": 1,
+      "locals": 4,
+      "version": -32758,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "0000e803000009070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000e803000409070000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "9",
+          "false": "3",
+          "node_version": 0,
+          "operands": "000080c90002001a0000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "10",
+          "false": "4",
+          "node_version": 0,
+          "operands": "000081c90002001a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "11",
+          "false": "5",
+          "node_version": 0,
+          "operands": "000082c90002001a0000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "12",
+          "false": "6",
+          "node_version": 0,
+          "operands": "000083c90002001a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "13",
+          "false": "7",
+          "node_version": 0,
+          "operands": "000084c90002001a0000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "14",
+          "false": "8",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "15",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000086c90002001a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f000291db5fd000190200190300"
+        },
+        {
+          "index": 10,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f0002b5db5f9000190200190300"
+        },
+        {
+          "index": 11,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f0002c6db5f5000190200190300"
+        },
+        {
+          "index": 12,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f00021bdc5fb000190200190300"
+        },
+        {
+          "index": 13,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f000228dc5f5000190200190300"
+        },
+        {
+          "index": 14,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f000252dc5f1000190200190300"
+        },
+        {
+          "index": 15,
+          "opcode": 51,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 2,
+          "operands": "0b131f00028fdc5f7000190200190300"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "03000000000519090000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4113,
+    "name": "Update Knowledge Aspiration",
+    "disassembly": {
+      "name": "Update Knowledge Aspiration",
+      "signature": "8007",
+      "args": 0,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a070000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 31,
+          "true": "2",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "3aacdb2c840a00000000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 49,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "ffffffffffffffff0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4114,
+    "name": "CT - Setup",
+    "disassembly": {
+      "name": "CT - Setup",
+      "signature": "8009",
+      "args": 1,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0a000000000501090000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4115,
+    "name": "Wants Satisfy - Gain Skill",
+    "disassembly": {
+      "name": "Wants Satisfy - Gain Skill",
+      "signature": "8007",
+      "args": 2,
+      "locals": 0,
+      "version": -32754,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 731,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 1,
+          "operands": "0900000901000a00000a000001000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4116,
+    "name": "TEST - Sim has Max Skills?",
+    "disassembly": {
+      "name": "TEST - Sim has Max Skills?",
+      "signature": "8009",
+      "args": 1,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "2",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0900e803000e13070000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0a00e803000e13070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "4",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0c00e803000e13070000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "5",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0f00e803000e13070000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "6",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "1100e803000e13070000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "7",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "1200e803000e13070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "FALSE",
+          "node_version": 0,
+          "operands": "0b00e803000e13070000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4117,
+    "name": "Get Skill in T[0] in 0-10 range",
+    "disassembly": {
+      "name": "Get Skill in T[0] in 0-10 range",
+      "signature": "8007",
+      "args": 2,
+      "locals": 0,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000001000005081f0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000100000508090000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00006400000708070000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4118,
+    "name": "Count Max Skills",
+    "disassembly": {
+      "name": "Count Max Skills",
+      "signature": "8009",
+      "args": 1,
+      "locals": 1,
+      "version": -32760,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "16",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "8",
+          "false": "2",
+          "node_version": 0,
+          "operands": "0900e803000e13070000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "9",
+          "false": "3",
+          "node_version": 0,
+          "operands": "0a00e803000e13070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "10",
+          "false": "4",
+          "node_version": 0,
+          "operands": "0c00e803000e13070000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "11",
+          "false": "5",
+          "node_version": 0,
+          "operands": "0f00e803000e13070000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "12",
+          "false": "6",
+          "node_version": 0,
+          "operands": "1100e803000e13070000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "13",
+          "false": "7",
+          "node_version": 0,
+          "operands": "1200e803000e13070000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "14",
+          "false": "15",
+          "node_version": 0,
+          "operands": "0b00e803000e13070000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "3",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "4",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "5",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "6",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "7",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "15",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508190000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "17",
+          "false": "18",
+          "node_version": 0,
+          "operands": "00000000000018070000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 2,
+          "true": "1",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "0000000000050a180000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 2,
+          "true": "25",
+          "false": "19",
+          "node_version": 0,
+          "operands": "0900e803000e20070000000000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 2,
+          "true": "26",
+          "false": "20",
+          "node_version": 0,
+          "operands": "0a00e803000e20070000000000000000"
+        },
+        {
+          "index": 20,
+          "opcode": 2,
+          "true": "27",
+          "false": "21",
+          "node_version": 0,
+          "operands": "0c00e803000e20070000000000000000"
+        },
+        {
+          "index": 21,
+          "opcode": 2,
+          "true": "28",
+          "false": "22",
+          "node_version": 0,
+          "operands": "0f00e803000e20070000000000000000"
+        },
+        {
+          "index": 22,
+          "opcode": 2,
+          "true": "29",
+          "false": "23",
+          "node_version": 0,
+          "operands": "1100e803000e20070000000000000000"
+        },
+        {
+          "index": 23,
+          "opcode": 2,
+          "true": "30",
+          "false": "24",
+          "node_version": 0,
+          "operands": "1200e803000e20070000000000000000"
+        },
+        {
+          "index": 24,
+          "opcode": 2,
+          "true": "31",
+          "false": "32",
+          "node_version": 0,
+          "operands": "0b00e803000e20070000000000000000"
+        },
+        {
+          "index": 25,
+          "opcode": 2,
+          "true": "19",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 26,
+          "opcode": 2,
+          "true": "20",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 27,
+          "opcode": 2,
+          "true": "21",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 28,
+          "opcode": 2,
+          "true": "22",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 29,
+          "opcode": 2,
+          "true": "23",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 30,
+          "opcode": 2,
+          "true": "24",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 31,
+          "opcode": 2,
+          "true": "32",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 32,
+          "opcode": 2,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508190000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4119,
+    "name": "Show Headline",
+    "disassembly": {
+      "name": "Show Headline",
+      "signature": "8009",
+      "args": 1,
+      "locals": 2,
+      "version": -32755,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "23",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01000000000519090000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000401000c091a0000000000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "3",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "00000000000209070000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "10",
+          "false": "4",
+          "node_version": 0,
+          "operands": "000080c90002001a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "11",
+          "false": "5",
+          "node_version": 0,
+          "operands": "000081c90002001a0000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "12",
+          "false": "6",
+          "node_version": 0,
+          "operands": "000082c90002001a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "13",
+          "false": "7",
+          "node_version": 0,
+          "operands": "000083c90002001a0000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "14",
+          "false": "8",
+          "node_version": 0,
+          "operands": "000084c90002001a0000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "15",
+          "false": "9",
+          "node_version": 0,
+          "operands": "000085c90002001a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 2,
+          "true": "16",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "000086c90002001a0000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000006030005191a0000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000001030005191a0000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000003030005191a0000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000004030005191a0000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000002030005191a0000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000005030005191a0000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 2,
+          "true": "18",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000000030005191a0000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 112,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "000004003101041f140289000a000000"
+        },
+        {
+          "index": 18,
+          "opcode": 2,
+          "true": "19",
+          "false": "20",
+          "node_version": 0,
+          "operands": "010080020000001a0000000000000000"
+        },
+        {
+          "index": 19,
+          "opcode": 2,
+          "true": "20",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000100000319070000000000000000"
+        },
+        {
+          "index": 20,
+          "opcode": 2,
+          "true": "21",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000000000508190000000000000000"
+        },
+        {
+          "index": 21,
+          "opcode": 2,
+          "true": "22",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "020084cd0005081a0000000000000000"
+        },
+        {
+          "index": 22,
+          "opcode": 2,
+          "true": "17",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "030085cd0005081a0000000000000000"
+        },
+        {
+          "index": 23,
+          "opcode": 2,
+          "true": "24",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "01004d01000719070000000000000000"
+        },
+        {
+          "index": 24,
+          "opcode": 2,
+          "true": "1",
+          "false": "25",
+          "node_version": 0,
+          "operands": "01000000000219070000000000000000"
+        },
+        {
+          "index": 25,
+          "opcode": 2,
+          "true": "26",
+          "false": "27",
+          "node_version": 0,
+          "operands": "01000100000219070000000000000000"
+        },
+        {
+          "index": 26,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000501000c091a0000000000000000"
+        },
+        {
+          "index": 27,
+          "opcode": 2,
+          "true": "2",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "00000601000c091a0000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1112031574,
+    "group": 2139921429,
+    "instance": 4120,
+    "name": "Want Satisfy - Gain Level",
+    "disassembly": {
+      "name": "Want Satisfy - Gain Level",
+      "signature": "8009",
+      "args": 2,
+      "locals": 0,
+      "version": -32758,
+      "nodes": [
+        {
+          "index": 0,
+          "opcode": 2,
+          "true": "10",
+          "false": "2",
+          "node_version": 0,
+          "operands": "010080c90002091a0000000000000000"
+        },
+        {
+          "index": 1,
+          "opcode": 124,
+          "true": "18",
+          "false": "18",
+          "node_version": 0,
+          "operands": "000400affc88d00a0000090000000000"
+        },
+        {
+          "index": 2,
+          "opcode": 2,
+          "true": "11",
+          "false": "3",
+          "node_version": 0,
+          "operands": "010081c90002091a0000000000000000"
+        },
+        {
+          "index": 3,
+          "opcode": 2,
+          "true": "12",
+          "false": "4",
+          "node_version": 0,
+          "operands": "010082c90002091a0000000000000000"
+        },
+        {
+          "index": 4,
+          "opcode": 2,
+          "true": "13",
+          "false": "5",
+          "node_version": 0,
+          "operands": "010083c90002091a0000000000000000"
+        },
+        {
+          "index": 5,
+          "opcode": 2,
+          "true": "14",
+          "false": "6",
+          "node_version": 0,
+          "operands": "010084c90002091a0000000000000000"
+        },
+        {
+          "index": 6,
+          "opcode": 2,
+          "true": "15",
+          "false": "7",
+          "node_version": 0,
+          "operands": "010085c90002091a0000000000000000"
+        },
+        {
+          "index": 7,
+          "opcode": 2,
+          "true": "16",
+          "false": "8",
+          "node_version": 0,
+          "operands": "010086c90002091a0000000000000000"
+        },
+        {
+          "index": 8,
+          "opcode": 2,
+          "true": "17",
+          "false": "9",
+          "node_version": 0,
+          "operands": "010087c90002091a0000000000000000"
+        },
+        {
+          "index": 9,
+          "opcode": 15,
+          "true": "TRUE",
+          "false": "ERROR",
+          "node_version": 0,
+          "operands": "ffffffffffffffff0000000000000000"
+        },
+        {
+          "index": 10,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "91db5fd0060000000000000000000000"
+        },
+        {
+          "index": 11,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "b5db5f90060000000000000000000000"
+        },
+        {
+          "index": 12,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "c6db5f50060000000000000000000000"
+        },
+        {
+          "index": 13,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "1bdc5fb0060000000000000000000000"
+        },
+        {
+          "index": 14,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "28dc5f50060000000000000000000000"
+        },
+        {
+          "index": 15,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "52dc5f10060000000000000000000000"
+        },
+        {
+          "index": 16,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "8fdc5f70060000000000000000000000"
+        },
+        {
+          "index": 17,
+          "opcode": 42,
+          "true": "1",
+          "false": "1",
+          "node_version": 0,
+          "operands": "9fdc5f30060000000000000000000000"
+        },
+        {
+          "index": 18,
+          "opcode": 18,
+          "true": "TRUE",
+          "false": "TRUE",
+          "node_version": 0,
+          "operands": "01000300000000000000000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "type": 1314014534,
+    "group": 2139921429,
+    "instance": 16807,
+    "name": "BadgeTracker"
+  },
+  {
+    "type": 1329744452,
+    "group": 2139921429,
+    "instance": 16807,
+    "name": "Badge Tracker"
+  },
+  {
+    "type": 1329744486,
+    "group": 2139921429,
+    "instance": 16807,
+    "name": ""
+  }
+]

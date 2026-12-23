@@ -1,0 +1,149 @@
+{
+  "label": "LoftCounter",
+  "folder": "modules/retail/objects/loft_counter",
+  "business": "retail",
+  "script_class": "LoftShopCounter",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:208F2AC9ED0DBB21",
+      "category": "textures/diffuse",
+      "sha256": "7ade95ef559d2420eac3aa2bda0b624f74c365b5fc6b5b03dd0fa7eea5e68a7a",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterTop.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:229FD5347737320F",
+      "category": "textures/diffuse",
+      "sha256": "0b38eb721eb26a51cb6d7dc58652c9d2c0ff60eb4737fc887b479aa56fe93e86",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounterTop.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:390E9D42DE4CFFBD",
+      "category": "textures/diffuse",
+      "sha256": "6a021b1657f02598bed3100977be64265c24baa24eb35c3a1fa41dbb17083f19",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterTop.matched3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:5BB86A266C1A9D3A",
+      "category": "textures/diffuse",
+      "sha256": "74cec8e2c9e37794855eadc46dd17d218b4de03c458c072349778d75b6e07f29",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounterTop.swatch1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:83B6A9FC2A57FCD6",
+      "category": "textures/specular",
+      "sha256": "ebba176b1202edf3982f30d3a7f73d324845ac4d04bad49cebe2ff2f4780b1e9",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_83B6A9FC2A57FCD6.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:DB9655020F807379",
+      "category": "textures/specular",
+      "sha256": "28252f0768e38bc1aa6fca98629622c9224b97d2858c91e754a4456e938aca87",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_DB9655020F807379.dds"
+    },
+    {
+      "tgi": "01661233:18000001:0FE45DC846C78F7D",
+      "category": "models/render",
+      "sha256": "37d1db5934d5567c8bef1d11b7b18125284e7c27e1bf5e466f197bb74bdf971a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounter.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:0FE45DC846C78F7D",
+      "category": "models/render",
+      "sha256": "e692adc64282a7b6696527b647c905bfb53164f7dcf57e46ec431647a6e9873d",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounter.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:6F3687C3379739FC",
+      "category": "catalog/bindings",
+      "sha256": "09be3429e7fcc639b1bf917f5d3aa9dd2d71a5fb77b23c03d7ce5f95ed7f8764",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounter.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:C6B1975016057C61",
+      "category": "materials/compositors",
+      "sha256": "d9f414e1bd0f10dfcb6a2d3dc74e89603b656d1ab0d80aa7ffb05c199ae38f63",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounterTop.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:6F3687C3379739F3",
+      "category": "catalog/definitions",
+      "sha256": "0194adf191d014cc846fc7c5180118972c321942b108ce1e3726a0d56f051c40",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/LoftCounter.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:0FE45DC846C78F7D",
+      "category": "models/references",
+      "sha256": "bc45bdc1c83311013afb8540c2b620f92c04a7db1a128e59cd7f00a05368bd90",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounter.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:0FE45DC846C78F7D",
+      "category": "models/rig",
+      "sha256": "e09f9203bd5c96a7a015327bc83fddf60d3ce9d870f38645a1a27818827572fb",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounter.rig"
+    },
+    {
+      "tgi": "CF9A4ACE:00000000:338F3815855B45CC",
+      "category": "catalog/metadata",
+      "sha256": "c1f16f3adb430499db813358fa8951e56ead310a37fc54d7b8fee1d98886a483",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounter.modlr"
+    },
+    {
+      "tgi": "D3044521:00000000:00D4085E29C7BC5D",
+      "category": "models/placement",
+      "sha256": "19c68d4c698b4fe9c7435507666f8f190af65e28b8fa62c7bedbc28b6bdc5382",
+      "package_source": "resources/generated/overlays/catalog_repairs/LoftCounter.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:3FB6878FD844413F",
+      "category": "models/placement",
+      "sha256": "9906cd08f9f06e87d41f3129300e6c5a5eb7e60d7b952c5083c502ba25ad23c9",
+      "package_source": "resources/generated/retail/shop_fixtures/LoftCounter.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "229FD5347737320F",
+      "specular_texture": "83B6A9FC2A57FCD6"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "countercommercialloft_counterfinish_yellow"
+      },
+      "diffuse_texture": "5BB86A266C1A9D3A",
+      "specular_texture": "DB9655020F807379"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "1": "countercommercialloft_countertop_orange"
+      },
+      "diffuse_texture": "208F2AC9ED0DBB21",
+      "specular_texture": "83B6A9FC2A57FCD6"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "countercommercialloft_counterfinish_yellow",
+        "1": "countercommercialloft_countertop_orange"
+      },
+      "diffuse_texture": "390E9D42DE4CFFBD",
+      "specular_texture": "DB9655020F807379"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.2",
+    "folder": "modules/retail/objects/loft_counter/revisions/0.25.2",
+    "manifest": "modules/retail/objects/loft_counter/revisions/0.25.2/manifest.json"
+  }
+}

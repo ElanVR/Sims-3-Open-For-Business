@@ -1,0 +1,160 @@
+{
+  "version": "0.15.1",
+  "date": "2026-10-14 00:44:44",
+  "crash": "ACCESS_VIOLATION reading 0x00000003",
+  "instruction": "0x00e54dda: mov ecx, dword ptr [eax]",
+  "eax": "0x00000003",
+  "native_stack_top": [
+    "0x00e54dda",
+    "0x00e5a77e",
+    "0x00d7f4fd",
+    "0x00d7ff09",
+    "0x00d821a2"
+  ],
+  "trace": [
+    "Both Sims reached start sync",
+    "Last scene stage first entry; no FirstIn phase-begin trace retained",
+    "Both actions returned false and reached finish/end traces before crash"
+  ],
+  "sha256": {
+    "xcpt DESKTOP-IS2B3T7 26-10-14 00.44.44.txt": "4c1ef743d753a19ed488ab56ebf690fc5a5d332a53c565feb03841edba409ba1",
+    "xcpt DESKTOP-IS2B3T7 26-10-14 00.44.44.mdmp": "b62b5a0b01a6d2642c96054ee034804bd6c9c7cb993a987d6e2389d5159277e7",
+    "TS3W.exe": "0df2f09ea20351eb205b1edbc98b9742e4f1516899147982f506e522e2aa31a5"
+  },
+  "instructions": [
+    {
+      "address": "0xe54db4",
+      "mnemonic": "mov",
+      "operands": "ebx, dword ptr [ebp - 0x58]"
+    },
+    {
+      "address": "0xe54db7",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x54], esi"
+    },
+    {
+      "address": "0xe54dba",
+      "mnemonic": "movzx",
+      "operands": "ecx, byte ptr [ebx + 0x40]"
+    },
+    {
+      "address": "0xe54dbe",
+      "mnemonic": "neg",
+      "operands": "ecx"
+    },
+    {
+      "address": "0xe54dc0",
+      "mnemonic": "lea",
+      "operands": "esi, [esi + ecx*8]"
+    },
+    {
+      "address": "0xe54dc3",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x48], esi"
+    },
+    {
+      "address": "0xe54dc6",
+      "mnemonic": "mov",
+      "operands": "eax, dword ptr [esi - 8]"
+    },
+    {
+      "address": "0xe54dc9",
+      "mnemonic": "sub",
+      "operands": "esi, 8"
+    },
+    {
+      "address": "0xe54dcc",
+      "mnemonic": "test",
+      "operands": "eax, eax"
+    },
+    {
+      "address": "0xe54dce",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x28], eax"
+    },
+    {
+      "address": "0xe54dd1",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x50], eax"
+    },
+    {
+      "address": "0xe54dd4",
+      "mnemonic": "je",
+      "operands": "0xe596cf"
+    },
+    {
+      "address": "0xe54dda",
+      "mnemonic": "mov",
+      "operands": "ecx, dword ptr [eax]"
+    },
+    {
+      "address": "0xe54ddc",
+      "mnemonic": "test",
+      "operands": "ecx, ecx"
+    },
+    {
+      "address": "0xe54dde",
+      "mnemonic": "je",
+      "operands": "0xe596cf"
+    },
+    {
+      "address": "0xe54de4",
+      "mnemonic": "mov",
+      "operands": "edx, dword ptr [ebp - 0x24]"
+    },
+    {
+      "address": "0xe54de7",
+      "mnemonic": "mov",
+      "operands": "edx, dword ptr [edx]"
+    },
+    {
+      "address": "0xe54de9",
+      "mnemonic": "cmp",
+      "operands": "edx, dword ptr [ecx]"
+    },
+    {
+      "address": "0xe54deb",
+      "mnemonic": "jne",
+      "operands": "0xe54df8"
+    },
+    {
+      "address": "0xe54ded",
+      "mnemonic": "mov",
+      "operands": "ecx, dword ptr [ebp - 0x24]"
+    },
+    {
+      "address": "0xe54df0",
+      "mnemonic": "mov",
+      "operands": "edx, dword ptr [ecx + 4]"
+    },
+    {
+      "address": "0xe54df3",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x58], edx"
+    },
+    {
+      "address": "0xe54df6",
+      "mnemonic": "jmp",
+      "operands": "0xe54e18"
+    },
+    {
+      "address": "0xe54df8",
+      "mnemonic": "mov",
+      "operands": "ecx, dword ptr [ebp - 0x28]"
+    },
+    {
+      "address": "0xe54dfb",
+      "mnemonic": "call",
+      "operands": "0xe522b0"
+    },
+    {
+      "address": "0xe54e00",
+      "mnemonic": "mov",
+      "operands": "dword ptr [ebp - 0x58], eax"
+    }
+  ],
+  "archive": "D:\\TS3_Modding_Diagnostics\\clothing_0_15_1\\crash_20261014_004444.zip",
+  "exact_managed_method_known": false,
+  "interpretation": "Native execution dereferenced a small invalid pointer. Native frames alone do not identify the exact managed call or prove the constructor/cleanup hypothesis. No evidence of an out-of-memory exception.",
+  "runtime_tested_fix": false
+}

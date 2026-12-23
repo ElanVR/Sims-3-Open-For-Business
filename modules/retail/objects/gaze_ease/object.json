@@ -1,0 +1,176 @@
+{
+  "label": "GazeEase",
+  "folder": "modules/retail/objects/gaze_ease",
+  "business": "retail",
+  "script_class": "ShopDisplay",
+  "scripts": [
+    "modules/retail/generated/FixtureCatalog.cs",
+    "modules/retail/logic/displays/DisplayFood.cs",
+    "modules/retail/logic/displays/FixtureMotion.cs",
+    "modules/retail/logic/displays/ShopFixtures.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:11A687A1B361BF80",
+      "category": "textures/diffuse",
+      "sha256": "326244cf11f2216312b78d95f4948a4a91859e814883b1a14b464ee666e8f773",
+      "package_source": "resources/generated/overlays/catalog_repairs/VeggiStuf.swatch4.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:226E01B80C950626",
+      "category": "textures/specular",
+      "sha256": "d68b4067022627041ef7f26d63dcffdf93515041a3724d5f2ad3726af1f9973a",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_226E01B80C950626.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:29031FF4718F9B59",
+      "category": "textures/diffuse",
+      "sha256": "7a0b1fb5a68606f1f74876a256f04d464b91a5043a03e0b7e7822bde740255a3",
+      "package_source": "resources/generated/overlays/catalog_repairs/VeggiStuf.swatch5.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:37C854EF05BB5BE7",
+      "category": "textures/diffuse",
+      "sha256": "87df0f0f5633c9398eaca868e825b30d69247ef434414e860aed3fa28412e4f0",
+      "package_source": "resources/generated/overlays/catalog_repairs/VeggiStuf.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:59BF0AB3D2AF67E1",
+      "category": "textures/specular",
+      "sha256": "e01b5bc242f048f29403a42bcfd19849844c54d74bf51ed8cfaa6c2c76fd1f13",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_59BF0AB3D2AF67E1.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:AB9663C2001CF8B3",
+      "category": "textures/diffuse",
+      "sha256": "9600ea4becbcc3b063a5e219ebcd13f01f3ae373b234d18660acd2a53744a2af",
+      "package_source": "resources/generated/retail/shop_fixtures/VeggiStuf.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C25F77FEA01925F2",
+      "category": "textures/specular",
+      "sha256": "56ef2b37014f996bce2e884c276765c84c2fd46447e3d986e6216ec166456818",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_C25F77FEA01925F2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:DEDD2B9DDE2C7793",
+      "category": "textures/diffuse",
+      "sha256": "d1f410c4e41ceb5f62298ae47075c9a22c6e5fccc0baea924854f0426b11aa81",
+      "package_source": "resources/generated/overlays/catalog_repairs/VeggiStuf.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:F84C99D77E95DA54",
+      "category": "textures/diffuse",
+      "sha256": "1310b7e677f066334fd246c153543d80cffdf15fc88cc9b3903a5171bbf3a450",
+      "package_source": "resources/generated/overlays/catalog_repairs/VeggiStuf.swatch1.dds"
+    },
+    {
+      "tgi": "01661233:18000001:D713EF4B76F1C001",
+      "category": "models/render",
+      "sha256": "bc2c29704a29fe4f2f119b85e1c9e063cf028d6d31b48cfdd96782d14aa0f6c0",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/GazeEase.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:D713EF4B76F1C001",
+      "category": "models/render",
+      "sha256": "1198ff4db50ded52baaa922708dc57b31c43a9396cec73beeeeae97421a150ce",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/GazeEase.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:D5776B613C30B618",
+      "category": "catalog/bindings",
+      "sha256": "0458aef60dae90704196753d6275503ab0c264c47eef3a4e1cbbd07020aeb479",
+      "package_source": "resources/generated/retail/shop_fixtures/GazeEase.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:5DBE267B9CBD85F3",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:D5776B613C30B617",
+      "category": "catalog/definitions",
+      "sha256": "642f37c35f61950e1fa4f4ea842475e4136f422a9ecb2b7c2946128c2312910b",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/GazeEase.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:D713EF4B76F1C001",
+      "category": "models/references",
+      "sha256": "493ae7025a84b15f70665adcd8087e573f8e50557141111893ad9f24d41359b2",
+      "package_source": "resources/generated/retail/shop_fixtures/GazeEase.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:D713EF4B76F1C001",
+      "category": "models/rig",
+      "sha256": "4b880373ad0b5cd64c3d1abf755ffdba03318be7f237c6609a954e93eb41e65b",
+      "package_source": "resources/generated/overlays/catalog_repairs/GazeEase.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:3D60299E5995EBB1",
+      "category": "models/placement",
+      "sha256": "fbefb29603eb045987e5f15993856cd12a9ada31366f8bae894cfdf66d53cb30",
+      "package_source": "resources/generated/overlays/catalog_repairs/GazeEase.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:2F62A1A1567001DB",
+      "category": "models/placement",
+      "sha256": "56d93459a67d00d62bd78ca84a83610d03976cbc82e726f72d2b25c88a2100fd",
+      "package_source": "resources/generated/retail/shop_fixtures/GazeEase.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/shop_fixtures",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "AB9663C2001CF8B3",
+      "specular_texture": "226E01B80C950626"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "fooddisplayproduce_wood_green"
+      },
+      "diffuse_texture": "F84C99D77E95DA54",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "fooddisplayproduce_wood_greenad"
+      },
+      "diffuse_texture": "37C854EF05BB5BE7",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "fooddisplayproduce_wood_materials"
+      },
+      "diffuse_texture": "DEDD2B9DDE2C7793",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 5,
+      "original_material_mapping": {
+        "0": "fooddisplayproduce_wood_materialsad"
+      },
+      "diffuse_texture": "11A687A1B361BF80",
+      "specular_texture": "59BF0AB3D2AF67E1"
+    },
+    {
+      "preset_id": 6,
+      "original_material_mapping": {
+        "0": "fooddisplayproduce_wood_yellow"
+      },
+      "diffuse_texture": "29031FF4718F9B59",
+      "specular_texture": "C25F77FEA01925F2"
+    }
+  ],
+  "active_revision": {
+    "version": "0.25.3",
+    "folder": "modules/retail/objects/gaze_ease/revisions/0.25.3",
+    "manifest": "modules/retail/objects/gaze_ease/revisions/0.25.3/manifest.json"
+  }
+}

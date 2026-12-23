@@ -1,0 +1,223 @@
+[
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_431A5317FF54E892",
+    "bytes": 1546,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      "signopenclose_state_close_txmt",
+      "signopenclose_state_close",
+      "StandardMaterial(",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "forceHighQualitySkinning",
+      "reflectivity",
+      "stdMatAlphaBlendMode",
+      "stdMatAlphaMultiplier",
+      "stdMatAlphaRefValue",
+      "stdMatAlphaTestEnabled",
+      "stdMatBaseTextureAddressingU",
+      "stdMatBaseTextureAddressingV",
+      "stdMatBaseTextureAlphaReplicate",
+      "stdMatBaseTextureEnabled",
+      "stdMatBaseTextureName",
+      "signopenclose-close",
+      "stdMatCullMode",
+      "cullClockwise",
+      "stdMatDiffCoef",
+      "0.8,0.8,0.8",
+      "stdMatEmissiveCoef",
+      "stdMatEnvCubeBlurFactor",
+      "stdMatEnvCubeCoef",
+      "stdMatEnvCubeLockedToCamera",
+      "stdMatEnvCubeMode"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects02.package",
+    "key": "49596978_1C0532FA_FBA3B6ECFFC68AFA",
+    "bytes": 1542,
+    "strings": [
+      "cMaterialDefinitionxiYI",
+      "cSGResource",
+      "signopenclose_state_open_txmt",
+      "signopenclose_state_open",
+      "StandardMaterial(",
+      ")deprecatedStdMatInvDiffuseCoeffMultiplier",
+      "forceHighQualitySkinning",
+      "reflectivity",
+      "stdMatAlphaBlendMode",
+      "stdMatAlphaMultiplier",
+      "stdMatAlphaRefValue",
+      "stdMatAlphaTestEnabled",
+      "stdMatBaseTextureAddressingU",
+      "stdMatBaseTextureAddressingV",
+      "stdMatBaseTextureAlphaReplicate",
+      "stdMatBaseTextureEnabled",
+      "stdMatBaseTextureName",
+      "signopenclose-open",
+      "stdMatCullMode",
+      "cullClockwise",
+      "stdMatDiffCoef",
+      "0.8,0.8,0.8",
+      "stdMatEmissiveCoef",
+      "stdMatEnvCubeBlurFactor",
+      "stdMatEnvCubeCoef",
+      "stdMatEnvCubeLockedToCamera",
+      "stdMatEnvCubeMode"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_1DC18978FFF38F8F",
+    "bytes": 11223,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "signOpenClose_sign_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects03.package",
+    "key": "AC4F8687_1C0532FA_0B133949FF7087B7",
+    "bytes": 8375,
+    "strings": [
+      "cGeometryDataContainer",
+      "cSGResource",
+      "signOpenClose_root_rot_gmdc"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_3FEEB411FF1A0586",
+    "bytes": 377,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "signOpenClose_root_rot_gmnd",
+      "cSGResource",
+      "signOpenClose_root_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "signopenclose_state_open",
+      "signopenclose_state_close"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects04.package",
+    "key": "7BA3838C_1C0532FA_293C0420FF990DBE",
+    "bytes": 377,
+    "strings": [
+      "cGeometryNode",
+      "cObjectGraphNode",
+      "signOpenClose_sign_rot_gmnd",
+      "cSGResource",
+      "signOpenClose_sign_rot_gmnd",
+      "cDataListExtensionVm",
+      "cExtension",
+      "tsNoShadow",
+      "cDataListExtensionVm",
+      "cExtension",
+      "signopenclose_state_open",
+      "signopenclose_state_close"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects05.package",
+    "key": "E519C933_1C0532FA_A0A5E751FF980393",
+    "bytes": 1766,
+    "strings": [
+      "jbd$ebd$ebd$e",
+      "U$ebd$ebd$ebd$e",
+      "cResourceNode3",
+      "cSGResource",
+      "signOpenClose_cres",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signOpenClose_cres",
+      "cDataListExtensionVm",
+      "cExtension",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "signopenclose",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "lookat_signopenclose",
+      "cTransformNodebd$e",
+      "cCompositionTreeNode",
+      "cObjectGraphNode",
+      "root_trans"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_C5F2292BFF131554",
+    "bytes": 2927,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      "signopenclose-close_txtr"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_DF69014DFF36D8CC",
+    "bytes": 216,
+    "strings": [
+      "cSGResource",
+      "signOpenClose_sign_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "signOpenClose_sign_rot_gmnd",
+      "signopenclose_state_open"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "1C4A276C_1C0532FA_E5F00606FFCC9819",
+    "bytes": 2925,
+    "strings": [
+      "cImageDatal'J",
+      "cSGResource",
+      "signopenclose-open_txtr"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects06.package",
+    "key": "FC6EB1F7_1C0532FA_C9BBB17CFFB5D0F4",
+    "bytes": 216,
+    "strings": [
+      "cSGResource",
+      "signOpenClose_root_rot_shpe",
+      "cReferentNode",
+      "cObjectGraphNode",
+      "signOpenClose_root_rot_gmnd",
+      "signopenclose_state_open"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_C425240AFF7BFDAE",
+    "bytes": 8288,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "signopenclose-open0_lifo"
+    ]
+  },
+  {
+    "source": "D:\\SteamLibrary\\steamapps\\common\\The Sims 2 Legacy Collection\\EP3\\TSData\\Res\\3D\\Objects09.package",
+    "key": "ED534136_1C0532FA_5E29BFEAFF27E47F",
+    "bytes": 8289,
+    "strings": [
+      "cLevelInfo6AS",
+      "cSGResource",
+      "signopenclose-close0_lifo"
+    ]
+  }
+]

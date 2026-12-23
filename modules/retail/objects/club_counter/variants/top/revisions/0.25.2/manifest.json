@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/club_counter/variants/top/revisions/0.25.1",
+    "manifest": "modules/retail/objects/club_counter/variants/top/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:5485A5B736206247",
+      "file": "assets/ClubCounterTop_0333406C_00000000_5485A5B736206247.xml",
+      "sha256": "9d2ac8696c855cde776b36c3f7f1756e197b640e9f50553013ad11575844e560"
+    },
+    {
+      "tgi": "319E4F1D:00000000:3E3CB5DA4F391977",
+      "file": "assets/ClubCounterTop_319E4F1D_00000000_3E3CB5DA4F391977.objd",
+      "sha256": "5ac7186d71e0e73242b0017e60dbca96ceb6f1011b51655b6ffcdc8816f7ec8e"
+    },
+    {
+      "tgi": "033A1435:886E4E32:59CF820D711DEAD1",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_59CF820D711DEAD1.txtc",
+      "sha256": "d85b47e5fe2eddfa2cf0b37fea8a18373c6c3fb07efafa20aff91399f3983a72"
+    },
+    {
+      "tgi": "033A1435:886E4E32:2B417BC929FAE07A",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_2B417BC929FAE07A.txtc",
+      "sha256": "d85b47e5fe2eddfa2cf0b37fea8a18373c6c3fb07efafa20aff91399f3983a72"
+    },
+    {
+      "tgi": "033A1435:886E4E32:80E1D2317A606053",
+      "file": "assets/ClubCounterTop_033A1435_886E4E32_80E1D2317A606053.txtc",
+      "sha256": "d85b47e5fe2eddfa2cf0b37fea8a18373c6c3fb07efafa20aff91399f3983a72"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

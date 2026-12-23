@@ -1,0 +1,24 @@
+{
+  "version": "0.21.6",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:076DD87D03F979FF",
+      "file": "assets/DecraChill.modl",
+      "sha256": "874edc5f3cd261fb2137bbb519b285a09db60699bcfefd39ac6998ce6f8719a7"
+    },
+    {
+      "tgi": "01D10F34:18000000:076DD87D03F979FF",
+      "file": "assets/DecraChill.mlod",
+      "sha256": "3de65bb2b8e152cd3934d99b2973ed4d4f1803e1a4ab662a22d326d5f28dc54f"
+    },
+    {
+      "tgi": "0333406C:00000000:75B2671C485BC1D9",
+      "file": "assets/DecraChill.xml",
+      "sha256": "f4659ec52c5ddd31080d19bd10702e992e7a5235a3d9aa7ee0daebc8a3a2207c"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "inherits": "../0.21.5/manifest.json",
+  "baseline_version": "0.21.5"
+}

@@ -1,0 +1,594 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 2,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "MotiveIndex",
+    "Shopping",
+    0.0,
+    "Scratch/Chew",
+    1.0,
+    "Mood",
+    3.0,
+    "Energy",
+    5.0,
+    "Comfort",
+    6.0,
+    "Hunger",
+    7.0,
+    "Hygiene",
+    8.0,
+    "Bladder",
+    9.0,
+    "Sleep State",
+    11.0,
+    "Environment",
+    13.0,
+    "Social",
+    14.0,
+    "Fun",
+    15.0,
+    "SkillIndex",
+    "Cleaning",
+    "Cooking",
+    10.0,
+    "Charisma",
+    "Mechanical",
+    12.0,
+    "Creativity",
+    "Body",
+    17.0,
+    "Logic",
+    18.0
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "NEWTABLE",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 1,
+      "op": "SETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 2,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 3,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 251,
+      "C": 252,
+      "Bx": 128764,
+      "sBx": -2307
+    },
+    {
+      "pc": 4,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 5,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 253,
+      "C": 254,
+      "Bx": 129790,
+      "sBx": -1281
+    },
+    {
+      "pc": 6,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 7,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 255,
+      "C": 256,
+      "Bx": 130816,
+      "sBx": -255
+    },
+    {
+      "pc": 8,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 9,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 257,
+      "C": 258,
+      "Bx": 131842,
+      "sBx": 771
+    },
+    {
+      "pc": 10,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 11,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 259,
+      "C": 260,
+      "Bx": 132868,
+      "sBx": 1797
+    },
+    {
+      "pc": 12,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 13,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 261,
+      "C": 262,
+      "Bx": 133894,
+      "sBx": 2823
+    },
+    {
+      "pc": 14,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 15,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 263,
+      "C": 264,
+      "Bx": 134920,
+      "sBx": 3849
+    },
+    {
+      "pc": 16,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 17,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 265,
+      "C": 266,
+      "Bx": 135946,
+      "sBx": 4875
+    },
+    {
+      "pc": 18,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 19,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 267,
+      "C": 268,
+      "Bx": 136972,
+      "sBx": 5901
+    },
+    {
+      "pc": 20,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 21,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 269,
+      "C": 270,
+      "Bx": 137998,
+      "sBx": 6927
+    },
+    {
+      "pc": 22,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 23,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 271,
+      "C": 272,
+      "Bx": 139024,
+      "sBx": 7953
+    },
+    {
+      "pc": 24,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 25,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 273,
+      "C": 274,
+      "Bx": 140050,
+      "sBx": 8979
+    },
+    {
+      "pc": 26,
+      "op": "NEWTABLE",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071
+    },
+    {
+      "pc": 27,
+      "op": "SETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 28,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 29,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 276,
+      "C": 266,
+      "Bx": 141578,
+      "sBx": 10507
+    },
+    {
+      "pc": 30,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 31,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 277,
+      "C": 278,
+      "Bx": 142102,
+      "sBx": 11031
+    },
+    {
+      "pc": 32,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 33,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 279,
+      "C": 268,
+      "Bx": 143116,
+      "sBx": 12045
+    },
+    {
+      "pc": 34,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 35,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 280,
+      "C": 281,
+      "Bx": 143641,
+      "sBx": 12570
+    },
+    {
+      "pc": 36,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 37,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 282,
+      "C": 274,
+      "Bx": 144658,
+      "sBx": 13587
+    },
+    {
+      "pc": 38,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 39,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 283,
+      "C": 284,
+      "Bx": 145180,
+      "sBx": 14109
+    },
+    {
+      "pc": 40,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 41,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 285,
+      "C": 286,
+      "Bx": 146206,
+      "sBx": 15135
+    },
+    {
+      "pc": 42,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 43,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 266,
+      "C": 276,
+      "Bx": 136468,
+      "sBx": 5397
+    },
+    {
+      "pc": 44,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 45,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 278,
+      "C": 277,
+      "Bx": 142613,
+      "sBx": 11542
+    },
+    {
+      "pc": 46,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 47,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 268,
+      "C": 279,
+      "Bx": 137495,
+      "sBx": 6424
+    },
+    {
+      "pc": 48,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 49,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 281,
+      "C": 280,
+      "Bx": 144152,
+      "sBx": 13081
+    },
+    {
+      "pc": 50,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 51,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 274,
+      "C": 282,
+      "Bx": 140570,
+      "sBx": 9499
+    },
+    {
+      "pc": 52,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 53,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 284,
+      "C": 283,
+      "Bx": 145691,
+      "sBx": 14620
+    },
+    {
+      "pc": 54,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 25,
+      "Bx": 25,
+      "sBx": -131046,
+      "constant": "SkillIndex"
+    },
+    {
+      "pc": 55,
+      "op": "SETTABLE",
+      "A": 0,
+      "B": 286,
+      "C": 285,
+      "Bx": 146717,
+      "sBx": 15646
+    },
+    {
+      "pc": 56,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

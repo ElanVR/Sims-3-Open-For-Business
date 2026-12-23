@@ -1,0 +1,13 @@
+{
+  "version": "0.22.0",
+  "role": "awning_tool_catalog_and_internal_models",
+  "inherits": "../0.21.7/manifest.json",
+  "resources": [
+    {
+      "tgi": "319E4F1D:00000000:18BD7BD4168B8409",
+      "file": "assets/Awning021.objd",
+      "sha256": "be47a8ca4f15b8ea9c7661007634a23f75c316ae496c6d03c4a45a3a6e81fe8e"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

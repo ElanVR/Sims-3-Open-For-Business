@@ -1,0 +1,298 @@
+{
+  "objects": [
+    {
+      "name": "ElanvrOFBCustomerBagCarryCheap",
+      "keys": {
+        "OBJD": 7193800229537722817,
+        "OBJK": 7193800229537722830,
+        "Model": 16289070934383864652
+      },
+      "variant": "Carry",
+      "grade": "Cheap"
+    },
+    {
+      "name": "ElanvrOFBCustomerBagPileCheap",
+      "keys": {
+        "OBJD": 13589246941894963620,
+        "OBJK": 13589246941894963627,
+        "Model": 7638247144027382221
+      },
+      "variant": "Pile",
+      "grade": "Cheap"
+    },
+    {
+      "name": "ElanvrOFBCustomerBagCarryMedium",
+      "keys": {
+        "OBJD": 3490363588654499279,
+        "OBJK": 3490363588654499264,
+        "Model": 9930377771157041208
+      },
+      "variant": "Carry",
+      "grade": "Medium"
+    },
+    {
+      "name": "ElanvrOFBCustomerBagPileMedium",
+      "keys": {
+        "OBJD": 11790783521628814040,
+        "OBJK": 11790783521628814039,
+        "Model": 11643354921884255879
+      },
+      "variant": "Pile",
+      "grade": "Medium"
+    },
+    {
+      "name": "ElanvrOFBCustomerBagCarryExpensive",
+      "keys": {
+        "OBJD": 2487949681708976983,
+        "OBJK": 2487949681708976984,
+        "Model": 16376553552087089626
+      },
+      "variant": "Carry",
+      "grade": "Expensive"
+    },
+    {
+      "name": "ElanvrOFBCustomerBagPileExpensive",
+      "keys": {
+        "OBJD": 1101858524173726950,
+        "OBJK": 1101858524173726953,
+        "Model": 11695578302901405599
+      },
+      "variant": "Pile",
+      "grade": "Expensive"
+    }
+  ],
+  "resources": [
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 13571100328800599559,
+      "file": "Cheap.dds",
+      "sha256": "fabb676baf3d1b3c9eeb9cd5906c38c424c139a96ee3fdfea7080ae3b8111f34"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 16289070934383864652,
+      "file": "CarryCheap.vpxy",
+      "sha256": "7ac1b06471c47a746036520e55c06461c6dd98a0b2a54297fd959a3719f01bc0"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 16289070934383864652,
+      "file": "CarryCheap.modl",
+      "sha256": "7f46708ca3ab2428bde100a2f0be84cf50abc8a093e252b104531e36d0dd6e4d"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 16289070934383864652,
+      "file": "CarryCheap.mlod",
+      "sha256": "f434c2f4bec540ad1f60d010e5ba3dc883a7097b78eb2f4de354bc9ac211709a"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 7193800229537722817,
+      "file": "CarryCheap.objd",
+      "sha256": "408745a71cdc76d80044beaf5f96355de6a93835d2ef4f36383bd2c852ab2b4a"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 7193800229537722830,
+      "file": "CarryCheap.objk",
+      "sha256": "6b678e482d9cbdb4d983fa06a81782581adb1d0647c3cb4a0e1edd863f67e791"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 7638247144027382221,
+      "file": "PileCheap.vpxy",
+      "sha256": "a86cd9bc891946a576c2d1f41def949e260e7538e99c5473d3aea75d70ec0e85"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 7638247144027382221,
+      "file": "PileCheap.modl",
+      "sha256": "b545b3b93c32671af1f7d4f8545622f7ce0027ef833544d8d4991f6581c92e5d"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 7638247144027382221,
+      "file": "PileCheap.mlod",
+      "sha256": "21aeb21d27424d9202bc6dbaa5debef72fcb46ee54e7dc01c547b404914a21fd"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 13589246941894963620,
+      "file": "PileCheap.objd",
+      "sha256": "ad85cd6a195f58b697813915d350b4fef3b00d7ac7b461e6e9dc627fcc4d794f"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 13589246941894963627,
+      "file": "PileCheap.objk",
+      "sha256": "2e204df0218dc8884c49889ee4ae19e6ed682c4eda15e10504494715c729875e"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8246385226298535097,
+      "file": "Medium.dds",
+      "sha256": "d70add38d9a6f59e0d1bf8dc78c99c959609dc49cc9637dc184611d34023182b"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 9930377771157041208,
+      "file": "CarryMedium.vpxy",
+      "sha256": "d0bd6e2db4051cff14289797e3e55ad300615d710eb96d61a867444b4067a78a"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 9930377771157041208,
+      "file": "CarryMedium.modl",
+      "sha256": "8501155a10f740e5e1b93a5a16c668a38d96e637cd3638fbdf76af4fbbdecd9a"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 9930377771157041208,
+      "file": "CarryMedium.mlod",
+      "sha256": "a6b6136a45026a817cfbb12e42c9569fcaa0feaec6166965d1933fec951f0065"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 3490363588654499279,
+      "file": "CarryMedium.objd",
+      "sha256": "3dbe9c1ebb167df7105bed346dbd5d57f75635cbd92a6846eb7bb1acde94be73"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 3490363588654499264,
+      "file": "CarryMedium.objk",
+      "sha256": "0d6a270cd32f8ce838c5e0b0435782f900134696fecef5f4d341b47d9a35ead4"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 11643354921884255879,
+      "file": "PileMedium.vpxy",
+      "sha256": "411fcc96d44373a56abde385489c4e7f812b418be1a4996013d9e5ce527f9929"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 11643354921884255879,
+      "file": "PileMedium.modl",
+      "sha256": "f4fb92090074385bb633d18c9e1f2326e9720ce205cb917958eb95594cea5de1"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 11643354921884255879,
+      "file": "PileMedium.mlod",
+      "sha256": "44ccf18482301b3596cf8a2e49f5d07985231af5150a4f140e1e05308d21bce1"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 11790783521628814040,
+      "file": "PileMedium.objd",
+      "sha256": "c76c38961d14209127b49b360fde240400486bb58a4f238ed3d5adac4fa2e44a"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 11790783521628814039,
+      "file": "PileMedium.objk",
+      "sha256": "4ad906fe5243a0fda6d32dd2defb715966d8a7ef90fb4a8ca28dde54586ae472"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 4261006718459595937,
+      "file": "Expensive.dds",
+      "sha256": "d3df3158988e27e95602ff342844dd34342a7c03bbbb4b701acf37831f182c45"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 16376553552087089626,
+      "file": "CarryExpensive.vpxy",
+      "sha256": "b4c3fde0a601ad2201fd3fd69ad294ea0dbd5ee00aa928dedc76a4bb77fcaaa9"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 16376553552087089626,
+      "file": "CarryExpensive.modl",
+      "sha256": "31b4801285cfa9c973b47315e6c3f196ab8e20c9cc3c32e1062fd6379555ddbe"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 16376553552087089626,
+      "file": "CarryExpensive.mlod",
+      "sha256": "4683513781b32056e88c8acb6218691e7afbf62252a06ed13069cbd4f5069511"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 2487949681708976983,
+      "file": "CarryExpensive.objd",
+      "sha256": "9bbbde9e2c55361a452cf35c7c17c8c8f6460deea1786364e5872b9da3211858"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 2487949681708976984,
+      "file": "CarryExpensive.objk",
+      "sha256": "020e5020f142b88f43aed73ee6d9ad41d0703fbde27630f7076bb06c7937027c"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 11695578302901405599,
+      "file": "PileExpensive.vpxy",
+      "sha256": "1bc2215f5f198c4888642e71833c9f721c7c0933d9c5e17ad30b19a3fd44d4a7"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 11695578302901405599,
+      "file": "PileExpensive.modl",
+      "sha256": "94bbdf152f23cb1156a790d4fac1b2a7c8afc2b94a246f4d2b600c74fe5a52f1"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 11695578302901405599,
+      "file": "PileExpensive.mlod",
+      "sha256": "1ea6433eedd8dc198d892efbefcff41798b5128462cb01e115fa64776ea672ce"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 1101858524173726950,
+      "file": "PileExpensive.objd",
+      "sha256": "b77ac39550c2962a6b7425e443ec2c31c1d53e540584add0b3ccdad67c8771d2"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 1101858524173726953,
+      "file": "PileExpensive.objk",
+      "sha256": "dc43fa01726e7172152ba66bd36646985a0605e3355e20073371a06ece39a3c3"
+    }
+  ],
+  "provenance": "Original local TS2 OFB cheap, medium and expensive shopping bag materials and two meshes. Carry mesh aligned to the converted original TS2 hand/grip pose; Pile unchanged. Private IDs."
+}

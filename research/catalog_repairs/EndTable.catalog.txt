@@ -1,0 +1,556 @@
+Version: 0x00000016
+--- Common: CommonBlock ---
+   Version: 0x0000000C
+   NameGUID: 0xF79387CE86AE85F7
+   DescGUID: 0x0B4AE57D5A2B4774
+   Name: CatalogObjects/Name:TableEndDanishModern
+   Desc: CatalogObjects/Description:TableEndDanishModern
+   Price: 285.0000
+   NicenessMultiplier: 1.0000
+   CrapScore: 0.0000
+   BuildBuyProductStatusFlags: 0x61 (ShowInCatalog, ProductionProduct, ObjProductMadeUsingNewEntryScheme)
+   PngInstance: 0x0000000000000000
+   Unknown7: 0x00
+   EnvironmentScore: 0.0000
+   FireType: 0x00000001 (Chars)
+   IsStealable: True
+   IsReposessable: True
+   UISortPriority: 0x00000000
+---
+--- MaterialList: Materials (0x4) ---
+--- Materials[0] ---
+   MaterialType: 0x01
+   Unknown1: 0x00000000
+   Unknown2: 0x0042
+   --- MaterialBlock: MaterialBlock ---
+      ComplateXMLIndex: 0x00 (0x0333406C-0x00000000-0xFAFB98B5B96A98C9)
+      Name: ObjectRgbMask
+      Pattern: 
+      --- ComplateList: ComplateOverrides (0x2C) ---
+         [00]: Pattern C Tiling; Unknown1: 2.0000; Unknown2: 2.0000
+         [01]: Mask; TGIIndex: 0x01 (0x00B2D882-0x00000000-0xA9C26C188928BD0F)
+         [02]: Overlay; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [03]: Stencil A; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [04]: Pattern C Enabled; Unknown1: False
+         [05]: Stencil B; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [06]: filename; Data: ObjectRgbMask
+         [07]: Pattern B Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [08]: Stencil D; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [09]: daeFileName; Data: tableEndDanishModern
+         [0A]: Stencil D Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [0B]: Pattern C Rotation; Unknown1: 0.0000
+         [0C]: Stencil C Enabled; Unknown1: True
+         [0D]: Pattern A Enabled; Unknown1: True
+         [0E]: MaskHeight; Data: -1
+         [0F]: Pattern B; Data: Materials\Miscellaneous\solidColor_1
+         [10]: Stencil B Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [11]: Pattern A; Data: Materials\Wood\grainWavy01VerLrg_1
+         [12]: Stencil A Rotation; Unknown1: 0.0000
+         [13]: Stencil B Rotation; Unknown1: 0.0000
+         [14]: Pattern A Rotation; Unknown1: 0.0000
+         [15]: Specular; TGIIndex: 0x03 (0x00B2D882-0x00000000-0x52322564246F9712)
+         [16]: age; Data: A
+         [17]: Pattern B Rotation; Unknown1: 0.0000
+         [18]: Pattern C; Data: Materials\Miscellaneous\solidColor_1
+         [19]: Stencil D Rotation; Unknown1: 0.0000
+         [1A]: assetRoot; Data: X:
+         [1B]: Stencil C Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [1C]: Pattern B Enabled; Unknown1: False
+         [1D]: Pattern A Linked; Unknown1: False
+         [1E]: Stencil B Enabled; Unknown1: True
+         [1F]: Stencil C Rotation; Unknown1: 0.0000
+         [20]: Pattern C Linked; Unknown1: False
+         [21]: gender; Data: M
+         [22]: Stencil A Enabled; Unknown1: True
+         [23]: Pattern A Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [24]: Stencil D Enabled; Unknown1: True
+         [25]: bodyType; Data: Face
+         [26]: Pattern B Linked; Unknown1: False
+         [27]: Stencil A Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [28]: MaskWidth; Data: -1
+         [29]: Multiplier; TGIIndex: 0x04 (0x00B2D882-0x00000000-0x52322564246F970C)
+         [2A]: Stencil C; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [2B]: partType; Data: Face
+      ---
+      --- MaterialBlockList: MaterialBlocks (0x3) ---
+      --- MaterialBlocks[0] ---
+         ComplateXMLIndex: 0x05 (0x0333406C-0x00000000-0xF23060CD4E6D73F0)
+         Name: grainWavy01VerLrg_1
+         Pattern: Pattern A
+         --- ComplateList: ComplateOverrides (0x10) ---
+            [00]: Background Image; TGIIndex: 0x06 (0x00B2D882-0x00000000-0xFE4E8C863CE79AAC)
+            [01]: Dirt Layer; TGIIndex: 0x07 (0x00B2D882-0x00000000-0x4A9A601660C41F69)
+            [02]: filename; Data: Materials\Wood\grainWavy01VerLrg_1
+            [03]: HSVShift Bg; Unknown1: 0.0039; Unknown2: -0.3289; Unknown3: -0.4157
+            [04]: specmap; TGIIndex: 0x08 (0x00B2D882-0x00000000-0xF23060CD4E6D73B2)
+            [05]: rgbmask; TGIIndex: 0x09 (0x00B2D882-0x00000000-0x6F04C03483C744EC)
+            [06]: Base V Bg; Unknown1: 1.0000
+            [07]: H Bg; Unknown1: 0.0039
+            [08]: RndColors; TGIIndex: 0x0A (0x2F7D0004-0x00000000-0x99BE6145262E06D2)
+            [09]: Base S Bg; Unknown1: 1.0000
+            [0A]: Color; ARGB: 0xFF806036
+            [0B]: V Bg; Data: -0.4157
+            [0C]: S Bg; Data: -0.3289
+            [0D]: assetRoot; Data: X:
+            [0E]: 1X Multiplier; TGIIndex: 0x0B (0x00B2D882-0x00000000-0x4A9A601660C41F6B)
+            [0F]: Base H Bg; Unknown1: 0.0627
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[1] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern B
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[2] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern C
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      ---
+   ---
+   --- TGIBlockList: TGIBlocks (0xD) ---
+      [0]: 0x0333406C-0x00000000-0xFAFB98B5B96A98C9
+      [1]: 0x00B2D882-0x00000000-0xA9C26C188928BD0F
+      [2]: 0x00B2D882-0x00000000-0x75F8F21E0F143CAC
+      [3]: 0x00B2D882-0x00000000-0x52322564246F9712
+      [4]: 0x00B2D882-0x00000000-0x52322564246F970C
+      [5]: 0x0333406C-0x00000000-0xF23060CD4E6D73F0
+      [6]: 0x00B2D882-0x00000000-0xFE4E8C863CE79AAC
+      [7]: 0x00B2D882-0x00000000-0x4A9A601660C41F69
+      [8]: 0x00B2D882-0x00000000-0xF23060CD4E6D73B2
+      [9]: 0x00B2D882-0x00000000-0x6F04C03483C744EC
+      [A]: 0x2F7D0004-0x00000000-0x99BE6145262E06D2
+      [B]: 0x00B2D882-0x00000000-0x4A9A601660C41F6B
+      [C]: 0x0333406C-0x00000000-0x71D5EFB6C391BC17
+   ---
+   Unknown3: 0x00000001
+--- Materials[1] ---
+   MaterialType: 0x01
+   Unknown1: 0x00000000
+   Unknown2: 0x0042
+   --- MaterialBlock: MaterialBlock ---
+      ComplateXMLIndex: 0x00 (0x0333406C-0x00000000-0xFAFB98B5B96A98C9)
+      Name: ObjectRgbMask
+      Pattern: 
+      --- ComplateList: ComplateOverrides (0x2C) ---
+         [00]: Pattern C Tiling; Unknown1: 2.0000; Unknown2: 2.0000
+         [01]: Mask; TGIIndex: 0x01 (0x00B2D882-0x00000000-0xA9C26C188928BD0F)
+         [02]: Overlay; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [03]: Stencil A; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [04]: Pattern C Enabled; Unknown1: False
+         [05]: Stencil B; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [06]: filename; Data: ObjectRgbMask
+         [07]: Pattern B Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [08]: Stencil D; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [09]: daeFileName; Data: tableEndDanishModern
+         [0A]: Stencil D Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [0B]: Pattern C Rotation; Unknown1: 0.0000
+         [0C]: Pattern A; Data: Materials\Wood\grainStraight01VerSml_1
+         [0D]: Stencil C Enabled; Unknown1: True
+         [0E]: Pattern A Enabled; Unknown1: True
+         [0F]: MaskHeight; Data: -1
+         [10]: Pattern B; Data: Materials\Miscellaneous\solidColor_1
+         [11]: Stencil B Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [12]: Stencil A Rotation; Unknown1: 0.0000
+         [13]: Stencil B Rotation; Unknown1: 0.0000
+         [14]: Pattern A Rotation; Unknown1: 0.0000
+         [15]: Specular; TGIIndex: 0x03 (0x00B2D882-0x00000000-0x52322564246F9712)
+         [16]: age; Data: A
+         [17]: Pattern B Rotation; Unknown1: 0.0000
+         [18]: Pattern C; Data: Materials\Miscellaneous\solidColor_1
+         [19]: Stencil D Rotation; Unknown1: 0.0000
+         [1A]: assetRoot; Data: X:
+         [1B]: Stencil C Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [1C]: Pattern B Enabled; Unknown1: False
+         [1D]: Pattern A Linked; Unknown1: False
+         [1E]: Stencil B Enabled; Unknown1: True
+         [1F]: Stencil C Rotation; Unknown1: 0.0000
+         [20]: Pattern C Linked; Unknown1: False
+         [21]: gender; Data: M
+         [22]: Stencil A Enabled; Unknown1: True
+         [23]: Pattern A Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [24]: Stencil D Enabled; Unknown1: True
+         [25]: bodyType; Data: Face
+         [26]: Pattern B Linked; Unknown1: False
+         [27]: Stencil A Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [28]: MaskWidth; Data: -1
+         [29]: Multiplier; TGIIndex: 0x04 (0x00B2D882-0x00000000-0x52322564246F970C)
+         [2A]: Stencil C; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [2B]: partType; Data: Face
+      ---
+      --- MaterialBlockList: MaterialBlocks (0x3) ---
+      --- MaterialBlocks[0] ---
+         ComplateXMLIndex: 0x05 (0x0333406C-0x00000000-0x68B15052E70040A0)
+         Name: grainStraight01VerSml_1
+         Pattern: Pattern A
+         --- ComplateList: ComplateOverrides (0x10) ---
+            [00]: S Bg; Data: -0.241
+            [01]: filename; Data: Materials\Wood\grainStraight01VerSml_1
+            [02]: Dirt Layer; TGIIndex: 0x06 (0x00B2D882-0x00000000-0x4A9A601660C41F69)
+            [03]: Background Image; TGIIndex: 0x07 (0x00B2D882-0x00000000-0xC94A9FD0B4DD233C)
+            [04]: rgbmask; TGIIndex: 0x08 (0x00B2D882-0x00000000-0x6F04C03483C744EC)
+            [05]: Base V Bg; Unknown1: 1.0000
+            [06]: RndColors; TGIIndex: 0x09 (0x2F7D0004-0x00000000-0x99BE6145262E06D2)
+            [07]: Base S Bg; Unknown1: 1.0000
+            [08]: Color; ARGB: 0xFF806036
+            [09]: assetRoot; Data: X:
+            [0A]: 1X Multiplier; TGIIndex: 0x0A (0x00B2D882-0x00000000-0x4A9A601660C41F6B)
+            [0B]: HSVShift Bg; Unknown1: 0.0219; Unknown2: -0.2410; Unknown3: -0.3490
+            [0C]: V Bg; Data: -0.349
+            [0D]: Base H Bg; Unknown1: 0.0627
+            [0E]: H Bg; Unknown1: 0.0219
+            [0F]: specmap; TGIIndex: 0x0B (0x00B2D882-0x00000000-0x68B15052E70040E2)
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[1] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern B
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[2] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern C
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      ---
+   ---
+   --- TGIBlockList: TGIBlocks (0xD) ---
+      [0]: 0x0333406C-0x00000000-0xFAFB98B5B96A98C9
+      [1]: 0x00B2D882-0x00000000-0xA9C26C188928BD0F
+      [2]: 0x00B2D882-0x00000000-0x75F8F21E0F143CAC
+      [3]: 0x00B2D882-0x00000000-0x52322564246F9712
+      [4]: 0x00B2D882-0x00000000-0x52322564246F970C
+      [5]: 0x0333406C-0x00000000-0x68B15052E70040A0
+      [6]: 0x00B2D882-0x00000000-0x4A9A601660C41F69
+      [7]: 0x00B2D882-0x00000000-0xC94A9FD0B4DD233C
+      [8]: 0x00B2D882-0x00000000-0x6F04C03483C744EC
+      [9]: 0x2F7D0004-0x00000000-0x99BE6145262E06D2
+      [A]: 0x00B2D882-0x00000000-0x4A9A601660C41F6B
+      [B]: 0x00B2D882-0x00000000-0x68B15052E70040E2
+      [C]: 0x0333406C-0x00000000-0x71D5EFB6C391BC17
+   ---
+   Unknown3: 0x00000002
+--- Materials[2] ---
+   MaterialType: 0x01
+   Unknown1: 0x00000000
+   Unknown2: 0x0042
+   --- MaterialBlock: MaterialBlock ---
+      ComplateXMLIndex: 0x00 (0x0333406C-0x00000000-0xFAFB98B5B96A98C9)
+      Name: ObjectRgbMask
+      Pattern: 
+      --- ComplateList: ComplateOverrides (0x2C) ---
+         [00]: Pattern C Tiling; Unknown1: 2.0000; Unknown2: 2.0000
+         [01]: Mask; TGIIndex: 0x01 (0x00B2D882-0x00000000-0xA9C26C188928BD0F)
+         [02]: Overlay; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [03]: Stencil A; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [04]: Pattern C Enabled; Unknown1: False
+         [05]: Pattern A; Data: Materials\Wood\grainMildWavy01VerSml_1
+         [06]: Stencil B; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [07]: filename; Data: ObjectRgbMask
+         [08]: Pattern B Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [09]: Stencil D; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [0A]: daeFileName; Data: tableEndDanishModern
+         [0B]: Stencil D Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [0C]: Pattern C Rotation; Unknown1: 0.0000
+         [0D]: Stencil C Enabled; Unknown1: True
+         [0E]: Pattern A Enabled; Unknown1: True
+         [0F]: MaskHeight; Data: -1
+         [10]: Pattern B; Data: Materials\Miscellaneous\solidColor_1
+         [11]: Stencil B Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [12]: Stencil A Rotation; Unknown1: 0.0000
+         [13]: Stencil B Rotation; Unknown1: 0.0000
+         [14]: Pattern A Rotation; Unknown1: 0.0000
+         [15]: Specular; TGIIndex: 0x03 (0x00B2D882-0x00000000-0x52322564246F9712)
+         [16]: age; Data: A
+         [17]: Pattern B Rotation; Unknown1: 0.0000
+         [18]: Pattern C; Data: Materials\Miscellaneous\solidColor_1
+         [19]: Stencil D Rotation; Unknown1: 0.0000
+         [1A]: assetRoot; Data: X:
+         [1B]: Stencil C Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [1C]: Pattern B Enabled; Unknown1: False
+         [1D]: Pattern A Linked; Unknown1: False
+         [1E]: Stencil B Enabled; Unknown1: True
+         [1F]: Stencil C Rotation; Unknown1: 0.0000
+         [20]: Pattern C Linked; Unknown1: False
+         [21]: gender; Data: M
+         [22]: Stencil A Enabled; Unknown1: True
+         [23]: Pattern A Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [24]: Stencil D Enabled; Unknown1: True
+         [25]: bodyType; Data: Face
+         [26]: Pattern B Linked; Unknown1: False
+         [27]: Stencil A Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [28]: MaskWidth; Data: -1
+         [29]: Multiplier; TGIIndex: 0x04 (0x00B2D882-0x00000000-0x52322564246F970C)
+         [2A]: Stencil C; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [2B]: partType; Data: Face
+      ---
+      --- MaterialBlockList: MaterialBlocks (0x3) ---
+      --- MaterialBlocks[0] ---
+         ComplateXMLIndex: 0x05 (0x0333406C-0x00000000-0xA905C9B3E7DD1843)
+         Name: grainMildWavy01VerSml_1
+         Pattern: Pattern A
+         --- ComplateList: ComplateOverrides (0x10) ---
+            [00]: Dirt Layer; TGIIndex: 0x06 (0x00B2D882-0x00000000-0x4A9A601660C41F69)
+            [01]: Background Image; TGIIndex: 0x07 (0x00B2D882-0x00000000-0xB2524419FDC6D209)
+            [02]: specmap; TGIIndex: 0x08 (0x00B2D882-0x00000000-0xA905C9B3E7DD1801)
+            [03]: HSVShift Bg; Unknown1: 0.0380; Unknown2: -0.6754; Unknown3: -0.1000
+            [04]: rgbmask; TGIIndex: 0x09 (0x00B2D882-0x00000000-0x6F04C03483C744EC)
+            [05]: H Bg; Unknown1: 0.0380
+            [06]: V Bg; Data: -0.1
+            [07]: Base V Bg; Unknown1: 1.0000
+            [08]: RndColors; TGIIndex: 0x0A (0x2F7D0004-0x00000000-0x99BE6145262E06D2)
+            [09]: Base S Bg; Unknown1: 1.0000
+            [0A]: Color; ARGB: 0xFF806036
+            [0B]: assetRoot; Data: X:
+            [0C]: 1X Multiplier; TGIIndex: 0x0B (0x00B2D882-0x00000000-0x4A9A601660C41F6B)
+            [0D]: Base H Bg; Unknown1: 0.0627
+            [0E]: filename; Data: Materials\Wood\grainMildWavy01VerSml_1
+            [0F]: S Bg; Data: -0.6754
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[1] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern B
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[2] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern C
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      ---
+   ---
+   --- TGIBlockList: TGIBlocks (0xD) ---
+      [0]: 0x0333406C-0x00000000-0xFAFB98B5B96A98C9
+      [1]: 0x00B2D882-0x00000000-0xA9C26C188928BD0F
+      [2]: 0x00B2D882-0x00000000-0x75F8F21E0F143CAC
+      [3]: 0x00B2D882-0x00000000-0x52322564246F9712
+      [4]: 0x00B2D882-0x00000000-0x52322564246F970C
+      [5]: 0x0333406C-0x00000000-0xA905C9B3E7DD1843
+      [6]: 0x00B2D882-0x00000000-0x4A9A601660C41F69
+      [7]: 0x00B2D882-0x00000000-0xB2524419FDC6D209
+      [8]: 0x00B2D882-0x00000000-0xA905C9B3E7DD1801
+      [9]: 0x00B2D882-0x00000000-0x6F04C03483C744EC
+      [A]: 0x2F7D0004-0x00000000-0x99BE6145262E06D2
+      [B]: 0x00B2D882-0x00000000-0x4A9A601660C41F6B
+      [C]: 0x0333406C-0x00000000-0x71D5EFB6C391BC17
+   ---
+   Unknown3: 0x00000003
+--- Materials[3] ---
+   MaterialType: 0x01
+   Unknown1: 0x00000000
+   Unknown2: 0x0042
+   --- MaterialBlock: MaterialBlock ---
+      ComplateXMLIndex: 0x00 (0x0333406C-0x00000000-0xFAFB98B5B96A98C9)
+      Name: ObjectRgbMask
+      Pattern: 
+      --- ComplateList: ComplateOverrides (0x2C) ---
+         [00]: Pattern C Tiling; Unknown1: 2.0000; Unknown2: 2.0000
+         [01]: Mask; TGIIndex: 0x01 (0x00B2D882-0x00000000-0xA9C26C188928BD0F)
+         [02]: Overlay; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [03]: Stencil A; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [04]: Pattern C Enabled; Unknown1: False
+         [05]: Stencil B; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [06]: filename; Data: ObjectRgbMask
+         [07]: Pattern B Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [08]: Stencil D; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [09]: daeFileName; Data: tableEndDanishModern
+         [0A]: Stencil D Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [0B]: Pattern C Rotation; Unknown1: 0.0000
+         [0C]: Stencil C Enabled; Unknown1: True
+         [0D]: Pattern A Enabled; Unknown1: True
+         [0E]: MaskHeight; Data: -1
+         [0F]: Pattern B; Data: Materials\Miscellaneous\solidColor_1
+         [10]: Stencil B Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [11]: Stencil A Rotation; Unknown1: 0.0000
+         [12]: Stencil B Rotation; Unknown1: 0.0000
+         [13]: Pattern A Rotation; Unknown1: 0.0000
+         [14]: Specular; TGIIndex: 0x03 (0x00B2D882-0x00000000-0x52322564246F9712)
+         [15]: age; Data: A
+         [16]: Pattern B Rotation; Unknown1: 0.0000
+         [17]: Pattern C; Data: Materials\Miscellaneous\solidColor_1
+         [18]: Stencil D Rotation; Unknown1: 0.0000
+         [19]: assetRoot; Data: X:
+         [1A]: Stencil C Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [1B]: Pattern B Enabled; Unknown1: False
+         [1C]: Pattern A Linked; Unknown1: False
+         [1D]: Stencil B Enabled; Unknown1: True
+         [1E]: Stencil C Rotation; Unknown1: 0.0000
+         [1F]: Pattern C Linked; Unknown1: False
+         [20]: gender; Data: M
+         [21]: Stencil A Enabled; Unknown1: True
+         [22]: Pattern A Tiling; Unknown1: 0.5000; Unknown2: 2.0000
+         [23]: Stencil D Enabled; Unknown1: True
+         [24]: bodyType; Data: Face
+         [25]: Pattern B Linked; Unknown1: False
+         [26]: Stencil A Tiling; Unknown1: 1.0000; Unknown2: 1.0000
+         [27]: MaskWidth; Data: -1
+         [28]: Pattern A; Data: Materials\Miscellaneous\solidColorS3_1
+         [29]: Multiplier; TGIIndex: 0x04 (0x00B2D882-0x00000000-0x52322564246F970C)
+         [2A]: Stencil C; TGIIndex: 0x02 (0x00B2D882-0x00000000-0x75F8F21E0F143CAC)
+         [2B]: partType; Data: Face
+      ---
+      --- MaterialBlockList: MaterialBlocks (0x3) ---
+      --- MaterialBlocks[0] ---
+         ComplateXMLIndex: 0x05 (0x0333406C-0x00000000-0x9090A5D3DC27C95D)
+         Name: solidColorS3_1
+         Pattern: Pattern A
+         --- ComplateList: ComplateOverrides (0x11) ---
+            [00]: Dirt Layer; TGIIndex: 0x06 (0x00B2D882-0x00000000-0x4A9A601660C41F69)
+            [01]: filename; Data: Materials\Miscellaneous\solidColorS3_1
+            [02]: Background Image; TGIIndex: 0x07 (0x00B2D882-0x00000000-0xB2524419FDC6D209)
+            [03]: HSVShift Bg; Unknown1: 0.0380; Unknown2: -0.6754; Unknown3: -0.1000
+            [04]: rgbmask; TGIIndex: 0x08 (0x00B2D882-0x00000000-0x6F04C03483C744EC)
+            [05]: H Bg; Unknown1: 0.0380
+            [06]: V Bg; Data: -0.1
+            [07]: Base V Bg; Unknown1: 1.0000
+            [08]: RndColors; TGIIndex: 0x09 (0x2F7D0004-0x00000000-0x99BE6145262E06D2)
+            [09]: Base S Bg; Unknown1: 1.0000
+            [0A]: Color; ARGB: 0xFF806036
+            [0B]: assetRoot; Data: X:
+            [0C]: 1X Multiplier; TGIIndex: 0x0A (0x00B2D882-0x00000000-0x4A9A601660C41F6B)
+            [0D]: specmap; TGIIndex: 0x0B (0x00B2D882-0x00000000-0x0042A88E50A3045C)
+            [0E]: Base H Bg; Unknown1: 0.0627
+            [0F]: Color 0; ARGB: 0xFF282828
+            [10]: S Bg; Data: -0.6754
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[1] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern B
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      --- MaterialBlocks[2] ---
+         ComplateXMLIndex: 0x0C (0x0333406C-0x00000000-0x71D5EFB6C391BC17)
+         Name: solidColor_1
+         Pattern: Pattern C
+         --- ComplateList: ComplateOverrides (0x3) ---
+            [0]: Color; ARGB: 0xFF90908B
+            [1]: filename; Data: Materials\Miscellaneous\solidColor_1
+            [2]: assetRoot; Data: X:
+         ---
+         --- MaterialBlockList: MaterialBlocks (0x0) ---
+         ---
+      ---
+   ---
+   --- TGIBlockList: TGIBlocks (0xD) ---
+      [0]: 0x0333406C-0x00000000-0xFAFB98B5B96A98C9
+      [1]: 0x00B2D882-0x00000000-0xA9C26C188928BD0F
+      [2]: 0x00B2D882-0x00000000-0x75F8F21E0F143CAC
+      [3]: 0x00B2D882-0x00000000-0x52322564246F9712
+      [4]: 0x00B2D882-0x00000000-0x52322564246F970C
+      [5]: 0x0333406C-0x00000000-0x9090A5D3DC27C95D
+      [6]: 0x00B2D882-0x00000000-0x4A9A601660C41F69
+      [7]: 0x00B2D882-0x00000000-0xB2524419FDC6D209
+      [8]: 0x00B2D882-0x00000000-0x6F04C03483C744EC
+      [9]: 0x2F7D0004-0x00000000-0x99BE6145262E06D2
+      [A]: 0x00B2D882-0x00000000-0x4A9A601660C41F6B
+      [B]: 0x00B2D882-0x00000000-0x0042A88E50A3045C
+      [C]: 0x0333406C-0x00000000-0x71D5EFB6C391BC17
+   ---
+   Unknown3: 0x00000004
+---
+InstanceName: TableEndDanishModern
+OBJKIndex: 0x00000015 (0x02DC343F-0x00000000-0x00000000000005C5)
+ObjectTypeFlags: 0x00000000 (0)
+WallPlacementFlags: 0x00000000 (0)
+MovementFlags: 0x00000000 (0)
+CutoutTilesPerLevel: 0x00000000
+Levels: 0x00000001
+--- WallCutoutList: WallCutouts (0x0) ---
+---
+IsScriptEnabled: True
+DiagonalIndex: 0x00000016 (0x00000000-0x00000000-0x0000000000000000)
+AmbienceTypeHash: 0x00000000
+RoomCategoryFlags: 0x00000042 (Living, Bedroom)
+FunctionCategoryFlags: 0x00001000 (Surfaces)
+FunctionSubCategoryFlags: 0x0000800000000000 (SurfacesEndTables)
+RoomSubCategoryFlags: 0x0000800000000000 (EndTables)
+BuildCategoryFlags: 0x00000000 (0)
+SurfaceCutoutDDSIndex: 0x00000017 (0x00B2D882-0x00000000-0x0000000000000000)
+SlotPlacementFlags: 0x00000800 (EndTable)
+SurfaceType: glass
+SourceMaterial: glass
+MoodletGiven: 0x00000000 (Unused00)
+MoodletScore: 0x00000000
+Unknown21: 0x00000005
+--- TopicRating[]: TopicRatings (0x5) ---
+   [0]: Environment: 1
+   [1]: --- EndOfTopics ---
+   [2]: --- EndOfTopics ---
+   [3]: --- EndOfTopics ---
+   [4]: --- EndOfTopics ---
+---
+FallbackIndex: 0x00000016 (0x00000000-0x00000000-0x0000000000000000)
+--- TGIBlockList: TGIBlocks (0x18) ---
+   [00]: 0x00B2D882-0x00000000-0x75F8F21E0F143CAC
+   [01]: 0x00B2D882-0x00000000-0xA9C26C188928BD0F
+   [02]: 0x00B2D882-0x00000000-0x52322564246F970C
+   [03]: 0x00B2D882-0x00000000-0x52322564246F9712
+   [04]: 0x00B2D882-0x00000000-0xFE4E8C863CE79AAC
+   [05]: 0x00B2D882-0x00000000-0x6F04C03483C744EC
+   [06]: 0x00B2D882-0x00000000-0xF23060CD4E6D73B2
+   [07]: 0x00B2D882-0x00000000-0x4A9A601660C41F6B
+   [08]: 0x00B2D882-0x00000000-0x4A9A601660C41F69
+   [09]: 0x2F7D0004-0x00000000-0x99BE6145262E06D2
+   [0A]: 0x0333406C-0x00000000-0xF23060CD4E6D73F0
+   [0B]: 0x0333406C-0x00000000-0x71D5EFB6C391BC17
+   [0C]: 0x0333406C-0x00000000-0xFAFB98B5B96A98C9
+   [0D]: 0x00B2D882-0x00000000-0xC94A9FD0B4DD233C
+   [0E]: 0x00B2D882-0x00000000-0x68B15052E70040E2
+   [0F]: 0x0333406C-0x00000000-0x68B15052E70040A0
+   [10]: 0x00B2D882-0x00000000-0xB2524419FDC6D209
+   [11]: 0x00B2D882-0x00000000-0xA905C9B3E7DD1801
+   [12]: 0x0333406C-0x00000000-0xA905C9B3E7DD1843
+   [13]: 0x00B2D882-0x00000000-0x0042A88E50A3045C
+   [14]: 0x0333406C-0x00000000-0x9090A5D3DC27C95D
+   [15]: 0x02DC343F-0x00000000-0x00000000000005C5
+   [16]: 0x00000000-0x00000000-0x0000000000000000
+   [17]: 0x00B2D882-0x00000000-0x0000000000000000
+---

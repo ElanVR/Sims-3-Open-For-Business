@@ -1,0 +1,1459 @@
+{
+  "version": "0.36.3",
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 17451561302601171851,
+      "file": "RestaurantPot.rig",
+      "sha256": "c568deb56764345d5ad4f1b0fd58d6a5170fcecb171acea86dc9dc134f6e094f"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 10885408275009654533,
+      "file": "RestaurantPot.dds",
+      "sha256": "1b2a4b55554a1d0d4ecbf5d7b54998dbd1edeabc686d41dc87854885827e069e"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 17451561302601171851,
+      "file": "RestaurantPot.vpxy",
+      "sha256": "b2b7cf9c206f4b6e0937e3ee3104ae99f0af8a0074b2e5a68cfc5c447022910a"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 17451561302601171851,
+      "file": "RestaurantPot.modl",
+      "sha256": "bfb80c682b5a7bac9dda963da7bb7ed7abad44506dc6a5871d72cd0e67a541d8"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 17451561302601171851,
+      "file": "RestaurantPot.mlod",
+      "sha256": "563924c386998bcdd91341c1b67577bb83ab18dbab0c73ddaeb154cf26c1fc89"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15180709135399671453,
+      "file": "RestaurantPot.objd",
+      "sha256": "5791ed2ef9f7fdac1f99a4223ec5bf2b9fc85dcdf96748a5bb622428ca06ae87"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 15180709135399671442,
+      "file": "RestaurantPot.objk",
+      "sha256": "b7ee79c4904371a9dfef8dbe4f440e92d8bb423d8453d804c0c4ee8a7e588d20"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 6057548808190027801,
+      "file": "RestaurantPot.rslt",
+      "sha256": "3c44bfe0bf95a4f77ff18bcade8c7498e9fc861883e89238c227532f44e549f0"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 14697827573933799962,
+      "file": "RestaurantParityProps.ngmp",
+      "sha256": "2ad112725a5a4c3ad18ccc9b71ec766c8fb5f38103082576dbfc608e2b903155"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 11521889614147104526,
+      "file": "ElanvrOFBRestaurantMenuRead.jazz",
+      "sha256": "9f2ff29dcf6d22f08b9ba2339285014637e2303fc6f0416929ba1da4104a0bc2",
+      "name": "ElanvrOFBRestaurantMenuRead"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 557943706320987649,
+      "file": "ElanvrOFBRestaurantGlass.jazz",
+      "sha256": "6e3258eb53abdb5db4ae661285bc78efa0cdfe7ba928dc7ea7ec700484b5513d",
+      "name": "ElanvrOFBRestaurantGlass"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 9116297702656607497,
+      "file": "ElanvrOFBRestaurantMenuReadBar.jazz",
+      "sha256": "83ab93d52d4e884035317e9015c95dd53a9f4411d812df7078404f1c67b0119a",
+      "name": "ElanvrOFBRestaurantMenuReadBar"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 3728915250809271380,
+      "file": "ElanvrOFBRestaurantGlassBar.jazz",
+      "sha256": "8f88badc8b4a1d0ae0ea46561b8fc3ba2e259fa93a3f6d3b1d89ebfb6f35398c",
+      "name": "ElanvrOFBRestaurantGlassBar"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 2596200875416151504,
+      "file": "ElanvrOFBRestaurantMenuReadChild.jazz",
+      "sha256": "86fc4d4333bfa06764c13d1eb3e016c15b9a347ed80de033bb7b0561a66da216",
+      "name": "ElanvrOFBRestaurantMenuReadChild"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 8277432417682246185,
+      "file": "ElanvrOFBRestaurantGlassChild.jazz",
+      "sha256": "35c361b224bf96d14a8ef6f9d22337c75942ed1276bc0746c2d2f48e43431ae4",
+      "name": "ElanvrOFBRestaurantGlassChild"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 5132156254878375367,
+      "file": "ElanvrOFBRestaurantMenuReadChildBar.jazz",
+      "sha256": "c28e318976a7961328c4bfbca4bdef68139b06057e3eb2e3188d9be7c16050ae",
+      "name": "ElanvrOFBRestaurantMenuReadChildBar"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 2944843290193819628,
+      "file": "ElanvrOFBRestaurantGlassChildBar.jazz",
+      "sha256": "dde35843cbb882b5860d20b98303b761c177847949e8c42b38426b652ac8cd56",
+      "name": "ElanvrOFBRestaurantGlassChildBar"
+    },
+    {
+      "type": 47570707,
+      "group": 0,
+      "instance": 12286831284038251280,
+      "file": "ElanvrOFBRestaurantSimmer.jazz",
+      "sha256": "fb45f4d5cf852f58364f60fcf03661657430d38413f2c00dbf6444caff9435da",
+      "name": "ElanvrOFBRestaurantSimmer"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5226160398720813898,
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "sha256": "10704ff323638310ddf33c3b8cfcd5aba0f81100c119a7d096be27f288f35d1a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7385697757982855390,
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "sha256": "cdf4b522b7484846e0c37897ce5faaf19843bdcc0d389d391f702b70e4711f75"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5058847108974444673,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe",
+      "sha256": "a0dc07067024acbc26abcb1d8d3125031b918150fa97c39878a630b493757c02"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14210161551791292545,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe",
+      "sha256": "fe4ffb0d5dba53fbd8b7308aeb6fa20b12f52a13ed79f80ed43c77606689a9a1"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7245370356581818636,
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "sha256": "62df9e00a86b2a8cf986353bf1227f62b398da44b4745b5f1923d1371018b38a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6943041013005750872,
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "sha256": "60ca13441d35a91a0f99ab6b920479da2608632b4ca900e742afbc6788812457"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2731681054051215316,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar",
+      "sha256": "e308b9ff212a873a830948230e9331d8f46b582fd942f92b704f7a0d2072cea9"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12027110684943919060,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar",
+      "sha256": "ebd6909431f21a157293f743b804ba65c3331ea91645d8a04bc59dce71644af0"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14665705217689373514,
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "sha256": "85915e583dc6d477260bd2e1bf0fc74ccfdf382dd402cdaee6fa035ef42879a4"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16537012200799703262,
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "sha256": "f978b4f64537fc4d2a0d33ced09babc8ccfbe8989f1574b3fe7225a23f4fb378"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11929915903541021097,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild",
+      "sha256": "f7293fd23602595e0878d232b37558e305cd6df00c53422a5578bb0b0bd03625"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2778601460724173225,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild",
+      "sha256": "b22a4284a26357d5bb9fb120dc17878dd4a0cd8e2f0f36830eab093a6fbe2929"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16684915175550378252,
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "sha256": "a77a5185ecdd7e06402b3989545777e369ee5572b260b77dca189914651d1fd7"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16382585831974310488,
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "sha256": "55e876768989b04129459a10e5b5dcf0f8ab4509c148002f213ae6992424858e"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10108651241888277100,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar",
+      "sha256": "72506653b203ba4f36e9d17cc0aa25154107294dfbbacd43cf1df537ef437383"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1101451987147285100,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar",
+      "sha256": "7aef8f2ee536ae2f5a71852feefa19d7bd13f3db69685fced05580020d89dd0f"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7471245604198527336,
+      "file": "a_elanvrOFB_stove_simmer_start_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_start_x",
+      "sha256": "101498a509534dcb82972185c853bc366114a7c069316c3d1b232457f64e4d09"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 436972819993683735,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart",
+      "sha256": "e82959caa16c9ace4b630fe3999dcc91e1c411e23bd2715ef3bb549887b4713a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9588287262810531607,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart",
+      "sha256": "0114d1020f683ba69ff6238de98a710a3075706586abdddd40f71e8f355c647d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1873018115665906890,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart",
+      "sha256": "e65f6a71801f2556978b7de64efa71d8b0ec8ca64037350c16a3009898a214c9"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11168447746558610634,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart",
+      "sha256": "d4f8faf82b04591d5f353872ce29fde27c0718c097f039c4ec1fb58622c62929"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8623795472333377546,
+      "file": "a2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart.clip",
+      "name": "a2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart",
+      "sha256": "0755051b2fe30525b6b93392fb20babaab3d38f74e65e8092e7802f71dbdd0b6"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17630994727074369546,
+      "file": "c2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart.clip",
+      "name": "c2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart",
+      "sha256": "c39c21c058f75c18fe9baea720143f4b1eae5724f0cfea9884a8f23f373f50e4"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3241599439570331099,
+      "file": "a_elanvrOFB_stove_simmer_loopSeason_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopSeason_x",
+      "sha256": "1978558cfb2908d2b6ed2e08a742c7c1f1186dfb46e37f53e96a72a0158bce5a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880612,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1",
+      "sha256": "84504e31b0ad5e3b3dbc32b946e5e2e73963d9f3800626a07cb57147d74a1480"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872612,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1",
+      "sha256": "537d9cb1d64860c1e344165bb42f7ed17be04f0e0becec1dbfa9a20bcd800622"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4705292025820826885,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1",
+      "sha256": "c002801e51cd748b75ae1d73c348ae311987585f15995b8fa3990717c5305b2e"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14000721656713530629,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1",
+      "sha256": "4a0b477bfa5eb9180cf35d9a99986efd59cac9ea93815c82b7e303931af5f6e2"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3349572663171988143,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason",
+      "sha256": "f4d6dad8cc9be79277488b4b959e01f5b09b7060d955d311d5836c628512396a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12500887105988836015,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason",
+      "sha256": "1d7e291b59bc48ba09b7fa6e8043a0fcbb0268e7db39357c4e7982f62c94e0e7"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7283375862333120664,
+      "file": "a_elanvrOFB_stove_simmer_loopStir_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopStir_x",
+      "sha256": "f612fbccbfdca86bf037fc11d9d239f5575b94e9fe507f042ae7c5c5c1e3848e"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880615,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2",
+      "sha256": "ae342820da382a0b6a0eb47cad5a9cc56090e219eb005f7850eae8349cb1c03a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872615,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2",
+      "sha256": "0b5ce96a107519722ef57311a23cc2f599ad0ec16fb7db4064d75bd1077a7cec"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4705292025820826886,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2",
+      "sha256": "5c5ec1e98b2d9078ac8554b92fabbe37521553c1e5bbe80693743c351153c718"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14000721656713530630,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2",
+      "sha256": "f25777a4fdd9cecfe87f7203dc433cb85524aab737542603d1ce5c5f983daa8a"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8402003623527560751,
+      "file": "a_elanvrOFB_stove_simmer_loopTaste_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopTaste_x",
+      "sha256": "d1b5ea33b9816a5c03ab5242bc062ec96cf97bc9d2181fa46b9f19c781841703"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880614,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3",
+      "sha256": "38b2eff55d76be5ace5b1200c776a4072ef290cb27f8da13b3daf1b0eb311d6f"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872614,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3",
+      "sha256": "fef6a8417060095137d31f10b44a6b573129a3c5a61a3430d12cf259144aa8d1"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4856126751040397067,
+      "file": "a2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3",
+      "sha256": "d32c8931af6a1ddd5f243ca3a50c39f62ca59d86732533264617b913ea465494"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13863326005781389067,
+      "file": "c2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3",
+      "sha256": "8524fd5431958177770a01c450e907c91942df0963cdf49eb0e85dab4ea6ee80"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2439480927274776326,
+      "file": "a_elanvrOFB_stove_simmer_stop_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_stop_x",
+      "sha256": "aed90241cbf3affe43e2b7943c4fb8930e167b049439b7d1172f2c00e4209d93"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5469573964045614180,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd",
+      "sha256": "72c4fd8cea6d7016535faf61500a1d9b2bab3263736efd4b18ae3af302559903"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14476773218786606180,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd",
+      "sha256": "9bcd84bf74d9549826c7f6fba09be6f938a20dceb202edb7b10fb323235f0202"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9066547838653718697,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd",
+      "sha256": "03bb988d88315568652790ffe0ba117babbd0e513a0639c440befdaef4c3075d"
+    },
+    {
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18361977469546422441,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd",
+      "sha256": "43dffeacc23c9a50948973077f893d629fa279422fc133d0c58407db8b3f8221"
+    }
+  ],
+  "clips": [
+    {
+      "source": "a2o-restaurantMenu-putawayReversed",
+      "duration_ms": 666,
+      "frames": 21,
+      "deferred_ik": [],
+      "max_foot_error_m": 4.0053709487069576e-16,
+      "max_hand_error_m": 2.387624894196368e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5226160398720813898,
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "sha256": "10704ff323638310ddf33c3b8cfcd5aba0f81100c119a7d096be27f288f35d1a"
+    },
+    {
+      "source": "a2o-glasswareBlueGlass-drinkDN-breathe",
+      "duration_ms": 2833,
+      "frames": 86,
+      "deferred_ik": [],
+      "max_foot_error_m": 2.220446049250313e-16,
+      "max_hand_error_m": 0.022069060255740264,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7385697757982855390,
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "sha256": "cdf4b522b7484846e0c37897ce5faaf19843bdcc0d389d391f702b70e4711f75"
+    },
+    {
+      "source": "o2a-glasswareBlueGlass-drinkDN-pose",
+      "frames": 86,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5058847108974444673,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe",
+      "sha256": "a0dc07067024acbc26abcb1d8d3125031b918150fa97c39878a630b493757c02"
+    },
+    {
+      "source": "o2a-glasswareBlueGlass-drinkDN-pose",
+      "frames": 86,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14210161551791292545,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreathe",
+      "sha256": "fe4ffb0d5dba53fbd8b7308aeb6fa20b12f52a13ed79f80ed43c77606689a9a1"
+    },
+    {
+      "source": "a2o-restaurantMenu-putawayReversed-bar",
+      "duration_ms": 666,
+      "frames": 21,
+      "deferred_ik": [],
+      "max_foot_error_m": 4.041272810440265e-16,
+      "max_hand_error_m": 0.028556814977128486,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7245370356581818636,
+      "file": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "name": "a_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "sha256": "62df9e00a86b2a8cf986353bf1227f62b398da44b4745b5f1923d1371018b38a"
+    },
+    {
+      "source": "a2o-glasswareBlueGlass-drinkDN-breathe-bar",
+      "duration_ms": 2833,
+      "frames": 86,
+      "deferred_ik": [],
+      "max_foot_error_m": 2.8177377798042847e-16,
+      "max_hand_error_m": 0.0220699547378638,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 6943041013005750872,
+      "file": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "name": "a_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "sha256": "60ca13441d35a91a0f99ab6b920479da2608632b4ca900e742afbc6788812457"
+    },
+    {
+      "source": "o2a-glasswareBlueGlass-drinkDN-pose",
+      "frames": 86,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2731681054051215316,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar",
+      "sha256": "e308b9ff212a873a830948230e9331d8f46b582fd942f92b704f7a0d2072cea9"
+    },
+    {
+      "source": "o2a-glasswareBlueGlass-drinkDN-pose",
+      "frames": 86,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12027110684943919060,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheBar",
+      "sha256": "ebd6909431f21a157293f743b804ba65c3331ea91645d8a04bc59dce71644af0"
+    },
+    {
+      "source": "c2o-restaurantMenu-putawayReversed",
+      "duration_ms": 666,
+      "frames": 21,
+      "deferred_ik": [],
+      "max_foot_error_m": 4.1725779438208954e-16,
+      "max_hand_error_m": 2.0955000055363631e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14665705217689373514,
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_x.clip",
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_x",
+      "sha256": "85915e583dc6d477260bd2e1bf0fc74ccfdf382dd402cdaee6fa035ef42879a4"
+    },
+    {
+      "source": "c2o-glasswareBlueGlass-drinkDN-breathe",
+      "duration_ms": 1300,
+      "frames": 40,
+      "deferred_ik": [],
+      "max_foot_error_m": 3.3335590258932494e-16,
+      "max_hand_error_m": 2.7894008272968645e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16537012200799703262,
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x.clip",
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_x",
+      "sha256": "f978b4f64537fc4d2a0d33ced09babc8ccfbe8989f1574b3fe7225a23f4fb378"
+    },
+    {
+      "source": "o2c-glasswareBlueGlass-drinkDN-pose",
+      "frames": 40,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11929915903541021097,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild",
+      "sha256": "f7293fd23602595e0878d232b37558e305cd6df00c53422a5578bb0b0bd03625"
+    },
+    {
+      "source": "o2c-glasswareBlueGlass-drinkDN-pose",
+      "frames": 40,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2778601460724173225,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChild",
+      "sha256": "b22a4284a26357d5bb9fb120dc17878dd4a0cd8e2f0f36830eab093a6fbe2929"
+    },
+    {
+      "source": "c2o-restaurantMenu-putawayReversed-bar",
+      "duration_ms": 666,
+      "frames": 21,
+      "deferred_ik": [],
+      "max_foot_error_m": 4.585973723508303e-16,
+      "max_hand_error_m": 2.7894008272968645e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16684915175550378252,
+      "file": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x.clip",
+      "name": "c_elanvrOFB_restaurantMenu_putawayReversed_bar_x",
+      "sha256": "a77a5185ecdd7e06402b3989545777e369ee5572b260b77dca189914651d1fd7"
+    },
+    {
+      "source": "c2o-glasswareBlueGlass-drinkDN-breathe-bar",
+      "duration_ms": 1300,
+      "frames": 40,
+      "deferred_ik": [],
+      "max_foot_error_m": 3.331222422768353e-16,
+      "max_hand_error_m": 3.6002095113654283e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 16382585831974310488,
+      "file": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x.clip",
+      "name": "c_elanvrOFB_glasswareBlueGlass_drinkDN_breathe_bar_x",
+      "sha256": "55e876768989b04129459a10e5b5dcf0f8ab4509c148002f213ae6992424858e"
+    },
+    {
+      "source": "o2c-glasswareBlueGlass-drinkDN-pose",
+      "frames": 40,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10108651241888277100,
+      "file": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar.clip",
+      "name": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar",
+      "sha256": "72506653b203ba4f36e9d17cc0aa25154107294dfbbacd43cf1df537ef437383"
+    },
+    {
+      "source": "o2c-glasswareBlueGlass-drinkDN-pose",
+      "frames": 40,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "c2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1101451987147285100,
+      "file": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar.clip",
+      "name": "a2o_elanvrOFB_glasswareBlueGlass_drinkDN_pose_accessoryWaterBreatheChildBar",
+      "sha256": "7aef8f2ee536ae2f5a71852feefa19d7bd13f3db69685fced05580020d89dd0f"
+    },
+    {
+      "source": "a2o-stove-simmer-start",
+      "duration_ms": 1308,
+      "frames": 41,
+      "deferred_ik": [],
+      "max_foot_error_m": 5.458400520268785e-16,
+      "max_hand_error_m": 4.577566798522237e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 171,
+          "text": "event=101\ncomment=show LargePot in Rhand\nsnapObjectRoot=utensilLargepot:__utensilLargePot__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o2a-utensilLargePot-carry\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 140,
+          "text": "event=112\ncomment=hide LargePot on Stove\nsnapObjectRoot=onStove_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 144,
+          "text": "event=121\ncomment=remove LargePot from Lhand\nsnapObjectRoot=serving_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 145,
+          "text": "event=131\ncomment=remove WoodenSpoon from Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 141,
+          "text": "event=141\ncomment=hide SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 0,
+          "type": 1005,
+          "length": 123,
+          "text": "event=151\ncomment=hide plate in Rhand\nsnapObjectRoot=plateServing:__plateServing__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 466,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 666,
+          "type": 1014,
+          "length": 69,
+          "text": "sound_name=stove_fry_pan_put\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 725,
+          "type": 1005,
+          "length": 134,
+          "text": "event=102\ncomment=remove LargePot in Rhand\nsnapObjectRoot=utensilLargepot:__utensilLargePot__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 725,
+          "type": 1005,
+          "length": 207,
+          "text": "event=111\ncomment=show LargePot on Stove\nsnapObjectRoot=onStove_utensilLargepot:__utensilLargePot__\nsnapTargetSlot=templateRange:__slot_stove_1__\nsnapObjectPose=o2a-stove-simmer-onStove-utensilLargePot-pose\n"
+        },
+        {
+          "time_ms": 808,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 1158,
+          "type": 1005,
+          "length": 201,
+          "text": "event=132\ncomment=show WoodenSpoon in Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=auSkel:__R_Hand_grip__\nsnapObjectPose=o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7471245604198527336,
+      "file": "a_elanvrOFB_stove_simmer_start_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_start_x",
+      "sha256": "101498a509534dcb82972185c853bc366114a7c069316c3d1b232457f64e4d09"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 436972819993683735,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart",
+      "sha256": "e82959caa16c9ace4b630fe3999dcc91e1c411e23bd2715ef3bb549887b4713a"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9588287262810531607,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerStart",
+      "sha256": "0114d1020f683ba69ff6238de98a710a3075706586abdddd40f71e8f355c647d"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1873018115665906890,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart",
+      "sha256": "e65f6a71801f2556978b7de64efa71d8b0ec8ca64037350c16a3009898a214c9"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 11168447746558610634,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerStart",
+      "sha256": "d4f8faf82b04591d5f353872ce29fde27c0718c097f039c4ec1fb58622c62929"
+    },
+    {
+      "source": "o2a-utensilLargePot-carry",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8623795472333377546,
+      "file": "a2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart.clip",
+      "name": "a2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart",
+      "sha256": "0755051b2fe30525b6b93392fb20babaab3d38f74e65e8092e7802f71dbdd0b6"
+    },
+    {
+      "source": "o2a-utensilLargePot-carry",
+      "frames": 41,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 17630994727074369546,
+      "file": "c2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart.clip",
+      "name": "c2o_elanvrOFB_utensilLargePot_carry_potHandSimmerStart",
+      "sha256": "c39c21c058f75c18fe9baea720143f4b1eae5724f0cfea9884a8f23f373f50e4"
+    },
+    {
+      "source": "a2o-stove-simmer-loopSeason",
+      "duration_ms": 2175,
+      "frames": 67,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.027150473277823e-16,
+      "max_hand_error_m": 4.236704743275018e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [
+        {
+          "time_ms": 267,
+          "type": 1005,
+          "length": 201,
+          "text": "event=142\ncomment=show SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=auSkel:__L_Hand_grip__\nsnapObjectPose=o2a-stove-simmer-utensilSpiceshaker-Lhand-pose\n"
+        },
+        {
+          "time_ms": 759,
+          "type": 1014,
+          "length": 71,
+          "text": "sound_name=stove_simmer_season\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 1917,
+          "type": 1005,
+          "length": 141,
+          "text": "event=141\ncomment=hide SpiceShaker in Lhand\nsnapObjectRoot=utensilSpiceShaker:__utensilSpiceShaker__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3241599439570331099,
+      "file": "a_elanvrOFB_stove_simmer_loopSeason_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopSeason_x",
+      "sha256": "1978558cfb2908d2b6ed2e08a742c7c1f1186dfb46e37f53e96a72a0158bce5a"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880612,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1",
+      "sha256": "84504e31b0ad5e3b3dbc32b946e5e2e73963d9f3800626a07cb57147d74a1480"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872612,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop1",
+      "sha256": "537d9cb1d64860c1e344165bb42f7ed17be04f0e0becec1dbfa9a20bcd800622"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4705292025820826885,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1",
+      "sha256": "c002801e51cd748b75ae1d73c348ae311987585f15995b8fa3990717c5305b2e"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14000721656713530629,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop1",
+      "sha256": "4a0b477bfa5eb9180cf35d9a99986efd59cac9ea93815c82b7e303931af5f6e2"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilSpiceshaker-Lhand-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 3349572663171988143,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason",
+      "sha256": "f4d6dad8cc9be79277488b4b959e01f5b09b7060d955d311d5836c628512396a"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilSpiceshaker-Lhand-pose",
+      "frames": 67,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 12500887105988836015,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilSpiceshaker_Lhand_pose_shakerSimmerSeason",
+      "sha256": "1d7e291b59bc48ba09b7fa6e8043a0fcbb0268e7db39357c4e7982f62c94e0e7"
+    },
+    {
+      "source": "a2o-stove-simmer-loopStir",
+      "duration_ms": 3192,
+      "frames": 97,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.856593073184515e-16,
+      "max_hand_error_m": 4.855242786854203e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [
+        {
+          "time_ms": 433,
+          "type": 1014,
+          "length": 69,
+          "text": "sound_name=stove_simmer_stir\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 7283375862333120664,
+      "file": "a_elanvrOFB_stove_simmer_loopStir_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopStir_x",
+      "sha256": "f612fbccbfdca86bf037fc11d9d239f5575b94e9fe507f042ae7c5c5c1e3848e"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 97,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880615,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2",
+      "sha256": "ae342820da382a0b6a0eb47cad5a9cc56090e219eb005f7850eae8349cb1c03a"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 97,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872615,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop2",
+      "sha256": "0b5ce96a107519722ef57311a23cc2f599ad0ec16fb7db4064d75bd1077a7cec"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 97,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4705292025820826886,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2",
+      "sha256": "5c5ec1e98b2d9078ac8554b92fabbe37521553c1e5bbe80693743c351153c718"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 97,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14000721656713530630,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerLoop2",
+      "sha256": "f25777a4fdd9cecfe87f7203dc433cb85524aab737542603d1ce5c5f983daa8a"
+    },
+    {
+      "source": "a2o-stove-simmer-loopTaste",
+      "duration_ms": 6233,
+      "frames": 188,
+      "deferred_ik": [],
+      "max_foot_error_m": 7.023038222575547e-16,
+      "max_hand_error_m": 4.577566798522237e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [
+        {
+          "time_ms": 0,
+          "type": 1014,
+          "length": 75,
+          "text": "sound_name=vox_stove_simmer_tasteA\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 667,
+          "type": 1014,
+          "length": 70,
+          "text": "sound_name=stove_simmer_taste\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 8402003623527560751,
+      "file": "a_elanvrOFB_stove_simmer_loopTaste_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_loopTaste_x",
+      "sha256": "d1b5ea33b9816a5c03ab5242bc062ec96cf97bc9d2181fa46b9f19c781841703"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 188,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 1105543214580880614,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3",
+      "sha256": "38b2eff55d76be5ace5b1200c776a4072ef290cb27f8da13b3daf1b0eb311d6f"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 188,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 10112742469321872614,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerLoop3",
+      "sha256": "fef6a8417060095137d31f10b44a6b573129a3c5a61a3430d12cf259144aa8d1"
+    },
+    {
+      "source": "o2a-stove-simmer-loopTaste-WoodenSpoon-anim",
+      "frames": 188,
+      "duration_ms": 6233,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 4856126751040397067,
+      "file": "a2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3",
+      "sha256": "d32c8931af6a1ddd5f243ca3a50c39f62ca59d86732533264617b913ea465494"
+    },
+    {
+      "source": "o2a-stove-simmer-loopTaste-WoodenSpoon-anim",
+      "frames": 188,
+      "duration_ms": 6233,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 13863326005781389067,
+      "file": "c2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_loopTaste_WoodenSpoon_anim_spoonSimmerLoop3",
+      "sha256": "8524fd5431958177770a01c450e907c91942df0963cdf49eb0e85dab4ea6ee80"
+    },
+    {
+      "source": "a2o-stove-simmer-stop",
+      "duration_ms": 1158,
+      "frames": 36,
+      "deferred_ik": [],
+      "max_foot_error_m": 6.871957671317179e-16,
+      "max_hand_error_m": 4.996003610813204e-16,
+      "hand_goal_reference": "original_contact",
+      "hand_goals_retargeted": true,
+      "conversion_fingerprint": "fceb195f2b5181d549385467e0bbe15983e74c72bd4bbec5afd9ad240f0ac73c",
+      "original_events": [
+        {
+          "time_ms": 408,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        },
+        {
+          "time_ms": 583,
+          "type": 1005,
+          "length": 145,
+          "text": "event=131\ncomment=remove WoodenSpoon from Rhand\nsnapObjectRoot=utensilWoodenSpoon:__utensilWoodenSpoon__\nsnapTargetSlot=Oblivion\nsnapObjectPose=\n"
+        },
+        {
+          "time_ms": 750,
+          "type": 1014,
+          "length": 64,
+          "text": "sound_name=foot_shuffle\nsound_source=center_of_object\nbone_tag=\n"
+        }
+      ],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 2439480927274776326,
+      "file": "a_elanvrOFB_stove_simmer_stop_x.clip",
+      "name": "a_elanvrOFB_stove_simmer_stop_x",
+      "sha256": "aed90241cbf3affe43e2b7943c4fb8930e167b049439b7d1172f2c00e4209d93"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 36,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 5469573964045614180,
+      "file": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd",
+      "sha256": "72c4fd8cea6d7016535faf61500a1d9b2bab3263736efd4b18ae3af302559903"
+    },
+    {
+      "source": "o2a-stove-simmer-onStove-utensilLargePot-pose",
+      "frames": 36,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 14476773218786606180,
+      "file": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_onStove_utensilLargePot_pose_potStoveSimmerEnd",
+      "sha256": "9bcd84bf74d9549826c7f6fba09be6f938a20dceb202edb7b10fb323235f0202"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 36,
+      "duration_ms": 0,
+      "original_events": [],
+      "type": 1797309683,
+      "group": 0,
+      "instance": 9066547838653718697,
+      "file": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd.clip",
+      "name": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd",
+      "sha256": "03bb988d88315568652790ffe0ba117babbd0e513a0639c440befdaef4c3075d"
+    },
+    {
+      "source": "o2a-stove-simmer-utensilWoodenSpoon-Rhand-pose",
+      "frames": 36,
+      "duration_ms": 0,
+      "original_events": [],
+      "age_namespace_alias_of": "a2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd",
+      "type": 1797309683,
+      "group": 0,
+      "instance": 18361977469546422441,
+      "file": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd.clip",
+      "name": "c2o_elanvrOFB_stove_simmer_utensilWoodenSpoon_Rhand_pose_spoonSimmerEnd",
+      "sha256": "43dffeacc23c9a50948973077f893d629fa279422fc133d0c58407db8b3f8221"
+    }
+  ],
+  "objects": [
+    {
+      "label": "RestaurantPot",
+      "model": 17451561302601171851,
+      "texture": 10885408275009654533,
+      "axes_rotation": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "bones": [
+        "b__ROOT__",
+        "offsetBone",
+        "transformBone",
+        "_slot_0",
+        "OFB_attachment",
+        "utensillargepot",
+        "slot_utensillargepot_cooking_steam_fx",
+        "root_trans",
+        "root_rot",
+        "food_trans",
+        "food_rot",
+        "slot_food_0"
+      ],
+      "bone_policy": {
+        "flags": 35,
+        "opposite": "own index",
+        "reference": "native non-mirrored TS3 object bones"
+      },
+      "palette": [
+        {
+          "name": "utensillargepot",
+          "hash": 2808478215,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "root_trans",
+          "hash": 1552940978,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.13860782980918895,
+            -0.25577011704444885
+          ]
+        },
+        {
+          "name": "root_rot",
+          "hash": 4169709139,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.13860782980918895,
+            -0.25577011704444885
+          ]
+        },
+        {
+          "name": "food_trans",
+          "hash": 4119248710,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "food_rot",
+          "hash": 92828791,
+          "inverse": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\restaurant_parity_0363\\assets\\E519C933_1C0532FA_6DA0423DFF317549.bin",
+      "source_cres_sha256": "51c6e8dfb0fad271925936abc1f79193f937fef1cbcaf63b9a604990db0a3326",
+      "source_gmdc_sha256": "cba0cfb9be8f599736ff2ea6f103b99a072ee42dd3635c350b0e325ba87e96a7",
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 17451561302601171851,
+          "file": "RestaurantPot.rig",
+          "sha256": "c568deb56764345d5ad4f1b0fd58d6a5170fcecb171acea86dc9dc134f6e094f"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10885408275009654533,
+          "file": "RestaurantPot.dds",
+          "sha256": "1b2a4b55554a1d0d4ecbf5d7b54998dbd1edeabc686d41dc87854885827e069e"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 17451561302601171851,
+          "file": "RestaurantPot.vpxy",
+          "sha256": "b2b7cf9c206f4b6e0937e3ee3104ae99f0af8a0074b2e5a68cfc5c447022910a"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 17451561302601171851,
+          "file": "RestaurantPot.modl",
+          "sha256": "bfb80c682b5a7bac9dda963da7bb7ed7abad44506dc6a5871d72cd0e67a541d8"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 17451561302601171851,
+          "file": "RestaurantPot.mlod",
+          "sha256": "563924c386998bcdd91341c1b67577bb83ab18dbab0c73ddaeb154cf26c1fc89"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 15180709135399671453,
+          "file": "RestaurantPot.objd",
+          "sha256": "5791ed2ef9f7fdac1f99a4223ec5bf2b9fc85dcdf96748a5bb622428ca06ae87"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 15180709135399671442,
+          "file": "RestaurantPot.objk",
+          "sha256": "b7ee79c4904371a9dfef8dbe4f440e92d8bb423d8453d804c0c4ee8a7e588d20"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 6057548808190027801,
+          "file": "RestaurantPot.rslt",
+          "sha256": "3c44bfe0bf95a4f77ff18bcade8c7498e9fc861883e89238c227532f44e549f0"
+        }
+      ],
+      "name": "ElanvrOFBPropRestaurantPot",
+      "keys": {
+        "OBJD": 15180709135399671453,
+        "OBJK": 15180709135399671442
+      }
+    }
+  ],
+  "in_game_tested": false,
+  "source_policy": "Additive. Original TS2 ANIM/CRES/GMDC/TXMT. Reversed pullout reproduces the TS2 Animate Sim backward flag. Accepted 0.36.2 CLIPs referenced, never rewritten."
+}

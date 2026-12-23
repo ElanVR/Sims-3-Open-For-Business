@@ -1,0 +1,766 @@
+{
+  "source": "=(none)",
+  "line": 0,
+  "upvalues": 0,
+  "args": 0,
+  "vararg": 0,
+  "stack": 15,
+  "lines": [],
+  "locals": [],
+  "upnames": [],
+  "constants": [
+    "CachedPerson",
+    "new",
+    "GetPrimitiveParameter",
+    0.0,
+    "getMotive",
+    "MotiveIndex",
+    "Shopping",
+    1.0,
+    "GenericDataTable",
+    "gObjectDataTableID",
+    "Sales Info",
+    "GetProperty",
+    "SalesTable",
+    "For-Sale Price",
+    "Object Value",
+    null,
+    100.0,
+    "pairs",
+    "Shop2Tuning",
+    "ProfitPercentages",
+    2.0,
+    "ShoppingMotiveTuningOnPurchase",
+    "ShoppingMotiveTuningOnDecision",
+    "setMotive"
+  ],
+  "prototypes": [],
+  "instructions": [
+    {
+      "pc": 0,
+      "op": "GETGLOBAL",
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "Bx": 0,
+      "sBx": -131071,
+      "constant": "CachedPerson"
+    },
+    {
+      "pc": 1,
+      "op": "GETTABLE",
+      "A": 0,
+      "B": 0,
+      "C": 251,
+      "Bx": 251,
+      "sBx": -130820
+    },
+    {
+      "pc": 2,
+      "op": "GETGLOBAL",
+      "A": 1,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 3,
+      "op": "LOADK",
+      "A": 2,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": 0.0
+    },
+    {
+      "pc": 4,
+      "op": "CALL",
+      "A": 1,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 5,
+      "op": "CALL",
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069
+    },
+    {
+      "pc": 6,
+      "op": "SELF",
+      "A": 1,
+      "B": 0,
+      "C": 254,
+      "Bx": 254,
+      "sBx": -130817
+    },
+    {
+      "pc": 7,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 8,
+      "op": "GETTABLE",
+      "A": 3,
+      "B": 3,
+      "C": 256,
+      "Bx": 1792,
+      "sBx": -129279
+    },
+    {
+      "pc": 9,
+      "op": "CALL",
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 10,
+      "op": "GETGLOBAL",
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 11,
+      "op": "LOADK",
+      "A": 3,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": 1.0
+    },
+    {
+      "pc": 12,
+      "op": "CALL",
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 13,
+      "op": "GETGLOBAL",
+      "A": 3,
+      "B": 0,
+      "C": 8,
+      "Bx": 8,
+      "sBx": -131063,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 14,
+      "op": "GETTABLE",
+      "A": 3,
+      "B": 3,
+      "C": 251,
+      "Bx": 1787,
+      "sBx": -129284
+    },
+    {
+      "pc": 15,
+      "op": "MOVE",
+      "A": 4,
+      "B": 2,
+      "C": 0,
+      "Bx": 1024,
+      "sBx": -130047
+    },
+    {
+      "pc": 16,
+      "op": "GETGLOBAL",
+      "A": 5,
+      "B": 0,
+      "C": 9,
+      "Bx": 9,
+      "sBx": -131062,
+      "constant": "gObjectDataTableID"
+    },
+    {
+      "pc": 17,
+      "op": "GETTABLE",
+      "A": 5,
+      "B": 5,
+      "C": 260,
+      "Bx": 2820,
+      "sBx": -128251
+    },
+    {
+      "pc": 18,
+      "op": "LOADK",
+      "A": 6,
+      "B": 0,
+      "C": 10,
+      "Bx": 10,
+      "sBx": -131061,
+      "constant": "Sales Info"
+    },
+    {
+      "pc": 19,
+      "op": "CALL",
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "Bx": 2050,
+      "sBx": -129021
+    },
+    {
+      "pc": 20,
+      "op": "SELF",
+      "A": 4,
+      "B": 3,
+      "C": 261,
+      "Bx": 1797,
+      "sBx": -129274
+    },
+    {
+      "pc": 21,
+      "op": "GETGLOBAL",
+      "A": 6,
+      "B": 0,
+      "C": 8,
+      "Bx": 8,
+      "sBx": -131063,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 22,
+      "op": "GETTABLE",
+      "A": 6,
+      "B": 6,
+      "C": 262,
+      "Bx": 3334,
+      "sBx": -127737
+    },
+    {
+      "pc": 23,
+      "op": "GETTABLE",
+      "A": 6,
+      "B": 6,
+      "C": 263,
+      "Bx": 3335,
+      "sBx": -127736
+    },
+    {
+      "pc": 24,
+      "op": "CALL",
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 25,
+      "op": "SELF",
+      "A": 5,
+      "B": 3,
+      "C": 261,
+      "Bx": 1797,
+      "sBx": -129274
+    },
+    {
+      "pc": 26,
+      "op": "GETGLOBAL",
+      "A": 7,
+      "B": 0,
+      "C": 8,
+      "Bx": 8,
+      "sBx": -131063,
+      "constant": "GenericDataTable"
+    },
+    {
+      "pc": 27,
+      "op": "GETTABLE",
+      "A": 7,
+      "B": 7,
+      "C": 262,
+      "Bx": 3846,
+      "sBx": -127225
+    },
+    {
+      "pc": 28,
+      "op": "GETTABLE",
+      "A": 7,
+      "B": 7,
+      "C": 264,
+      "Bx": 3848,
+      "sBx": -127223
+    },
+    {
+      "pc": 29,
+      "op": "CALL",
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "Bx": 1538,
+      "sBx": -129533
+    },
+    {
+      "pc": 30,
+      "op": "EQ",
+      "A": 0,
+      "B": 4,
+      "C": 265,
+      "Bx": 2313,
+      "sBx": -128758
+    },
+    {
+      "pc": 31,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 33
+    },
+    {
+      "pc": 32,
+      "op": "LOADK",
+      "A": 4,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": 0.0
+    },
+    {
+      "pc": 33,
+      "op": "EQ",
+      "A": 0,
+      "B": 5,
+      "C": 265,
+      "Bx": 2825,
+      "sBx": -128246
+    },
+    {
+      "pc": 34,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 36
+    },
+    {
+      "pc": 35,
+      "op": "LOADK",
+      "A": 5,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": 0.0
+    },
+    {
+      "pc": 36,
+      "op": "DIV",
+      "A": 6,
+      "B": 4,
+      "C": 5,
+      "Bx": 2053,
+      "sBx": -129018
+    },
+    {
+      "pc": 37,
+      "op": "SUB",
+      "A": 6,
+      "B": 6,
+      "C": 257,
+      "Bx": 3329,
+      "sBx": -127742
+    },
+    {
+      "pc": 38,
+      "op": "MUL",
+      "A": 6,
+      "B": 6,
+      "C": 266,
+      "Bx": 3338,
+      "sBx": -127733
+    },
+    {
+      "pc": 39,
+      "op": "LOADK",
+      "A": 7,
+      "B": 0,
+      "C": 3,
+      "Bx": 3,
+      "sBx": -131068,
+      "constant": 0.0
+    },
+    {
+      "pc": 40,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 17,
+      "Bx": 17,
+      "sBx": -131054,
+      "constant": "pairs"
+    },
+    {
+      "pc": 41,
+      "op": "GETGLOBAL",
+      "A": 9,
+      "B": 0,
+      "C": 18,
+      "Bx": 18,
+      "sBx": -131053,
+      "constant": "Shop2Tuning"
+    },
+    {
+      "pc": 42,
+      "op": "GETTABLE",
+      "A": 9,
+      "B": 9,
+      "C": 269,
+      "Bx": 4877,
+      "sBx": -126194
+    },
+    {
+      "pc": 43,
+      "op": "CALL",
+      "A": 8,
+      "B": 2,
+      "C": 5,
+      "Bx": 1029,
+      "sBx": -130042
+    },
+    {
+      "pc": 44,
+      "op": "TFORPREP",
+      "A": 8,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 49
+    },
+    {
+      "pc": 45,
+      "op": "LT",
+      "A": 0,
+      "B": 6,
+      "C": 11,
+      "Bx": 3083,
+      "sBx": -127988
+    },
+    {
+      "pc": 46,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 49
+    },
+    {
+      "pc": 47,
+      "op": "SUB",
+      "A": 7,
+      "B": 10,
+      "C": 257,
+      "Bx": 5377,
+      "sBx": -125694
+    },
+    {
+      "pc": 48,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 1,
+      "Bx": 131073,
+      "sBx": 2,
+      "jump": 51
+    },
+    {
+      "pc": 49,
+      "op": "TFORLOOP",
+      "A": 8,
+      "B": 0,
+      "C": 1,
+      "Bx": 1,
+      "sBx": -131070
+    },
+    {
+      "pc": 50,
+      "op": "JMP",
+      "A": 0,
+      "B": 255,
+      "C": 505,
+      "Bx": 131065,
+      "sBx": -6,
+      "jump": 45
+    },
+    {
+      "pc": 51,
+      "op": "EQ",
+      "A": 0,
+      "B": 7,
+      "C": 253,
+      "Bx": 3837,
+      "sBx": -127234
+    },
+    {
+      "pc": 52,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 54
+    },
+    {
+      "pc": 53,
+      "op": "LOADK",
+      "A": 7,
+      "B": 0,
+      "C": 7,
+      "Bx": 7,
+      "sBx": -131064,
+      "constant": 1.0
+    },
+    {
+      "pc": 54,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 2,
+      "Bx": 2,
+      "sBx": -131069,
+      "constant": "GetPrimitiveParameter"
+    },
+    {
+      "pc": 55,
+      "op": "LOADK",
+      "A": 9,
+      "B": 0,
+      "C": 20,
+      "Bx": 20,
+      "sBx": -131051,
+      "constant": 2.0
+    },
+    {
+      "pc": 56,
+      "op": "CALL",
+      "A": 8,
+      "B": 2,
+      "C": 2,
+      "Bx": 1026,
+      "sBx": -130045
+    },
+    {
+      "pc": 57,
+      "op": "EQ",
+      "A": 0,
+      "B": 8,
+      "C": 253,
+      "Bx": 4349,
+      "sBx": -126722
+    },
+    {
+      "pc": 58,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 4,
+      "Bx": 131076,
+      "sBx": 5,
+      "jump": 64
+    },
+    {
+      "pc": 59,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 18,
+      "Bx": 18,
+      "sBx": -131053,
+      "constant": "Shop2Tuning"
+    },
+    {
+      "pc": 60,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 8,
+      "C": 271,
+      "Bx": 4367,
+      "sBx": -126704
+    },
+    {
+      "pc": 61,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 8,
+      "C": 7,
+      "Bx": 4103,
+      "sBx": -126968
+    },
+    {
+      "pc": 62,
+      "op": "ADD",
+      "A": 1,
+      "B": 1,
+      "C": 8,
+      "Bx": 520,
+      "sBx": -130551
+    },
+    {
+      "pc": 63,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 3,
+      "Bx": 131075,
+      "sBx": 4,
+      "jump": 68
+    },
+    {
+      "pc": 64,
+      "op": "GETGLOBAL",
+      "A": 8,
+      "B": 0,
+      "C": 18,
+      "Bx": 18,
+      "sBx": -131053,
+      "constant": "Shop2Tuning"
+    },
+    {
+      "pc": 65,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 8,
+      "C": 272,
+      "Bx": 4368,
+      "sBx": -126703
+    },
+    {
+      "pc": 66,
+      "op": "GETTABLE",
+      "A": 8,
+      "B": 8,
+      "C": 7,
+      "Bx": 4103,
+      "sBx": -126968
+    },
+    {
+      "pc": 67,
+      "op": "ADD",
+      "A": 1,
+      "B": 1,
+      "C": 8,
+      "Bx": 520,
+      "sBx": -130551
+    },
+    {
+      "pc": 68,
+      "op": "LE",
+      "A": 0,
+      "B": 266,
+      "C": 1,
+      "Bx": 136193,
+      "sBx": 5122
+    },
+    {
+      "pc": 69,
+      "op": "JMP",
+      "A": 0,
+      "B": 256,
+      "C": 0,
+      "Bx": 131072,
+      "sBx": 1,
+      "jump": 71
+    },
+    {
+      "pc": 70,
+      "op": "LOADK",
+      "A": 1,
+      "B": 0,
+      "C": 16,
+      "Bx": 16,
+      "sBx": -131055,
+      "constant": 100.0
+    },
+    {
+      "pc": 71,
+      "op": "SELF",
+      "A": 8,
+      "B": 0,
+      "C": 273,
+      "Bx": 273,
+      "sBx": -130798
+    },
+    {
+      "pc": 72,
+      "op": "GETGLOBAL",
+      "A": 10,
+      "B": 0,
+      "C": 5,
+      "Bx": 5,
+      "sBx": -131066,
+      "constant": "MotiveIndex"
+    },
+    {
+      "pc": 73,
+      "op": "GETTABLE",
+      "A": 10,
+      "B": 10,
+      "C": 256,
+      "Bx": 5376,
+      "sBx": -125695
+    },
+    {
+      "pc": 74,
+      "op": "MOVE",
+      "A": 11,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    },
+    {
+      "pc": 75,
+      "op": "CALL",
+      "A": 8,
+      "B": 4,
+      "C": 1,
+      "Bx": 2049,
+      "sBx": -129022
+    },
+    {
+      "pc": 76,
+      "op": "RETURN",
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "Bx": 512,
+      "sBx": -130559
+    }
+  ]
+}

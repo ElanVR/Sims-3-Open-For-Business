@@ -1,0 +1,70 @@
+{
+  "version": "0.23.0",
+  "scripts": [
+    "scripts/CustomerLoyaltyHeadlines.cs"
+  ],
+  "resources": [
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 6519535396823873757,
+      "file": "ui/customerloyaltysingleplus.png",
+      "sha256": "6f1d49fc49ada13bbb1b10eababb7c6b5ce6181a0db537b30c3bd35cdb240b25",
+      "size": [
+        256,
+        256
+      ],
+      "rgba_sha256": "17db15153adc188ac59a0a97318091ec16e6bfb38d666ec7dc8e16f7175787c6",
+      "label": "customerloyaltysingleplus"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 8262985290259783182,
+      "file": "ui/customerloyaltydoubleplus.png",
+      "sha256": "73a52a2856346edc60a6266d0a44874058b4ad5ff14ec0f5f592c105a55081b4",
+      "size": [
+        256,
+        256
+      ],
+      "rgba_sha256": "574b139d6b9891b53a9a2766d8acb503d0f717cc5747b7d62831188a249d22cf",
+      "label": "customerloyaltydoubleplus"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 17491740167265142851,
+      "file": "ui/customerloyaltysingleminus.png",
+      "sha256": "38c79f6c7a17f587f8bfa53e02921848d2a894531cf5023a23f778c66db947bc",
+      "size": [
+        256,
+        256
+      ],
+      "rgba_sha256": "c5cea45a63ea396876f45cf4e313a9d2de72d6a5aba0c1f48580d6dba54997e7",
+      "label": "customerloyaltysingleminus"
+    },
+    {
+      "type": 796721156,
+      "group": 0,
+      "instance": 6530731394305693190,
+      "file": "ui/customerloyaltydoubleminus.png",
+      "sha256": "1b306675e3acb33c97c509cd594b044fefdfbc3dba1b01649c83dd8e37dc26fe",
+      "size": [
+        256,
+        256
+      ],
+      "rgba_sha256": "1cd684abf34139352bb96092fe979f3273c86533ca0ec9d67a3873a19dd3ed35",
+      "label": "customerloyaltydoubleminus"
+    },
+    {
+      "type": 39622070,
+      "group": 0,
+      "instance": 5054011959775771874,
+      "file": "ui/Elanvr.OpenForBusiness.LoyaltyHeadline.xml",
+      "label": "LoyaltyHeadline",
+      "sha256": "8eab7f15eb81df7a666cdc1cd4cfb39d921b5cae56e0bee0f98477036108710a"
+    }
+  ],
+  "original_source_manifest": "resources/generated/overlays/loyalty_headlines_0_23_0/manifest.json",
+  "documentation": "../../docs/FIDELIDAD_0_23_0.md"
+}

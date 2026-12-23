@@ -1,0 +1,27 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "8EAF13DE:00000000:933EE29B34354296",
+      "file": "assets/TicketScreenstate3.rig",
+      "sha256": "da05e431a2601c3a50b57a6276efc84a731a82d41e46dd1ad7405be3268aaa1b"
+    },
+    {
+      "tgi": "01661233:18000001:933EE29B34354296",
+      "file": "assets/TicketScreenstate3.modl",
+      "sha256": "141a41907a825e1995afd16d42acdad10377878dce88ffd8d2ff58aaa588048d"
+    },
+    {
+      "tgi": "01D10F34:18000000:933EE29B34354296",
+      "file": "assets/TicketScreenstate3.mlod",
+      "sha256": "b428cf9793b54fc012617e77d2e3133d9e56f28f45665637625adfb8e4c801ea"
+    },
+    {
+      "tgi": "736884F1:18000001:933EE29B34354296",
+      "file": "assets/TicketScreenstate3.vpxy",
+      "sha256": "a1e79be5ca9809ca1a9259f6c6e42f64fa11255dbbfbce264a41ef29ab054d28"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

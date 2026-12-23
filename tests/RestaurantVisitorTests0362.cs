@@ -1,0 +1,53 @@
+using System;using System.Collections.Generic;using Elanvr.OpenForBusiness;
+using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.Actors;using Sims3.SimIFace;
+class RestaurantVisitorTests0362{
+ static int checks;static RestaurantParty party;static RestaurantDiner guest,companion;static Sim waiter;static RestaurantNativeAction action;
+ static void Check(bool b,string s){checks++;if(!b)throw new Exception(s);}
+ static void Setup(bool visitor){
+  party=new RestaurantParty{VisitorFlow=visitor,PlayerParty=true,WaiterId=3,Stage=RestaurantStage.WaitingOrder,Business=new BusinessData()};
+  guest=new RestaurantDiner{SimId=1,Sim=new Sim(1)};companion=new RestaurantDiner{SimId=2,Sim=new Sim(2)};party.Diners.Add(guest);party.Diners.Add(companion);
+  waiter=new Sim(3);action=new RestaurantNativeAction{Actor=waiter,Target=new GameObject(),Data=new Data{Party=party,Task=RestaurantTask.TakeOrder}};waiter.CurrentInteraction=action;
+  RestaurantFlow.Owned=action;RestaurantFlow.Assigned=true;RestaurantOrderScene.Plays=0;RestaurantOrderScene.Result=true;RestaurantMenuDialog.Accept=true;RestaurantMenu.AutoResult=true;RestaurantCourses.Later=false;RestaurantDiagnostics.Events.Clear();
+ }
+ static bool Choose(RestaurantInteractions.Command c,ulong id){if(c==RestaurantInteractions.Command.DoneOrdering)return RestaurantInteractions.VisitorOrder(guest.Sim,waiter,party,c,id);uint guid=c==RestaurantInteractions.Command.Water||c==RestaurantInteractions.Command.WaterFor?1000u:42u;RestaurantInteractions.Command food=c==RestaurantInteractions.Command.OrderFor||c==RestaurantInteractions.Command.WaterFor?RestaurantInteractions.Command.OrderFor:c==RestaurantInteractions.Command.OrderGroup?RestaurantInteractions.Command.OrderGroup:RestaurantInteractions.Command.Order;return RestaurantInteractions.SelectVisitorRecipe(guest.Sim,waiter,party,food,id==0?1:id,guid);}
+ static void Main(){
+  Setup(true);Registry.Business=party.Business;Check(!RestaurantInteractions.CanVisitOrder(guest.Sim,waiter,party),"no food commands before native server lease");Check(!Choose(RestaurantInteractions.Command.Order,0),"request before server lease cannot write food");
+  waiter.OnWait=delegate{Check(party.OrderTaking,"server commits controller lease before choices");Check(Choose(RestaurantInteractions.Command.Order,0),"direct self recipe child accepted");Check(guest.FoodGuid==42&&companion.FoodGuid==0,"self choice does not invent companion order");Check(Choose(RestaurantInteractions.Command.OrderFor,2),"direct companion recipe accepted");};
+  Check(action.TestTakeOrder()&&RestaurantOrderScene.Plays==1,"all selected dishes play one native take-order scene");Check(!party.OrderTaking&&party.OrderSubmitted,"owner releases lease and keeps submitted acknowledgement");Check(!guest.Ordered&&!companion.Ordered,"native animation alone cannot commit controller cooking");
+  Setup(true);Registry.Business=party.Business;waiter.CurrentInteraction=null;RestaurantFlow.Owned=null;party.OrderTaking=true;Check(RestaurantInteractions.CanVisitOrder(guest.Sim,waiter,party),"menu uses stable controller flag, not current wrapper identity");Check(RestaurantInteractions.CanVisitOrder(guest.Sim,new Sim(4),party),"any assigned server in same business exposes active table menu");Check(!RestaurantInteractions.CanVisitOrder(guest.Sim,new Sim(5),party),"unassigned sim has no food menu");Check(!RestaurantInteractions.CanVisitOrder(guest.Sim,new GameObject(),party),"podium/table cannot masquerade as waiter");
+  var other=new Sim(4);other.LotCurrent=new object();Check(!RestaurantInteractions.CanVisitOrder(guest.Sim,other,party),"foreign lot worker is rejected");guest.Seated=false;Check(!Choose(RestaurantInteractions.Command.Order,0),"standing diner cannot choose food");guest.Seated=true;
+  party.Stage=RestaurantStage.Reception;Check(!Choose(RestaurantInteractions.Command.Order,0),"reception never opens food choices");party.Stage=RestaurantStage.WaitingOrder;party.OrderSubmitted=true;Check(!Choose(RestaurantInteractions.Command.Order,0),"submitted round cannot be overwritten");party.OrderSubmitted=false;Registry.Business=null;Check(!Choose(RestaurantInteractions.Command.Order,0),"moved business/worker cannot quote through stale menu");
+  Setup(true);Registry.Business=party.Business;waiter.OnWait=delegate{Check(Choose(RestaurantInteractions.Command.WaterFor,2)&&companion.FoodGuid==1000,"water child quotes companion at no charge");Check(Choose(RestaurantInteractions.Command.Order,0),"self food with companion water");};Check(action.TestTakeOrder(),"mixed water and food completes request");
+  Setup(true);Registry.Business=party.Business;waiter.OnWait=delegate{Choose(RestaurantInteractions.Command.Order,0);Check(Choose(RestaurantInteractions.Command.DoneOrdering,0),"done fills only unspecified group choices");};Check(action.TestTakeOrder()&&companion.FoodGuid==99,"completed table submits after remaining automatic selection");
+  Setup(true);Registry.Business=party.Business;Check(!action.TestTakeOrder()&&waiter.Waits==10&&party.Stage==RestaurantStage.WaitingBill&&!party.OrderTaking,"ten original waiting cycles expire to explicit-request state instead of infinite waiter hold");Check(guest.FoodGuid==0&&!guest.Ordered,"timeout neither invents food nor cooks");
+  Setup(true);Registry.Business=party.Business;waiter.OnWait=delegate{party.WaiterId=4;party.OrderTaking=true;action.Current=false;};Check(!action.TestTakeOrder()&&party.OrderTaking&&party.WaiterId==4,"old waiter finally cannot clear successor lease");
+  Setup(true);Registry.Business=party.Business;party.OrderTaking=true;Check(!RestaurantInteractions.SelectVisitorRecipe(guest.Sim,waiter,party,RestaurantInteractions.Command.Order,1,999),"missing recipe rejected after menu expansion");Check(!RestaurantInteractions.SelectVisitorRecipe(guest.Sim,waiter,party,RestaurantInteractions.Command.Bill,1,42),"only food command kinds can quote recipes");
+  Setup(false);Registry.Business=party.Business;Check(action.TestTakeOrder()&&waiter.Waits==0&&RestaurantOrderScene.Plays==1,"owner and NPC order-taking flow unchanged");
+  Console.WriteLine(checks+" direct recipe/lease/timeout assertions passed; production methods with native API boundaries simulated");
+ }
+}
+namespace Sims3.SimIFace{[Flags]public enum ExitReason{Default=1}public class StateMachineClient{} }
+namespace Sims3.Gameplay.Abstracts{public class GameObject{public bool HasBeenDestroyed;public object LotCurrent=Shared.Lot;public class Shared{public static object Lot=new object();}}}
+namespace Sims3.Gameplay.Actors{
+ public class Description{public ulong SimDescriptionId;}
+ public class Sim:GameObject{public Description SimDescription;public object CurrentInteraction;public bool IsSelectable=true;public int Waits;public Action OnWait;public Sim(ulong id){SimDescription=new Description{SimDescriptionId=id};}public bool IsHoldingAnything(){return false;}public bool RouteToObjectRadius(GameObject o,float f){return true;}public void LoopIdle(){}public bool WaitForExitReason(float f,ExitReason e){if(++Waits>25)throw new Exception("unbounded test wait");if(OnWait!=null)OnWait();return false;}}
+}
+namespace Elanvr.OpenForBusiness{
+ public enum RestaurantStage{WaitingHost,Seating,WaitingOrder,WaitingFood,ReadyToServe,Eating,WaitingBill,Paid,Leaving,Reception,ClearingCourse}
+ public enum RestaurantTask{TakeOrder,Host}
+ public enum StaffJob{Waiter}
+ public class BusinessData{public List<uint>RestaurantMenuGuids=new List<uint>{42,43};}public static class Registry{public static BusinessData Business;public static BusinessData At(object lot){return lot==GameObject.Shared.Lot?Business:null;}}
+ public class RestaurantParty{public bool VisitorFlow,PlayerParty,OrderTaking,OrderSubmitted,ReservationReleased,ReceptionFlow=true;public ulong WaiterId;public RestaurantStage Stage;public BusinessData Business;public List<RestaurantDiner>Diners=new List<RestaurantDiner>();}
+ public class RestaurantDiner{public ulong SimId;public Sim Sim;public uint FoodGuid;public bool Removed,SkipCurrentCourse,Ordered,MenuReviewed,AtPodium,Seated=true;}
+ public class Data{public RestaurantParty Party;public RestaurantTask Task;}
+ public static class RandomUtil{public static bool RandomChance(int n){return false;}}
+ public static class RestaurantFlow{public static object Owned;public static bool Assigned=true;public static bool IsLive(RestaurantParty p){return p!=null&&!p.ReservationReleased;}public static RestaurantDiner Member(RestaurantParty p,ulong id){if(p!=null)foreach(var d in p.Diners)if(d.SimId==id&&!d.Removed)return d;return null;}public static bool AssignedTo(BusinessData b,ulong id,StaffJob role){return Assigned&&(id==3||id==4);}public static bool OwnsAction(RestaurantParty p,object a){return a!=null&&a==Owned;}public static void ExpireVisitorOrderWindow(RestaurantParty p,Sim s){p.OrderTaking=false;p.Stage=RestaurantStage.WaitingBill;}}
+ public static class RestaurantNative{public static bool IsSeated(RestaurantDiner d){return d!=null&&d.Seated;}}
+ public static class RestaurantMenu{public class Entry{}public static Entry Find(uint guid){return guid==42||guid==43?new Entry():null;}public static bool AutoResult=true;public static bool Quote(RestaurantParty p,RestaurantDiner d,uint g){if(d.Ordered||d.Removed)return false;d.FoodGuid=g;return true;}public static bool QuoteWater(RestaurantParty p,RestaurantDiner d){return Quote(p,d,1000);}public static bool ChooseAutomatic(RestaurantParty p,RestaurantDiner d,int skill){return AutoResult&&Quote(p,d,99);}}
+ public static class RestaurantCourses{public static bool Later;public static bool CanOrder(RestaurantParty p){return Later;}public static bool Order(Sim a,RestaurantParty p,bool group,bool water){return true;}}
+ public static class RestaurantDiagnostics{public static List<string>Events=new List<string>();public static void Event(RestaurantParty p,string e,RestaurantDiner d){Events.Add(e);}}
+ public class RestaurantOrderScene:IDisposable{public static int Plays;public static bool Result=true;public RestaurantOrderScene(Sim a,bool up){}public void Initialize(){}public bool Play(){Plays++;return Result;}public void Dispose(){}}
+ public partial class RestaurantNativeAction{public Sim Actor;public GameObject Target;public Data Data;public bool Current=true;public bool TestTakeOrder(){return TakeOrder();}void StandardEntry(bool b){}void BeginCommodityUpdates(){}void EndCommodityUpdates(bool b){}void StandardExit(bool a,bool b){}}
+ public partial class RestaurantInteractions{}
+ public partial class RestaurantMenuDialog{public static bool Accept=true;public static bool Choose(Sim a,RestaurantParty p,RestaurantDiner d,bool group){return ApplySelection(p,d,group,Accept,new List<uint>{42});}}
+}

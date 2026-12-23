@@ -1,0 +1,96 @@
+{
+  "source": "Installed primary TS3 managed assemblies, ILSpy CSharp3",
+  "items": [
+    {
+      "type": "Sims3.SimIFace.PersistStatic",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\SimIFace.dll",
+      "assembly_sha256": "6ddedb668e1b6da037e346cd5cf6f500f37407dca633b428e7ec410daa00fcb2",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.SimIFace.PersistStatic.cs",
+      "decompiled_sha256": "a15853823d9999379e0a65804c989dcea9bfa787b5b963deef6900886a81ced5"
+    },
+    {
+      "type": "Sims3.SimIFace.PersistStaticFormatter",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\SimIFace.dll",
+      "assembly_sha256": "6ddedb668e1b6da037e346cd5cf6f500f37407dca633b428e7ec410daa00fcb2",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.SimIFace.PersistStaticFormatter.cs",
+      "decompiled_sha256": "735cbf52cb19682c7ecda9a47f5475b10819df57865781801fba87191efb0fa5"
+    },
+    {
+      "type": "Sims3.SimIFace.PersistableStaticAttribute",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\SimIFace.dll",
+      "assembly_sha256": "6ddedb668e1b6da037e346cd5cf6f500f37407dca633b428e7ec410daa00fcb2",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.SimIFace.PersistableStaticAttribute.cs",
+      "decompiled_sha256": "3810da3b5d355080168b0753d9c90d0d0ddacf4a3dd29b8b0b1871c665f1d83e"
+    },
+    {
+      "type": "Sims3.SimIFace.PersistableAttribute",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\SimIFace.dll",
+      "assembly_sha256": "6ddedb668e1b6da037e346cd5cf6f500f37407dca633b428e7ec410daa00fcb2",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.SimIFace.PersistableAttribute.cs",
+      "decompiled_sha256": "ddad596519dd549170ff314cf0e7622bfc5f041cd58b4f0b796cd34917988789"
+    },
+    {
+      "type": "ScriptCore.LoadSaveManager",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.LoadSaveManager.cs",
+      "decompiled_sha256": "cf28cbf296abc1ef5e1da65204ed14c497fa3cac6402294fd4a9075c5dc423d2"
+    },
+    {
+      "type": "ScriptCore.ScriptObjectGroupFormatter",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.ScriptObjectGroupFormatter.cs",
+      "decompiled_sha256": "527637729199f414a1bd89065a676954997499bfc864fc42272f18aec508433a"
+    },
+    {
+      "type": "ScriptCore.PersistReader",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.PersistReader.cs",
+      "decompiled_sha256": "01d776037a1f46d7d7ee12e47d1e8ee65755c2b427f74afce6be161308a20a78"
+    },
+    {
+      "type": "ScriptCore.PersistedClassDB",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.PersistedClassDB.cs",
+      "decompiled_sha256": "c4797f25b386d8aec73513e303ff1245086eea1eb256bf8426bcd64aee4a8e44"
+    },
+    {
+      "type": "Sims3.Gameplay.InWorldState",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\Sims3GameplaySystems.dll",
+      "assembly_sha256": "f9b2e5ef2ebd09ff26ec5d173ff8b72752573f741430972edc8fdbb3c6bc93fd",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.Gameplay.InWorldState.cs",
+      "decompiled_sha256": "b3b730e50eb550321e5808e1cc90e1f2b647a1a4ab91634f5d9b866f71b66280"
+    },
+    {
+      "type": "Sims3.Gameplay.LeaveInWorldState",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\Sims3GameplaySystems.dll",
+      "assembly_sha256": "f9b2e5ef2ebd09ff26ec5d173ff8b72752573f741430972edc8fdbb3c6bc93fd",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\Sims3.Gameplay.LeaveInWorldState.cs",
+      "decompiled_sha256": "f36ff8e7a963622494586e322e706832c86a938b70d05672b3960b5738d1e258"
+    },
+    {
+      "type": "ScriptCore.PersistedClass",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.PersistedClass.cs",
+      "decompiled_sha256": "0d5ce94aa7f49e11c1f54494ebcbd3c71f3b8ab294e4e72853eaffd0d4e07a90"
+    },
+    {
+      "type": "ScriptCore.Persist",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.Persist.cs",
+      "decompiled_sha256": "849cd60b9a53fc9f5c8dd3b05863008c6145176a1218a8ae4a0c67ed1f317493"
+    },
+    {
+      "type": "ScriptCore.PersistedTypeCode",
+      "assembly": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\infrastructure\\references\\ts3\\ScriptCore.dll",
+      "assembly_sha256": "1ac13ea63f60ceb7ba3a91053da85358aa25635aba5d13053904a8e7c1278115",
+      "decompiled": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\persistence_0_28_1\\ScriptCore.PersistedTypeCode.cs",
+      "decompiled_sha256": "4a0e3e8d468c40609097168f9597ecffc8c50202037114a84a2a7c92c0fc1c7e"
+    }
+  ]
+}

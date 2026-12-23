@@ -1,0 +1,47 @@
+{
+  "version": "0.25.1",
+  "role": "native_compositor_binding",
+  "inherits": {
+    "version": "0.21.7",
+    "folder": "modules/shared/objects/synapse_sign/revisions/0.21.7",
+    "manifest": "modules/shared/objects/synapse_sign/revisions/0.21.7/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "01661233:18000001:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign_01661233_18000001_9F0378F0EC3F384C.modl",
+      "sha256": "26ae7720d386f2945d3d31e165e0fedb2eff0228a929c0504cc03481737832b5"
+    },
+    {
+      "tgi": "01D10F34:18000000:9F0378F0EC3F384C",
+      "file": "assets/SynapseSign_01D10F34_18000000_9F0378F0EC3F384C.mlod",
+      "sha256": "dcf563c544e9b5547ccbd0c343f6881352579c3c764c12695501c0b0be4557ab"
+    },
+    {
+      "tgi": "319E4F1D:00000000:F0DD5A40126BC0A8",
+      "file": "assets/SynapseSign_319E4F1D_00000000_F0DD5A40126BC0A8.objd",
+      "sha256": "2ebd199c185ea852e6432655d3f99600d6c170b8236974928a92e4df92be88c9"
+    },
+    {
+      "tgi": "033A1435:EC3F384C:9EBB127FA2262BE4",
+      "file": "assets/SynapseSign_033A1435_EC3F384C_9EBB127FA2262BE4.txtc",
+      "sha256": "45bce0cabd18df2b8f4d18db3f9eccb88384eda355db3ed835f0fc2ff057b23b"
+    },
+    {
+      "tgi": "033A1435:EC3F384C:ABD1C93A5074EA9D",
+      "file": "assets/SynapseSign_033A1435_EC3F384C_ABD1C93A5074EA9D.txtc",
+      "sha256": "e1b008de1325d16af5ac7308a4ee49e6da7187e3a8a570a161fe34bdb0681f52"
+    },
+    {
+      "tgi": "033A1435:EC3F384C:CE70868810B8863B",
+      "file": "assets/SynapseSign_033A1435_EC3F384C_CE70868810B8863B.txtc",
+      "sha256": "45bce0cabd18df2b8f4d18db3f9eccb88384eda355db3ed835f0fc2ff057b23b"
+    },
+    {
+      "tgi": "033A1435:EC3F384C:F2FAFE3FB1D71830",
+      "file": "assets/SynapseSign_033A1435_EC3F384C_F2FAFE3FB1D71830.txtc",
+      "sha256": "e1b008de1325d16af5ac7308a4ee49e6da7187e3a8a570a161fe34bdb0681f52"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

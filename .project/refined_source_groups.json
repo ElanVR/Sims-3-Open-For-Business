@@ -1,0 +1,10 @@
+[
+  {
+    "old": "modules/retail/logic/Market.cs",
+    "new": "modules/core/business/Market.cs"
+  },
+  {
+    "old": "modules/services/logic/Services.cs",
+    "new": "modules/restaurant/logic/native_services/Services.cs"
+  }
+]

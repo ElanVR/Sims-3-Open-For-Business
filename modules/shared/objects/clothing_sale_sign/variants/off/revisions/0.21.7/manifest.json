@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:0254B77902111867",
+      "file": "assets/ClothingSaleSignOff.modl",
+      "sha256": "49afcc201546da8af1d589bc1905bb574dc53ac5493680d44af08ef349892ed8"
+    },
+    {
+      "tgi": "01D10F34:18000000:0254B77902111867",
+      "file": "assets/ClothingSaleSignOff.mlod",
+      "sha256": "c5ae7deb448f25de0793684419522c937b1019139b0c0709160559b237e4b730"
+    },
+    {
+      "tgi": "0333406C:00000000:20066143A141FC0B",
+      "file": "assets/ClothingSaleSignOff.xml",
+      "sha256": "6121bfc3e2e18d585818cb32dd8cb0ea6ffea7ba7a3308982bc503ad97731b12"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

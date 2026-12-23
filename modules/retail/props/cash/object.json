@@ -1,0 +1,56 @@
+{
+  "label": "Cash",
+  "folder": "modules/retail/props/cash",
+  "business": "retail",
+  "script_class": null,
+  "scripts": [
+    "modules/retail/logic/animations/TradeAnimationSession.cs",
+    "modules/retail/logic/checkout/Checkout.cs",
+    "modules/retail/objects/cash_register/scripts/BusinessRegister.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:FEC77BADA76FB8E6",
+      "category": "textures/diffuse",
+      "sha256": "50ce81449f813743eacd9a99b7c7b8867e407db8ca12263b33c621615918cc5e",
+      "package_source": "resources/generated/retail/trade_objects/Cash.dds"
+    },
+    {
+      "tgi": "01661233:18000001:9F131586E7CDEDA0",
+      "category": "models/render",
+      "sha256": "18679a5817937055e41ce56fb4161fe10242a62bfbbac269ecdf6c975d761b36",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Cash_9F131586E7CDEDA0.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:9F131586E7CDEDA0",
+      "category": "models/render",
+      "sha256": "d926f0b63d3ad8ead1ad02b2c6b4bf60ef7e03ba6b586d4f3744e47770a6d460",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/Cash_9F131586E7CDEDA0.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:01F0908129D012C3",
+      "category": "catalog/bindings",
+      "sha256": "4697b9ba3c4668cfec785ef7eea2bb087d43a94d7d0747d34cf89fb0c95ae154",
+      "package_source": "resources/generated/retail/trade_objects/Cash.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:01F0908129D012CC",
+      "category": "catalog/definitions",
+      "sha256": "b4d7f05aa6a5b53afa335d8dc5ebb725ece80356225bde9130caccaba326fc66",
+      "package_source": "resources/generated/retail/trade_objects/Cash.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:9F131586E7CDEDA0",
+      "category": "models/references",
+      "sha256": "a7dca374c7a840c08ce1463cfc3607557b150cce4db71992d033e394cda98e16",
+      "package_source": "resources/generated/retail/trade_objects/Cash.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:9F131586E7CDEDA0",
+      "category": "models/rig",
+      "sha256": "0d2de6beb177aaf86e2c2eacf475517b9adcbbb23f23c7bdf0196e34cde806e0",
+      "package_source": "resources/generated/retail/trade_objects/Cash.rig"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/trade_objects"
+}

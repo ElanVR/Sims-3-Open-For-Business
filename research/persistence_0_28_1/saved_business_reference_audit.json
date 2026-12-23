@@ -1,0 +1,761 @@
+{
+  "stream": "D:\\TS3_Modding_Build\\OFB\\persistence_0_28_1\\save_evidence\\Tienda de Ropa.sims3\\0x6b981ed_0x1.bin",
+  "sha256": "732ab4cea640ae4edaa006416bb81411bc1e1ec070343e2f3323981cbb1c5ea1",
+  "limit": "Raw scalar/reference values only; no gameplay deserialization or recovery executed.",
+  "session_business_reference_matches_saved_business_object": true,
+  "records": [
+    {
+      "type": "Elanvr.OpenForBusiness.BusinessData",
+      "object_index": 127388,
+      "offset": 3313661,
+      "end": 3313919,
+      "fields": {
+        "Schema": 1,
+        "World": 140106556,
+        "LotId": 650770280229340144,
+        "OwnerHouseholdId": 382,
+        "OwnerSimId": 0,
+        "MixedServicesVersion": 1,
+        "AdmissionEnabled": false,
+        "TicketAdmissionEnabled": false,
+        "AdmissionBaseRate": 10,
+        "StaffOnDuty": true,
+        "PublicClothing": false,
+        "PublicRestaurant": true,
+        "Open": true,
+        "RemoteManagement": false,
+        "AutoRestock": false,
+        "FirstSaleAwarded": false,
+        "PricePercent": 100,
+        "AdmissionHourly": 10,
+        "ServicePrice": 50,
+        "HighestRank": 0,
+        "OpenHour": 9,
+        "CloseHour": 18,
+        "AutomaticHours": false,
+        "Revenue": 315,
+        "StockExpenses": 281,
+        "WageExpenses": 0,
+        "Sales": 7,
+        "ReviewScore": 0,
+        "BestOfTheBest": false,
+        "AwardDelivered": false,
+        "ReviewIssuedThisSession": true,
+        "LastTick": 13661.919921875,
+        "LastRecruit": 13661.919921875,
+        "LastReview": 0.0,
+        "LastMotivation": 0.0,
+        "LastLoyaltyPoll": -1.0,
+        "SessionStarted": 0.0,
+        "CashHistoryVersion": 0,
+        "CashHome": false,
+        "CashStarted": -1.0,
+        "CashTotal": 0,
+        "UniformSerial": 0,
+        "RestaurantSettingsVersion": 1,
+        "RestaurantPricePercent": 100,
+        "NextRestaurantPartyId": 19,
+        "Name": {
+          "object_reference_one_based": 160775
+        },
+        "Kind": {
+          "enum_class_index": 1646,
+          "value": 0
+        },
+        "AdmissionFreeList": {
+          "object_reference_one_based": 160776
+        },
+        "AwardObject": {
+          "object_reference_one_based": 0
+        },
+        "CashSessions": {
+          "object_reference_one_based": 160777
+        },
+        "Customers": {
+          "object_reference_one_based": 160778
+        },
+        "Employees": {
+          "object_reference_one_based": 160779
+        },
+        "Uniforms": {
+          "object_reference_one_based": 160780
+        },
+        "Ledger": {
+          "object_reference_one_based": 160781
+        },
+        "Menu": {
+          "object_reference_one_based": 160782
+        },
+        "RestaurantMenuGuids": {
+          "object_reference_one_based": 160783
+        },
+        "RestaurantDebts": {
+          "object_reference_one_based": 160784
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235577,
+      "offset": 6670620,
+      "end": 6670765,
+      "fields": {
+        "SimId": 17524914575706890192,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 160.052734375,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 160.052734375,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 12660.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 9
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235578,
+      "offset": 6670765,
+      "end": 6670910,
+      "fields": {
+        "SimId": 17524914575706890320,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 591.7861328125,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 591.7861328125,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13080.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 5
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235579,
+      "offset": 6670910,
+      "end": 6671055,
+      "fields": {
+        "SimId": 17524914575706890432,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 593.5732421875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 593.5732421875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13080.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 8
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235580,
+      "offset": 6671055,
+      "end": 6671200,
+      "fields": {
+        "SimId": 17524914575706899120,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 429.5732421875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 429.5732421875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13080.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 9
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235581,
+      "offset": 6671200,
+      "end": 6671345,
+      "fields": {
+        "SimId": 17524914575706922048,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 64.693359375,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 64.693359375,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13200.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 9
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235582,
+      "offset": 6671345,
+      "end": 6671490,
+      "fields": {
+        "SimId": 17524914575706922240,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 70.1875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 70.1875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13200.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 5
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235583,
+      "offset": 6671490,
+      "end": 6671635,
+      "fields": {
+        "SimId": 17524914575706922416,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 57.8935546875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 57.8935546875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13200.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 8
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235584,
+      "offset": 6671635,
+      "end": 6671780,
+      "fields": {
+        "SimId": 17524914575706925056,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 508.29296875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 508.29296875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13680.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": false,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 8
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235585,
+      "offset": 6671780,
+      "end": 6671925,
+      "fields": {
+        "SimId": 17524914575706925248,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 504.1591796875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 504.1591796875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13680.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": false,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 9
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235586,
+      "offset": 6671925,
+      "end": 6672070,
+      "fields": {
+        "SimId": 17524914575706925712,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 94.0,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 94.0,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13260.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": true,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 5
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.StaffData",
+      "object_index": 235587,
+      "offset": 6672070,
+      "end": 6672215,
+      "fields": {
+        "SimId": 17524914575706928704,
+        "PreferredRegisterId": 0,
+        "HourlyWage": 0,
+        "Satisfaction": 100,
+        "UnpaidWages": 0.0,
+        "WorkedMinutes": 396.3466796875,
+        "BreakUntil": 0.0,
+        "ShiftWorkedMinutes": 396.3466796875,
+        "LastSentHomeMinutes": 0.0,
+        "WorkPressureUntil": 0.0,
+        "NextConditionsReview": 13680.0,
+        "PaymentShortfall": false,
+        "BusinessUniformId": 0,
+        "UniformOutfitInstance": 0,
+        "UniformOutfitType": 0,
+        "UniformOutfitGroup": 0,
+        "RestDurationMinutes": 0,
+        "RestRecorded": false,
+        "OnBreak": false,
+        "Quit": false,
+        "SentHome": false,
+        "AutomaticNeedBreak": false,
+        "Unassigned": false,
+        "HasUniform": false,
+        "UniformApplied": false,
+        "UniformCategory": 0,
+        "UniformIndex": 0,
+        "OriginalOutfitCategory": 0,
+        "OriginalOutfitIndex": 0,
+        "Job": {
+          "enum_class_index": 2241,
+          "value": 5
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.BusinessSession",
+      "object_index": 218456,
+      "offset": 6332718,
+      "end": 6332796,
+      "fields": {
+        "mLotId": 650770280229340144,
+        "mbSituationExited": false,
+        "Business": {
+          "object_reference_one_based": 127389
+        },
+        "Customers": {
+          "object_reference_one_based": 246990
+        },
+        "DiningParties": {
+          "object_reference_one_based": 246991
+        },
+        "DiningDuties": {
+          "object_reference_one_based": 246992
+        },
+        "mWorkers": {
+          "object_reference_one_based": 246993
+        },
+        "mLot": {
+          "object_reference_one_based": 36857
+        },
+        "mChild": {
+          "object_reference_one_based": 0
+        },
+        "mParent": {
+          "object_reference_one_based": 0
+        },
+        "mChecks": {
+          "object_reference_one_based": 246994
+        },
+        "LotChecks": {
+          "object_reference_one_based": 246995
+        },
+        "mDesires": {
+          "object_reference_one_based": 246996
+        },
+        "mInteractions": {
+          "object_reference_one_based": 246997
+        },
+        "mSimsWithInteractions": {
+          "object_reference_one_based": 246998
+        },
+        "OnExit": {
+          "object_reference_one_based": 0
+        },
+        "mForcedInteractions": {
+          "object_reference_one_based": 246999
+        },
+        "mWalkStyleRequestHelper": {
+          "object_reference_one_based": 0
+        }
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273455,
+      "offset": 7337082,
+      "end": 7337100,
+      "fields": {
+        "SimId": 17524914575706890192,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273456,
+      "offset": 7337100,
+      "end": 7337118,
+      "fields": {
+        "SimId": 17524914575706890320,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273457,
+      "offset": 7337118,
+      "end": 7337136,
+      "fields": {
+        "SimId": 17524914575706890432,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273458,
+      "offset": 7337136,
+      "end": 7337154,
+      "fields": {
+        "SimId": 17524914575706899120,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273459,
+      "offset": 7337154,
+      "end": 7337172,
+      "fields": {
+        "SimId": 17524914575706922048,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273460,
+      "offset": 7337172,
+      "end": 7337190,
+      "fields": {
+        "SimId": 17524914575706922240,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273461,
+      "offset": 7337190,
+      "end": 7337208,
+      "fields": {
+        "SimId": 17524914575706922416,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273462,
+      "offset": 7337208,
+      "end": 7337226,
+      "fields": {
+        "SimId": 17524914575706925056,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": true,
+        "AutonomyLocked": true,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273463,
+      "offset": 7337226,
+      "end": 7337244,
+      "fields": {
+        "SimId": 17524914575706925248,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": true,
+        "AutonomyLocked": true,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273464,
+      "offset": 7337244,
+      "end": 7337262,
+      "fields": {
+        "SimId": 17524914575706925712,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": false,
+        "AutonomyLocked": false,
+        "BreakActive": false
+      }
+    },
+    {
+      "type": "Elanvr.OpenForBusiness.WorkerHold",
+      "object_index": 273465,
+      "offset": 7337262,
+      "end": 7337280,
+      "fields": {
+        "SimId": 17524914575706928704,
+        "OriginalMeta": true,
+        "WasGreeted": false,
+        "Held": true,
+        "AutonomyLocked": true,
+        "BreakActive": false
+      }
+    }
+  ]
+}

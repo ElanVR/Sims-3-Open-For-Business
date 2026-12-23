@@ -1,0 +1,79 @@
+{
+  "sha": "a98bbd03bc67294fbc4ae8d70a89da8d439cd5c3",
+  "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/trees/a98bbd03bc67294fbc4ae8d70a89da8d439cd5c3",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+      "size": 18092,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/d159169d1050894d3ea3b98e1c965c4058208fe1"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41b7681cc5b13f89c9cb7bd3fbecbe43930105ce",
+      "size": 4499,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/41b7681cc5b13f89c9cb7bd3fbecbe43930105ce"
+    },
+    {
+      "path": "__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f0d2f8fe1c85ad51404ac624c271431e9923a3c",
+      "size": 19,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/5f0d2f8fe1c85ad51404ac624c271431e9923a3c"
+    },
+    {
+      "path": "compile.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6df6f99243ecae904c00ae05b32c93814205b00",
+      "size": 72,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/f6df6f99243ecae904c00ae05b32c93814205b00"
+    },
+    {
+      "path": "dbpf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8074da798a74f61268edee0abf576d02042a79b8",
+      "size": 15155,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/8074da798a74f61268edee0abf576d02042a79b8"
+    },
+    {
+      "path": "qfs.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63f60fc0d2ed54e4284435420d669e9731e5cf8a",
+      "size": 15298,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/63f60fc0d2ed54e4284435420d669e9731e5cf8a"
+    },
+    {
+      "path": "qfs.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b699f20c7a6f90c6d20f58016ccea1b13303ade6",
+      "size": 84321,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/b699f20c7a6f90c6d20f58016ccea1b13303ade6"
+    },
+    {
+      "path": "qfs.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5b273555d730d3c23a5286ec5a77fd5b32fdfd1",
+      "size": 884,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/d5b273555d730d3c23a5286ec5a77fd5b32fdfd1"
+    },
+    {
+      "path": "structio.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35c2a3cf71353c3a5464e7a87787c7d89060e18d",
+      "size": 5578,
+      "url": "https://api.github.com/repos/lingeringwillx/pysims2/git/blobs/35c2a3cf71353c3a5464e7a87787c7d89060e18d"
+    }
+  ],
+  "truncated": false
+}

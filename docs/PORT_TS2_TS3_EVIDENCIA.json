@@ -1,0 +1,870 @@
+{
+  "document": "docs/GUIA_TECNICA_PORT_TS2_TS3.md",
+  "document_sha256": "2ed0d1c4b8325c90994429fed67c173d25d95dcf9ca1c66810812544b731910b",
+  "review_date": "2026-10-15",
+  "timezone": "America/Guatemala",
+  "baseline": {
+    "manifest_path": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.17.0/manifest.json",
+    "manifest_sha256": "5c7a3fc8cf9d2dce478c5e5270fe9e648faf6c64292422be52f4418c1b932790",
+    "version": "0.17.0",
+    "package_sha256": "053e3d8b757b05fdb71402c8c6e769c2b25042f43c3b9be8e6b7b79afee939dd",
+    "test_suites": 72,
+    "in_game_tested": false,
+    "runtime_pass": false,
+    "installed_package_sha256": "053e3d8b757b05fdb71402c8c6e769c2b25042f43c3b9be8e6b7b79afee939dd"
+  },
+  "local_targets_checked": 38,
+  "missing_local_targets": [],
+  "sources": [
+    {
+      "path": "build/restaurant_completion_audit.json",
+      "sha256": "eb21d8d7f19c2e702989eeccd49c754558a5fa53a49253802ed55fd72db9b2d4",
+      "bytes": 799
+    },
+    {
+      "path": "research/animations/selected_sources.json",
+      "sha256": "03802d9dccc2db142b38ecdad478f9a06ee38ba08350e59a9e673f5f508e382a",
+      "bytes": 2029
+    },
+    {
+      "path": "research/register_port/assets.json",
+      "sha256": "4d6a11bd6ae937c4abfef0332dce904522045519eb0614fcf4799ac009e0eee1",
+      "bytes": 11089
+    },
+    {
+      "path": "research/restaurant_completion/animations/sources.json",
+      "sha256": "52ef7cf5dc77a3b363bd1cb83d74b4491fe43124ad7784f93b3a464941101794",
+      "bytes": 247669
+    },
+    {
+      "path": "research/restaurant_completion/assets/assets.json",
+      "sha256": "e4a1e75362bd29f778aad01d23e654758a3b74df7ea143e2c94e4fa0bad22c18",
+      "bytes": 13088
+    },
+    {
+      "path": "src/Checkout.cs",
+      "sha256": "4e7c922ce1d65a115fb01bf4c6fcc6e99a42b48cd3ced63b0c4bfa60dcfa7af1",
+      "bytes": 12461,
+      "symbols": [
+        {
+          "name": "CheckoutCycle",
+          "line": 17
+        },
+        {
+          "name": "Checkout",
+          "line": 58
+        },
+        {
+          "name": "Definition",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "path": "src/CheckoutScene.cs",
+      "sha256": "10d782475cb7c13a5b8e41daeeedc5d8a1eb890a712fce4f86ec52bb1a60527d",
+      "bytes": 10151,
+      "symbols": [
+        {
+          "name": "CheckoutScene",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "path": "src/RestaurantPeers.cs",
+      "sha256": "b26592758a0e172b84a00ddf3f6a309047fe7cbef06d80325e0453e43960c187",
+      "bytes": 11881,
+      "symbols": [
+        {
+          "name": "RestaurantPeerCycle",
+          "line": 16
+        },
+        {
+          "name": "RestaurantPeers",
+          "line": 25
+        },
+        {
+          "name": "RestaurantPeerAction",
+          "line": 61
+        },
+        {
+          "name": "Definition",
+          "line": 64
+        }
+      ]
+    },
+    {
+      "path": "src/RestaurantService.cs",
+      "sha256": "4d966f5132c14392b07599bde7f7dab258d41f56d6adcb562e2dc548864a5c12",
+      "bytes": 18356,
+      "symbols": [
+        {
+          "name": "RestaurantService",
+          "line": 24
+        },
+        {
+          "name": "RestaurantBatchAction",
+          "line": 124
+        },
+        {
+          "name": "Definition",
+          "line": 127
+        }
+      ]
+    },
+    {
+      "path": "src/RestaurantServiceScenes.cs",
+      "sha256": "ed24d24be80a0479f5ab45bd434ff1d0abb6ffa7b41f1c9acd1f3d6817a955cd",
+      "bytes": 16224,
+      "symbols": [
+        {
+          "name": "RestaurantScene",
+          "line": 16
+        },
+        {
+          "name": "RestaurantTrayCarry",
+          "line": 168
+        },
+        {
+          "name": "RestaurantTrayPosture",
+          "line": 190
+        },
+        {
+          "name": "RestaurantTray",
+          "line": 209
+        }
+      ]
+    },
+    {
+      "path": "src/ShoppingBagPosture.cs",
+      "sha256": "c89f039fe731fac83d16ad21f4e4d2d9f585a84fa82f540b1c3f4541e3ca69fc",
+      "bytes": 3293,
+      "symbols": [
+        {
+          "name": "ShoppingBagPosture",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "src/TradeAnimationSession.cs",
+      "sha256": "a387d626e0f159a483ae25192efb19c2de98aeb91c61ca05d7a4c89a2248cf26",
+      "bytes": 6853,
+      "symbols": [
+        {
+          "name": "TradeAnimationSession",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "path": "tests/verify_checkout_object_graphs.py",
+      "sha256": "c2dd1ac338a9f3db2675238dab837264bdc3a8f6f803b0068d3447451bef5b38",
+      "bytes": 5054,
+      "symbols": [
+        {
+          "name": "verify",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "path": "tests/verify_restaurant_completion.py",
+      "sha256": "c3805ec5ce780c1170521aec5fd425df71a5429b1811dbe8d939cb01292f1b01",
+      "bytes": 8043,
+      "symbols": [
+        {
+          "name": "check",
+          "line": 16
+        },
+        {
+          "name": "main",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "path": "tools/RestaurantMeshTool.cs",
+      "sha256": "d655010d761793e4ec60d81f4c7d3a6c097d87d413debd8e0d25d15129c9c583",
+      "bytes": 20969,
+      "symbols": [
+        {
+          "name": "RestaurantMeshTool",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "tools/RestockMeshTool.cs",
+      "sha256": "3dd600a5b985bd7710459537b8d8a5781f1ebce38bec05f3026b0c20552b0013",
+      "bytes": 21350,
+      "symbols": [
+        {
+          "name": "RestockMeshTool",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "tools/animation_retarget.py",
+      "sha256": "650ea486d6813a5b17378b0fa1d95edb6e0851f4a16f05aaea3bf44113e65f3f",
+      "bytes": 13804,
+      "symbols": [
+        {
+          "name": "unit",
+          "line": 23
+        },
+        {
+          "name": "inverse",
+          "line": 27
+        },
+        {
+          "name": "multiply",
+          "line": 28
+        },
+        {
+          "name": "rotate",
+          "line": 32
+        },
+        {
+          "name": "euler",
+          "line": 36
+        },
+        {
+          "name": "between",
+          "line": 41
+        },
+        {
+          "name": "blend",
+          "line": 49
+        },
+        {
+          "name": "Skeleton",
+          "line": 56
+        },
+        {
+          "name": "source_skeleton",
+          "line": 78
+        },
+        {
+          "name": "target_skeleton",
+          "line": 104
+        },
+        {
+          "name": "mapping",
+          "line": 109
+        },
+        {
+          "name": "solve",
+          "line": 122
+        },
+        {
+          "name": "source_pose",
+          "line": 159
+        },
+        {
+          "name": "retarget",
+          "line": 213
+        }
+      ]
+    },
+    {
+      "path": "tools/build_business_animations.py",
+      "sha256": "180509dbbf27fa4053020172f1e7e8d2a1ef7e76b61fc3bbe7c42de5ec53339a",
+      "bytes": 11173,
+      "symbols": [
+        {
+          "name": "slot_deltas",
+          "line": 28
+        },
+        {
+          "name": "rcol_chunks",
+          "line": 33
+        },
+        {
+          "name": "make_clip",
+          "line": 38
+        },
+        {
+          "name": "carry_pose",
+          "line": 58
+        },
+        {
+          "name": "main",
+          "line": 95
+        }
+      ]
+    },
+    {
+      "path": "tools/build_clothing_animations.py",
+      "sha256": "729a9b0e375d091418bbbae41d4404e1e02d49a665c6da5c32496f926ef2c4c8",
+      "bytes": 34455,
+      "symbols": [
+        {
+          "name": "high_hash",
+          "line": 25
+        },
+        {
+          "name": "clothing_pose",
+          "line": 33
+        },
+        {
+          "name": "phase_save",
+          "line": 71
+        },
+        {
+          "name": "extract",
+          "line": 80
+        },
+        {
+          "name": "original",
+          "line": 108
+        },
+        {
+          "name": "object_clip",
+          "line": 113
+        },
+        {
+          "name": "state_graph",
+          "line": 167
+        },
+        {
+          "name": "carry_graph",
+          "line": 183
+        },
+        {
+          "name": "booth_extra_graphs",
+          "line": 232
+        },
+        {
+          "name": "write_runtime_info",
+          "line": 272
+        },
+        {
+          "name": "step_stool_graph",
+          "line": 287
+        },
+        {
+          "name": "variant_graphs",
+          "line": 299
+        },
+        {
+          "name": "main",
+          "line": 325
+        },
+        {
+          "name": "finalize_change",
+          "line": 380
+        }
+      ]
+    },
+    {
+      "path": "tools/build_clothing_objects.py",
+      "sha256": "0be0c991782c88dc43d57e1d1f605b0db6d05bf5392680ea7ca8636a0c106998",
+      "bytes": 19886,
+      "symbols": [
+        {
+          "name": "sha",
+          "line": 37
+        },
+        {
+          "name": "original",
+          "line": 38
+        },
+        {
+          "name": "clothing_texture",
+          "line": 43
+        },
+        {
+          "name": "tool",
+          "line": 57
+        },
+        {
+          "name": "compile_tool",
+          "line": 59
+        },
+        {
+          "name": "groups",
+          "line": 61
+        },
+        {
+          "name": "make_rig",
+          "line": 85
+        },
+        {
+          "name": "split_palette",
+          "line": 111
+        },
+        {
+          "name": "build_weights",
+          "line": 126
+        },
+        {
+          "name": "main",
+          "line": 170
+        }
+      ]
+    },
+    {
+      "path": "tools/build_open_closed_sign.py",
+      "sha256": "ddaeb92e8d24c5197fdef53697eafe6bba733c7c1d16ffac1f488074c0bd922e",
+      "bytes": 6071,
+      "symbols": [
+        {
+          "name": "main",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "path": "tools/build_restaurant_0_17_0.py",
+      "sha256": "9754082e74b954262b8c392cc1a51ee5173a84a2a3d18a5c3259d15f2956fd9f",
+      "bytes": 7640,
+      "symbols": [
+        {
+          "name": "digest",
+          "line": 10
+        },
+        {
+          "name": "norm",
+          "line": 11
+        },
+        {
+          "name": "main",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "path": "tools/build_restaurant_completion_assets.py",
+      "sha256": "9529c23f8e5ca00ebf35ddc32f1b95e646718cda7deabdd2fc47c3a3a1e00e8f",
+      "bytes": 21778,
+      "symbols": [
+        {
+          "name": "original",
+          "line": 19
+        },
+        {
+          "name": "sha",
+          "line": 28
+        },
+        {
+          "name": "add",
+          "line": 29
+        },
+        {
+          "name": "physics",
+          "line": 30
+        },
+        {
+          "name": "prop",
+          "line": 41
+        },
+        {
+          "name": "animation",
+          "line": 62
+        },
+        {
+          "name": "pose",
+          "line": 71
+        },
+        {
+          "name": "child_reaction",
+          "line": 76
+        },
+        {
+          "name": "child_hand_goal",
+          "line": 87
+        },
+        {
+          "name": "configure_bodies",
+          "line": 99
+        },
+        {
+          "name": "object_clip",
+          "line": 108
+        },
+        {
+          "name": "falling_object",
+          "line": 111
+        },
+        {
+          "name": "graph",
+          "line": 127
+        },
+        {
+          "name": "kitchen_slots",
+          "line": 130
+        },
+        {
+          "name": "carry",
+          "line": 145
+        },
+        {
+          "name": "main",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "path": "tools/build_restaurant_models.py",
+      "sha256": "2908d8cdef099b1249d0939bde4a0ba65dae0761669c4667478bed90a4128edb",
+      "bytes": 11958,
+      "symbols": [
+        {
+          "name": "sha",
+          "line": 19
+        },
+        {
+          "name": "original",
+          "line": 20
+        },
+        {
+          "name": "compile_tool",
+          "line": 22
+        },
+        {
+          "name": "native_parts",
+          "line": 24
+        },
+        {
+          "name": "groups",
+          "line": 39
+        },
+        {
+          "name": "atlas",
+          "line": 49
+        },
+        {
+          "name": "main",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "path": "tools/build_restock_signs.py",
+      "sha256": "defbfa3b58298c5fffd1f09cc688ad4b973f04a118925c7554e0378fec210efd",
+      "bytes": 5141,
+      "symbols": [
+        {
+          "name": "main",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "path": "tools/build_trade_animations.py",
+      "sha256": "0109b367d7a29174f9cc099178154caa92e1891737f3ac619f49bc5d150cb35e",
+      "bytes": 15073,
+      "symbols": [
+        {
+          "name": "u",
+          "line": 26
+        },
+        {
+          "name": "refs",
+          "line": 27
+        },
+        {
+          "name": "template",
+          "line": 28
+        },
+        {
+          "name": "graph",
+          "line": 30
+        },
+        {
+          "name": "add_clip_events",
+          "line": 72
+        },
+        {
+          "name": "source",
+          "line": 82
+        },
+        {
+          "name": "body_clip",
+          "line": 84
+        },
+        {
+          "name": "object_clip",
+          "line": 123
+        },
+        {
+          "name": "save",
+          "line": 155
+        },
+        {
+          "name": "main",
+          "line": 160
+        }
+      ]
+    },
+    {
+      "path": "tools/build_trade_objects.py",
+      "sha256": "254b1992fbc98946c8af8d8de077f0ed93ed1f5a4f96b437cf4fcd08f72f7cf7",
+      "bytes": 16323,
+      "symbols": [
+        {
+          "name": "axes",
+          "line": 21
+        },
+        {
+          "name": "original",
+          "line": 26
+        },
+        {
+          "name": "skeleton",
+          "line": 32
+        },
+        {
+          "name": "dds",
+          "line": 43
+        },
+        {
+          "name": "texture",
+          "line": 52
+        },
+        {
+          "name": "register_atlas",
+          "line": 74
+        },
+        {
+          "name": "compile_tools",
+          "line": 109
+        },
+        {
+          "name": "native_register_proxy",
+          "line": 114
+        },
+        {
+          "name": "register_registration",
+          "line": 121
+        },
+        {
+          "name": "build_one",
+          "line": 143
+        },
+        {
+          "name": "main",
+          "line": 213
+        }
+      ]
+    },
+    {
+      "path": "tools/checkout_object_graphs.py",
+      "sha256": "40d8db70dd78724c38e3d057720e478c97542476ea0809a5db290785a2f461c3",
+      "bytes": 2735,
+      "symbols": [
+        {
+          "name": "chunks",
+          "line": 19
+        },
+        {
+          "name": "root_flag_offset",
+          "line": 25
+        },
+        {
+          "name": "patch",
+          "line": 33
+        },
+        {
+          "name": "from_package",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "path": "tools/dbpf.py",
+      "sha256": "5acaf6b063e4af3f4c8a7249be7a12f0c76c909dca54875d945b76d90f838479",
+      "bytes": 4335,
+      "symbols": [
+        {
+          "name": "read_index",
+          "line": 7
+        },
+        {
+          "name": "qfs_decompress",
+          "line": 48
+        },
+        {
+          "name": "read_resource",
+          "line": 94
+        },
+        {
+          "name": "read_namemap",
+          "line": 105
+        }
+      ]
+    },
+    {
+      "path": "tools/document_port_pipeline.py",
+      "sha256": "fef3699a98fcd9590b3ab87752c489025ef9038e907a1871341f198fe753d05e",
+      "bytes": 2998,
+      "symbols": [
+        {
+          "name": "digest",
+          "line": 7
+        },
+        {
+          "name": "main",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "path": "tools/native_animation_slots.py",
+      "sha256": "31f917ad5cd6d6dd236aea6d626e598d85308d34c6a01503f7dc847dcf38714c",
+      "bytes": 2370,
+      "symbols": [
+        {
+          "name": "read_slots",
+          "line": 8
+        },
+        {
+          "name": "matrix_quaternion",
+          "line": 29
+        },
+        {
+          "name": "slot_local",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "path": "tools/restaurant_scene_motion.py",
+      "sha256": "bdbcc36cee4c8178a1bd8abe04eea226110a87d5fdc5c28eda3cdec17f0e65be",
+      "bytes": 6014,
+      "symbols": [
+        {
+          "name": "crc",
+          "line": 13
+        },
+        {
+          "name": "original",
+          "line": 19
+        },
+        {
+          "name": "source",
+          "line": 27
+        },
+        {
+          "name": "external",
+          "line": 28
+        },
+        {
+          "name": "source_pose",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "path": "tools/ts2_anim.py",
+      "sha256": "bac89476076b8f8a1fea77203cfa91fd643f61435b382235737d64ec19fc78d7",
+      "bytes": 7218,
+      "symbols": [
+        {
+          "name": "Reader",
+          "line": 12
+        },
+        {
+          "name": "fixed",
+          "line": 38
+        },
+        {
+          "name": "Component",
+          "line": 45
+        },
+        {
+          "name": "decode",
+          "line": 100
+        }
+      ]
+    },
+    {
+      "path": "tools/ts2_reader.py",
+      "sha256": "6f0070f56b3cf812723d803a944fca6078fdd50b87a9addd01999a2ef9f60278",
+      "bytes": 4557,
+      "symbols": [
+        {
+          "name": "Package",
+          "line": 12
+        },
+        {
+          "name": "name",
+          "line": 36
+        },
+        {
+          "name": "branch",
+          "line": 54
+        },
+        {
+          "name": "disassemble",
+          "line": 58
+        },
+        {
+          "name": "constants",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "path": "tools/verify_checkout_rebuild.py",
+      "sha256": "48bfde3a79751042334252d286bf97eeb355cc36b1b206a6b83740a533573e70",
+      "bytes": 12018,
+      "symbols": [
+        {
+          "name": "member",
+          "line": 9
+        },
+        {
+          "name": "verify",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "path": "tools/verify_trade_object_capabilities.py",
+      "sha256": "112ba0f6b813dcafba3df82bf163d7d8e4230e31fa7ce71ea17b9996fff4272f",
+      "bytes": 5109,
+      "symbols": [
+        {
+          "name": "components",
+          "line": 18
+        },
+        {
+          "name": "verify",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "path": "tools/wall_profile.py",
+      "sha256": "2126427657826aa227e2f15157ed1e1a4e144e696e141f26721db06af3f10db9",
+      "bytes": 733,
+      "symbols": [
+        {
+          "name": "profile",
+          "line": 7
+        }
+      ]
+    }
+  ],
+  "web_sources": [
+    "https://github.com/LazyDuchess/OpenTS2",
+    "https://github.com/LazyDuchess/OpenTS2/blob/master/Assets/Scripts/OpenTS2/Components/SimCharacterComponent.cs",
+    "https://github.com/djalex88/io_ts2_gmdc",
+    "https://github.com/garthand/s3py",
+    "https://modthesims.info/showthread.php?t=642029",
+    "https://modthesims.info/showthread.php?t=684630",
+    "https://modthesims.info/wiki.php?title=ANIM",
+    "https://modthesims.info/wiki.php?title=How_SimAntics_chooses_and_Animations",
+    "https://modthesims.info/wiki.php?title=Sims_3:0x01661233",
+    "https://modthesims.info/wiki.php?title=Sims_3:0x01D10F34",
+    "https://modthesims.info/wiki.php?title=Sims_3:0x6B20C4F3"
+  ],
+  "new_game_tests_executed": false,
+  "new_asset_exports_executed": false,
+  "installed_package_modified": false,
+  "scope": "Read-only investigation of converters, production interactions and existing verification reports; documentation outputs only"
+}

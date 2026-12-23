@@ -1,0 +1,1238 @@
+[
+  {
+    "old": "src/BadgeHeadlines.cs",
+    "new": "ui/badges/scripts/BadgeHeadlines.cs"
+  },
+  {
+    "old": "src/BadgeSkillsPanel.cs",
+    "new": "ui/badges/scripts/BadgeSkillsPanel.cs"
+  },
+  {
+    "old": "src/BasketItem.cs",
+    "new": "modules/shared/objects/shopping_bag/scripts/BasketItem.cs"
+  },
+  {
+    "old": "src/Bootstrap.cs",
+    "new": "modules/core/lifecycle/Bootstrap.cs"
+  },
+  {
+    "old": "src/BusinessBuildModelProxy.cs",
+    "new": "modules/core/build_buy/BusinessBuildModelProxy.cs"
+  },
+  {
+    "old": "src/BusinessBuildTools.cs",
+    "new": "modules/core/build_buy/BusinessBuildTools.cs"
+  },
+  {
+    "old": "src/BusinessCatalogCollection.cs",
+    "new": "ui/catalog_collection/scripts/BusinessCatalogCollection.cs"
+  },
+  {
+    "old": "src/BusinessContext.cs",
+    "new": "modules/core/business/BusinessContext.cs"
+  },
+  {
+    "old": "src/BusinessDialog.cs",
+    "new": "ui/business_management/scripts/BusinessDialog.cs"
+  },
+  {
+    "old": "src/BusinessHud.cs",
+    "new": "ui/business_hud/scripts/BusinessHud.cs"
+  },
+  {
+    "old": "src/BusinessModel.cs",
+    "new": "modules/core/business/BusinessModel.cs"
+  },
+  {
+    "old": "src/BusinessPerksDialog.cs",
+    "new": "ui/perks/scripts/BusinessPerksDialog.cs"
+  },
+  {
+    "old": "src/BusinessPresentation.cs",
+    "new": "ui/business_hud/scripts/BusinessPresentation.cs"
+  },
+  {
+    "old": "src/BusinessRegister.cs",
+    "new": "modules/retail/objects/cash_register/scripts/BusinessRegister.cs"
+  },
+  {
+    "old": "src/BusinessSession.cs",
+    "new": "modules/core/business/BusinessSession.cs"
+  },
+  {
+    "old": "src/BusinessSocial.cs",
+    "new": "modules/shared/socials/BusinessSocial.cs"
+  },
+  {
+    "old": "src/BusinessUI.cs",
+    "new": "ui/business_hud/scripts/BusinessUI.cs"
+  },
+  {
+    "old": "src/CatalogDiagnostics.cs",
+    "new": "modules/core/diagnostics/CatalogDiagnostics.cs"
+  },
+  {
+    "old": "src/Checkout.cs",
+    "new": "modules/retail/logic/checkout/Checkout.cs"
+  },
+  {
+    "old": "src/CheckoutDiagnosticCommand.cs",
+    "new": "modules/retail/logic/checkout/CheckoutDiagnosticCommand.cs"
+  },
+  {
+    "old": "src/CheckoutDiagnostics.cs",
+    "new": "modules/retail/logic/checkout/CheckoutDiagnostics.cs"
+  },
+  {
+    "old": "src/CheckoutResult.cs",
+    "new": "modules/retail/logic/checkout/CheckoutResult.cs"
+  },
+  {
+    "old": "src/CheckoutRunLedger.cs",
+    "new": "modules/retail/logic/checkout/CheckoutRunLedger.cs"
+  },
+  {
+    "old": "src/CheckoutScene.cs",
+    "new": "modules/retail/logic/checkout/CheckoutScene.cs"
+  },
+  {
+    "old": "src/ClothingAccess.cs",
+    "new": "modules/clothing/logic/ClothingAccess.cs"
+  },
+  {
+    "old": "src/ClothingAnimationHandoff.cs",
+    "new": "modules/clothing/logic/ClothingAnimationHandoff.cs"
+  },
+  {
+    "old": "src/ClothingAnimationInfo.cs",
+    "new": "modules/clothing/logic/ClothingAnimationInfo.cs"
+  },
+  {
+    "old": "src/ClothingAnimationSession.cs",
+    "new": "modules/clothing/logic/ClothingAnimationSession.cs"
+  },
+  {
+    "old": "src/ClothingBoothRouting.cs",
+    "new": "modules/clothing/objects/fitting_booth/scripts/ClothingBoothRouting.cs"
+  },
+  {
+    "old": "src/ClothingBoothSocials.cs",
+    "new": "modules/clothing/objects/fitting_booth/scripts/ClothingBoothSocials.cs"
+  },
+  {
+    "old": "src/ClothingCart.cs",
+    "new": "modules/clothing/logic/ClothingCart.cs"
+  },
+  {
+    "old": "src/ClothingCategoryMenu.cs",
+    "new": "ui/clothing/scripts/ClothingCategoryMenu.cs"
+  },
+  {
+    "old": "src/ClothingChildStool.cs",
+    "new": "modules/clothing/objects/step_stool/scripts/ClothingChildStool.cs"
+  },
+  {
+    "old": "src/ClothingCollection.cs",
+    "new": "modules/clothing/logic/ClothingCollection.cs"
+  },
+  {
+    "old": "src/ClothingCollectionDialog.cs",
+    "new": "ui/clothing/scripts/ClothingCollectionDialog.cs"
+  },
+  {
+    "old": "src/ClothingCommunity.cs",
+    "new": "modules/clothing/logic/ClothingCommunity.cs"
+  },
+  {
+    "old": "src/ClothingDelivery.cs",
+    "new": "modules/clothing/logic/ClothingDelivery.cs"
+  },
+  {
+    "old": "src/ClothingDiagnostics.cs",
+    "new": "modules/clothing/diagnostics/ClothingDiagnostics.cs"
+  },
+  {
+    "old": "src/ClothingExtensionInfo.cs",
+    "new": "modules/clothing/logic/ClothingExtensionInfo.cs"
+  },
+  {
+    "old": "src/ClothingFittingJourney.cs",
+    "new": "modules/clothing/logic/ClothingFittingJourney.cs"
+  },
+  {
+    "old": "src/ClothingInteractions.cs",
+    "new": "modules/clothing/logic/ClothingInteractions.cs"
+  },
+  {
+    "old": "src/ClothingMirrorUse.cs",
+    "new": "modules/clothing/logic/ClothingMirrorUse.cs"
+  },
+  {
+    "old": "src/ClothingModels.cs",
+    "new": "modules/clothing/logic/ClothingModels.cs"
+  },
+  {
+    "old": "src/ClothingObjects.cs",
+    "new": "modules/clothing/object_adapters/ClothingObjects.cs"
+  },
+  {
+    "old": "src/ClothingOutfits.cs",
+    "new": "modules/clothing/logic/ClothingOutfits.cs"
+  },
+  {
+    "old": "src/ClothingRackUse.cs",
+    "new": "modules/clothing/objects/clothing_racks/scripts/ClothingRackUse.cs"
+  },
+  {
+    "old": "src/ClothingRetail.cs",
+    "new": "modules/clothing/logic/ClothingRetail.cs"
+  },
+  {
+    "old": "src/ClothingRomanceRules.cs",
+    "new": "modules/clothing/logic/ClothingRomanceRules.cs"
+  },
+  {
+    "old": "src/ClothingRules.cs",
+    "new": "modules/clothing/logic/ClothingRules.cs"
+  },
+  {
+    "old": "src/ClothingShoppingFlow.cs",
+    "new": "modules/clothing/logic/ClothingShoppingFlow.cs"
+  },
+  {
+    "old": "src/ClothingSuggest.cs",
+    "new": "modules/clothing/logic/ClothingSuggest.cs"
+  },
+  {
+    "old": "src/ClothingTrial.cs",
+    "new": "modules/clothing/logic/ClothingTrial.cs"
+  },
+  {
+    "old": "src/ClothingTrialSelection.cs",
+    "new": "modules/clothing/logic/ClothingTrialSelection.cs"
+  },
+  {
+    "old": "src/ClothingTryOn.cs",
+    "new": "modules/clothing/objects/fitting_booth/scripts/ClothingTryOn.cs"
+  },
+  {
+    "old": "src/ClothingWardrobe.cs",
+    "new": "modules/clothing/logic/ClothingWardrobe.cs"
+  },
+  {
+    "old": "src/CommercialBusiness.cs",
+    "new": "modules/retail/logic/CommercialBusiness.cs"
+  },
+  {
+    "old": "src/CommercialObjects.cs",
+    "new": "modules/shared/object_adapters/CommercialObjects.cs"
+  },
+  {
+    "old": "src/Crafting.cs",
+    "new": "modules/services/logic/Crafting.cs"
+  },
+  {
+    "old": "src/CustomerAttention.cs",
+    "new": "modules/shared/customers/CustomerAttention.cs"
+  },
+  {
+    "old": "src/CustomerAward.cs",
+    "new": "modules/shared/objects/customer_award/scripts/CustomerAward.cs"
+  },
+  {
+    "old": "src/CustomerBagModels.cs",
+    "new": "modules/shared/objects/shopping_bag/scripts/CustomerBagModels.cs"
+  },
+  {
+    "old": "src/CustomerBasket.cs",
+    "new": "modules/shared/objects/shopping_bag/scripts/CustomerBasket.cs"
+  },
+  {
+    "old": "src/CustomerBehaviour.cs",
+    "new": "modules/shared/customers/CustomerBehaviour.cs"
+  },
+  {
+    "old": "src/CustomerDuty.cs",
+    "new": "modules/shared/customers/CustomerDuty.cs"
+  },
+  {
+    "old": "src/CustomerIndicators.cs",
+    "new": "ui/purchase_interest/scripts/CustomerIndicators.cs"
+  },
+  {
+    "old": "src/CustomerLoyalty.cs",
+    "new": "modules/shared/customers/CustomerLoyalty.cs"
+  },
+  {
+    "old": "src/CustomerOffer.cs",
+    "new": "modules/shared/customers/CustomerOffer.cs"
+  },
+  {
+    "old": "src/CustomerProductRules.cs",
+    "new": "modules/shared/customers/CustomerProductRules.cs"
+  },
+  {
+    "old": "src/CustomerProductSelection.cs",
+    "new": "modules/shared/customers/CustomerProductSelection.cs"
+  },
+  {
+    "old": "src/CustomerQueueRules.cs",
+    "new": "modules/shared/customers/CustomerQueueRules.cs"
+  },
+  {
+    "old": "src/CustomerReview.cs",
+    "new": "modules/shared/customers/CustomerReview.cs"
+  },
+  {
+    "old": "src/CustomerRules.cs",
+    "new": "modules/shared/customers/CustomerRules.cs"
+  },
+  {
+    "old": "src/CustomerSalesRules.cs",
+    "new": "modules/shared/customers/CustomerSalesRules.cs"
+  },
+  {
+    "old": "src/CustomerWindowRules.cs",
+    "new": "modules/shared/customers/CustomerWindowRules.cs"
+  },
+  {
+    "old": "src/CustomerWindowShopping.cs",
+    "new": "modules/shared/customers/CustomerWindowShopping.cs"
+  },
+  {
+    "old": "src/DisplayFood.cs",
+    "new": "modules/retail/logic/displays/DisplayFood.cs"
+  },
+  {
+    "old": "src/EmployeeDuty.cs",
+    "new": "modules/shared/employees/EmployeeDuty.cs"
+  },
+  {
+    "old": "src/EmployeeManagement.cs",
+    "new": "modules/shared/employees/EmployeeManagement.cs"
+  },
+  {
+    "old": "src/EmployeeMarkers.cs",
+    "new": "ui/employees/scripts/EmployeeMarkers.cs"
+  },
+  {
+    "old": "src/EmployeePresentation.cs",
+    "new": "ui/employees/scripts/EmployeePresentation.cs"
+  },
+  {
+    "old": "src/FixtureCatalog.cs",
+    "new": "modules/retail/generated/FixtureCatalog.cs"
+  },
+  {
+    "old": "src/FixtureMotion.cs",
+    "new": "modules/retail/logic/displays/FixtureMotion.cs"
+  },
+  {
+    "old": "src/Interactions.cs",
+    "new": "modules/core/interactions/Interactions.cs"
+  },
+  {
+    "old": "src/Market.cs",
+    "new": "modules/core/business/Market.cs"
+  },
+  {
+    "old": "src/MixedBusiness.cs",
+    "new": "modules/core/business/MixedBusiness.cs"
+  },
+  {
+    "old": "src/MixedBusinessRules.cs",
+    "new": "modules/core/business/MixedBusinessRules.cs"
+  },
+  {
+    "old": "src/ModRemoval.cs",
+    "new": "modules/core/lifecycle/ModRemoval.cs"
+  },
+  {
+    "old": "src/OpenClosedSign.cs",
+    "new": "modules/shared/objects/open_closed_sign/scripts/OpenClosedSign.cs"
+  },
+  {
+    "old": "src/OriginalCustomerTuning.cs",
+    "new": "modules/shared/customers/OriginalCustomerTuning.cs"
+  },
+  {
+    "old": "src/PerkSelection.cs",
+    "new": "modules/shared/perks/PerkSelection.cs"
+  },
+  {
+    "old": "src/PurchaseInterestDiagnostics.cs",
+    "new": "ui/purchase_interest/diagnostics/PurchaseInterestDiagnostics.cs"
+  },
+  {
+    "old": "src/PurchaseInterestMeter.cs",
+    "new": "ui/purchase_interest/scripts/PurchaseInterestMeter.cs"
+  },
+  {
+    "old": "src/RegisterInteractions.cs",
+    "new": "modules/retail/objects/cash_register/scripts/RegisterInteractions.cs"
+  },
+  {
+    "old": "src/RegisterRouting.cs",
+    "new": "modules/retail/objects/cash_register/scripts/RegisterRouting.cs"
+  },
+  {
+    "old": "src/RegisterRules.cs",
+    "new": "modules/retail/objects/cash_register/scripts/RegisterRules.cs"
+  },
+  {
+    "old": "src/Registry.cs",
+    "new": "modules/core/persistence/Registry.cs"
+  },
+  {
+    "old": "src/RestaurantAccounting.cs",
+    "new": "modules/restaurant/logic/RestaurantAccounting.cs"
+  },
+  {
+    "old": "src/RestaurantAnimationBridge.cs",
+    "new": "modules/restaurant/logic/RestaurantAnimationBridge.cs"
+  },
+  {
+    "old": "src/RestaurantBatchRules.cs",
+    "new": "modules/restaurant/logic/RestaurantBatchRules.cs"
+  },
+  {
+    "old": "src/RestaurantChefDuty.cs",
+    "new": "modules/restaurant/objects/stove/scripts/RestaurantChefDuty.cs"
+  },
+  {
+    "old": "src/RestaurantCourses.cs",
+    "new": "modules/restaurant/logic/RestaurantCourses.cs"
+  },
+  {
+    "old": "src/RestaurantCustomers.cs",
+    "new": "modules/restaurant/logic/RestaurantCustomers.cs"
+  },
+  {
+    "old": "src/RestaurantDiagnostics.cs",
+    "new": "modules/restaurant/diagnostics/RestaurantDiagnostics.cs"
+  },
+  {
+    "old": "src/RestaurantFlow.cs",
+    "new": "modules/restaurant/logic/RestaurantFlow.cs"
+  },
+  {
+    "old": "src/RestaurantHostDuty.cs",
+    "new": "modules/restaurant/objects/host_stand/scripts/RestaurantHostDuty.cs"
+  },
+  {
+    "old": "src/RestaurantHostStand.cs",
+    "new": "modules/restaurant/objects/host_stand/scripts/RestaurantHostStand.cs"
+  },
+  {
+    "old": "src/RestaurantInteractions.cs",
+    "new": "modules/restaurant/logic/RestaurantInteractions.cs"
+  },
+  {
+    "old": "src/RestaurantInvoices.cs",
+    "new": "modules/restaurant/logic/RestaurantInvoices.cs"
+  },
+  {
+    "old": "src/RestaurantMealCleanup.cs",
+    "new": "modules/restaurant/logic/RestaurantMealCleanup.cs"
+  },
+  {
+    "old": "src/RestaurantMenu.cs",
+    "new": "modules/restaurant/objects/menu/scripts/RestaurantMenu.cs"
+  },
+  {
+    "old": "src/RestaurantMenuDialog.cs",
+    "new": "ui/restaurant/scripts/RestaurantMenuDialog.cs"
+  },
+  {
+    "old": "src/RestaurantModel.cs",
+    "new": "modules/restaurant/logic/RestaurantModel.cs"
+  },
+  {
+    "old": "src/RestaurantNative.cs",
+    "new": "modules/restaurant/logic/RestaurantNative.cs"
+  },
+  {
+    "old": "src/RestaurantPeers.cs",
+    "new": "modules/restaurant/logic/RestaurantPeers.cs"
+  },
+  {
+    "old": "src/RestaurantReception.cs",
+    "new": "modules/restaurant/objects/host_stand/scripts/RestaurantReception.cs"
+  },
+  {
+    "old": "src/RestaurantRules.cs",
+    "new": "modules/restaurant/logic/RestaurantRules.cs"
+  },
+  {
+    "old": "src/RestaurantRunLedger.cs",
+    "new": "modules/restaurant/logic/RestaurantRunLedger.cs"
+  },
+  {
+    "old": "src/RestaurantSeatedPosture.cs",
+    "new": "modules/restaurant/logic/RestaurantSeatedPosture.cs"
+  },
+  {
+    "old": "src/RestaurantSeating.cs",
+    "new": "modules/restaurant/logic/RestaurantSeating.cs"
+  },
+  {
+    "old": "src/RestaurantServerPractice.cs",
+    "new": "modules/restaurant/logic/RestaurantServerPractice.cs"
+  },
+  {
+    "old": "src/RestaurantService.cs",
+    "new": "modules/restaurant/logic/RestaurantService.cs"
+  },
+  {
+    "old": "src/RestaurantServiceScenes.cs",
+    "new": "modules/restaurant/logic/RestaurantServiceScenes.cs"
+  },
+  {
+    "old": "src/RestaurantSocialEvents.cs",
+    "new": "modules/restaurant/logic/RestaurantSocialEvents.cs"
+  },
+  {
+    "old": "src/RestaurantStove.cs",
+    "new": "modules/restaurant/objects/stove/scripts/RestaurantStove.cs"
+  },
+  {
+    "old": "src/RestaurantTableDiagnostics.cs",
+    "new": "modules/restaurant/diagnostics/RestaurantTableDiagnostics.cs"
+  },
+  {
+    "old": "src/RestockSign.cs",
+    "new": "modules/shared/objects/restock_sign/scripts/RestockSign.cs"
+  },
+  {
+    "old": "src/SaleTool.cs",
+    "new": "modules/core/build_buy/SaleTool.cs"
+  },
+  {
+    "old": "src/Services.cs",
+    "new": "modules/restaurant/logic/native_services/Services.cs"
+  },
+  {
+    "old": "src/ShopFixtures.cs",
+    "new": "modules/retail/logic/displays/ShopFixtures.cs"
+  },
+  {
+    "old": "src/ShoppingBagPosture.cs",
+    "new": "modules/shared/objects/shopping_bag/scripts/ShoppingBagPosture.cs"
+  },
+  {
+    "old": "src/SignRules.cs",
+    "new": "modules/shared/objects/open_closed_sign/scripts/SignRules.cs"
+  },
+  {
+    "old": "src/TalentBadges.cs",
+    "new": "modules/shared/badges/TalentBadges.cs"
+  },
+  {
+    "old": "src/TicketAdmission.cs",
+    "new": "modules/ticket_venues/logic/TicketAdmission.cs"
+  },
+  {
+    "old": "src/TicketAdmissionRules.cs",
+    "new": "modules/ticket_venues/logic/TicketAdmissionRules.cs"
+  },
+  {
+    "old": "src/TicketVenueValue.cs",
+    "new": "modules/ticket_venues/logic/TicketVenueValue.cs"
+  },
+  {
+    "old": "src/TradeAnimationSession.cs",
+    "new": "modules/retail/logic/animations/TradeAnimationSession.cs"
+  },
+  {
+    "old": "src/Transaction.cs",
+    "new": "modules/retail/logic/Transaction.cs"
+  },
+  {
+    "old": "src/Ts2Skin.cs",
+    "new": "ui/shared/scripts/Ts2Skin.cs"
+  },
+  {
+    "old": "src/UiFontGuard.cs",
+    "new": "ui/shared/scripts/UiFontGuard.cs"
+  },
+  {
+    "old": "src/WholesaleCatalog.cs",
+    "new": "modules/core/build_buy/WholesaleCatalog.cs"
+  },
+  {
+    "old": "src/AwningBuilder.cs",
+    "new": "modules/core/build_buy/AwningBuilder.cs"
+  },
+  {
+    "old": "src/AwningGrid.cs",
+    "new": "modules/core/build_buy/AwningGrid.cs"
+  },
+  {
+    "old": "src/AwningCatalog.cs",
+    "new": "modules/shared/objects/awnings/scripts/AwningCatalog.cs"
+  },
+  {
+    "old": "src/AwningToolUI.cs",
+    "new": "ui/awning_tool/scripts/AwningToolUI.cs"
+  },
+  {
+    "old": "src/AwningDrag.cs",
+    "new": "modules/core/build_buy/AwningDrag.cs"
+  },
+  {
+    "old": "src/AwningMarker.cs",
+    "new": "ui/awning_tool/scripts/AwningMarker.cs"
+  },
+  {
+    "old": "src/AwningSceneInput.cs",
+    "new": "ui/awning_tool/scripts/AwningSceneInput.cs"
+  },
+  {
+    "old": "src/CustomerLoyaltyFeedback.cs",
+    "new": "modules/shared/customers/CustomerLoyaltyFeedback.cs"
+  },
+  {
+    "old": "src/CustomerLoyaltyHeadlines.cs",
+    "new": "ui/customer_loyalty/scripts/CustomerLoyaltyHeadlines.cs"
+  },
+  {
+    "old": "src/EmployeeRecruitment.cs",
+    "new": "modules/shared/employees/EmployeeRecruitment.cs"
+  },
+  {
+    "old": "src/BadgeServiceRules.cs",
+    "new": "modules/shared/badges/BadgeServiceRules.cs"
+  },
+  {
+    "old": "src/EmployeeNeeds.cs",
+    "new": "modules/shared/employees/EmployeeNeeds.cs"
+  },
+  {
+    "old": "src/EmployeeNeedsRules.cs",
+    "new": "modules/shared/employees/EmployeeNeedsRules.cs"
+  },
+  {
+    "old": "src/EmployeeUniforms.cs",
+    "new": "modules/shared/employees/EmployeeUniforms.cs"
+  },
+  {
+    "old": "src/BusinessUniformDialog.cs",
+    "new": "ui/employees/uniforms/scripts/BusinessUniformDialog.cs"
+  },
+  {
+    "old": "src/SaleUse.cs",
+    "new": "modules/retail/logic/SaleUse.cs"
+  },
+  {
+    "old": "src/DisplayRouting.cs",
+    "new": "modules/retail/logic/DisplayRouting.cs"
+  },
+  {
+    "old": "src/ClothingSimPreview.cs",
+    "new": "ui/shared/sim_preview/scripts/ClothingSimPreview.cs"
+  },
+  {
+    "old": "src/SalonAnimation.cs",
+    "new": "modules/services/logic/SalonAnimation.cs"
+  },
+  {
+    "old": "src/SalonRules.cs",
+    "new": "modules/services/logic/SalonRules.cs"
+  },
+  {
+    "old": "src/SalonService.cs",
+    "new": "modules/services/logic/SalonService.cs"
+  },
+  {
+    "old": "src/SalonChair.cs",
+    "new": "modules/services/objects/salon_chair/scripts/SalonChair.cs"
+  },
+  {
+    "old": "src/SalonAppearance.cs",
+    "new": "ui/salon/scripts/SalonAppearance.cs"
+  },
+  {
+    "old": "src/SalonTips.cs",
+    "new": "modules/services/logic/SalonTips.cs"
+  },
+  {
+    "old": "src/SalonAppearanceDialog.cs",
+    "new": "ui/salon/scripts/SalonAppearanceDialog.cs"
+  },
+  {
+    "old": "src/SalonOffers.cs",
+    "new": "modules/services/logic/SalonOffers.cs"
+  },
+  {
+    "old": "src/SalonRequest.cs",
+    "new": "modules/services/logic/SalonRequest.cs"
+  },
+  {
+    "old": "src/SalonWork.cs",
+    "new": "modules/services/logic/SalonWork.cs"
+  },
+  {
+    "old": "src/SalonBrowsing.cs",
+    "new": "modules/services/logic/SalonBrowsing.cs"
+  },
+  {
+    "old": "src/BusinessManagers.cs",
+    "new": "modules/shared/employees/BusinessManagers.cs"
+  },
+  {
+    "old": "src/OFBDebug.cs",
+    "new": "modules/core/diagnostics/OFBDebug.cs"
+  },
+  {
+    "old": "src/DebugSimInteractions.cs",
+    "new": "modules/shared/diagnostics/DebugSimInteractions.cs"
+  },
+  {
+    "old": "src/OFBLocalization.cs",
+    "new": "modules/shared/localization/OFBLocalization.cs"
+  },
+  {
+    "old": "src/OFBLayoutLocalization.cs",
+    "new": "ui/shared/scripts/OFBLayoutLocalization.cs"
+  },
+  {
+    "old": "src/RetailConsideration.cs",
+    "new": "modules/shared/customers/RetailConsideration.cs"
+  },
+  {
+    "old": "src/AwningVisibility.cs",
+    "new": "modules/core/build_buy/AwningVisibility.cs"
+  },
+  {
+    "old": "src/TicketBrowsing.cs",
+    "new": "modules/ticket_venues/logic/TicketBrowsing.cs"
+  },
+  {
+    "old": "src/TicketDates.cs",
+    "new": "modules/ticket_venues/logic/TicketDates.cs"
+  },
+  {
+    "old": "src/TicketVisitors.cs",
+    "new": "modules/ticket_venues/logic/TicketVisitors.cs"
+  },
+  {
+    "old": "src/TicketPriceRules.cs",
+    "new": "modules/ticket_venues/logic/TicketPriceRules.cs"
+  },
+  {
+    "old": "src/TicketPriceDialog.cs",
+    "new": "ui/pricing/ticket/scripts/TicketPriceDialog.cs"
+  },
+  {
+    "old": "src/EmployeeRouting.cs",
+    "new": "modules/shared/employees/EmployeeRouting.cs"
+  },
+  {
+    "old": "src/PublicRetail.cs",
+    "new": "modules/retail/logic/PublicRetail.cs"
+  },
+  {
+    "old": "src/CommunityStaff.cs",
+    "new": "modules/shared/employees/CommunityStaff.cs"
+  },
+  {
+    "old": "src/BusinessUseRules.cs",
+    "new": "modules/core/business/BusinessUseRules.cs"
+  },
+  {
+    "old": "src/OpenOwnedBusiness.cs",
+    "new": "modules/core/interactions/OpenOwnedBusiness.cs"
+  },
+  {
+    "old": "src/VisitLifecycle.cs",
+    "new": "modules/shared/customers/VisitLifecycle.cs"
+  },
+  {
+    "old": "src/EmployeeBreaks.cs",
+    "new": "modules/shared/employees/EmployeeBreaks.cs"
+  },
+  {
+    "old": "src/EmployeeEmployment.cs",
+    "new": "modules/shared/employees/EmployeeEmployment.cs"
+  },
+  {
+    "old": "src/BusinessIdlePolicy.cs",
+    "new": "modules/shared/employees/BusinessIdlePolicy.cs"
+  },
+  {
+    "old": "src/StaffArrival.cs",
+    "new": "modules/shared/employees/StaffArrival.cs"
+  },
+  {
+    "old": "src/PetOwnership.cs",
+    "new": "modules/pets/logic/PetOwnership.cs"
+  },
+  {
+    "old": "src/PetShop.cs",
+    "new": "modules/pets/logic/PetShop.cs"
+  },
+  {
+    "old": "src/PetShopInteraction.cs",
+    "new": "modules/pets/logic/PetShopInteraction.cs"
+  },
+  {
+    "old": "src/PetShopModel.cs",
+    "new": "modules/pets/logic/PetShopModel.cs"
+  },
+  {
+    "old": "src/PetShopDisplay.cs",
+    "new": "modules/pets/objects/PetShopDisplay.cs"
+  },
+  {
+    "old": "src/PetSelectionDialog.cs",
+    "new": "ui/pets/PetSelectionDialog.cs"
+  },
+  {
+    "old": "src/PetShopCheckout.cs",
+    "new": "modules/pets/logic/PetShopCheckout.cs"
+  },
+  {
+    "old": "src/PetPriceDialog.cs",
+    "new": "ui/pets/PetPriceDialog.cs"
+  },
+  {
+    "old": "src/BusinessCatalogIdentity.cs",
+    "new": "ui/catalog_collection/scripts/BusinessCatalogIdentity.cs"
+  },
+  {
+    "old": "src/BusinessCatalogProducts.cs",
+    "new": "ui/catalog_collection/scripts/BusinessCatalogProducts.cs"
+  },
+  {
+    "old": "src/CatalogToolProxy.cs",
+    "new": "ui/catalog_collection/scripts/CatalogToolProxy.cs"
+  },
+  {
+    "old": "src/BusinessInfluence.cs",
+    "new": "modules/shared/perks/BusinessInfluence.cs"
+  },
+  {
+    "old": "src/BusinessPerkInteractions.cs",
+    "new": "modules/shared/perks/BusinessPerkInteractions.cs"
+  },
+  {
+    "old": "src/BusinessPerkRuntime.cs",
+    "new": "modules/shared/perks/BusinessPerkRuntime.cs"
+  },
+  {
+    "old": "src/DebugMailboxInteractions.cs",
+    "new": "modules/shared/diagnostics/DebugMailboxInteractions.cs"
+  },
+  {
+    "old": "src/BusinessPerkLesson.cs",
+    "new": "modules/shared/perks/BusinessPerkLesson.cs"
+  },
+  {
+    "old": "src/BusinessPerkRallyScene.cs",
+    "new": "modules/shared/perks/BusinessPerkRallyScene.cs"
+  },
+  {
+    "old": "src/CustomerDeparture.cs",
+    "new": "modules/shared/customers/CustomerDeparture.cs"
+  },
+  {
+    "old": "src/EmployeeHire.cs",
+    "new": "modules/shared/employees/EmployeeHire.cs"
+  },
+  {
+    "old": "src/BusinessDeviceAction.cs",
+    "new": "modules/core/interactions/BusinessDeviceAction.cs"
+  },
+  {
+    "old": "src/EmployeeOrder.cs",
+    "new": "modules/shared/employees/EmployeeOrder.cs"
+  },
+  {
+    "old": "src/OriginalBusinessSocial.cs",
+    "new": "modules/shared/socials/OriginalBusinessSocial.cs"
+  },
+  {
+    "old": "src/BusinessPriceAction.cs",
+    "new": "modules/core/interactions/BusinessPriceAction.cs"
+  },
+  {
+    "old": "src/EmployeeResign.cs",
+    "new": "modules/shared/employees/EmployeeResign.cs"
+  },
+  {
+    "old": "src/BusinessSoloScene.cs",
+    "new": "modules/shared/socials/BusinessSoloScene.cs"
+  },
+  {
+    "old": "src/BusinessAnimationHandoff.cs",
+    "new": "modules/shared/socials/BusinessAnimationHandoff.cs"
+  },
+  {
+    "old": "src/SmallPetRetail.cs",
+    "new": "modules/pets/logic/SmallPetRetail.cs"
+  },
+  {
+    "old": "src/FoodRestock.cs",
+    "new": "modules/retail/logic/displays/FoodRestock.cs"
+  },
+  {
+    "old": "src/WorkbenchAnimation.cs",
+    "new": "modules/services/crafting/WorkbenchAnimation.cs"
+  },
+  {
+    "old": "src/WorkbenchCatalog.cs",
+    "new": "modules/services/crafting/WorkbenchCatalog.cs"
+  },
+  {
+    "old": "src/WorkbenchInteraction.cs",
+    "new": "modules/services/crafting/WorkbenchInteraction.cs"
+  },
+  {
+    "old": "src/WorkbenchObjects.cs",
+    "new": "modules/services/crafting/WorkbenchObjects.cs"
+  },
+  {
+    "old": "src/WorkbenchPractice.cs",
+    "new": "modules/services/crafting/WorkbenchPractice.cs"
+  },
+  {
+    "old": "src/WorkbenchProducts.cs",
+    "new": "modules/services/crafting/WorkbenchProducts.cs"
+  },
+  {
+    "old": "src/WorkbenchRules.cs",
+    "new": "modules/services/crafting/WorkbenchRules.cs"
+  },
+  {
+    "old": "src/WorkbenchService.cs",
+    "new": "modules/services/crafting/WorkbenchService.cs"
+  },
+  {
+    "old": "src/WorkbenchCustomizeDialog.cs",
+    "new": "ui/workbenches/WorkbenchCustomizeDialog.cs"
+  },
+  {
+    "old": "src/CraftedRestock.cs",
+    "new": "modules/services/crafting/CraftedRestock.cs"
+  },
+  {
+    "old": "src/WorkbenchSceneProps.cs",
+    "new": "modules/services/crafting/WorkbenchSceneProps.cs"
+  },
+  {
+    "old": "src/WorkbenchAssignOrder.cs",
+    "new": "modules/services/crafting/WorkbenchAssignOrder.cs"
+  },
+  {
+    "old": "src/WorkbenchRobots.cs",
+    "new": "modules/services/crafting/WorkbenchRobots.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotRouting.cs",
+    "new": "modules/services/crafting/WorkbenchRobotRouting.cs"
+  },
+  {
+    "old": "src/WorkbenchServoAppearance.cs",
+    "new": "modules/services/crafting/WorkbenchServoAppearance.cs"
+  },
+  {
+    "old": "src/WorkbenchCatalogProducts.cs",
+    "new": "modules/services/crafting/WorkbenchCatalogProducts.cs"
+  },
+  {
+    "old": "src/WorkbenchServoNeeds.cs",
+    "new": "modules/services/crafting/WorkbenchServoNeeds.cs"
+  },
+  {
+    "old": "src/WorkbenchServoRules.cs",
+    "new": "modules/services/crafting/WorkbenchServoRules.cs"
+  },
+  {
+    "old": "src/WorkbenchUseCatalog.cs",
+    "new": "modules/services/crafting/WorkbenchUseCatalog.cs"
+  },
+  {
+    "old": "src/WorkbenchServoHud.cs",
+    "new": "ui/workbenches/WorkbenchServoHud.cs"
+  },
+  {
+    "old": "src/WorkbenchServoCreation.cs",
+    "new": "modules/services/crafting/WorkbenchServoCreation.cs"
+  },
+  {
+    "old": "src/WorkbenchRemoteScene.cs",
+    "new": "modules/services/crafting/WorkbenchRemoteScene.cs"
+  },
+  {
+    "old": "src/WorkbenchServoInitialize.cs",
+    "new": "modules/services/crafting/WorkbenchServoInitialize.cs"
+  },
+  {
+    "old": "src/WorkbenchServoCommand.cs",
+    "new": "modules/services/crafting/WorkbenchServoCommand.cs"
+  },
+  {
+    "old": "src/WorkbenchServoRemoval.cs",
+    "new": "modules/services/crafting/WorkbenchServoRemoval.cs"
+  },
+  {
+    "old": "src/WorkbenchToyRules.cs",
+    "new": "modules/services/crafting/WorkbenchToyRules.cs"
+  },
+  {
+    "old": "src/WorkbenchTwirl.cs",
+    "new": "modules/services/crafting/WorkbenchTwirl.cs"
+  },
+  {
+    "old": "src/WorkbenchServoInheritance.cs",
+    "new": "modules/services/crafting/WorkbenchServoInheritance.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotCommand.cs",
+    "new": "modules/services/crafting/WorkbenchRobotCommand.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotJobs.cs",
+    "new": "modules/services/crafting/WorkbenchRobotJobs.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotWorker.cs",
+    "new": "modules/services/crafting/WorkbenchRobotWorker.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotPuddles.cs",
+    "new": "modules/services/crafting/WorkbenchRobotPuddles.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotRules.cs",
+    "new": "modules/services/crafting/WorkbenchRobotRules.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotRepair.cs",
+    "new": "modules/services/crafting/WorkbenchRobotRepair.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotWear.cs",
+    "new": "modules/services/crafting/WorkbenchRobotWear.cs"
+  },
+  {
+    "old": "src/WorkbenchRemotePound.cs",
+    "new": "modules/services/crafting/WorkbenchRemotePound.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotMalfunctions.cs",
+    "new": "modules/services/crafting/WorkbenchRobotMalfunctions.cs"
+  },
+  {
+    "old": "src/WorkbenchFoodModels.cs",
+    "new": "modules/services/crafting/WorkbenchFoodModels.cs"
+  },
+  {
+    "old": "src/WorkbenchFoodText.cs",
+    "new": "modules/services/crafting/WorkbenchFoodText.cs"
+  },
+  {
+    "old": "src/WorkbenchMunchieDemand.cs",
+    "new": "modules/services/crafting/WorkbenchMunchieDemand.cs"
+  },
+  {
+    "old": "src/WorkbenchMunchieRules.cs",
+    "new": "modules/services/crafting/WorkbenchMunchieRules.cs"
+  },
+  {
+    "old": "src/WorkbenchTakeoutTray.cs",
+    "new": "modules/services/crafting/WorkbenchTakeoutTray.cs"
+  },
+  {
+    "old": "src/WorkbenchMunchieDelivery.cs",
+    "new": "modules/services/crafting/WorkbenchMunchieDelivery.cs"
+  },
+  {
+    "old": "src/WorkbenchSentry.cs",
+    "new": "modules/services/crafting/WorkbenchSentry.cs"
+  },
+  {
+    "old": "src/WorkbenchServoChores.cs",
+    "new": "modules/services/crafting/WorkbenchServoChores.cs"
+  },
+  {
+    "old": "src/WorkbenchServoFault.cs",
+    "new": "modules/services/crafting/WorkbenchServoFault.cs"
+  },
+  {
+    "old": "src/WorkbenchPlay.cs",
+    "new": "modules/services/crafting/WorkbenchPlay.cs"
+  },
+  {
+    "old": "src/WorkbenchOriginalToyScene.cs",
+    "new": "modules/services/crafting/WorkbenchOriginalToyScene.cs"
+  },
+  {
+    "old": "src/WorkbenchServoChoreSwitch.cs",
+    "new": "modules/services/crafting/WorkbenchServoChoreSwitch.cs"
+  },
+  {
+    "old": "src/WorkbenchSecondaryScene.cs",
+    "new": "modules/services/crafting/WorkbenchSecondaryScene.cs"
+  },
+  {
+    "old": "src/WorkbenchProductMenu.cs",
+    "new": "modules/services/crafting/WorkbenchProductMenu.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotDiagnostics.cs",
+    "new": "modules/services/crafting/WorkbenchRobotDiagnostics.cs"
+  },
+  {
+    "old": "src/WorkbenchAccess.cs",
+    "new": "modules/services/crafting/WorkbenchAccess.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotVisuals.cs",
+    "new": "modules/services/crafting/WorkbenchRobotVisuals.cs"
+  },
+  {
+    "old": "src/WorkbenchRobotSpatial.cs",
+    "new": "modules/services/crafting/WorkbenchRobotSpatial.cs"
+  },
+  {
+    "old": "src/WorkbenchSentryHover.cs",
+    "new": "modules/services/crafting/WorkbenchSentryHover.cs"
+  },
+  {
+    "old": "src/WorkbenchMunchieHover.cs",
+    "new": "modules/services/crafting/WorkbenchMunchieHover.cs"
+  },
+  {
+    "old": "src/WorkbenchSentryScene.cs",
+    "new": "modules/services/crafting/WorkbenchSentryScene.cs"
+  },
+  {
+    "old": "src/WorkbenchSentryShock.cs",
+    "new": "modules/services/crafting/WorkbenchSentryShock.cs"
+  },
+  {
+    "old": "src/WorkbenchMunchieTrip.cs",
+    "new": "modules/services/crafting/WorkbenchMunchieTrip.cs"
+  },
+  {
+    "old": "src/WorkbenchServoDischarge.cs",
+    "new": "modules/services/crafting/WorkbenchServoDischarge.cs"
+  },
+  {
+    "old": "src/WorkbenchServoWater.cs",
+    "new": "modules/services/crafting/WorkbenchServoWater.cs"
+  },
+  {
+    "old": "src/WorkbenchServoRescue.cs",
+    "new": "modules/services/crafting/WorkbenchServoRescue.cs"
+  },
+  {
+    "old": "src/WorkbenchServoRunOverlay.cs",
+    "new": "modules/services/crafting/WorkbenchServoRunOverlay.cs"
+  },
+  {
+    "old": "src/RestaurantCoupons.cs",
+    "new": "modules/restaurant/logic/RestaurantCoupons.cs"
+  },
+  {
+    "old": "src/RestaurantDiningSocials.cs",
+    "new": "modules/restaurant/logic/RestaurantDiningSocials.cs"
+  },
+  {
+    "old": "src/RestaurantDiningSocialRules.cs",
+    "new": "modules/restaurant/logic/RestaurantDiningSocialRules.cs"
+  },
+  {
+    "old": "src/LemonadeInteractions.cs",
+    "new": "modules/services/massage_lemonade/LemonadeInteractions.cs"
+  },
+  {
+    "old": "src/LemonadeService.cs",
+    "new": "modules/services/massage_lemonade/LemonadeService.cs"
+  },
+  {
+    "old": "src/MassageInteractions.cs",
+    "new": "modules/services/massage_lemonade/MassageInteractions.cs"
+  },
+  {
+    "old": "src/MassageLemonadeObjects.cs",
+    "new": "modules/services/massage_lemonade/MassageLemonadeObjects.cs"
+  },
+  {
+    "old": "src/MassageLemonadeScene.cs",
+    "new": "modules/services/massage_lemonade/MassageLemonadeScene.cs"
+  },
+  {
+    "old": "src/MassageLemonadeText.cs",
+    "new": "modules/services/massage_lemonade/MassageLemonadeText.cs"
+  },
+  {
+    "old": "src/MassageService.cs",
+    "new": "modules/services/massage_lemonade/MassageService.cs"
+  },
+  {
+    "old": "src/BusinessScheduleDialog.cs",
+    "new": "ui/business_schedule/scripts/BusinessScheduleDialog.cs"
+  },
+  {
+    "old": "src/BusinessScheduleText.cs",
+    "new": "ui/business_schedule/scripts/BusinessScheduleText.cs"
+  },
+  {
+    "old": "src/StaffPickerDialog.cs",
+    "new": "ui/business_hud/scripts/StaffPickerDialog.cs"
+  },
+  {
+    "old": "src/BusinessInfoDialog.cs",
+    "new": "ui/business_town/scripts/BusinessInfoDialog.cs"
+  },
+  {
+    "old": "src/TownBusinessBar.cs",
+    "new": "ui/business_town/scripts/TownBusinessBar.cs"
+  },
+  {
+    "old": "src/TownBusinessText.cs",
+    "new": "ui/business_town/scripts/TownBusinessText.cs"
+  },
+  {
+    "old": "src/CommunityHours.cs",
+    "new": "modules/clothing/logic/CommunityHours.cs"
+  },
+  {
+    "old": "src/BusinessSuccession.cs",
+    "new": "modules/core/business/BusinessSuccession.cs"
+  },
+  {
+    "old": "src/EmployeeOccupation.cs",
+    "new": "modules/shared/employees/EmployeeOccupation.cs"
+  },
+  {
+    "old": "src/EmployeeOffers.cs",
+    "new": "modules/shared/employees/EmployeeOffers.cs"
+  },
+  {
+    "old": "src/FirstSimoleonAward.cs",
+    "new": "modules/shared/objects/first_simoleon/scripts/FirstSimoleonAward.cs"
+  },
+  {
+    "old": "src/CustomerConversation.cs",
+    "new": "modules/shared/customers/CustomerConversation.cs"
+  },
+  {
+    "old": "src/MerchandiseCondition.cs",
+    "new": "modules/shared/customers/MerchandiseCondition.cs"
+  },
+  {
+    "old": "src/WorkbenchServoOccult.cs",
+    "new": "modules/services/crafting/WorkbenchServoOccult.cs"
+  },
+  {
+    "old": "src/OFBPerf.cs",
+    "new": "modules/core/diagnostics/OFBPerf.cs"
+  },
+  {
+    "old": "src/PetDesigner.cs",
+    "new": "ui/pets/PetDesigner.cs"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:265984849DF81F41",
+      "file": "assets/Awning027.modl",
+      "sha256": "51fac5c4a1c01065115588729c3cbc32cc6274d447e3603c9ffa72b808274aff"
+    },
+    {
+      "tgi": "01D10F34:18000000:265984849DF81F41",
+      "file": "assets/Awning027.mlod",
+      "sha256": "51987e99e69ab4869f1501d65ea3cd28dba188b610056b456bbcd5ccb1a7966f"
+    },
+    {
+      "tgi": "0333406C:00000000:5A30C561FEA98D2D",
+      "file": "assets/Awning027.xml",
+      "sha256": "e113c627d1d7f047d6af99e675500c3e364b0de8470e8e62ffdbc740e456a367"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/shared/objects/produce_market_sign/revisions/0.25.1",
+    "manifest": "modules/shared/objects/produce_market_sign/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:4295FD574E13C0B9",
+      "file": "assets/ProduceMarketSign_0333406C_00000000_4295FD574E13C0B9.xml",
+      "sha256": "109275672d16dc4d506e187f8e278406c1cbccb33cac80a00639cf5abbe60559"
+    },
+    {
+      "tgi": "319E4F1D:00000000:9930B4B2705DA8CB",
+      "file": "assets/ProduceMarketSign_319E4F1D_00000000_9930B4B2705DA8CB.objd",
+      "sha256": "7e51225bf94b4805d1ee1de79f561449e2a235c00fb9a238e97dd4077342bced"
+    },
+    {
+      "tgi": "033A1435:AA32B295:3A352C709522F650",
+      "file": "assets/ProduceMarketSign_033A1435_AA32B295_3A352C709522F650.txtc",
+      "sha256": "315e6a3211757e74d875f56f8b3e0d8fa2ed3a958a8e1725deaea7217928504e"
+    },
+    {
+      "tgi": "033A1435:AA32B295:F33603CCC4F37F67",
+      "file": "assets/ProduceMarketSign_033A1435_AA32B295_F33603CCC4F37F67.txtc",
+      "sha256": "315e6a3211757e74d875f56f8b3e0d8fa2ed3a958a8e1725deaea7217928504e"
+    },
+    {
+      "tgi": "0341ACC9:AA32B295:53E5FBE3D257B666",
+      "file": "assets/ProduceMarketSign_0341ACC9_AA32B295_53E5FBE3D257B666.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

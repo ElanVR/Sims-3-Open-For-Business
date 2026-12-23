@@ -1,0 +1,22 @@
+{
+  "version": "0.21.5",
+  "role": "active_orientation_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:7257E2DB3FEFBB9A",
+      "file": "assets/ProduceMarketSignOff.modl",
+      "sha256": "fd48e0acfd9695f09f2166fc8b035d02d8f3b643d7e2854b7c80a96600e7c94d"
+    },
+    {
+      "tgi": "01D10F34:18000000:7257E2DB3FEFBB9A",
+      "file": "assets/ProduceMarketSignOff.mlod",
+      "sha256": "4b053556fd8a8fb7599d02e9cea2dc8902c67f4ccaf4735b5ec5e4cb7a3baf68"
+    },
+    {
+      "tgi": "736884F1:18000001:7257E2DB3FEFBB9A",
+      "file": "assets/ProduceMarketSignOff.vpxy",
+      "sha256": "632c13b86333b44a114586bd6bffca868090af06d16e1e9ddc618f926cb0ffc8"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

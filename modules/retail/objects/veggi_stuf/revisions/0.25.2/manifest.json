@@ -1,0 +1,32 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/veggi_stuf/revisions/0.25.1",
+    "manifest": "modules/retail/objects/veggi_stuf/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:5D38C8DA0ADC2972",
+      "file": "assets/VeggiStuf_0333406C_00000000_5D38C8DA0ADC2972.xml",
+      "sha256": "dc44ae40cd341ca29eeb9fb7fec089e10b1be6de30ca8408e6470649ff98aa59"
+    },
+    {
+      "tgi": "319E4F1D:00000000:13993FB9F77B9468",
+      "file": "assets/VeggiStuf_319E4F1D_00000000_13993FB9F77B9468.objd",
+      "sha256": "6da2b9a76ec31daa980eb26dc1d2a5fe4d0b0da735e2aef7fd7bacbbee4c7b82"
+    },
+    {
+      "tgi": "033A1435:233F2B0C:EF461EFEE7E45578",
+      "file": "assets/VeggiStuf_033A1435_233F2B0C_EF461EFEE7E45578.txtc",
+      "sha256": "aec321fd864e8490eef053e79e132fd44aca2deace291732c83c39d07c77c914"
+    },
+    {
+      "tgi": "0341ACC9:233F2B0C:B654640314B30B31",
+      "file": "assets/VeggiStuf_0341ACC9_233F2B0C_B654640314B30B31.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

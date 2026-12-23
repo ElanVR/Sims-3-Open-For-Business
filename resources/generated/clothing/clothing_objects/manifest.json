@@ -1,0 +1,2758 @@
+{
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 8866344687316428563,
+      "file": "ClothingRack.rig",
+      "sha256": "c58ea14b112c81521bd999889c40d2ebb9ecf2ea53d15c29b126cbd58567cc87"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 1204453761543645101,
+      "file": "ClothingRack.dds",
+      "sha256": "d7e0f787ac884450fbb0c10f4f949a860c8be7fd825918e10e04cd758248a734"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 8866344687316428563,
+      "file": "ClothingRack.modl",
+      "sha256": "b8313613438dcc443df14d243d830605ebfb947656d7156ee3346542c8b93797"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 8866344687316428563,
+      "file": "ClothingRack.mlod",
+      "sha256": "54eb5d6154ddbd0bbd6b7313d5343a94dabfe193d8246b02ff7a1dfb99f453d2"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 15487949396058703581,
+      "file": "ClothingRack.ftpt",
+      "sha256": "853d1410743fe830a11742f133238f5967bfda3a4ea34dbab9edd230ce367c66"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 9609445149564046435,
+      "file": "ClothingRack.rslt",
+      "sha256": "a3476557afa92456f5eab12750135cbb9d520f0ce8df0756a3c26726391abab6"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 8866344687316428563,
+      "file": "ClothingRack.vpxy",
+      "sha256": "3937112c86a74c461ee173126b3be8fda04f691ee40d421d40cb61ab7250e23d"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 10996435243280916869,
+      "file": "ClothingRack.objd",
+      "sha256": "2e082bf6f147311aaad8d837ef1a8a02376527c6b5f19b8017c49b34a5a85a1d"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 10996435243280916874,
+      "file": "ClothingRack.objk",
+      "sha256": "c0651869ec5dee6d6e22e5abc1996a8b4e679fb101ae89a2c8af130bdb06ed67"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 14112798623599182640,
+      "file": "ClothingRackEmpty.rig",
+      "sha256": "8f450168e02d3fd1bdac3ea184c3836966a1265ff0e0a626bb69e115ab8bc34a"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8218527278396847894,
+      "file": "ClothingRackEmpty.dds",
+      "sha256": "8531757d676ccd24197ddcf73d999837a728924b0501df436367e2916e4ceab2"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 14112798623599182640,
+      "file": "ClothingRackEmpty.modl",
+      "sha256": "80530b3ee3a6ed50580fce3f6607bdf40419842faeb6601f0668d70f2f6e5b75"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 14112798623599182640,
+      "file": "ClothingRackEmpty.mlod",
+      "sha256": "4e22d2796943a2ce91f14edad93bfdaab0326853cdcf83523b018e79b36a453f"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4807208553003545886,
+      "file": "ClothingRackEmpty.ftpt",
+      "sha256": "f1c382126cce653000581f48f460668286a241a9245a6a81075ffd265bb795ec"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 7707366058508820556,
+      "file": "ClothingRackEmpty.rslt",
+      "sha256": "fc9cc32a23b8d6fc549ec55eac7c3fad8b2287cf3e6d146d2ff3d1ebc74df550"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 14112798623599182640,
+      "file": "ClothingRackEmpty.vpxy",
+      "sha256": "f69095344019637186c12efcf1cf6bc82800504f465c16e515292f0e0a018b85"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 15991917158832631780,
+      "file": "ClothingRackPremium.rig",
+      "sha256": "7c929aa8b570f8cdfc26ad51828ac061b05e9cf92ab08a554b3db38d50398e11"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 2720977956011699354,
+      "file": "ClothingRackPremium.dds",
+      "sha256": "cc698534a530b56fa579cfc2ca866672cdade1f1e5bb02d2b30a93419c32350d"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 15991917158832631780,
+      "file": "ClothingRackPremium.modl",
+      "sha256": "5d22d6f340067d5655d9524596032a0c3ced2b6847017d32600498ff6fb005b9"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 15991917158832631780,
+      "file": "ClothingRackPremium.mlod",
+      "sha256": "c8f44418d0b37c4b0cc23c1b32de5e9aafdc36ec7f48c8cb8a5e35d45380c4fc"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 18150198752475123002,
+      "file": "ClothingRackPremium.ftpt",
+      "sha256": "965ec71a9169ac2fbd19917c105c41c8f2157f05c84c004de1ae512dc1f615e5"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 18069632222251933744,
+      "file": "ClothingRackPremium.rslt",
+      "sha256": "323768acd4351f2ecd5e740475361eb5cc94f56768f14e1c8f18bd5b781a1809"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 15991917158832631780,
+      "file": "ClothingRackPremium.vpxy",
+      "sha256": "1cc4dfd29231386dfb948b95100ebd21648b5d0d75e7d5e8acea1d888d265510"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 6662267737299893504,
+      "file": "ClothingRackPremium.objd",
+      "sha256": "9197afb3adb4cefda305c56a75a1b55b107a916a2f46ea0aa1c65fe915401cb2"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 6662267737299893519,
+      "file": "ClothingRackPremium.objk",
+      "sha256": "40bdec899960f2d9e7b0c68e7b0ff956131132ea83d4cb339ab9d34c4d7daf11"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 11184292788441270853,
+      "file": "ClothingRackPremiumEmpty.rig",
+      "sha256": "6247f96de998f8a78735a8d1e455e8ca4484166cb98403d27b5c257471ef4ac2"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 8955233937305505495,
+      "file": "ClothingRackPremiumEmpty.dds",
+      "sha256": "4e76e682e6dff738b0f346be0f3feec46267150bab1533f464dd3f52b5c8e8e1"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 11184292788441270853,
+      "file": "ClothingRackPremiumEmpty.modl",
+      "sha256": "af273e094787009bec16129e068aac976bee46fff5b71ddf216b00dacb10df6c"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 11184292788441270853,
+      "file": "ClothingRackPremiumEmpty.mlod",
+      "sha256": "539b799e2364c915197dca77e22a2464f4fce3147f1fdf24ead745fbc28aca0a"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 2031059966833358327,
+      "file": "ClothingRackPremiumEmpty.ftpt",
+      "sha256": "2ffa1f2d825182253982218df18c253f25a25a8b87c17c6f6e6bb538d944a17a"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 11756612853470693589,
+      "file": "ClothingRackPremiumEmpty.rslt",
+      "sha256": "c3025be834a806ee1ac5865aa3e945557749002bbb7903a657b8421b4aae17ab"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 11184292788441270853,
+      "file": "ClothingRackPremiumEmpty.vpxy",
+      "sha256": "68e1a282c30c72d808650a27860cedefeb8fe1f426d1f97c0ded1a3088a4962d"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 5727377935461824684,
+      "file": "ClothingDressRack.rig",
+      "sha256": "1a41677ce716e6ea04999491f05cec3a6a3f69fc89eb9f15261c8db28f30f9e2"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 4191766372690688258,
+      "file": "ClothingDressRack.dds",
+      "sha256": "4eacae1e46e3c1ed03540e09b779b9e402ae059cd2a249208a66fc21a5b90a45"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 5727377935461824684,
+      "file": "ClothingDressRack.modl",
+      "sha256": "4d956d66d1d3003373cdb25ca98996981c76537d6b861def6c40e198c4a7aa8b"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 5727377935461824684,
+      "file": "ClothingDressRack.mlod",
+      "sha256": "246ace3405d7423f55fa0a20361fa1fd842091a286b8fdaefec55ba3fba6839f"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 10524096198530497362,
+      "file": "ClothingDressRack.ftpt",
+      "sha256": "d64d65b965ba54387f71a71027470b2cc4b9e00541990b3ca3a0b9af9ca8dc25"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 10836331639811629128,
+      "file": "ClothingDressRack.rslt",
+      "sha256": "c394f39a2451370d04f3398754dd7178927e43638291a7d14b270652293b3162"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 5727377935461824684,
+      "file": "ClothingDressRack.vpxy",
+      "sha256": "20143a83eb6b771ba45c167dafaf8597c711cda17f6aab6f069e48f27e88cad7"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15496916562739683464,
+      "file": "ClothingDressRack.objd",
+      "sha256": "adf2d6f11e96cb11c8eb9a3cea27c437712aad7fb7566b5991e02819929ff6da"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 15496916562739683463,
+      "file": "ClothingDressRack.objk",
+      "sha256": "acae68fe1679be87c713d83fb36a5451f98f175955d31e6706729192534d59e7"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 9016828237473544061,
+      "file": "ClothingDressRackEmpty.rig",
+      "sha256": "5896db30f35fb56330cc44149cb5f7f8ef8f4e5e7f12fcae0eee4baa55e751bb"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 4014178922444773903,
+      "file": "ClothingDressRackEmpty.dds",
+      "sha256": "8531757d676ccd24197ddcf73d999837a728924b0501df436367e2916e4ceab2"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 9016828237473544061,
+      "file": "ClothingDressRackEmpty.modl",
+      "sha256": "d5cd6571d29f7b9f88fcca696056b3697c21a6d46aadd938863d502ca53de4a1"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 9016828237473544061,
+      "file": "ClothingDressRackEmpty.mlod",
+      "sha256": "89f42eae32f53e17260a7b3e073e0eb142717a6f4003dd947a09fcadbbf7dbfe"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 6152103035847944511,
+      "file": "ClothingDressRackEmpty.ftpt",
+      "sha256": "2b83aa9eb8aee04918c9227648e9e1d6b3bd1f212d90ca4e6d5254f8c7b471b6"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 7931366813035832413,
+      "file": "ClothingDressRackEmpty.rslt",
+      "sha256": "dd9cbb0fa58a700748629289c449dedb8ef3862b1ef5721feaeeb1445f69576d"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 9016828237473544061,
+      "file": "ClothingDressRackEmpty.vpxy",
+      "sha256": "296f1d51a3297e72b19bbf2ade2c897f08932c0f72fe8d60551fbf901b51c6e9"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 17788261216294558137,
+      "file": "ClothingDressRackPremium.rig",
+      "sha256": "e780594418c8bd0badb4a25f639989d0e3a9e3e1563dbccaafe7cf73ca3df35f"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 7900124343505359083,
+      "file": "ClothingDressRackPremium.dds",
+      "sha256": "f5eff36a357be1d21770f3d101559ed40b2da714bdd0a0f3efaddbddbbe0d162"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 17788261216294558137,
+      "file": "ClothingDressRackPremium.modl",
+      "sha256": "398fd30b2743c02c6552acc87438b75219bc1fcce82a5d3256ab34b8b02830a9"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 17788261216294558137,
+      "file": "ClothingDressRackPremium.mlod",
+      "sha256": "3de24e7a7386717922a557b4ecd65b7cc01fccd50ab5018b22a39ba5580f86e0"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 6807114417176753315,
+      "file": "ClothingDressRackPremium.ftpt",
+      "sha256": "e53c0c592ed38e2946b927e014de9138032df2f12c908af49e7c3d5c13f556d8"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 14397995019933700793,
+      "file": "ClothingDressRackPremium.rslt",
+      "sha256": "4a355e5369adfc52f11993942b938e32b99ceec9bb4cba73d5fb660fc1b6d844"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 17788261216294558137,
+      "file": "ClothingDressRackPremium.vpxy",
+      "sha256": "a93bc16a56c4d732e34a671ce06222cd394013dd31f7840ec617d8b50839c62a"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15318046642331496463,
+      "file": "ClothingDressRackPremium.objd",
+      "sha256": "51a16666ea0201b4e0ad412929eae536002b306f165d8a727ebb61cd30c254ac"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 15318046642331496448,
+      "file": "ClothingDressRackPremium.objk",
+      "sha256": "697d2059df234bdaba9714ea82307a422cbb31dda2bd008d7c2c9f9908b6b96f"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 2734554997284103026,
+      "file": "ClothingDressRackPremiumEmpty.rig",
+      "sha256": "0fe1fa3387b87d1ba498d1925c0e2c61e2525f06d85539fc6b4a5f0a7b6cde5c"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 12106185141897358608,
+      "file": "ClothingDressRackPremiumEmpty.dds",
+      "sha256": "4e76e682e6dff738b0f346be0f3feec46267150bab1533f464dd3f52b5c8e8e1"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 2734554997284103026,
+      "file": "ClothingDressRackPremiumEmpty.modl",
+      "sha256": "a1808f2de19f8b8c397929b55344246a32ed3bd2024a14143371250f9388460a"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 2734554997284103026,
+      "file": "ClothingDressRackPremiumEmpty.mlod",
+      "sha256": "00e4c45da52d7e1f0a4814802f59c6a8c7dfbc0b58bf7495ebf202d13d197847"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 8702796247348588712,
+      "file": "ClothingDressRackPremiumEmpty.ftpt",
+      "sha256": "25fdf4841b612b7eb83441574d211a34b7838c67196defd75887e630fe66e445"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 11557469715446353750,
+      "file": "ClothingDressRackPremiumEmpty.rslt",
+      "sha256": "588a99b68c363bc79ab7fcf36a7d31f425f137ef9adf73cd422503d7546ab0ac"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 2734554997284103026,
+      "file": "ClothingDressRackPremiumEmpty.vpxy",
+      "sha256": "33b305f93bca49c944272a4e31aaee134af0b2c083093c7ecf50c93401a0b0d6"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 11682371130397434413,
+      "file": "FittingBooth.rig",
+      "sha256": "997d04370b66f987f19d99a2d68d487a92b217d8d0cb67c9bbfa63ed4f8013c5"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 17117667152016732831,
+      "file": "FittingBooth.dds",
+      "sha256": "40923de27c687de2e8c90f69b2187ec20e4b3e058be6fc0a5d68548d14bda46a"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 11682371130397434413,
+      "file": "FittingBooth.modl",
+      "sha256": "62fc105294bb8c5521455150f116ca138d6013fce9f7ccafaf29f76151bf33bb"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 11682371130397434413,
+      "file": "FittingBooth.mlod",
+      "sha256": "035fe0d25d3c5fa30e470ce26d0468d57683cc9c9b9a9019b3f5022b968dc56c"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4577510127475557359,
+      "file": "FittingBooth.ftpt",
+      "sha256": "e61eab2bd541f60fc4555f7674c298807bfac108fd7e70018e4098f242d440e6"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 4599978617703786541,
+      "file": "FittingBooth.rslt",
+      "sha256": "aba66eea8fad6fa7ce36b1510c93f6c08937eeccd4e832492c9f865d6f856058"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 11682371130397434413,
+      "file": "FittingBooth.vpxy",
+      "sha256": "b69745fdea6411ed29037d8d06875338bbaffe0732de97bceb08117b33ae0c71"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 7218337214172978627,
+      "file": "FittingBooth.objd",
+      "sha256": "b484797121e3b835681a1d5da6000b0ce376564d06f492dd2a0249b01de4e5e3"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 7218337214172978636,
+      "file": "FittingBooth.objk",
+      "sha256": "273e019f6054b2a51ab6956d91f5b9dacc9afbe3d72ef35e2fb8a911706accb7"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 2172064641343203912,
+      "file": "FittingBoothModern.rig",
+      "sha256": "66b807eabf9c8711e1ccb34bd8907a65c1f3f6e5daa814c3febc590429fdfd32"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 9460790582818220270,
+      "file": "FittingBoothModern.dds",
+      "sha256": "82a1c12b30f94b557de700d5c3f335678927200c975ff1d0bb5fbcba98257c7e"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 2172064641343203912,
+      "file": "FittingBoothModern.modl",
+      "sha256": "3b70d4ad689ed3a7fa36de0e6f7964923bb37345afd9e0715d89923775c2edb9"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 2172064641343203912,
+      "file": "FittingBoothModern.mlod",
+      "sha256": "cf86a609a22987dc7a5b85b2f2ba9cea6a0d8582fed10acd5d3dd403ce7b2560"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 15011945983384071014,
+      "file": "FittingBoothModern.ftpt",
+      "sha256": "0dab9ae8c4f0abe49eac49a60565381f4866c452d3fe3395e6d6eeb0be886861"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 12831158662749516020,
+      "file": "FittingBoothModern.rslt",
+      "sha256": "76481cafff05436ee8d6ed4b26a425603f3ae82dd6dac6cec43d8c01c76a6505"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 2172064641343203912,
+      "file": "FittingBoothModern.vpxy",
+      "sha256": "07d093536f2a54f5be74d215c16d019991becfaf3f580c189f2919c59473e212"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 9997931054038326164,
+      "file": "FittingBoothModern.objd",
+      "sha256": "d930b2df911086650df74a0717a20f1e6fbbfa063e0a87ea8fea5049e2e6ee8e"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 9997931054038326171,
+      "file": "FittingBoothModern.objk",
+      "sha256": "047b48394177d73d5d2888c9383b9f86d5f4d585b881c1dafa00451b5ba5598e"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 5698439716420418277,
+      "file": "ClothingParcel.rig",
+      "sha256": "0279bab578fd0b5ce431984e01086d432e90ffd671bd375e3cb4aa5b699fb6f9"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 5393239105011029111,
+      "file": "ClothingParcel.dds",
+      "sha256": "c358393e29c29120c621714b6cd6d9ca37e8e42ce87522405ab056504e382c5d"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 5698439716420418277,
+      "file": "ClothingParcel.modl",
+      "sha256": "e7ec934fccda5ae05f3b043950c04a5f1c374b9c8feb4e6114de5483d898e1d8"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 5698439716420418277,
+      "file": "ClothingParcel.mlod",
+      "sha256": "75ea946f8eb3c10703e78aba0938c40f733ef85e334d27167d34495fc6442f30"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 7241049899974734743,
+      "file": "ClothingParcel.ftpt",
+      "sha256": "0c6e1293965ffa32108e6cf90bbc1568231368cb0aae4dc8d80b78255861766c"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 6025876551663128693,
+      "file": "ClothingParcel.rslt",
+      "sha256": "9d2758ac2b4529705759daa4ecbc2ad7e762dfc44887f06ba7fc667a7410817e"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 5698439716420418277,
+      "file": "ClothingParcel.vpxy",
+      "sha256": "7ce0c394ee00beb14002f89be36a81fa68cfdecd8909051c9656ed16965b0255"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 9998500273641952955,
+      "file": "ClothingParcel.objd",
+      "sha256": "84fd5bc5d59169248054b589449c2cca94a890b4236fa4069327a3756ca84c45"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 9998500273641952948,
+      "file": "ClothingParcel.objk",
+      "sha256": "8d9f4c4212bae94ae089a54fe3d630aa6305e94bdbd8698bd5736bd3853bc00b"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 15310047497740128039,
+      "file": "ClothingStepStool.rig",
+      "sha256": "11990b8c5b954ee643ea21f57f9e9dbadf556e9501acb83142cd97c43d711287"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 11440082980944978625,
+      "file": "ClothingStepStool.dds",
+      "sha256": "ee02e25fdef05a8591eea846787cfb2502de3ad75ebc62e6859f4049ed874df9"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 15310047497740128039,
+      "file": "ClothingStepStool.modl",
+      "sha256": "2a87001829e35295b976006685c5a413c41d8ee2c99200bc16403d49da694016"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 15310047497740128039,
+      "file": "ClothingStepStool.mlod",
+      "sha256": "d8a666c2661a6bde3d092513b5a02060c403d299f1da3124da49a2ee48f7a277"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4782181696932535801,
+      "file": "ClothingStepStool.ftpt",
+      "sha256": "e6d772030435c8a08020726ff462e70a162b5c6a11114c3dc91ea1856dcf7a81"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 8993755261559422999,
+      "file": "ClothingStepStool.rslt",
+      "sha256": "ee9e38e0dc445a1d1299546942ba79cfa9bc635a4a54fa2df74161ed480338f0"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 15310047497740128039,
+      "file": "ClothingStepStool.vpxy",
+      "sha256": "4c8a504ab625343531b8674e7d61791011767e89e2f3bbca42ea9e50c4329cf7"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 1616981261290447305,
+      "file": "ClothingStepStool.objd",
+      "sha256": "8f253cc3c9008071e65a5f21c4ddd47b564f26cf834326185f1e0c901e131c74"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 1616981261290447302,
+      "file": "ClothingStepStool.objk",
+      "sha256": "892c2ba1d84330694edc613850f5e03b909c254d0d4bb62ad26cc8afcefdf8a3"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 3787248587501800629,
+      "file": "ClothingObjects.ngmp",
+      "sha256": "238dff28be00dd804860456c2bc65577da6474ae56c46821051ef942e9ee58d1"
+    }
+  ],
+  "objects": [
+    {
+      "label": "ClothingRack",
+      "name": "ElanvrOFBClothingRack",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingRack",
+      "keys": {
+        "Model": 8866344687316428563,
+        "Texture": 1204453761543645101,
+        "Footprint": 15487949396058703581,
+        "Slots": 9609445149564046435,
+        "OBJD": 10996435243280916869,
+        "OBJK": 10996435243280916874,
+        "Name": 11870144138487915870,
+        "Description": 987259306941257255
+      },
+      "price": 3000,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_53DFA835FF0D545E.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_6EA88F49FF9AC2FA.bin",
+      "source_cres_sha256": "052cfe30ab876e0f8a9952480edce3397f2bbb4d1474566aa3d446eaec46f70d",
+      "source_mesh_sha256": "9b355183aa72b5e4f404d1dbdfe9f6eff3e1ec24a8ce930539f491470f9d6a65",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        2048,
+        2048
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 101,
+      "source_triangle_count": 1288,
+      "groups": [
+        {
+          "name": "clothingrackvalue_metal",
+          "material": "clothingrackvalue_metal",
+          "faces": 148
+        },
+        {
+          "name": "surface",
+          "material": "clothingrackvalue_surface_surface",
+          "faces": 538
+        },
+        {
+          "name": "surface__draw0",
+          "material": "clothingrackvalue_surface_surface",
+          "faces": 495
+        },
+        {
+          "name": "surface__draw1",
+          "material": "clothingrackvalue_surface_surface",
+          "faces": 92
+        },
+        {
+          "name": "surface__draw2",
+          "material": "clothingrackvalue_surface_surface",
+          "faces": 15
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingRackEmpty",
+      "name": "ElanvrOFBClothingRackEmpty",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingRackEmpty",
+      "keys": {
+        "Model": 14112798623599182640,
+        "Texture": 8218527278396847894,
+        "Footprint": 4807208553003545886,
+        "Slots": 7707366058508820556,
+        "OBJD": 1677137916763513596,
+        "OBJK": 1677137916763513587,
+        "Name": 2420882766269257800,
+        "Description": 3081105619591018013
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_53DFA835FF0D545E.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_D6908C54FFE0E059.bin",
+      "source_cres_sha256": "052cfe30ab876e0f8a9952480edce3397f2bbb4d1474566aa3d446eaec46f70d",
+      "source_mesh_sha256": "f6917452e45506e814a9b27d94f7310ddb34c11746b9f044489ede5ba406dc9d",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        256
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 0,
+      "source_triangle_count": 613,
+      "groups": [
+        {
+          "name": "clothingrackvalueempty_metal",
+          "material": "clothingrackvalueempty_metal",
+          "faces": 148
+        },
+        {
+          "name": "clothingrackexpensiveempty_surface",
+          "material": "clothingrackexpensiveempty_surface",
+          "faces": 465
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingRackPremium",
+      "name": "ElanvrOFBClothingRackPremium",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingRackPremium",
+      "keys": {
+        "Model": 15991917158832631780,
+        "Texture": 2720977956011699354,
+        "Footprint": 18150198752475123002,
+        "Slots": 18069632222251933744,
+        "OBJD": 6662267737299893504,
+        "OBJK": 6662267737299893519,
+        "Name": 2685320499640136401,
+        "Description": 14200350869227648590
+      },
+      "price": 5000,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_BFC25F08FF13531A.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_D53FE26AFF21F6AA.bin",
+      "source_cres_sha256": "17cc16e184523995385ad908df2665da7d6dd1376853609724fa37005941bfde",
+      "source_mesh_sha256": "cb7f052c9788353e87b9dc905a35fe6bdfffe69fb492f3b791ce040276f1fc6d",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        2048,
+        1024
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 143,
+      "source_triangle_count": 1556,
+      "groups": [
+        {
+          "name": "surface",
+          "material": "clothingrackexpensive_surface_shirts",
+          "faces": 764
+        },
+        {
+          "name": "surface__draw0",
+          "material": "clothingrackexpensive_surface_shirts",
+          "faces": 359
+        },
+        {
+          "name": "surface__draw1",
+          "material": "clothingrackexpensive_surface_shirts",
+          "faces": 37
+        },
+        {
+          "name": "surface__draw0",
+          "material": "clothingrackexpensive_surface_shirts",
+          "faces": 358
+        },
+        {
+          "name": "surface__draw1",
+          "material": "clothingrackexpensive_surface_shirts",
+          "faces": 38
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.010999999940395355,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.010999999940395355,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.012000000104308128,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.012000000104308128,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingRackPremiumEmpty",
+      "name": "ElanvrOFBClothingRackPremiumEmpty",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingRackPremiumEmpty",
+      "keys": {
+        "Model": 11184292788441270853,
+        "Texture": 8955233937305505495,
+        "Footprint": 2031059966833358327,
+        "Slots": 11756612853470693589,
+        "OBJD": 2787925247234330523,
+        "OBJK": 2787925247234330516,
+        "Name": 2228058324347749971,
+        "Description": 13788993351146982364
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_BFC25F08FF13531A.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_9B346679FF4DF72E.bin",
+      "source_cres_sha256": "17cc16e184523995385ad908df2665da7d6dd1376853609724fa37005941bfde",
+      "source_mesh_sha256": "371a2c7b5202965b8d10c08c6184ecbf48914a2ac7a2814677e6d60bc188697e",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        256
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 0,
+      "source_triangle_count": 935,
+      "groups": [
+        {
+          "name": "clothingrackexpensiveempty_surface",
+          "material": "clothingrackexpensiveempty_surface",
+          "faces": 935
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.010999999940395355,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.010999999940395355,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.012000000104308128,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.012000000104308128,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingDressRack",
+      "name": "ElanvrOFBClothingDressRack",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingDressRack",
+      "keys": {
+        "Model": 5727377935461824684,
+        "Texture": 4191766372690688258,
+        "Footprint": 10524096198530497362,
+        "Slots": 10836331639811629128,
+        "OBJD": 15496916562739683464,
+        "OBJK": 15496916562739683463,
+        "Name": 16978030909152139649,
+        "Description": 4846684732086354462
+      },
+      "price": 3000,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_5E8684F2FF9F282F.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_47EDCE0EFFCF245D.bin",
+      "source_cres_sha256": "1dceda1ad5e8e3ffaaa40225c2146d9a7607ac777a3647ef910c78e161aa9232",
+      "source_mesh_sha256": "589edcde895dd90166a43b7695d498b80f9b5ebe4b7f0a6932470cb0ed9c65f4",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        2048,
+        1024
+      ],
+      "native_bones": 4,
+      "original_bones": 14,
+      "morph_control_bones": 209,
+      "source_triangle_count": 1336,
+      "groups": [
+        {
+          "name": "surface",
+          "material": "clothingrackvaluedresses_surface_dresses",
+          "faces": 240
+        },
+        {
+          "name": "clothingrackvaluedresses_rack",
+          "material": "clothingrackvaluedresses_rack",
+          "faces": 156
+        },
+        {
+          "name": "clothingrackvaluedresses_metal",
+          "material": "clothingrackvaluedresses_metal",
+          "faces": 148
+        },
+        {
+          "name": "surface__draw0",
+          "material": "clothingrackvaluedresses_surface_dresses",
+          "faces": 180
+        },
+        {
+          "name": "surface__draw1",
+          "material": "clothingrackvaluedresses_surface_dresses",
+          "faces": 243
+        },
+        {
+          "name": "surface__draw2",
+          "material": "clothingrackvaluedresses_surface_dresses",
+          "faces": 57
+        },
+        {
+          "name": "clothingrackvaluedresses_rack__draw0",
+          "material": "clothingrackvaluedresses_rack",
+          "faces": 162
+        },
+        {
+          "name": "clothingrackvaluedresses_rack__draw1",
+          "material": "clothingrackvaluedresses_rack",
+          "faces": 150
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingDressRackEmpty",
+      "name": "ElanvrOFBClothingDressRackEmpty",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingDressRackEmpty",
+      "keys": {
+        "Model": 9016828237473544061,
+        "Texture": 4014178922444773903,
+        "Footprint": 6152103035847944511,
+        "Slots": 7931366813035832413,
+        "OBJD": 2867963765165175283,
+        "OBJK": 2867963765165175292,
+        "Name": 2063213612491882155,
+        "Description": 17323320697718751556
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_5E8684F2FF9F282F.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_D6908C54FFE0E059.bin",
+      "source_cres_sha256": "1dceda1ad5e8e3ffaaa40225c2146d9a7607ac777a3647ef910c78e161aa9232",
+      "source_mesh_sha256": "f6917452e45506e814a9b27d94f7310ddb34c11746b9f044489ede5ba406dc9d",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        256
+      ],
+      "native_bones": 4,
+      "original_bones": 14,
+      "morph_control_bones": 0,
+      "source_triangle_count": 613,
+      "groups": [
+        {
+          "name": "clothingrackvalueempty_metal",
+          "material": "clothingrackvalueempty_metal",
+          "faces": 148
+        },
+        {
+          "name": "clothingrackexpensiveempty_surface",
+          "material": "clothingrackexpensiveempty_surface",
+          "faces": 465
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingDressRackPremium",
+      "name": "ElanvrOFBClothingDressRackPremium",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingDressRackPremium",
+      "keys": {
+        "Model": 17788261216294558137,
+        "Texture": 7900124343505359083,
+        "Footprint": 6807114417176753315,
+        "Slots": 14397995019933700793,
+        "OBJD": 15318046642331496463,
+        "OBJK": 15318046642331496448,
+        "Name": 9764444717391555216,
+        "Description": 17064773155831242421
+      },
+      "price": 5000,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_49533A94FFADF153.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_13D821B7FFC124A8.bin",
+      "source_cres_sha256": "87334cab5fb4787e4c9fa641866827fb583a94ea63fbd39a58243b930be107d1",
+      "source_mesh_sha256": "dae0a2a7a91584559598ec2ba9e2bfe3571c3829b4f3a47741abed26fd16a3be",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        4096,
+        1024
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 10,
+      "source_triangle_count": 1556,
+      "groups": [
+        {
+          "name": "surface",
+          "material": "clothingrackexpensivedresses_surface_dresses",
+          "faces": 764
+        },
+        {
+          "name": "surface",
+          "material": "clothingrackexpensivedresses_surface_dresses",
+          "faces": 792
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingDressRackPremiumEmpty",
+      "name": "ElanvrOFBClothingDressRackPremiumEmpty",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingDressRackPremiumEmpty",
+      "keys": {
+        "Model": 2734554997284103026,
+        "Texture": 12106185141897358608,
+        "Footprint": 8702796247348588712,
+        "Slots": 11557469715446353750,
+        "OBJD": 10444028592153264082,
+        "OBJK": 10444028592153264093,
+        "Name": 11252754578873411166,
+        "Description": 151434253261533479
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_49533A94FFADF153.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_9B346679FF4DF72E.bin",
+      "source_cres_sha256": "87334cab5fb4787e4c9fa641866827fb583a94ea63fbd39a58243b930be107d1",
+      "source_mesh_sha256": "371a2c7b5202965b8d10c08c6184ecbf48914a2ac7a2814677e6d60bc188697e",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        256
+      ],
+      "native_bones": 4,
+      "original_bones": 13,
+      "morph_control_bones": 0,
+      "source_triangle_count": 935,
+      "groups": [
+        {
+          "name": "clothingrackexpensiveempty_surface",
+          "material": "clothingrackexpensiveempty_surface",
+          "faces": 935
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingrack_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 772821484,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            -0.011082912795245647,
+            0.0,
+            1.0,
+            0.0,
+            -2.220446049250313e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.810000002384186
+          ],
+          "position": [
+            -0.011082912795245647,
+            -2.220446049250313e-16,
+            -0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingrack_1_s",
+          "slot_hash": 824351309,
+          "bone_hash": 3993874008,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.011716031469404697,
+            0.0,
+            1.0,
+            0.0,
+            2.220446049250313e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.810000002384186
+          ],
+          "position": [
+            0.011716031469404697,
+            2.220446049250313e-16,
+            0.810000002384186
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "RoutingSlot_2",
+          "source": "route_clothingrack_0_n_c",
+          "slot_hash": 824351310,
+          "bone_hash": 2928974498,
+          "matrix": [
+            -0.9999999999844817,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.1102230246251565e-16,
+            5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817,
+            -0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            -1.1102230246251565e-16,
+            -0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.9999999999961204,
+            0.0,
+            -2.7855251118927465e-06
+          ]
+        },
+        {
+          "name": "RoutingSlot_3",
+          "source": "route_clothingrack_0_s_c",
+          "slot_hash": 824351311,
+          "bone_hash": 4003477527,
+          "matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.1102230246251565e-16,
+            0.0,
+            0.0,
+            1.0,
+            0.7279999852180482
+          ],
+          "position": [
+            0.0,
+            1.1102230246251565e-16,
+            0.7279999852180482
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "FittingBooth",
+      "name": "ElanvrOFBFittingBooth",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.FittingBooth",
+      "keys": {
+        "Model": 11682371130397434413,
+        "Texture": 17117667152016732831,
+        "Footprint": 4577510127475557359,
+        "Slots": 4599978617703786541,
+        "OBJD": 7218337214172978627,
+        "OBJK": 7218337214172978636,
+        "Name": 5072247966516311316,
+        "Description": 4365911042600056225
+      },
+      "price": 690,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_A568A8B6FF825617.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_101D70C8FFF18F6A.bin",
+      "source_cres_sha256": "22441d3bd6e2c09ea08d8a4e1fc360274b82cb4d6a5050d35f6577a433e51abd",
+      "source_mesh_sha256": "fd0886ae4f29e4ec69a5e747d2e0c852e3114e19a403484508149adb37353c09",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        1024,
+        2048
+      ],
+      "native_bones": 4,
+      "original_bones": 24,
+      "morph_control_bones": 277,
+      "source_triangle_count": 1208,
+      "groups": [
+        {
+          "name": "curtain",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 452
+        },
+        {
+          "name": "wood",
+          "material": "clothingboothcolonial_wood_brown",
+          "faces": 368
+        },
+        {
+          "name": "curtain__draw0",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 118
+        },
+        {
+          "name": "curtain__draw1",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 38
+        },
+        {
+          "name": "curtain__draw2",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 20
+        },
+        {
+          "name": "curtain__draw3",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 20
+        },
+        {
+          "name": "curtain__draw4",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 70
+        },
+        {
+          "name": "curtain__draw5",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 32
+        },
+        {
+          "name": "curtain__draw6",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 35
+        },
+        {
+          "name": "curtain__draw7",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 49
+        },
+        {
+          "name": "curtain__draw8",
+          "material": "clothingboothcolonial_curtain_orange",
+          "faces": 6
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingbooth_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 824351308,
+          "matrix": [
+            0.9999999999844817,
+            0.0,
+            5.57105022376388e-06,
+            0.0033594733104109764,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.9999999999844817,
+            -1.4878453016281128
+          ],
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "orientation": [
+            0.0,
+            -2.7855251118927465e-06,
+            0.0,
+            -0.9999999999961204
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingbooth_1_n",
+          "slot_hash": 824351309,
+          "bone_hash": 824351309,
+          "matrix": [
+            0.9999999999844817,
+            0.0,
+            5.57105022376388e-06,
+            0.0033594733104109764,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.9999999999844817,
+            -1.4878453016281128
+          ],
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "orientation": [
+            0.0,
+            -2.7855251118927465e-06,
+            0.0,
+            -0.9999999999961204
+          ]
+        }
+      ]
+    },
+    {
+      "label": "FittingBoothModern",
+      "name": "ElanvrOFBFittingBoothModern",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.FittingBoothModern",
+      "keys": {
+        "Model": 2172064641343203912,
+        "Texture": 9460790582818220270,
+        "Footprint": 15011945983384071014,
+        "Slots": 12831158662749516020,
+        "OBJD": 9997931054038326164,
+        "OBJK": 9997931054038326171,
+        "Name": 13093512648758922367,
+        "Description": 17414798768768927152
+      },
+      "price": 370,
+      "visible_in_catalog": true,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_6B07993EFF66DA70.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_36DC8574FF166F31.bin",
+      "source_cres_sha256": "d62e02dfd46e455892c9675b9c88f57b5829ed1cc3ed617ef6ea49d5467a21c2",
+      "source_mesh_sha256": "bae9501f653fee60ff1c1a923929406e9b8cea4ef22f90fc60781b5238cf3cc0",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        1024,
+        1024
+      ],
+      "native_bones": 4,
+      "original_bones": 22,
+      "morph_control_bones": 275,
+      "source_triangle_count": 1364,
+      "groups": [
+        {
+          "name": "clothingboothdesigner_blinkinglight",
+          "material": "clothingboothdesigner_blinkinglight",
+          "faces": 30
+        },
+        {
+          "name": "clothingboothdesigner_all",
+          "material": "clothingboothdesigner_all",
+          "faces": 946
+        },
+        {
+          "name": "clothingboothdesigner_all__draw0",
+          "material": "clothingboothdesigner_all",
+          "faces": 124
+        },
+        {
+          "name": "clothingboothdesigner_all__draw1",
+          "material": "clothingboothdesigner_all",
+          "faces": 40
+        },
+        {
+          "name": "clothingboothdesigner_all__draw2",
+          "material": "clothingboothdesigner_all",
+          "faces": 32
+        },
+        {
+          "name": "clothingboothdesigner_all__draw3",
+          "material": "clothingboothdesigner_all",
+          "faces": 70
+        },
+        {
+          "name": "clothingboothdesigner_all__draw4",
+          "material": "clothingboothdesigner_all",
+          "faces": 32
+        },
+        {
+          "name": "clothingboothdesigner_all__draw5",
+          "material": "clothingboothdesigner_all",
+          "faces": 35
+        },
+        {
+          "name": "clothingboothdesigner_all__draw6",
+          "material": "clothingboothdesigner_all",
+          "faces": 49
+        },
+        {
+          "name": "clothingboothdesigner_all__draw7",
+          "material": "clothingboothdesigner_all",
+          "faces": 6
+        }
+      ],
+      "routes": [
+        {
+          "name": "RoutingSlot_0",
+          "source": "route_clothingbooth_0_n",
+          "slot_hash": 824351308,
+          "bone_hash": 824351308,
+          "matrix": [
+            0.9999999999844817,
+            0.0,
+            5.57105022376388e-06,
+            0.0033594733104109764,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.9999999999844817,
+            -1.4878453016281128
+          ],
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "orientation": [
+            0.0,
+            -2.7855251118927465e-06,
+            0.0,
+            -0.9999999999961204
+          ]
+        },
+        {
+          "name": "RoutingSlot_1",
+          "source": "route_clothingbooth_0_n",
+          "slot_hash": 824351309,
+          "bone_hash": 824351309,
+          "matrix": [
+            0.9999999999844817,
+            0.0,
+            5.57105022376388e-06,
+            0.0033594733104109764,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -5.57105022376388e-06,
+            0.0,
+            0.9999999999844817,
+            -1.4878453016281128
+          ],
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "orientation": [
+            0.0,
+            -2.7855251118927465e-06,
+            0.0,
+            -0.9999999999961204
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ClothingParcel",
+      "name": "ElanvrOFBClothingParcel",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingParcel",
+      "keys": {
+        "Model": 5698439716420418277,
+        "Texture": 5393239105011029111,
+        "Footprint": 7241049899974734743,
+        "Slots": 6025876551663128693,
+        "OBJD": 9998500273641952955,
+        "OBJK": 9998500273641952948,
+        "Name": 4829880031703073512,
+        "Description": 7606371187904155709
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_2AEE6195FF33A070.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_2D597341FFB47E12.bin",
+      "source_cres_sha256": "1c0961efe71458948e73da5fa75b649c9bc707cc85d6b22a43d476b109462717",
+      "source_mesh_sha256": "8b7b877160b3934606630199ece839aedf5a82dacfaf6fc361b2f15029dade1e",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        512
+      ],
+      "native_bones": 4,
+      "original_bones": 3,
+      "morph_control_bones": 0,
+      "source_triangle_count": 572,
+      "groups": [
+        {
+          "name": "pileclothe",
+          "material": "pileclothe",
+          "faces": 572
+        }
+      ],
+      "routes": []
+    },
+    {
+      "label": "ClothingStepStool",
+      "name": "ElanvrOFBClothingStepStool",
+      "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingStepStool",
+      "keys": {
+        "Model": 15310047497740128039,
+        "Texture": 11440082980944978625,
+        "Footprint": 4782181696932535801,
+        "Slots": 8993755261559422999,
+        "OBJD": 1616981261290447305,
+        "OBJK": 1616981261290447302,
+        "Name": 17458066788214723584,
+        "Description": 6198980143822509765
+      },
+      "price": 0,
+      "visible_in_catalog": false,
+      "requires_expansion": null,
+      "catalog_category": "Storage / Dressers",
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\E519C933_1C0532FA_9951DB23FF0FF1B3.bin",
+      "source_mesh": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\clothing\\assets\\AC4F8687_1C0532FA_5CB55F23FF4486C2.bin",
+      "source_cres_sha256": "d1a13db6987da43116ac8b4873c6c17f22ab738ab24b322e6eb7884bf92698ec",
+      "source_mesh_sha256": "af3c7d7b38f128d45725480394d7af9b77009fd8f7843f3a4752c4d40b8fe72e",
+      "axis": [
+        -0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "placement": [
+        0,
+        0,
+        0
+      ],
+      "atlas": [
+        512,
+        512
+      ],
+      "native_bones": 4,
+      "original_bones": 5,
+      "morph_control_bones": 0,
+      "source_triangle_count": 60,
+      "groups": [
+        {
+          "name": "greenplastic",
+          "material": "greenplastic",
+          "faces": 60
+        }
+      ],
+      "routes": []
+    }
+  ],
+  "strings": {
+    "Elanvr.OpenForBusiness.Clothing.ClothingRack.Name": "Perchero de ropa \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.ClothingRack.Description": "Perchero original de Los Sims 2. Exhibe diez unidades de ropa para comprar, regalar o probar. Mant\u00e9n libre el acceso a sus dos lados; al agotarse queda el perchero vac\u00edo y puede reponerse.",
+    "Elanvr.OpenForBusiness.Clothing.ClothingRackPremium.Name": "Perchero de ropa de lujo \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.ClothingRackPremium.Description": "Perchero original de Los Sims 2. Exhibe quince unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.",
+    "Elanvr.OpenForBusiness.Clothing.ClothingDressRack.Name": "Perchero de vestidos \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.ClothingDressRack.Description": "Perchero original de Los Sims 2. Exhibe diez unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.",
+    "Elanvr.OpenForBusiness.Clothing.ClothingDressRackPremium.Name": "Perchero de vestidos de lujo \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.ClothingDressRackPremium.Description": "Perchero original de Los Sims 2. Exhibe quince unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.",
+    "Elanvr.OpenForBusiness.Clothing.FittingBooth.Name": "Probador colonial \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.FittingBooth.Description": "Probador colonial original de Los Sims 2 con cortinas animadas. Permite probar y cambiarse la ropa de la tienda. Mant\u00e9n libre su entrada para que un cliente pueda usarlo.",
+    "Elanvr.OpenForBusiness.Clothing.FittingBoothModern.Name": "Probador moderno \u2014 Abren Negocios",
+    "Elanvr.OpenForBusiness.Clothing.FittingBoothModern.Description": "Probador moderno original de Los Sims 2 con cortinas animadas. Mant\u00e9n libre su entrada para que tus clientes puedan probar la ropa.",
+    "Elanvr.OpenForBusiness.Clothing.ClothingParcel.Name": "Prendas de ropa",
+    "Elanvr.OpenForBusiness.Clothing.ClothingParcel.Description": "Prendas reservadas por un cliente de la tienda; se abonan en la caja registradora del negocio.",
+    "Elanvr.OpenForBusiness.Clothing.ClothingStepStool.Name": "Banquito infantil",
+    "Elanvr.OpenForBusiness.Clothing.ClothingStepStool.Description": "Banquito original para que un ni\u00f1o pueda alcanzar la ropa del perchero."
+  },
+  "status": "Original mesh/skin/resources verified locally; TS3 placement and rendered animation require runtime testing.",
+  "in_game_tested": false,
+  "source_policy": "Original owned TS2 assets, private TS3 catalog and physics envelopes, no baked shadow subsets or native visual overrides.",
+  "texture_encoding": "Native DXT5/BC3 with full mip chains; dimensions unchanged; isolated Pillow 12.0.0 encoder.",
+  "facing_fix": [
+    {
+      "label": "FittingBooth",
+      "rig_previous_sha256": "9a99d765b183b31ea40a2fd387e72e2e85f7f8e990fbd976b3090289d0b8f485",
+      "slots_previous_sha256": "7f0143306a9585247710bf710eed19f04ece6dca9fbf40de4b06ea2442f492c3",
+      "rig_sha256": "997d04370b66f987f19d99a2d68d487a92b217d8d0cb67c9bbfa63ed4f8013c5",
+      "slots_sha256": "aba66eea8fad6fa7ce36b1510c93f6c08937eeccd4e832492c9f865d6f856058",
+      "routes": [
+        {
+          "slot": "RoutingSlot_0",
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "old_forward": [
+            -5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817
+          ],
+          "source_forward": [
+            5.57105022376388e-06,
+            1.1102230246251565e-16,
+            0.9999999999844819
+          ],
+          "new_forward": [
+            5.57105022376388e-06,
+            0.0,
+            0.9999999999844817
+          ]
+        },
+        {
+          "slot": "RoutingSlot_1",
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "old_forward": [
+            -5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817
+          ],
+          "source_forward": [
+            5.57105022376388e-06,
+            1.1102230246251565e-16,
+            0.9999999999844819
+          ],
+          "new_forward": [
+            5.57105022376388e-06,
+            0.0,
+            0.9999999999844817
+          ]
+        }
+      ]
+    },
+    {
+      "label": "FittingBoothModern",
+      "rig_previous_sha256": "e4a06e5f26fabc8b611a01a00b28b062ac6a43e5cf974d79544738e6e8ba5fb7",
+      "slots_previous_sha256": "e75547bc72f2a6710e4acf79ef539419cc4bc3cdde6d8e581a13b90f06a33749",
+      "rig_sha256": "66b807eabf9c8711e1ccb34bd8907a65c1f3f6e5daa814c3febc590429fdfd32",
+      "slots_sha256": "76481cafff05436ee8d6ed4b26a425603f3ae82dd6dac6cec43d8c01c76a6505",
+      "routes": [
+        {
+          "slot": "RoutingSlot_0",
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "old_forward": [
+            -5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817
+          ],
+          "source_forward": [
+            5.57105022376388e-06,
+            1.1102230246251565e-16,
+            0.9999999999844819
+          ],
+          "new_forward": [
+            5.57105022376388e-06,
+            0.0,
+            0.9999999999844817
+          ]
+        },
+        {
+          "slot": "RoutingSlot_1",
+          "position": [
+            0.0033594733104109764,
+            0.0,
+            -1.4878453016281128
+          ],
+          "old_forward": [
+            -5.57105022376388e-06,
+            0.0,
+            -0.9999999999844817
+          ],
+          "source_forward": [
+            5.57105022376388e-06,
+            1.1102230246251565e-16,
+            0.9999999999844819
+          ],
+          "new_forward": [
+            5.57105022376388e-06,
+            0.0,
+            0.9999999999844817
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.modl",
+      "sha256": "e8b3fa0329f9db4cf62c9a44f8e904f69b1f1d6d230f2d4e5d68512fa3027f4c"
+    },
+    {
+      "tgi": "01D10F34:18000000:297A44AB3E8936E9",
+      "file": "assets/FoodShrine.mlod",
+      "sha256": "2482277693bbd8864ba54322913e5508bc78b307fd5c13e69025c00a5fe4d0b6"
+    },
+    {
+      "tgi": "0333406C:00000000:2804738149F19D1F",
+      "file": "assets/FoodShrine.xml",
+      "sha256": "3fe7f0b722723c6727f833637e36dab181db093e9006a7e6b80aa7b84af73d2a"
+    },
+    {
+      "tgi": "D382BF57:00000000:B7FD5AD5CAD3F5D3",
+      "file": "assets/FoodShrine.ftpt",
+      "sha256": "7a4a5c3c8f49888d72e31246b19ac8ce3a41f3d8cf093c9baf0fd111d3bd2a4e"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.6/manifest.json"
+}

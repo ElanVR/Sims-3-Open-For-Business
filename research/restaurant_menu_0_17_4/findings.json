@@ -1,0 +1,24 @@
+{
+  "source_kind": "Earlier live ScriptError readback in this conversation; original snapshot no longer present in the live folder at preservation time",
+  "observed_actor_id": 1737,
+  "party": 1,
+  "selected_food": "Hamburger",
+  "food_guid": 1813000737,
+  "quoted_price": 55,
+  "stage": "Reception",
+  "menu_reviewed": false,
+  "repeated_tasks": [
+    "FAIL BrowseMenu",
+    "BEGIN BrowseMenu"
+  ],
+  "observed_sim_minutes": [
+    12397.227,
+    12401.146,
+    12403.2,
+    12406.987,
+    12409.227
+  ],
+  "raw_snapshot_retained": false,
+  "candidate": "0.17.4",
+  "in_game_validated": false
+}

@@ -1,0 +1,24 @@
+{
+  "label": "CustomerAward",
+  "folder": "modules/shared/objects/customer_award",
+  "business": "shared",
+  "script_class": null,
+  "scripts": [
+    "modules/shared/objects/customer_award/scripts/CustomerAward.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "02DC343F:00000000:1CF7198CFD669E60",
+      "category": "catalog/bindings",
+      "sha256": "31283006f4b6b3301e57a8405dc1c6c4c9a16fc930de3b050987f3b05f4ab0a9",
+      "package_source": "resources/generated/shared/customer_award/BestBusinessAward.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:1CF7198CFD669E6F",
+      "category": "catalog/definitions",
+      "sha256": "ebee46b500c7a8ab84e0d7761b4ae315596a28d75d424916ee432aaffe14e1d9",
+      "package_source": "resources/generated/shared/customer_award/BestBusinessAward.objd"
+    }
+  ],
+  "source_dataset": "resources/generated/shared/customer_award"
+}

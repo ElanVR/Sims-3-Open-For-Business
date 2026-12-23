@@ -1,0 +1,7246 @@
+[
+  {
+    "name": "Function - Init",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32750,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 271,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 126,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "30010100030000000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000500080000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 126,
+        "true": "4",
+        "false": "4",
+        "node_version": 0,
+        "operands": "30011a00f9ff030b0008000007000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 31,
+        "true": "10",
+        "false": "19",
+        "node_version": 1,
+        "operands": "60445950840a00000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 126,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30011b00f9ff0a000007000007000000"
+      },
+      {
+        "index": 7,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "30011d00f9ff030b0008000008010000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "3b0074430005031a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c000300000503070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "6",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000b0000100a030000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000500070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "30013900f9ff030b0007000000020000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01006400000508070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "16",
+        "false": "17",
+        "node_version": 0,
+        "operands": "00000000000e08070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01006400000508070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000308070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000508070000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000308190000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000003cc0005081a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4096
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 31,
+        "true": "1",
+        "false": "2",
+        "node_version": 1,
+        "operands": "37445930840a00000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005000a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 42,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "37445930060000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 15,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 280,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "204e0000000000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 28,
+        "true": "1",
+        "false": "3",
+        "node_version": 0,
+        "operands": "00001400020208000000000007000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000500010000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 126,
+        "true": "5",
+        "false": "8",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 42,
+        "true": "10",
+        "false": "11",
+        "node_version": 0,
+        "operands": "5ee8740f060000000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 113,
+        "true": "4",
+        "false": "12",
+        "node_version": 0,
+        "operands": "0a0000030b0001891104000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 15,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 15,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 105,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000202000000a000000200000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100ffff000508070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4097
+    ]
+  },
+  {
+    "name": "Interaction - Sign Up",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 4103,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "121f000101000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4099,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 45,
+        "true": "1",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000100004311000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4098
+    ]
+  },
+  {
+    "name": "Sub - Subscribe",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005080a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "000014000102121f000a000007010000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4099
+    ]
+  },
+  {
+    "name": "Interaction - Turn Off/On",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001400030209000019000007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4100
+    ]
+  },
+  {
+    "name": "Interaction - Turn Off/On - Test",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 126,
+        "true": "8",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "5",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000201070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 50,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000000000198de62f00010a00000100"
+      },
+      {
+        "index": 4,
+        "opcode": 50,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000000000198de62f00010a00000200"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 990,
+        "true": "12",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "12",
+        "false": "10",
+        "node_version": 0,
+        "operands": "1f0000000002120a0000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "12",
+        "false": "11",
+        "node_version": 0,
+        "operands": "3d003d00000212200000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 126,
+        "true": "12",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4101
+    ]
+  },
+  {
+    "name": "Sub - Turn On",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001400030200000007000007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4102
+    ]
+  },
+  {
+    "name": "Sub - Already Subscribed?",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140005020900000a000007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4103
+    ]
+  },
+  {
+    "name": "Interaction - Sign Up - Test",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000201070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 4103,
+        "true": "FALSE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "121f000101000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 1245,
+        "true": "FALSE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 126,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4104
+    ]
+  },
+  {
+    "name": "Interaction - UnSubscribe",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "000014000602121f000a000007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4105
+    ]
+  },
+  {
+    "name": "Interaction - UnSubscribe - Test",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 4103,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "121f000101000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4106
+    ]
+  },
+  {
+    "name": "Interaction - Add To List",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0000140007021901000a000007000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01001f00000519130000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 331,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4107
+    ]
+  },
+  {
+    "name": "Interaction - Add To List - Test",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32752,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000201070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000519010000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 31,
+        "true": "5",
+        "false": "8",
+        "node_version": 1,
+        "operands": "00000000810a00000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 4103,
+        "true": "4",
+        "false": "11",
+        "node_version": 1,
+        "operands": "131f001901000a00000a000001000000"
+      },
+      {
+        "index": 6,
+        "opcode": 50,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 2,
+        "operands": "0000000000198de62f00010a00000300"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000319070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000e19070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "4",
+        "false": "13",
+        "node_version": 0,
+        "operands": "00000b0000020a030000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 1245,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 1245,
+        "true": "4",
+        "false": "12",
+        "node_version": 1,
+        "operands": "131f000a00000a00000a000001000000"
+      },
+      {
+        "index": 12,
+        "opcode": 126,
+        "true": "4",
+        "false": "9",
+        "node_version": 0,
+        "operands": "30012600f9ff131f00060a0007000000"
+      },
+      {
+        "index": 13,
+        "opcode": 769,
+        "true": "4",
+        "false": "14",
+        "node_version": 1,
+        "operands": "131f000a00000a00000a000001000000"
+      },
+      {
+        "index": 14,
+        "opcode": 947,
+        "true": "6",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4108
+    ]
+  },
+  {
+    "name": "CT - Allow Free Usage?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4109
+    ]
+  },
+  {
+    "name": "Function - Enter Live Mode",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32749,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "2",
+        "false": "2",
+        "node_version": 0,
+        "operands": "30010100030000000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000500080000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 126,
+        "true": "12",
+        "false": "8",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 4,
+        "opcode": 42,
+        "true": "5",
+        "false": "6",
+        "node_version": 0,
+        "operands": "5ee8740f060000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 113,
+        "true": "TRUE",
+        "false": "7",
+        "node_version": 0,
+        "operands": "0a0000030b0001891104000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "4",
+        "node_version": 0,
+        "operands": "01000000000014070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 32,
+        "true": "TRUE",
+        "false": "10",
+        "node_version": 0,
+        "operands": "5ee8740f00000a000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a140000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 18,
+        "true": "4",
+        "false": "4",
+        "node_version": 0,
+        "operands": "01000300000000000000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "8",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000"
+      },
+      {
+        "index": 13,
+        "opcode": 126,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "30011e00f9ff030b0007000008000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4110
+    ]
+  },
+  {
+    "name": "Interaction - Set Price",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "10",
+        "false": "8",
+        "node_version": 0,
+        "operands": "1d001d00000203040000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 36,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "00000000002800000000140000010000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 126,
+        "true": "5",
+        "false": "5",
+        "node_version": 0,
+        "operands": "30011d00f9ff0a000008000008010000"
+      },
+      {
+        "index": 5,
+        "opcode": 31,
+        "true": "4",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "60445950840a00000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000508070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 22,
+        "true": "9",
+        "false": "9",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 45,
+        "true": "10",
+        "false": "10",
+        "node_version": 0,
+        "operands": "0d000200000000000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 106,
+        "true": "1",
+        "false": "1",
+        "node_version": 0,
+        "operands": "0000002014108100000a000001ff0000"
+      },
+      {
+        "index": 10,
+        "opcode": 382,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4111
+    ]
+  },
+  {
+    "name": "Interaction - Set Price - Test",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32741,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1245,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4112
+    ]
+  },
+  {
+    "name": "Function - On Delete",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "3",
+        "node_version": 1,
+        "operands": "60445950840a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000b0000100a030000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000300000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4113
+    ]
+  },
+  {
+    "name": "Function - Load",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "3",
+        "node_version": 0,
+        "operands": "5ee8740f060000000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 113,
+        "true": "TRUE",
+        "false": "4",
+        "node_version": 0,
+        "operands": "0a0000030b0001891104000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4114
+    ]
+  },
+  {
+    "name": "CT - Is Sellable?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000100000201070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4115
+    ]
+  },
+  {
+    "name": "Event - Use Remote",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00006500000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00006600000209070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 42,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3c0f886a060000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 113,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0a0000030b0001991400000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100002000000a000000200000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000014070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a140000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000000000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4116
+    ]
+  },
+  {
+    "name": "Function - Pick Up",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "3",
+        "node_version": 0,
+        "operands": "13000200000206070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1131,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1a27c50a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 523,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "13000100000206070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4117
+    ]
+  },
+  {
+    "name": "Function - User Delete",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000000000014070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "5ee8740f00000a000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a140000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000300000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4118
+    ]
+  },
+  {
+    "name": "Function - User Delete - TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 258,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "3e000000000003070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4119
+    ]
+  },
+  {
+    "name": "CT - Custom Route",
+    "signature": "8009",
+    "args": 3,
+    "locals": 23,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "13",
+        "node_version": 0,
+        "operands": "67000000000012070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 45,
+        "true": "4",
+        "false": "2",
+        "node_version": 0,
+        "operands": "3d000200010000000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 45,
+        "true": "5",
+        "false": "3",
+        "node_version": 0,
+        "operands": "04000200010000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 45,
+        "true": "6",
+        "false": "8",
+        "node_version": 0,
+        "operands": "07000200010000000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 1,
+        "true": "7",
+        "false": "2",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 1,
+        "true": "7",
+        "false": "3",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 1,
+        "true": "7",
+        "false": "8",
+        "node_version": 0,
+        "operands": "2b000000000000000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 4103,
+        "true": "9",
+        "false": "11",
+        "node_version": 1,
+        "operands": "121f000101000a00000a000001000000"
+      },
+      {
+        "index": 8,
+        "opcode": 4103,
+        "true": "10",
+        "false": "17",
+        "node_version": 1,
+        "operands": "121f000101000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000100000512070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2145700126,
+      4120
+    ]
+  },
+  {
+    "name": "Cost - Tuning",
+    "values": [
+      60,
+      0,
+      60
+    ],
+    "tgi": [
+      1111707470,
+      2147126239,
+      4096
+    ]
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8006",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 271,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4096
+    ]
+  },
+  {
+    "name": "Tuning - Customer Loyalty",
+    "values": [
+      20,
+      10,
+      -50
+    ],
+    "tgi": [
+      1111707470,
+      2147126239,
+      4097
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 280,
+        "true": "0",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "204e0000000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4097
+    ]
+  },
+  {
+    "name": "CT - Subscribe",
+    "signature": "8009",
+    "args": 3,
+    "locals": 3,
+    "version": -32741,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "02000000000201070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4102,
+        "true": "FALSE",
+        "false": "12",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1214,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 4099,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 122,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "6400000a100809000009010007000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005081a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01001e00000608070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "9",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "02000100000209070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 126,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30010200fbff030b0019010019020000"
+      },
+      {
+        "index": 9,
+        "opcode": 4115,
+        "true": "5",
+        "false": "5",
+        "node_version": 1,
+        "operands": "09000009010019010019020001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 628,
+        "true": "15",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1a7443030b000a00000a000001000000"
+      },
+      {
+        "index": 11,
+        "opcode": 4117,
+        "true": "3",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "1900000a00000a00000a000001000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "15",
+        "false": "10",
+        "node_version": 0,
+        "operands": "00000000000008070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 1231,
+        "true": "14",
+        "false": "14",
+        "node_version": 1,
+        "operands": "090000060a001a80000a000001000000"
+      },
+      {
+        "index": 14,
+        "opcode": 126,
+        "true": "18",
+        "false": "18",
+        "node_version": 0,
+        "operands": "30010400fbff030b0019000007000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519080000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519080000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000519080000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 4127,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4098
+    ]
+  },
+  {
+    "name": "Tuning - Shopping Motive",
+    "values": [
+      0,
+      30,
+      25,
+      25,
+      20,
+      20,
+      15,
+      15,
+      10,
+      10,
+      5,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      40,
+      50,
+      60,
+      70,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      25,
+      25,
+      20,
+      20,
+      15,
+      15,
+      10,
+      10,
+      5,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      40,
+      50,
+      60,
+      70,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tgi": [
+      1111707470,
+      2147126239,
+      4098
+    ]
+  },
+  {
+    "name": "Array - Add",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 118,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00050100000900000800000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4099
+    ]
+  },
+  {
+    "name": "CT - Already Subscribed?",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 4102,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4100
+    ]
+  },
+  {
+    "name": "Array - Remove",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 4102,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 118,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00090100001900000800000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4101
+    ]
+  },
+  {
+    "name": "Array - Find",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000052a070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 118,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00010100001900000800000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "4",
+        "node_version": 0,
+        "operands": "0000000000022c090000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000000000b2a190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005082a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000000000019070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4102
+    ]
+  },
+  {
+    "name": "CT - Unsubscribe",
+    "signature": "8009",
+    "args": 2,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 4101,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4103
+    ]
+  },
+  {
+    "name": "CT - Init Controller",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000501090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "9",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000009070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00003d00000519130000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00003d00000519200000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a190000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000501190000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4104
+    ]
+  },
+  {
+    "name": "CT - Turn Off/On",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32747,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000100000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000501090000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 126,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000"
+      },
+      {
+        "index": 4,
+        "opcode": 36,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "00000000000800000000140001010000"
+      },
+      {
+        "index": 5,
+        "opcode": 628,
+        "true": "7",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1a7443030b000a00000a000001000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "11",
+        "false": "9",
+        "node_version": 0,
+        "operands": "1d001d00000203040000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 22,
+        "true": "10",
+        "false": "10",
+        "node_version": 0,
+        "operands": "02000a00000000000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 45,
+        "true": "11",
+        "false": "11",
+        "node_version": 0,
+        "operands": "0d000200000000000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 106,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0100002017108100000a000001ff0000"
+      },
+      {
+        "index": 11,
+        "opcode": 382,
+        "true": "8",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4105
+    ]
+  },
+  {
+    "name": "Timer - Charge Customer",
+    "signature": "8009",
+    "args": 2,
+    "locals": 2,
+    "version": -32737,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4102,
+        "true": "15",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 122,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "6400000a100809000009010018000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005081a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01001e00000608070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "23",
+        "false": "21",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 126,
+        "true": "24",
+        "false": "9",
+        "node_version": 0,
+        "operands": "30010300fbff18000007000007000000"
+      },
+      {
+        "index": 9,
+        "opcode": 4101,
+        "true": "12",
+        "false": "12",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 13,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00010105000a00000a00000a00000001"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "26",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 766,
+        "true": "TRUE",
+        "false": "11",
+        "node_version": 1,
+        "operands": "1800000a00000a00000a000001000000"
+      },
+      {
+        "index": 13,
+        "opcode": 4115,
+        "true": "18",
+        "false": "18",
+        "node_version": 1,
+        "operands": "09000009010008000008010001000000"
+      },
+      {
+        "index": 14,
+        "opcode": 1231,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "090000060a001a81000a000001000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a090000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "5",
+        "node_version": 0,
+        "operands": "02000000000201070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 4101,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 18,
+        "opcode": 126,
+        "true": "3",
+        "false": "3",
+        "node_version": 0,
+        "operands": "30010400fbff18000019010007010000"
+      },
+      {
+        "index": 19,
+        "opcode": 31,
+        "true": "22",
+        "false": "21",
+        "node_version": 1,
+        "operands": "000000008c0a00000000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 4101,
+        "true": "FALSE",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 22,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 766,
+        "true": "24",
+        "false": "25",
+        "node_version": 1,
+        "operands": "1800000a00000a00000a000001000000"
+      },
+      {
+        "index": 24,
+        "opcode": 126,
+        "true": "13",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30010500fbff18000007000007000000"
+      },
+      {
+        "index": 25,
+        "opcode": 126,
+        "true": "8",
+        "false": "21",
+        "node_version": 0,
+        "operands": "30010600fbff18000007000007000000"
+      },
+      {
+        "index": 26,
+        "opcode": 4125,
+        "true": "27",
+        "false": "10",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c00ceff000513070000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "22000200000513070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4106
+    ]
+  },
+  {
+    "name": "Timer - Charge Owner",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 660,
+        "true": "4",
+        "false": "4",
+        "node_version": 1,
+        "operands": "1a01000700001a805f0a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 122,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "6400000b100809000007000007000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "7",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000100000201070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010002000005081a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01003c00000608070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0100000000001a070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4107
+    ]
+  },
+  {
+    "name": "CT - Alternate Visitor Controller",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32738,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 1245,
+        "true": "TRUE",
+        "false": "18",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00008fbc000508070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 28,
+        "true": "5",
+        "false": "19",
+        "node_version": 0,
+        "operands": "00001500bb0307000007010007000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000c70000508070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "22",
+        "false": "19",
+        "node_version": 0,
+        "operands": "00006300000208070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 303,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000"
+      },
+      {
+        "index": 7,
+        "opcode": 4098,
+        "true": "21",
+        "false": "21",
+        "node_version": 1,
+        "operands": "121f001900000701000a000001000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 628,
+        "true": "10",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1a7443030b000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508190000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 1231,
+        "true": "6",
+        "false": "6",
+        "node_version": 1,
+        "operands": "121f00060a001a82000a000001000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000508070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 4102,
+        "true": "TRUE",
+        "false": "17",
+        "node_version": 1,
+        "operands": "121f001900000a00000a000001000000"
+      },
+      {
+        "index": 16,
+        "opcode": 4102,
+        "true": "TRUE",
+        "false": "8",
+        "node_version": 1,
+        "operands": "121f001900000a00000a000001000000"
+      },
+      {
+        "index": 17,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 18,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "15",
+        "node_version": 0,
+        "operands": "00000000000201070000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000100000512070000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "47000000000512070000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 2,
+        "true": "23",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a190000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 272,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 273,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4108
+    ]
+  },
+  {
+    "name": "CT - Allowed Access?",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 769,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4100,
+        "true": "TRUE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "0900000901000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 4111,
+        "true": "TRUE",
+        "false": "4",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 3,
+        "opcode": 4113,
+        "true": "TRUE",
+        "false": "5",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 1245,
+        "true": "TRUE",
+        "false": "3",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 1197,
+        "true": "FALSE",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "0900000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4109
+    ]
+  },
+  {
+    "name": "Function - Enter Live Mode",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "TRUE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "604459508c0a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000100000000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4110
+    ]
+  },
+  {
+    "name": "Allowed Access - NPC?",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3d00005d0002131a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "2a000100000201070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4111
+    ]
+  },
+  {
+    "name": "Allowed Access - Owner or Family Member?",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00003d00000519130000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00003d00000519200000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000000000209080000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "11",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a180000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00003d00000219130000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00003d00000219200000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4112
+    ]
+  },
+  {
+    "name": "Allowed Access - Employee?",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30012600f9ff090000060a0007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4113
+    ]
+  },
+  {
+    "name": "Interaction - Leave Lot",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "21003100000512070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 303,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0700000700000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4114
+    ]
+  },
+  {
+    "name": "Budget - Charge Customer",
+    "signature": "8009",
+    "args": 4,
+    "locals": 2,
+    "version": -32743,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 1,
+        "true": "35",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "48000000000000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000508180000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 376,
+        "true": "14",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "1800000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000ffff000608070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 25,
+        "true": "13",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030900000e0009000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100ffff000608070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000508090000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000200000508090000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 31,
+        "true": "11",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "604459508c0a00000000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 1278,
+        "true": "33",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "26",
+        "false": "15",
+        "node_version": 0,
+        "operands": "02000000001009070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "26",
+        "false": "24",
+        "node_version": 0,
+        "operands": "03000000001009070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 1,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "48000000000000000000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000508180000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000ffff000608070000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100ffff000608070000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "21",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508090000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "23",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000300000508090000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 1,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "48000000000000000000000000000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "22",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000508190000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508090000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000300000508090000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 4122,
+        "true": "8",
+        "false": "32",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000300000508090000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 2,
+        "true": "29",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0300ffff000608070000000000000000"
+      },
+      {
+        "index": 29,
+        "opcode": 2,
+        "true": "30",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000200000508090000000000000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "31",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200ffff000608070000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 25,
+        "true": "20",
+        "false": "20",
+        "node_version": 1,
+        "operands": "030900000e0000000000000000000000"
+      },
+      {
+        "index": 32,
+        "opcode": 766,
+        "true": "27",
+        "false": "20",
+        "node_version": 1,
+        "operands": "1800000a00000a00000a000001000000"
+      },
+      {
+        "index": 33,
+        "opcode": 4124,
+        "true": "20",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0902000903000a00000a000001000000"
+      },
+      {
+        "index": 34,
+        "opcode": 23,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000020000000000000000000000"
+      },
+      {
+        "index": 35,
+        "opcode": 2,
+        "true": "34",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4115
+    ]
+  },
+  {
+    "name": "Sub - Nearest Bandatron",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32759,
+    "nodes": [],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4116
+    ]
+  },
+  {
+    "name": "Animate - Use Bandatron",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 45,
+        "true": "11",
+        "false": "3",
+        "node_version": 0,
+        "operands": "00000100004311000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 281,
+        "true": "FALSE",
+        "false": "10",
+        "node_version": 1,
+        "operands": "071e000700000a00000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 105,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000002000000a000000220000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000b00000508030000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 106,
+        "true": "7",
+        "false": "7",
+        "node_version": 0,
+        "operands": "0000002016108100000a000001ff0000"
+      },
+      {
+        "index": 7,
+        "opcode": 45,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "08000200000000000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000201070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000500000b19070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 4102,
+        "true": "FALSE",
+        "false": "8",
+        "node_version": 1,
+        "operands": "121f001901000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4117
+    ]
+  },
+  {
+    "name": "Event - Use Bandatron",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "3",
+        "false": "14",
+        "node_version": 0,
+        "operands": "00007800000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 42,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "18346ed0060000000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 113,
+        "true": "8",
+        "false": "18",
+        "node_version": 0,
+        "operands": "0a000019000000441100000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0100002000000a000000220000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "10",
+        "node_version": 0,
+        "operands": "00006e00000209070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 113,
+        "true": "9",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "100000030b0000261400000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200002000000a000000220000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000b00000508030000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "05000b00000508030000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00006f00000209070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a140000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000200000000000000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 109,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "01000900000a00000a00004411000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "15",
+        "false": "16",
+        "node_version": 0,
+        "operands": "00007900000209070000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "02000900000a00000a00004411000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00008300000209070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "03000900000a00000a00004411000000"
+      },
+      {
+        "index": 18,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000300000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4118
+    ]
+  },
+  {
+    "name": "Event - Use Remote",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00006500000209070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "8",
+        "node_version": 0,
+        "operands": "00006600000209070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 42,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3c0f886a060000000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 113,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "0a0000030b0001991400000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0300002000000a000000200000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000014070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a140000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 18,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000000000000000000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "11",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0000c800000209070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 4120,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0102001901000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a010000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000000005190a0000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 376,
+        "true": "9",
+        "false": "13",
+        "node_version": 1,
+        "operands": "0a00000a00000a00000a000001000000"
+      },
+      {
+        "index": 13,
+        "opcode": 4120,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0700001901000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4119
+    ]
+  },
+  {
+    "name": "Sub - Turn On/Off Machines",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 31,
+        "true": "3",
+        "false": "4",
+        "node_version": 1,
+        "operands": "604459508c0a00000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000501090000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "14",
+        "false": "15",
+        "node_version": 0,
+        "operands": "00000000000209070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 109,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "00000900000a00000a00004411000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "6",
+        "false": "8",
+        "node_version": 0,
+        "operands": "00000000000209070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 109,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "01000900000a00000a00004411000000"
+      },
+      {
+        "index": 9,
+        "opcode": 660,
+        "true": "11",
+        "false": "11",
+        "node_version": 1,
+        "operands": "1a01000700001a805f12500001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 122,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "6400000b100809010007000007000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010002000005081a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01003c00000608070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 4123,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "9",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0100000000001a070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4120
+    ]
+  },
+  {
+    "name": "CT - Add/Remove Construction Signs",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "7",
+        "node_version": 0,
+        "operands": "00000000000209070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 31,
+        "true": "4",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "000000008c1900000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "0",
+        "node_version": 0,
+        "operands": "01000000000010070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000010000050a100000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 18,
+        "true": "0",
+        "false": "0",
+        "node_version": 0,
+        "operands": "01000200000000000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "0",
+        "false": "8",
+        "node_version": 0,
+        "operands": "01000000000010070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 42,
+        "true": "9",
+        "false": "10",
+        "node_version": 0,
+        "operands": "5ee8740f060000000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 113,
+        "true": "0",
+        "false": "11",
+        "node_version": 0,
+        "operands": "0a000019000001d91104000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 15,
+        "true": "0",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 15,
+        "true": "0",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4121
+    ]
+  },
+  {
+    "name": "Sub - Owner Family is Current Family?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3d000900000220060000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4122
+    ]
+  },
+  {
+    "name": "Sub - Stop People From Browsing",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000810a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 51,
+        "true": "3",
+        "false": "1",
+        "node_version": 2,
+        "operands": "03131f000377ee841000190100000000"
+      },
+      {
+        "index": 3,
+        "opcode": 51,
+        "true": "4",
+        "false": "1",
+        "node_version": 2,
+        "operands": "03131f000f7719010000070200190000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "5",
+        "false": "6",
+        "node_version": 0,
+        "operands": "60445950000019000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c00ceff000513070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4123
+    ]
+  },
+  {
+    "name": "Sub - Update Personal Wealth",
+    "signature": "8009",
+    "args": 2,
+    "locals": 1,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 31,
+        "true": "7",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000910a00000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000900000508060000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 692,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0710270a00000700000a000001000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000019070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000001119070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 692,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0901000a00000700000a000001000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "4",
+        "false": "8",
+        "node_version": 0,
+        "operands": "00000000000018070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519090000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4124
+    ]
+  },
+  {
+    "name": "Sub - Browsing?",
+    "signature": "8009",
+    "args": 1,
+    "locals": 1,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a090000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 51,
+        "true": "2",
+        "false": "FALSE",
+        "node_version": 2,
+        "operands": "03131f000377ee841000190000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 51,
+        "true": "3",
+        "false": "4",
+        "node_version": 2,
+        "operands": "03131f000f7719000000070500080000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000a00000208060000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 15,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4125
+    ]
+  },
+  {
+    "name": "Function - Load",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "3",
+        "node_version": 0,
+        "operands": "30012400f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 4120,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0700000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 31,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "000000008c0a00000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000074430005081a0000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 4121,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "0701000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4126
+    ]
+  },
+  {
+    "name": "Sub - Make Date Pruchase",
+    "signature": "8009",
+    "args": 0,
+    "locals": 4,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 1103,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 2,
+        "opcode": 51,
+        "true": "3",
+        "false": "14",
+        "node_version": 2,
+        "operands": "03131f000377ee841000190100000000"
+      },
+      {
+        "index": 3,
+        "opcode": 51,
+        "true": "4",
+        "false": "TRUE",
+        "node_version": 2,
+        "operands": "03131f000f7719010000070200190300"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "5",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "60445950030019000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c00ceff000513070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a080000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 4099,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "131f001900000a00000a000001000000"
+      },
+      {
+        "index": 8,
+        "opcode": 4115,
+        "true": "9",
+        "false": "9",
+        "node_version": 1,
+        "operands": "131f0019000019010019020001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1231,
+        "true": "10",
+        "false": "10",
+        "node_version": 1,
+        "operands": "131f00060a001a80000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 126,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "30010400fbff0a000019030007000000"
+      },
+      {
+        "index": 11,
+        "opcode": 1214,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1903000a00000a00000a000001000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519080000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000519080000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 31,
+        "true": "7",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "60445950841900030000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 766,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2147126239,
+      4127
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": 19,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 280,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "1e000000000000000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "4",
+        "false": "1",
+        "node_version": 0,
+        "operands": "020080000002001a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 105,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000200c10030b0000200000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "11",
+        "false": "1",
+        "node_version": 0,
+        "operands": "03000000000201070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "9",
+        "node_version": 0,
+        "operands": "00000200000e061a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "9",
+        "node_version": 0,
+        "operands": "000001000001061a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 109,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0100000000030b000a0000ffff000000"
+      },
+      {
+        "index": 8,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0300000100030b000a0000ffff000000"
+      },
+      {
+        "index": 9,
+        "opcode": 109,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0000000000030b000a0000ffff000000"
+      },
+      {
+        "index": 10,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0200000100030b000a0000ffff000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000100000501070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 258,
+        "true": "13",
+        "false": "5",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 28,
+        "true": "5",
+        "false": "14",
+        "node_version": 0,
+        "operands": "00000600090000000000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000600000a04070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4096
+    ]
+  },
+  {
+    "name": "Tuning",
+    "values": [
+      22,
+      18,
+      6,
+      80,
+      24,
+      50,
+      55,
+      60,
+      5,
+      70,
+      75,
+      80,
+      2,
+      0,
+      0,
+      15
+    ],
+    "tgi": [
+      1111707470,
+      2132702751,
+      4096
+    ]
+  },
+  {
+    "name": "Placement",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 32,
+        "true": "3",
+        "false": "1",
+        "node_version": 0,
+        "operands": "d39caaac020003000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "3",
+        "false": "2",
+        "node_version": 0,
+        "operands": "e09caa4c020003000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 32,
+        "true": "3",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "809ab42f020003000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000503070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4097
+    ]
+  },
+  {
+    "name": "commands",
+    "values": [
+      1,
+      2,
+      0
+    ],
+    "tgi": [
+      1111707470,
+      2132702751,
+      4097
+    ]
+  },
+  {
+    "name": "prevent place in slot",
+    "signature": "8009",
+    "args": 1,
+    "locals": 2,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 376,
+        "true": "9",
+        "false": "4",
+        "node_version": 1,
+        "operands": "1400000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "FALSE",
+        "false": "7",
+        "node_version": 0,
+        "operands": "3cfe6cf000000a000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000000000209070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000200000209070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 376,
+        "true": "10",
+        "false": "5",
+        "node_version": 1,
+        "operands": "1401000a00000a00000a000001000000"
+      },
+      {
+        "index": 5,
+        "opcode": 376,
+        "true": "11",
+        "false": "1",
+        "node_version": 1,
+        "operands": "1402000a00000a00000a000001000000"
+      },
+      {
+        "index": 6,
+        "opcode": 28,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00000400030200000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "8",
+        "node_version": 0,
+        "operands": "3b0067430010041a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 28,
+        "true": "2",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000400040200000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "4",
+        "node_version": 0,
+        "operands": "000000000010140a0000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "5",
+        "node_version": 0,
+        "operands": "010000000010140a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "020000000010140a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4098
+    ]
+  },
+  {
+    "name": "Slot Redirection",
+    "signature": "8009",
+    "args": 1,
+    "locals": 4,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 32,
+        "true": "5",
+        "false": "1",
+        "node_version": 0,
+        "operands": "1f25436f000009000000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 32,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "fe9ea3af000009000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 32,
+        "true": "6",
+        "false": "3",
+        "node_version": 0,
+        "operands": "f66fa30f000009000000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 32,
+        "true": "7",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "3bb8a3ef000009000000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 32,
+        "true": "6",
+        "false": "2",
+        "node_version": 0,
+        "operands": "0c9aa32f000009000000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000508070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000100000508070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000200000508070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005080a0000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000508070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000100000508070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000200000508070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4099
+    ]
+  },
+  {
+    "name": "Restock - Redirect - TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 3,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "6",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000100000b19010000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 32,
+        "true": "7",
+        "false": "5",
+        "node_version": 0,
+        "operands": "3cfe6cf0000031000000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "03000000000201070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 1245,
+        "true": "1",
+        "false": "9",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1269,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4100
+    ]
+  },
+  {
+    "name": "Restock - Redirect ",
+    "signature": "8009",
+    "args": 0,
+    "locals": 4,
+    "version": -32748,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 126,
+        "true": "0",
+        "false": "2",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 2,
+        "opcode": 126,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "0",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "00001f00000208120000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "8",
+        "false": "7",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "5",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "02000100000b19010000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 32,
+        "true": "9",
+        "false": "7",
+        "node_version": 0,
+        "operands": "3cfe6cf0000031000000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000519310000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 13,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "0003000e000a00000a00000a00000001"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020081000005011a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 45,
+        "true": "10",
+        "false": "10",
+        "node_version": 0,
+        "operands": "03000200000000000000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4101
+    ]
+  },
+  {
+    "name": "Set Price - Redirect - TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 3,
+    "version": -32754,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "6",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000100000b19010000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 1245,
+        "true": "1",
+        "false": "9",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 9,
+        "opcode": 1269,
+        "true": "1",
+        "false": "FALSE",
+        "node_version": 1,
+        "operands": "030b000a00000a00000a000001000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "7",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4102
+    ]
+  },
+  {
+    "name": "Set Price - Redirect",
+    "signature": "8009",
+    "args": 0,
+    "locals": 14,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "6",
+        "false": "34",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "3",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "02000400000b19190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "050000000005190a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 36,
+        "true": "11",
+        "false": "TRUE",
+        "node_version": 1,
+        "operands": "00000000002800800100140700010000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "07000000000519070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "08000000000519070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "27",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000000000519080000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "34",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 28,
+        "true": "19",
+        "false": "14",
+        "node_version": 0,
+        "operands": "000006000b0200000000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0b0080cc0005191a0000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000508070000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01006400000508070000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "16",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b00000408190000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 126,
+        "true": "19",
+        "false": "34",
+        "node_version": 0,
+        "operands": "30013a00f9ff0a000007000015120000"
+      },
+      {
+        "index": 19,
+        "opcode": 126,
+        "true": "20",
+        "false": "34",
+        "node_version": 0,
+        "operands": "30011c00f9ff0a000007000007000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "21",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "09000000000519080000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "23",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0a000100000519080000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 1205,
+        "true": "26",
+        "false": "26",
+        "node_version": 1,
+        "operands": "190d00190c000a00000a000001000000"
+      },
+      {
+        "index": 23,
+        "opcode": 2,
+        "true": "24",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000900000519190000000000000000"
+      },
+      {
+        "index": 24,
+        "opcode": 2,
+        "true": "25",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c001027000619070000000000000000"
+      },
+      {
+        "index": 25,
+        "opcode": 2,
+        "true": "22",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0c000a00000319190000000000000000"
+      },
+      {
+        "index": 26,
+        "opcode": 1205,
+        "true": "34",
+        "false": "34",
+        "node_version": 1,
+        "operands": "190d00190c000a00000a000001000000"
+      },
+      {
+        "index": 27,
+        "opcode": 2,
+        "true": "28",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 28,
+        "opcode": 2,
+        "true": "29",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0d00c0420005192f0000000000000000"
+      },
+      {
+        "index": 29,
+        "opcode": 2,
+        "true": "31",
+        "false": "30",
+        "node_version": 0,
+        "operands": "0d000600000219190000000000000000"
+      },
+      {
+        "index": 30,
+        "opcode": 2,
+        "true": "28",
+        "false": "33",
+        "node_version": 0,
+        "operands": "00000700000b08070000000000000000"
+      },
+      {
+        "index": 31,
+        "opcode": 2,
+        "true": "32",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0d000000000519080000000000000000"
+      },
+      {
+        "index": 32,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0d000100000319070000000000000000"
+      },
+      {
+        "index": 33,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 34,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4103
+    ]
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8009",
+    "args": 0,
+    "locals": 1,
+    "version": 18,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "040084400009031a020009fd00000000"
+      },
+      {
+        "index": 2,
+        "opcode": 8192,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000501070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000300000501070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "62000300000904070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "1c00e803000503070000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020082000005011a0000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000501070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 109,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0100000000030b000a0000ffff000000"
+      },
+      {
+        "index": 10,
+        "opcode": 109,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 3,
+        "operands": "0300000100030b000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4104
+    ]
+  },
+  {
+    "name": "Browse - Redirect",
+    "signature": "8009",
+    "args": 0,
+    "locals": 7,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000400000b19190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "050000000005190a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000050000050a190000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 32,
+        "true": "10",
+        "false": "11",
+        "node_version": 0,
+        "operands": "8fbc0c7000000a040000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00001500bb0307010007010007000000"
+      },
+      {
+        "index": 11,
+        "opcode": 15,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020080000005011a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "12",
+        "false": "8",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4105
+    ]
+  },
+  {
+    "name": "Browse - Redirect - TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 6,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 1245,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 1,
+        "operands": "121f000a00000a00000a000001000000"
+      },
+      {
+        "index": 1,
+        "opcode": 126,
+        "true": "FALSE",
+        "false": "8",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "10",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "5",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000400000b19190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 126,
+        "true": "9",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "2",
+        "node_version": 0,
+        "operands": "00001f00000208120000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "050000000005190a0000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "13",
+        "false": "14",
+        "node_version": 0,
+        "operands": "6a000100000204070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "14",
+        "node_version": 0,
+        "operands": "6b000000001004070000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000050000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4106
+    ]
+  },
+  {
+    "name": "CT - Custom Route",
+    "signature": "8009",
+    "args": 0,
+    "locals": 0,
+    "version": -32750,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "4",
+        "node_version": 0,
+        "operands": "020081000002011a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 45,
+        "true": "2",
+        "false": "3",
+        "node_version": 0,
+        "operands": "03000200005306000000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00008306000508070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "9",
+        "node_version": 0,
+        "operands": "020080000002011a0000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 45,
+        "true": "6",
+        "false": "8",
+        "node_version": 0,
+        "operands": "09000200005306000000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 49,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00008941000508070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 45,
+        "true": "10",
+        "false": "11",
+        "node_version": 0,
+        "operands": "03000200005306000000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508070000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "13",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00008306000508070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020082000005011a0000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020082000005011a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4107
+    ]
+  },
+  {
+    "name": "Event - play the other animation",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32756,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "000001520002091a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "010000200f100a000000200000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4108
+    ]
+  },
+  {
+    "name": "Purchase - Redirect",
+    "signature": "8009",
+    "args": 0,
+    "locals": 7,
+    "version": -32753,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "6",
+        "false": "4",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000400000b19190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "050000000005190a0000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "10",
+        "node_version": 0,
+        "operands": "6a000100000204070000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "11",
+        "false": "10",
+        "node_version": 0,
+        "operands": "6b000000001004070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000050000050a190000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 32,
+        "true": "12",
+        "false": "13",
+        "node_version": 0,
+        "operands": "8fbc0c7000000a040000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 28,
+        "true": "TRUE",
+        "false": "13",
+        "node_version": 0,
+        "operands": "00001500cb0307000007010007000000"
+      },
+      {
+        "index": 13,
+        "opcode": 15,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000700010000000000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 272,
+        "true": "12",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4109
+    ]
+  },
+  {
+    "name": "Purchase - Redirect - TEST",
+    "signature": "8009",
+    "args": 0,
+    "locals": 6,
+    "version": -32759,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 126,
+        "true": "FALSE",
+        "false": "7",
+        "node_version": 0,
+        "operands": "30012600f9ff121f00060a0007000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "02000000000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "9",
+        "false": "5",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000200000508190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "4",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "02000400000b19190000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 126,
+        "true": "8",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "30011600f9ff060a0007000007000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00001f00000208120000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "050000000005190a0000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 2,
+        "true": "11",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 11,
+        "opcode": 2,
+        "true": "12",
+        "false": "13",
+        "node_version": 0,
+        "operands": "6a000100000204070000000000000000"
+      },
+      {
+        "index": 12,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "13",
+        "node_version": 0,
+        "operands": "6b000000001004070000000000000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000050000050a190000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4110
+    ]
+  },
+  {
+    "name": "Event-End of 360 degree rotation",
+    "signature": "8009",
+    "args": 1,
+    "locals": 0,
+    "version": -32757,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "000000520002091a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000501070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "020082000005001a0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4111
+    ]
+  },
+  {
+    "name": "CT - Toggle Sell of All Inside",
+    "signature": "8009",
+    "args": 1,
+    "locals": 8,
+    "version": -32755,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "2",
+        "false": "1",
+        "node_version": 0,
+        "operands": "00000000000205070000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000505070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000505070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "07000000000519050000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "14",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000400000519070000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "13",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "20",
+        "false": "21",
+        "node_version": 0,
+        "operands": "07000000000219070000000000000000"
+      },
+      {
+        "index": 10,
+        "opcode": 126,
+        "true": "11",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30013a00f9ff0a000007000015120000"
+      },
+      {
+        "index": 11,
+        "opcode": 126,
+        "true": "12",
+        "false": "13",
+        "node_version": 0,
+        "operands": "30011c00f9ff0a000007000007000000"
+      },
+      {
+        "index": 12,
+        "opcode": 1205,
+        "true": "13",
+        "false": "13",
+        "node_version": 1,
+        "operands": "0900000801000a00000a000001000000"
+      },
+      {
+        "index": 13,
+        "opcode": 2,
+        "true": "15",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 14,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 15,
+        "opcode": 2,
+        "true": "6",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "01000400000b19190000000000000000"
+      },
+      {
+        "index": 16,
+        "opcode": 2,
+        "true": "17",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "060080cc0005191a0000000000000000"
+      },
+      {
+        "index": 17,
+        "opcode": 2,
+        "true": "19",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00006400000508070000000000000000"
+      },
+      {
+        "index": 18,
+        "opcode": 2,
+        "true": "10",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01006400000508070000000000000000"
+      },
+      {
+        "index": 19,
+        "opcode": 2,
+        "true": "18",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000600000408190000000000000000"
+      },
+      {
+        "index": 20,
+        "opcode": 2,
+        "true": "22",
+        "false": "13",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      },
+      {
+        "index": 21,
+        "opcode": 2,
+        "true": "13",
+        "false": "22",
+        "node_version": 0,
+        "operands": "6a0080c80008041a0000000000000000"
+      },
+      {
+        "index": 22,
+        "opcode": 28,
+        "true": "11",
+        "false": "16",
+        "node_version": 0,
+        "operands": "00001500cf0207000007000007000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4112
+    ]
+  },
+  {
+    "name": "Function - Call on Enter BB Mode",
+    "signature": "8009",
+    "args": 0,
+    "locals": 2,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000519070000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000508190000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "4",
+        "false": "7",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "5",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "6",
+        "false": "FALSE",
+        "node_version": 0,
+        "operands": "3b0067430002041a0000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 105,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0200002000000a000000200000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "8",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000b0000050a030000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "2",
+        "false": "TRUE",
+        "node_version": 0,
+        "operands": "00000300000b19070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4113
+    ]
+  },
+  {
+    "name": "CT - Anything in Me Being Used?",
+    "signature": "8009",
+    "args": 0,
+    "locals": 8,
+    "version": -32758,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 2,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "000000000005190a0000000000000000"
+      },
+      {
+        "index": 1,
+        "opcode": 2,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000100000519010000000000000000"
+      },
+      {
+        "index": 2,
+        "opcode": 2,
+        "true": "4",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000519070000000000000000"
+      },
+      {
+        "index": 3,
+        "opcode": 2,
+        "true": "5",
+        "false": "6",
+        "node_version": 0,
+        "operands": "00000000000031070000000000000000"
+      },
+      {
+        "index": 4,
+        "opcode": 2,
+        "true": "3",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000100000508190000000000000000"
+      },
+      {
+        "index": 5,
+        "opcode": 2,
+        "true": "9",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a310000000000000000"
+      },
+      {
+        "index": 6,
+        "opcode": 2,
+        "true": "7",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 7,
+        "opcode": 2,
+        "true": "4",
+        "false": "8",
+        "node_version": 0,
+        "operands": "01000400000b19190000000000000000"
+      },
+      {
+        "index": 8,
+        "opcode": 2,
+        "true": "FALSE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "0000000000050a190000000000000000"
+      },
+      {
+        "index": 9,
+        "opcode": 2,
+        "true": "TRUE",
+        "false": "6",
+        "node_version": 0,
+        "operands": "3e000000000004070000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2132702751,
+      4114
+    ]
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8192,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2139015478,
+      4096
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8193,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2139015478,
+      4097
+    ]
+  },
+  {
+    "name": "CT - Turn Off",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "2",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000001000a00000a0000ffff000000"
+      },
+      {
+        "index": 1,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000a00000a0000ffff000000"
+      },
+      {
+        "index": 2,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "04000000000a00000a0000ffff000000"
+      },
+      {
+        "index": 3,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "07000002000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2139015478,
+      4098
+    ]
+  },
+  {
+    "name": "CT - Turn On",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "1",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000001000a00000a0000ffff000000"
+      },
+      {
+        "index": 1,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "03000000000a00000a0000ffff000000"
+      },
+      {
+        "index": 2,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "06000002000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2139015478,
+      4099
+    ]
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8192,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141987032,
+      4096
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8193,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141987032,
+      4097
+    ]
+  },
+  {
+    "name": "CT - Turn Off",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141987032,
+      4098
+    ]
+  },
+  {
+    "name": "CT - Turn On",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141987032,
+      4099
+    ]
+  },
+  {
+    "name": "Function - Init",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8192,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 1,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141370288,
+      4096
+    ]
+  },
+  {
+    "name": "Function - Main",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32761,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 8193,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "ffffffffffffffff0000000000000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141370288,
+      4097
+    ]
+  },
+  {
+    "name": "CT - Turn Off",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "01000000000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141370288,
+      4098
+    ]
+  },
+  {
+    "name": "CT - Turn On",
+    "signature": "8007",
+    "args": 0,
+    "locals": 0,
+    "version": -32760,
+    "nodes": [
+      {
+        "index": 0,
+        "opcode": 109,
+        "true": "TRUE",
+        "false": "ERROR",
+        "node_version": 0,
+        "operands": "00000000000a00000a0000ffff000000"
+      }
+    ],
+    "tgi": [
+      1112031574,
+      2141370288,
+      4099
+    ]
+  }
+]

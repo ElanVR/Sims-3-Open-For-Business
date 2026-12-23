@@ -1,0 +1,138 @@
+{
+  "label": "Awning052",
+  "folder": "modules/shared/objects/awnings/variants/awning052",
+  "business": "shared",
+  "script_class": "CommercialAwning",
+  "scripts": [
+    "modules/retail/logic/CommercialBusiness.cs",
+    "modules/shared/object_adapters/CommercialObjects.cs",
+    "modules/core/build_buy/AwningBuilder.cs",
+    "modules/core/build_buy/AwningGrid.cs",
+    "modules/shared/objects/awnings/scripts/AwningCatalog.cs",
+    "ui/awning_tool/scripts/AwningToolUI.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:3BEBE0E03C3F17CF",
+      "category": "textures/diffuse",
+      "sha256": "79777e307757c7dc4a775497b92ad4c949bba0245e9aacec3106534db1e7251e",
+      "package_source": "resources/generated/overlays/catalog_repairs/Awning062.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:8401BFC8B1E54C73",
+      "category": "textures/diffuse",
+      "sha256": "50bb34abc1f058c33b029552960016a7765bd5aab43f87a8770434c2a6239cfa",
+      "package_source": "resources/generated/overlays/catalog_repairs/Awning055.swatch3.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:C554204E38E0877F",
+      "category": "textures/specular",
+      "sha256": "42d8268205202eeb4b8ed2e86a43bee472c5fdb9edfbfc069b54ea06b73ca555",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Specular_C554204E38E0877F.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:D8F6D6596389DDF0",
+      "category": "textures/diffuse",
+      "sha256": "1dae700c6c774ac9c8fa7790559c7aa3ce8089919bf626f4c5ea79b394bb1a74",
+      "package_source": "resources/generated/overlays/catalog_repairs/Awning062.swatch2.dds"
+    },
+    {
+      "tgi": "00B2D882:00000000:DD1A0B5B925D7936",
+      "category": "textures/diffuse",
+      "sha256": "a6b6901d894dead4780c0e4915a3048ccf29f603b30048cd5f574f13ecee2968",
+      "package_source": "resources/generated/overlays/catalog_repairs/Awning062.swatch1.dds"
+    },
+    {
+      "tgi": "01661233:18000001:82E99B4400FD7A3D",
+      "category": "models/render",
+      "sha256": "b951549fe0ac90baac6ad7dc441c5fdf0ef51e4b13dacb10b31c81fe68c55e71",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning052.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:82E99B4400FD7A3D",
+      "category": "models/render",
+      "sha256": "21eea21bbed0b2855c0155516affe6b17826dab42f5ec44cff49699e9f208c28",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning052.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:E20BD3F7E0ED33BC",
+      "category": "catalog/bindings",
+      "sha256": "9c8d9237f24b2f14d6aa0f646dc76f8bcc36141462d7f9b9709917a74730bc56",
+      "package_source": "resources/generated/retail/commercial_objects/Awning052.objk"
+    },
+    {
+      "tgi": "0333406C:00000000:5D95C7CEA8EAA0CD",
+      "category": "materials/compositors",
+      "sha256": "8e6d99baf982c7a520424da642a8d39ccb1dd12ef5c7134f1174077019990fe8",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/VeggiStuf.Complate.xml"
+    },
+    {
+      "tgi": "319E4F1D:00000000:E20BD3F7E0ED33B3",
+      "category": "catalog/definitions",
+      "sha256": "7431505acfd6fd5d991189e83d92c54b8b1ac90b17ac0817dc1ac59adb959e05",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/specular/Awning052.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:82E99B4400FD7A3D",
+      "category": "models/references",
+      "sha256": "f5a2ea25acb3f5d52e5cdd882d0e3fcd1ce6881f115e331e0e8f0ca857d100b4",
+      "package_source": "resources/generated/retail/commercial_objects/Awning052.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:82E99B4400FD7A3D",
+      "category": "models/rig",
+      "sha256": "1447cad79df47ad3f49c545ce82683ac4ab8da2c7cd0141584c7429c8f9066f5",
+      "package_source": "resources/generated/retail/commercial_objects/Awning052.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:73D945D9E3FDA71D",
+      "category": "models/placement",
+      "sha256": "003b540f017d96a4d568ce1241eb59434f2c8d9df13ea52ca7514190c8156adc",
+      "package_source": "resources/generated/retail/commercial_objects/Awning052.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:FE586A5A67480BFF",
+      "category": "models/placement",
+      "sha256": "05b93d0df6ad6e368f8f7e5e2895d4fe16f3a35dcb780b8601fab9ad13cc1ec1",
+      "package_source": "resources/generated/retail/commercial_objects/Awning052.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/retail/commercial_objects",
+  "swatches": [
+    {
+      "preset_id": 1,
+      "original_material_mapping": {},
+      "diffuse_texture": "3BEBE0E03C3F17CF",
+      "specular_texture": "C554204E38E0877F"
+    },
+    {
+      "preset_id": 2,
+      "original_material_mapping": {
+        "0": "awningslantbluehcross_surface"
+      },
+      "diffuse_texture": "DD1A0B5B925D7936",
+      "specular_texture": "C554204E38E0877F"
+    },
+    {
+      "preset_id": 3,
+      "original_material_mapping": {
+        "0": "awningslantbluestripeshcross_surface"
+      },
+      "diffuse_texture": "D8F6D6596389DDF0",
+      "specular_texture": "C554204E38E0877F"
+    },
+    {
+      "preset_id": 4,
+      "original_material_mapping": {
+        "0": "awningslantredstripeshcross_surface"
+      },
+      "diffuse_texture": "8401BFC8B1E54C73",
+      "specular_texture": "C554204E38E0877F"
+    }
+  ],
+  "active_revision": {
+    "version": "0.22.0",
+    "folder": "modules/shared/objects/awnings/variants/awning052/revisions/0.22.0",
+    "manifest": "modules/shared/objects/awnings/variants/awning052/revisions/0.22.0/manifest.json"
+  }
+}

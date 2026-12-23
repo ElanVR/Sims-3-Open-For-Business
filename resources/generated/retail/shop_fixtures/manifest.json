@@ -1,0 +1,5741 @@
+{
+  "objects": [
+    {
+      "label": "JustShelves",
+      "name": "ElanvrOFBJustShelves",
+      "script": "ShopDisplay",
+      "display": "Estante Just Shelves",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 400,
+      "keys": {
+        "Model": 8242489505631940148,
+        "Texture": 14631067831531749002,
+        "Footprint": 2894344224831898954,
+        "Slots": 16535698685156839328,
+        "OBJD": 12926678771265066800,
+        "OBJK": 12926678771265066815,
+        "Name": 10794578354446892577,
+        "Description": 561137245062651710
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 8242489505631940148,
+          "file": "JustShelves.rig",
+          "sha256": "f9cebc8c3445e613ccad6d26d9e3fdf357466ad677de8d594c8f7ca7ef05cd6e"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 14631067831531749002,
+          "file": "JustShelves.dds",
+          "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 8242489505631940148,
+          "file": "JustShelves.modl",
+          "sha256": "e78ab5431e98365b782f7866b8d422b1a932a8bcbe810f4065eb20763b116622"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 8242489505631940148,
+          "file": "JustShelves.mlod",
+          "sha256": "6d8cc1629ae65e6ba80dd213d8d1618dcd4e7894ba31dd5a085ea619fb4e9d13"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 2894344224831898954,
+          "file": "JustShelves.ftpt",
+          "sha256": "9aa95c1bee707489b1f13ec3244212744535f524ab09b61fb82acf04b17408f6"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 16535698685156839328,
+          "file": "JustShelves.rslt",
+          "sha256": "3e1e739394e809f97034c7f4f977a20ec5d349b2726880d00e8387ed99d20741"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 8242489505631940148,
+          "file": "JustShelves.vpxy",
+          "sha256": "d9d9f8e6be42c31cb7139d53581c589695ae2e6bd2c50a56fa4f3df9760e2884"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 12926678771265066800,
+          "file": "JustShelves.objd",
+          "sha256": "687629875f0a5ee20502481a9a3ef8b0f144e7c719749c3a64d230b74f7a4da8"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 12926678771265066815,
+          "file": "JustShelves.objk",
+          "sha256": "dff77d4061062582288f48dcc5f4b2fdfcf502c72e6b00e69fbf613722334351"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            -9.53674295089968e-09,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            -9.53674295089968e-09,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20247864723205566,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_s4",
+          "position": [
+            -9.53674295089968e-09,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_12",
+          "source": "slot_display_s3",
+          "position": [
+            -9.53674295089968e-09,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_13",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_14",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_15",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20247864723205566,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_16",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_17",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5000005960464478,
+          -1.5258788721439487e-07,
+          -0.5000004768371584
+        ],
+        [
+          0.5000007748603821,
+          2.0000000000000004,
+          0.5000000000000001
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_B4D3E0DAFF5B2C58.bin",
+      "source_cres_sha256": "bfba232d7baf3bfa3fe636f5889a1ff86c5e57458edc9db33d57d10d9d85ddf5",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_FECC682DFFD76F92.bin",
+          "sha256": "f5a610d098d6464b3ce26a0d2f0f79f5b681f3ab91c68495e32a4da9085c6266"
+        }
+      ],
+      "triangles": 1284
+    },
+    {
+      "label": "JustShelvesInside",
+      "name": "ElanvrOFBJustShelvesInside",
+      "script": "ShopDisplay",
+      "display": "Just More Corner Shelves",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 200,
+      "keys": {
+        "Model": 8760712569778349868,
+        "Texture": 7959236875812612994,
+        "Footprint": 12331357398086881746,
+        "Slots": 13869666274128154312,
+        "OBJD": 15571708067868178440,
+        "OBJK": 15571708067868178439,
+        "Name": 11891222064522393533,
+        "Description": 2346821251154930530
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 8760712569778349868,
+          "file": "JustShelvesInside.rig",
+          "sha256": "314567ed78ea2ef92b53e50b34b6767d26b189964f4869d22efca6403eb91cd4"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 7959236875812612994,
+          "file": "JustShelvesInside.dds",
+          "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 8760712569778349868,
+          "file": "JustShelvesInside.modl",
+          "sha256": "0e0abe1a32cf23c4e3de07ad1d28b74adf9c0941fa8ae0a11ff4e05a61382e8f"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 8760712569778349868,
+          "file": "JustShelvesInside.mlod",
+          "sha256": "a5fcaae48f0d0c5e36c83d92b5a76faf8e27c7fd75c5f8cc28731c1ddc48d1f5"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 12331357398086881746,
+          "file": "JustShelvesInside.ftpt",
+          "sha256": "be98601a80e3e0173da0d92220e0993fe00f65a1312eab70ebbbe6a8821cc304"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 13869666274128154312,
+          "file": "JustShelvesInside.rslt",
+          "sha256": "29bcd4b46cfe8e4cca38a7f360749b363190df0a19f52599f618f2a8680a4021"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 8760712569778349868,
+          "file": "JustShelvesInside.vpxy",
+          "sha256": "25a2729f48240237262e98656975bbd9ed5c9f053eaa9db4fb9357ced10416a0"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 15571708067868178440,
+          "file": "JustShelvesInside.objd",
+          "sha256": "d4aaeb9aef5250fea28b0c35bd08e04807693e162694c92672e97e07f8f7b23a"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 15571708067868178439,
+          "file": "JustShelvesInside.objk",
+          "sha256": "615fc49fa9b7d92499413b6e21041bb27214eafd50a38251fecc47f7e93935fa"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s4",
+          "position": [
+            0.2174999713897705,
+            0.5000000000000001,
+            -0.21749993413686763
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s3",
+          "position": [
+            0.21795909106731415,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09250003099441528,
+            0.5,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09250003099441528,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_m1",
+          "position": [
+            0.06229612028982956,
+            0.5000000000000001,
+            -0.062296083036926686
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_l1",
+          "position": [
+            0.06249997019767761,
+            0.5000000000000001,
+            -0.06249993294477474
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s4",
+          "position": [
+            0.2174999713897705,
+            1.5000000000000002,
+            -0.21749993413686775
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s3",
+          "position": [
+            0.21795909106731415,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09250003099441528,
+            1.5000000000000002,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09250003099441528,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_m1",
+          "position": [
+            0.06229612028982956,
+            1.5000000000000002,
+            -0.0622960830369268
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_l1",
+          "position": [
+            0.06249997019767761,
+            1.5000000000000002,
+            -0.06249993294477485
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5000004768371582,
+          -1.5258788715888372e-07,
+          -0.5000004768371586
+        ],
+        [
+          0.5000004768371582,
+          2.0000000000000004,
+          0.5000001192092897
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_F9FBDE6DFFEFB84C.bin",
+      "source_cres_sha256": "ed59bf4546b51ccb781f0f4eddd2846ebc90c7113fc5850717824edffe9034fc",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_6D6AE6D5FFD7626E.bin",
+          "sha256": "ab298ebcbe7d2746ee33f4b9a875e6d589f70f2b4b3cd133cd489f2aa10e83b1"
+        }
+      ],
+      "triangles": 1480
+    },
+    {
+      "label": "JustShelvesOutside",
+      "name": "ElanvrOFBJustShelvesOutside",
+      "script": "ShopDisplay",
+      "display": "Just Corner Shelves",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 200,
+      "keys": {
+        "Model": 18285231285617217831,
+        "Texture": 16448963212747093185,
+        "Footprint": 15004770273514831865,
+        "Slots": 11968939049436512791,
+        "OBJD": 16721839569173338057,
+        "OBJK": 16721839569173338054,
+        "Name": 13236071100948716858,
+        "Description": 6459515364083339227
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 18285231285617217831,
+          "file": "JustShelvesOutside.rig",
+          "sha256": "d880f415f72961844f2f1f0d4fa0a3d1493f14a8d25ec6d6f4f6347dd88144e6"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 16448963212747093185,
+          "file": "JustShelvesOutside.dds",
+          "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 18285231285617217831,
+          "file": "JustShelvesOutside.modl",
+          "sha256": "2e499034eb8587e56e25f89405aed16e29ffa30268af6a8a715d33b6ea0b2c35"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 18285231285617217831,
+          "file": "JustShelvesOutside.mlod",
+          "sha256": "ae64d3b90a3c12164af2f6ffc5129590ebf70444eb5a90a21a889ecc26649b52"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 15004770273514831865,
+          "file": "JustShelvesOutside.ftpt",
+          "sha256": "7a7a6f1b96055dd771af2514784f16990c1b1a9c94f9cb31485a8b258dcaefb0"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 11968939049436512791,
+          "file": "JustShelvesOutside.rslt",
+          "sha256": "8ba23bd461a52ad94dbd9d9c06d83dec8a1ad4ea27838868880a6623d7906d61"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 18285231285617217831,
+          "file": "JustShelvesOutside.vpxy",
+          "sha256": "b9d080d4a068dec836467eb286fc7e1012d17c0426c9ac08a216e66a35868880"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 16721839569173338057,
+          "file": "JustShelvesOutside.objd",
+          "sha256": "85c5a67e06a749b63c4b30ca753612724880df1cb7733d67e705aee0b115c518"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 16721839569173338054,
+          "file": "JustShelvesOutside.objk",
+          "sha256": "a6b355503859477251e20072271299db6d65918c7db039235520a87b2b7231d4"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s4",
+          "position": [
+            0.21740664541721344,
+            0.5000000000000001,
+            -0.21749993413686763
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s3",
+          "position": [
+            0.21786576509475708,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09259335696697235,
+            0.5,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09259335696697235,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_m1",
+          "position": [
+            0.06220279431727249,
+            0.5000000000000001,
+            -0.062296083036926686
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_l1",
+          "position": [
+            0.062406644225120544,
+            0.5000000000000001,
+            -0.06249993294477474
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s4",
+          "position": [
+            0.21740664541721344,
+            1.5000000000000002,
+            -0.21749993413686775
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s3",
+          "position": [
+            0.21786576509475708,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09259335696697235,
+            1.5000000000000002,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09259335696697235,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_m1",
+          "position": [
+            0.06220279431727249,
+            1.5000000000000002,
+            -0.0622960830369268
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_l1",
+          "position": [
+            0.062406644225120544,
+            1.5000000000000002,
+            -0.06249993294477485
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5000004768371582,
+          -9.235825382258867e-09,
+          -0.5000004768371584
+        ],
+        [
+          0.5000007748603821,
+          2.0000000000000004,
+          0.5000008940696716
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_2EA82E79FF87B383.bin",
+      "source_cres_sha256": "33ea6d0f4380feda67c5d8a4fa0ec2aff46aeb183200565a66d59eb5ff1db8d8",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_B3A7ABA7FFEC4A55.bin",
+          "sha256": "fa956b02aad7e375648f68fb611c593e0b99cde078d2f89b20036d4883f73539"
+        }
+      ],
+      "triangles": 1228
+    },
+    {
+      "label": "Roedisplay",
+      "name": "ElanvrOFBRoedisplay",
+      "script": "ShopDisplay",
+      "display": "Roedisplay de Grant Industries",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 500,
+      "keys": {
+        "Model": 13195452779921675756,
+        "Texture": 4887085418057355074,
+        "Footprint": 11055401441268468882,
+        "Slots": 102545640348640648,
+        "OBJD": 9403767358532082376,
+        "OBJK": 9403767358532082375,
+        "Name": 11634926850227006411,
+        "Description": 7465846363198471908
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 13195452779921675756,
+          "file": "Roedisplay.rig",
+          "sha256": "d6d49d0acda3d56ed5f22c30786be25b6b04d737d65bf7431f1e2079d26551bd"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 4887085418057355074,
+          "file": "Roedisplay.dds",
+          "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 13195452779921675756,
+          "file": "Roedisplay.modl",
+          "sha256": "dc70965e4a4a5fe28d3edab69c5938334a747ee87a480d21d5cf67d9d166de3e"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 13195452779921675756,
+          "file": "Roedisplay.mlod",
+          "sha256": "8998087fff4a515759f6e75ee55d4f65576889996f62e7e7fca5a7f2a94108a2"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 11055401441268468882,
+          "file": "Roedisplay.ftpt",
+          "sha256": "a5634002ca176078046629c7b75ab14a7a7698698d5d016abfddc454756e71d7"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 102545640348640648,
+          "file": "Roedisplay.rslt",
+          "sha256": "26d294b4bcd8d67b2f706d66fafba52f75149269d8b942d36bb0d37d0ee1f3f9"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 13195452779921675756,
+          "file": "Roedisplay.vpxy",
+          "sha256": "19fa09c969c30a5f3ee816ddeb6da21f90e8bedffbb4fa74583b68cdaeadbf53"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 9403767358532082376,
+          "file": "Roedisplay.objd",
+          "sha256": "2e92e1571b647d5a7a8954a5681d2693a0de04e674e9bf6c6140de652033aec6"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 9403767358532082375,
+          "file": "Roedisplay.objk",
+          "sha256": "40167cc397980b002c82976e5c4165e29490e46a6dfb66fcf9b81ae264adf4ee"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            -9.53674295089968e-09,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            -9.53674295089968e-09,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            0.5,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            0.5000000000000001,
+            0.0936959497630595
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20247864723205566,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            0.5000000000000001,
+            -0.06255394698382599
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_s4",
+          "position": [
+            -9.53674295089968e-09,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_12",
+          "source": "slot_display_s3",
+          "position": [
+            -9.53674295089968e-09,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_13",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            1.5000000000000002,
+            -0.2188040502369406
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_14",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            1.5000000000000002,
+            0.0936959497630594
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_15",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20247864723205566,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_16",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_17",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            1.5000000000000002,
+            -0.0625539469838261
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5002191066741943,
+          -5.715878881318304e-10,
+          -0.5000000000000001
+        ],
+        [
+          0.5002191066741943,
+          2.2460799217224126,
+          0.5000000596046443
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_21209EE0FF00882E.bin",
+      "source_cres_sha256": "41171f2686cd996414a011f141200c3adf73ecb68da31971d3b4fd8d3b5205e0",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_958C3119FF842806.bin",
+          "sha256": "468ad9605c4fa3857c2e9b9f7dfb6c3b64b7689e3609271cf9ac411176a00037"
+        }
+      ],
+      "triangles": 370
+    },
+    {
+      "label": "RoedisplayInside",
+      "name": "ElanvrOFBRoedisplayInside",
+      "script": "ShopDisplay",
+      "display": "Roedisplay · esquina cóncava",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 250,
+      "keys": {
+        "Model": 7761667934260332628,
+        "Texture": 10779467818335930026,
+        "Footprint": 10295345593389834858,
+        "Slots": 16054595638808409792,
+        "OBJD": 17462654591004785872,
+        "OBJK": 17462654591004785887,
+        "Name": 5199346095924125423,
+        "Description": 4792206678028164608
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 7761667934260332628,
+          "file": "RoedisplayInside.rig",
+          "sha256": "59592c235d00ef39967df6a46fa9c3f80f721334d68f5afec40efd7831cbd714"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 10779467818335930026,
+          "file": "RoedisplayInside.dds",
+          "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 7761667934260332628,
+          "file": "RoedisplayInside.modl",
+          "sha256": "c14297ebb42d8ba92122ac5b3897f5f0afe7dba62c4316323d05f5e20dd2adf6"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 7761667934260332628,
+          "file": "RoedisplayInside.mlod",
+          "sha256": "dd95bb997c7b380de453f68ba591808e897797b4e6c77f6e96d01c367ad58f30"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 10295345593389834858,
+          "file": "RoedisplayInside.ftpt",
+          "sha256": "09ea077cbe3f931f2aea15f413eaea1a6a8ca01ad873583c9eb0da0d3a0b1a7f"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 16054595638808409792,
+          "file": "RoedisplayInside.rslt",
+          "sha256": "4bb7bcc9ce87adf08eb21def6ff664dd771dfd75e6478826d0ef46e35ad7a0e5"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 7761667934260332628,
+          "file": "RoedisplayInside.vpxy",
+          "sha256": "3aec763cc775c29345083f1fcd7d21da73f4a39b333dc6378c0065bc67916d46"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 17462654591004785872,
+          "file": "RoedisplayInside.objd",
+          "sha256": "313c4a404ac261301b2b679817d4544ef36ad961d758d22259417285b2bac65a"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 17462654591004785887,
+          "file": "RoedisplayInside.objk",
+          "sha256": "49d5e8745437d87247937dde72853efc4c4f0e920788236f057b7d8dae97361f"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s4",
+          "position": [
+            0.2174999713897705,
+            0.5000000000000001,
+            -0.21749993413686763
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s3",
+          "position": [
+            0.21795909106731415,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09250003099441528,
+            0.5,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09250003099441528,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_m1",
+          "position": [
+            0.06229612028982956,
+            0.5000000000000001,
+            -0.062296083036926686
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_l1",
+          "position": [
+            0.06249997019767761,
+            0.5000000000000001,
+            -0.06249993294477474
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s4",
+          "position": [
+            0.2174999713897705,
+            1.5000000000000002,
+            -0.21749993413686775
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s3",
+          "position": [
+            0.21795909106731415,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09250003099441528,
+            1.5000000000000002,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09250003099441528,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_m1",
+          "position": [
+            0.06229612028982956,
+            1.5000000000000002,
+            -0.0622960830369268
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_l1",
+          "position": [
+            0.06249997019767761,
+            1.5000000000000002,
+            -0.06249993294477485
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.4999135434627533,
+          -9.506835840777939e-08,
+          -0.5001904368400578
+        ],
+        [
+          0.500312328338623,
+          2.2460799217224126,
+          0.5000316500663757
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_7B56E0E6FF6EF66E.bin",
+      "source_cres_sha256": "a609c43bc129f1202027911c311eef18c6e4bdb3fe82b124e509ec22d1458951",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_27374C70FFDB6889.bin",
+          "sha256": "f763de2c1e98fcd9bf4419ebc9a59328dca40ea0018df7f016454a3ff31895ee"
+        }
+      ],
+      "triangles": 388
+    },
+    {
+      "label": "RoedisplayOutside",
+      "name": "ElanvrOFBRoedisplayOutside",
+      "script": "ShopDisplay",
+      "display": "Roedisplay · esquina convexa",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 250,
+      "keys": {
+        "Model": 18094130954287029807,
+        "Texture": 9378024024746760905,
+        "Footprint": 15830836641023446769,
+        "Slots": 4337574888307141327,
+        "OBJD": 8142981312913649,
+        "OBJK": 8142981312913662,
+        "Name": 4600700305431301352,
+        "Description": 15516487149487136317
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 18094130954287029807,
+          "file": "RoedisplayOutside.rig",
+          "sha256": "ae0b2d0ff429b4d1ef454da730474dca5f498c8b1b32cf018a32617281be044d"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 9378024024746760905,
+          "file": "RoedisplayOutside.dds",
+          "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 18094130954287029807,
+          "file": "RoedisplayOutside.modl",
+          "sha256": "4d9b6bc1cc3065b325f9dc8c8291b50752de8b2e3a3efd1272104dbe691ad335"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 18094130954287029807,
+          "file": "RoedisplayOutside.mlod",
+          "sha256": "94c20d9191a49de1503aab3cd7d7273449640a355260c92349bb2bcb43d6f55c"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 15830836641023446769,
+          "file": "RoedisplayOutside.ftpt",
+          "sha256": "8192bd561f429070527dc969cbb21c1c47371f78d2a6cfd6d9b7d91f7aff9678"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 4337574888307141327,
+          "file": "RoedisplayOutside.rslt",
+          "sha256": "a5726b9dd24836a48e4fe2f1fefd947a9884c00a89c4f531a3dbae07d7cd603e"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 18094130954287029807,
+          "file": "RoedisplayOutside.vpxy",
+          "sha256": "2c5b9d36f8b4437c4425b4172bea215ca33d454da671a5af89e868a7a96c57af"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 8142981312913649,
+          "file": "RoedisplayOutside.objd",
+          "sha256": "ba5fb8097245037259acd2966529bb790f9d780c7b1d365c4bd7d1e6054dc775"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 8142981312913662,
+          "file": "RoedisplayOutside.objk",
+          "sha256": "9cdabfcf0cde2408ba2eaa02f3e6b8ca75501afea96d11eff0ffb4cca59baaf2"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s4",
+          "position": [
+            0.21740664541721344,
+            0.5000000000000001,
+            -0.21749993413686763
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s3",
+          "position": [
+            0.21786576509475708,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09259335696697235,
+            0.5,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09259335696697235,
+            0.5000000000000001,
+            0.09250006824731816
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_m1",
+          "position": [
+            0.06220279431727249,
+            0.5000000000000001,
+            -0.062296083036926686
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_l1",
+          "position": [
+            0.062406644225120544,
+            0.5000000000000001,
+            -0.06249993294477474
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s4",
+          "position": [
+            0.21740664541721344,
+            1.5000000000000002,
+            -0.21749993413686775
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s3",
+          "position": [
+            0.21786576509475708,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_s2",
+          "position": [
+            -0.09259335696697235,
+            1.5000000000000002,
+            -0.21854601055383704
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s1",
+          "position": [
+            -0.09259335696697235,
+            1.5000000000000002,
+            0.09250006824731805
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_m1",
+          "position": [
+            0.06220279431727249,
+            1.5000000000000002,
+            -0.0622960830369268
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_l1",
+          "position": [
+            0.062406644225120544,
+            1.5000000000000002,
+            -0.06249993294477485
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5002322196960449,
+          4.918429608036234e-09,
+          -0.4999719262123109
+        ],
+        [
+          0.5,
+          2.2460799217224126,
+          0.5002331137657164
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_D375FFF3FF097657.bin",
+      "source_cres_sha256": "15a8d0136921df5e6a8d31a4b83351cc5460da377cb201d497d1b0431be0fcc0",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_54A2EA2DFF187579.bin",
+          "sha256": "21f3830c8450b2fc52df50596303a26add7f6a161e9d493cfa783072c58efffe"
+        }
+      ],
+      "triangles": 518
+    },
+    {
+      "label": "DecraChill",
+      "name": "ElanvrOFBDecraChill",
+      "script": "RefrigeratedDisplay",
+      "display": "Decra-Chill de Refrigifreeze",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+      "price": 800,
+      "keys": {
+        "Model": 535321962176150015,
+        "Texture": 2741715728795317753,
+        "Footprint": 4338099799441738177,
+        "Slots": 17389698545928680255,
+        "OBJD": 16625519801513438305,
+        "OBJK": 16625519801513438318,
+        "Name": 10630494221658504182,
+        "Description": 15052819830532282543
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 535321962176150015,
+          "file": "DecraChill.rig",
+          "sha256": "6948519443344d9c80ad7d90fad9751e7ea9f712d624f8c2c28f86a8a5421428"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 2741715728795317753,
+          "file": "DecraChill.dds",
+          "sha256": "cd552d2037861ffdc3c1af565afb4aa1655e131eb19bc68170783185617e1864"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 535321962176150015,
+          "file": "DecraChill.modl",
+          "sha256": "0f82d977a3da97484b03ae767d234735f6491fa18f28b94fd83477d6e0a0afec"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 535321962176150015,
+          "file": "DecraChill.mlod",
+          "sha256": "2a2f9f3756ab805a63c718e0f109b1cbbb51860e0c97d56158c62c183bad8170"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 4338099799441738177,
+          "file": "DecraChill.ftpt",
+          "sha256": "892a06eee700e50f4d063e0de66dd5899d7bbd74661ec5e25de04b7c0a1cb998"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 17389698545928680255,
+          "file": "DecraChill.rslt",
+          "sha256": "39f4e8bfd69282e89f84f8853c7a86acefe933ba9c5f88b7725138e6e74831c1"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 535321962176150015,
+          "file": "DecraChill.vpxy",
+          "sha256": "230f723b9b29fbba94356123ef6446647a4cc5af94152144c6523d6c7a02efc6"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 16625519801513438305,
+          "file": "DecraChill.objd",
+          "sha256": "59312c139e2ff0b3ff9550afafaa2270f23b91caafad91aa877d8c46b784f2d8"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 16625519801513438318,
+          "file": "DecraChill.objk",
+          "sha256": "a91b6ffed3cc777db231d4bc9842a3bab1abce23a8772f729419ddadb4291ba3"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            1.0720182657241824,
+            -0.09337119385600112
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            1.0720182657241824,
+            0.21883961930870988
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            1.346335753993344e-08,
+            1.0720182657241824,
+            -0.09337119385600112
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.0,
+            1.0720182657241824,
+            0.22352098301053025
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            1.0720182657241824,
+            -0.09337119385600112
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            1.0720182657241824,
+            0.21883961930870988
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20435650646686554,
+            1.0720182657241824,
+            0.06273423391394295
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            1.0720182657241824,
+            0.06273423391394295
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            1.0720182657241824,
+            0.06273434153990798
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s6",
+          "position": [
+            0.27247530221939087,
+            0.5000000000000001,
+            -0.09337111562490474
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_s5",
+          "position": [
+            0.27247530221939087,
+            0.5000000000000001,
+            0.21883969753980625
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_s4",
+          "position": [
+            1.346335753993344e-08,
+            0.5000000000000001,
+            -0.09337111562490474
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_12",
+          "source": "slot_display_s3",
+          "position": [
+            0.0,
+            0.5000000000000001,
+            0.22352106124162663
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_13",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27247536182403564,
+            0.5000000000000001,
+            -0.09337111562490474
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_14",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27247536182403564,
+            0.5000000000000001,
+            0.21883969753980625
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_15",
+          "source": "slot_display_m2",
+          "position": [
+            -0.20435650646686554,
+            0.5000000000000001,
+            0.06273431214503933
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_16",
+          "source": "slot_display_m1",
+          "position": [
+            0.20402419567108154,
+            0.5000000000000001,
+            0.06273431214503933
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_17",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            0.5000000000000001,
+            0.06273441977100436
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.507497251033783,
+          -4.996003610813204e-16,
+          -0.3732256889343264
+        ],
+        [
+          0.5074969530105591,
+          1.5000000000000002,
+          0.4250000715255735
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": true,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_11C4AE08FF7FF139.bin",
+      "source_cres_sha256": "536bb06919363ce0f425d199e6c5b08c5b26bbe42d7d9646fe7f12f7e7c38667",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A58F1E2AFFC54B6C.bin",
+          "sha256": "a7c0332c4c539526f281864cf0af042e59f738295b28cecb57258ab2c35281e6"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A58F1E2AFFC54B6C.bin",
+          "sha256": "a7c0332c4c539526f281864cf0af042e59f738295b28cecb57258ab2c35281e6"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A58F1E2AFFC54B6C.bin",
+          "sha256": "a7c0332c4c539526f281864cf0af042e59f738295b28cecb57258ab2c35281e6"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A58F1E2AFFC54B6C.bin",
+          "sha256": "a7c0332c4c539526f281864cf0af042e59f738295b28cecb57258ab2c35281e6"
+        }
+      ],
+      "triangles": 714
+    },
+    {
+      "label": "SquatPedestal",
+      "name": "ElanvrOFBSquatPedestal",
+      "script": "ShopDisplay",
+      "display": "Pedestal Squat",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 220,
+      "keys": {
+        "Model": 667416442980394574,
+        "Texture": 15208388056904754124,
+        "Footprint": 16381627544899968652,
+        "Slots": 7310306619052564722,
+        "OBJD": 6947709311985763662,
+        "OBJK": 6947709311985763649,
+        "Name": 14311174673714001487,
+        "Description": 2123393056420423136
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 667416442980394574,
+          "file": "SquatPedestal.rig",
+          "sha256": "48a8be67a76bfbdbf1602af5d477a698f22b99a6684f0b5146be6288d6bbf75b"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 15208388056904754124,
+          "file": "SquatPedestal.dds",
+          "sha256": "80d3e635047c9343d15910d9e9448e08bde1b088251f036203c58ae88d711586"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 667416442980394574,
+          "file": "SquatPedestal.modl",
+          "sha256": "aa5384cc1800ed605a7e14ccb2105af6e6145a0441e259cfa0b06cb4f0ed4c28"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 667416442980394574,
+          "file": "SquatPedestal.mlod",
+          "sha256": "0debf7fa2a166b9ea92fcd64e4537cc80637400154b2eec3ee2bbadffc43d177"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 16381627544899968652,
+          "file": "SquatPedestal.ftpt",
+          "sha256": "de4df2cef5a01967660df28f29081314a84f44efa302df4aa1c79d63cac19fed"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 7310306619052564722,
+          "file": "SquatPedestal.rslt",
+          "sha256": "4d5d2b9107aa6fccb7bb785dbbce1f60107586213b1b848b511e409c56c4927a"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 667416442980394574,
+          "file": "SquatPedestal.vpxy",
+          "sha256": "cb4ae030552d9e48c88920f8e72d219a7ce17f4c760333007447d1414f9efb24"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 6947709311985763662,
+          "file": "SquatPedestal.objd",
+          "sha256": "9b1f2740126ac0d77c52304d7204456df14a01c2eb784186389fde88793bb1b8"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 6947709311985763649,
+          "file": "SquatPedestal.objk",
+          "sha256": "6b9741c3a09fbaa4594b51be4bf3270f90979eed7368430ee6f4b16f8824cb52"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.272834368981421,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.272834368981421,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            0.0002686921798158437,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.0002686921798158437,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.2722969865426421,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.2722969865426421,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.15946259256452322,
+            0.5000000000000001,
+            -0.0001695907849353917
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.1605374002829194,
+            0.5000000000000001,
+            -0.0001695907849353917
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0005374038591980934,
+            0.5000000000000001,
+            -1.1102230246251565e-16
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.4997314768843353,
+          -2.2688852463481624e-09,
+          -0.49999994039535534
+        ],
+        [
+          0.5002689403481781,
+          0.5000003576278687,
+          0.5
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_E12EA008FF3A3F7A.bin",
+      "source_cres_sha256": "7700cb573c19a4d4e3ca3bc92bf68c4482bd2528acd37e1a6ae99cedd6b160fa",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_0128521CFFBBFBAC.bin",
+          "sha256": "cffd26be0bd6ed431e3205d810ec3a50084a796ba601df197a65e3f5159e7c43"
+        }
+      ],
+      "triangles": 560
+    },
+    {
+      "label": "QuickDisplay",
+      "name": "ElanvrOFBQuickDisplay",
+      "script": "ShopDisplay",
+      "display": "Quick Display de Sims Club",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 200,
+      "keys": {
+        "Model": 8129106741626000681,
+        "Texture": 1435652482889407419,
+        "Footprint": 9478353905058427923,
+        "Slots": 11021466411696033225,
+        "OBJD": 13548152680225067807,
+        "OBJK": 13548152680225067792,
+        "Name": 4099436997495298824,
+        "Description": 4331649121208446173
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 8129106741626000681,
+          "file": "QuickDisplay.rig",
+          "sha256": "33c3d19b6616a147d717b8b90c9a0e9e9a3ab5c0f9c5112965ba1876d00d70e1"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 1435652482889407419,
+          "file": "QuickDisplay.dds",
+          "sha256": "f6ca53e47dce772bf04729c03fb0dd45055ac2593feabe9189700ccf6aa1c93b"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 8129106741626000681,
+          "file": "QuickDisplay.modl",
+          "sha256": "ff6be6ebf051e4bff27bd3638a83bd18b50fff5773e242f5fd2c1512e5761b90"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 8129106741626000681,
+          "file": "QuickDisplay.mlod",
+          "sha256": "a58e19d5a88c8e27937adf6721a5de4d07604c38d430ac4f5fec9485df347074"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 9478353905058427923,
+          "file": "QuickDisplay.ftpt",
+          "sha256": "7885335708764300a1339c2b9d1152fd31810ea631e9d8f9197da9821e366f9c"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 11021466411696033225,
+          "file": "QuickDisplay.rslt",
+          "sha256": "72fa52950eb0a4a0d0aebaa01135af42a23e1a4c90c3f3b52e8e03150bdb9b8b"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 8129106741626000681,
+          "file": "QuickDisplay.vpxy",
+          "sha256": "0b6a9d9cfa1b97021d18d2da691d3a816610447fd40015c982a6f0cba197f1b4"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 13548152680225067807,
+          "file": "QuickDisplay.objd",
+          "sha256": "84b47ac86dc6e79e96e7e1cac930e9b16a2c48f3a4aa4f53950a28367cb08426"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 13548152680225067792,
+          "file": "QuickDisplay.objk",
+          "sha256": "a7b2b72923891c0b398b63288bed5d8377df5d734db248714e4983b8016458f3"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.272834368981421,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.272834368981421,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            0.0002686921798158437,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.0002686921798158437,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.2722969865426421,
+            0.5,
+            -0.2720000147819521
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.2722969865426421,
+            0.5000000000000002,
+            0.2704071700572967
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.15946259256452322,
+            0.5000000000000001,
+            -0.0001695907849353917
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.1605374002829194,
+            0.5000000000000001,
+            -0.0001695907849353917
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0005374038591980934,
+            0.5000000000000001,
+            -1.1102230246251565e-16
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.4999999958090484,
+          -1.1102230246251565e-16,
+          -0.5000000000000001
+        ],
+        [
+          0.4999999743886292,
+          0.500000059604645,
+          0.5000000000000001
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_0BFC568AFF9E9F99.bin",
+      "source_cres_sha256": "6fa30a3c97807de8ba2daaae3181ddbef5b71977b5c8781420924ab97ebd45ac",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82C02EC7FF27DBEC.bin",
+          "sha256": "27fc35230025fab5a2a1a9c7aa634e900483723a1e9ce0da60a62fe4c49c5103"
+        }
+      ],
+      "triangles": 998
+    },
+    {
+      "label": "StockStackCube",
+      "name": "ElanvrOFBStockStackCube",
+      "script": "ShopDisplay",
+      "display": "Cubo Stock-n-Stack",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 150,
+      "keys": {
+        "Model": 3633207806431829169,
+        "Texture": 18229227281073298243,
+        "Footprint": 14074904683286312075,
+        "Slots": 11113855322491560705,
+        "OBJD": 9697464035964150119,
+        "OBJK": 9697464035964150120,
+        "Name": 15194192094083218132,
+        "Description": 17970469714653021025
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 3633207806431829169,
+          "file": "StockStackCube.rig",
+          "sha256": "003b8f031d4f841ab6a9ae770784a04c88f20e69955e0f82cfab114406d268a5"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 18229227281073298243,
+          "file": "StockStackCube.dds",
+          "sha256": "47630ae64ebe644845262a75ec9eaa6986f1d56cff21ec23fa884bbf77d7d889"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 3633207806431829169,
+          "file": "StockStackCube.modl",
+          "sha256": "96041e1d7cc2d8da330b2bfaf7ee96e81f8a0ab960e959639e724a5b187bad30"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 3633207806431829169,
+          "file": "StockStackCube.mlod",
+          "sha256": "ea1cdc609cfa622f7bfd25d3b018d1f237c110bb4dc158ff9ad6156183ee89f1"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 14074904683286312075,
+          "file": "StockStackCube.ftpt",
+          "sha256": "0546772a5483a6973a7262b0675c21f773913a0a671003f8ba3b5b840563cd02"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 11113855322491560705,
+          "file": "StockStackCube.rslt",
+          "sha256": "3224c378631b60a55861bcce7524dbc4eb4359ca7ed0cc7fe224e46e1e9c98de"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 3633207806431829169,
+          "file": "StockStackCube.vpxy",
+          "sha256": "07c6e3b7a5f0b233fea94bcb92362cfc1f0d3cdb14f6afaa091c53e0d9df7831"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 9697464035964150119,
+          "file": "StockStackCube.objd",
+          "sha256": "9aaa16807c033be7c9f2a325f73d60c1dca603ed691f1212379ba68ee463c50c"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 9697464035964150120,
+          "file": "StockStackCube.objk",
+          "sha256": "854ddf17451a610031ea4c7a5ac9ab4261ceb9123e3771889ba451ff278ac6d0"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            0.27256566286087036,
+            0.08726457506418223,
+            -0.27095786109566694
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            0.27256566286087036,
+            0.08726457506418234,
+            0.17117933556437492
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            -9.747708418217371e-09,
+            0.08726457506418223,
+            -0.27095786109566694
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            -9.747708418217371e-09,
+            0.08726457506418234,
+            0.17117933556437492
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27256569266319275,
+            0.08726457506418223,
+            -0.27095786109566694
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27256569266319275,
+            0.08726457506418234,
+            0.17117933556437492
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            -0.13628284633159637,
+            0.08726457506418228,
+            -0.0500799014407676
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            0.136282816529274,
+            0.08726457506418228,
+            -0.0500799014407676
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            0.08726457506418228,
+            -0.0500799014407676
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_9",
+          "source": "slot_display_s6",
+          "position": [
+            0.27256566286087036,
+            0.949999988079071,
+            -0.2709578610956671
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_10",
+          "source": "slot_display_s5",
+          "position": [
+            0.27256566286087036,
+            0.9499999880790713,
+            0.1711793355643748
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_11",
+          "source": "slot_display_s4",
+          "position": [
+            -9.747708418217371e-09,
+            0.949999988079071,
+            -0.2709578610956671
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_12",
+          "source": "slot_display_s3",
+          "position": [
+            -9.747708418217371e-09,
+            0.9499999880790713,
+            0.1711793355643748
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_13",
+          "source": "slot_display_s2",
+          "position": [
+            -0.27256569266319275,
+            0.949999988079071,
+            -0.2709578610956671
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_14",
+          "source": "slot_display_s1",
+          "position": [
+            -0.27256569266319275,
+            0.9499999880790713,
+            0.1711793355643748
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_15",
+          "source": "slot_display_m2",
+          "position": [
+            -0.13628284633159637,
+            0.9499999880790712,
+            -0.05007990144076779
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_16",
+          "source": "slot_display_m1",
+          "position": [
+            0.136282816529274,
+            0.9499999880790712,
+            -0.05007990144076779
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_17",
+          "source": "slot_display_l1",
+          "position": [
+            0.0,
+            0.9499999880790712,
+            -0.05007990144076779
+          ],
+          "size": "large"
+        },
+        {
+          "name": "ContainmentSlot_18",
+          "source": "slot_cube_upper_0",
+          "position": [
+            0.0,
+            0.9499999880790712,
+            -1.1102230246251565e-16
+          ],
+          "size": "stack"
+        }
+      ],
+      "bounds": [
+        [
+          -0.49999991059303284,
+          -1.3791753850078692e-09,
+          -0.49999994039535545
+        ],
+        [
+          0.5000001788139343,
+          0.9499999880790713,
+          0.4235129058361054
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_0A25C902FF816DF5.bin",
+      "source_cres_sha256": "80304265c3d45fb2eb2bd97bda2eb12b9151dca20ba4f9ace85330ebf1b2639f",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_B9A0E573FF588AF7.bin",
+          "sha256": "836b07d63cf4f38fd25e12fb30e26e7d3d658673f1f19224a35b319554177416"
+        }
+      ],
+      "triangles": 554
+    },
+    {
+      "label": "Magisplay",
+      "name": "ElanvrOFBMagisplay",
+      "script": "ShopDisplay",
+      "display": "Bandeja Magisplay",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 50,
+      "keys": {
+        "Model": 12168835374189864085,
+        "Texture": 9737433431019669575,
+        "Footprint": 13618785081090222727,
+        "Slots": 12850472137516220101,
+        "OBJD": 12730903016078913227,
+        "OBJK": 12730903016078913220,
+        "Name": 9023421841445437810,
+        "Description": 3637351771239971875
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 12168835374189864085,
+          "file": "Magisplay.rig",
+          "sha256": "d5a3bc1a70288497f8573d40d77ebc81ebdad2c9e2416828576473d11a136235"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 9737433431019669575,
+          "file": "Magisplay.dds",
+          "sha256": "043447fd9f640029fed4c4a295ebd7732a7bde845fdcb9c30dee17b106387fe9"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 12168835374189864085,
+          "file": "Magisplay.modl",
+          "sha256": "a9fd7a0f2266552f8984949788ed4a706847cdc5cc480f6ffe848b7569a5bd3b"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 12168835374189864085,
+          "file": "Magisplay.mlod",
+          "sha256": "c77ca4443d3f5eda0e8cb3aa4f72a24efcc93706f0995970b92d60957802f568"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 13618785081090222727,
+          "file": "Magisplay.ftpt",
+          "sha256": "1e7ae3c31dc924518f28a1308f6853df1537f45b6b5538129193aca3b6588713"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 12850472137516220101,
+          "file": "Magisplay.rslt",
+          "sha256": "3ac6950df587618c2e499c1d8eaedd4c81d196e61b6feb65812bb5fd27cdb70d"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 12168835374189864085,
+          "file": "Magisplay.vpxy",
+          "sha256": "1efefcd96aae88fb928c4132a782a38bafac3df3c55d0424dbd9c4ebc0445eba"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 12730903016078913227,
+          "file": "Magisplay.objd",
+          "sha256": "c1ce85097049f85bbfc9a5fabf0ed4f3f276eff264f5c377936e522420cc07f1"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 12730903016078913220,
+          "file": "Magisplay.objk",
+          "sha256": "3f26e3b3e7c056d53ab76e99e6b18e5ee5e7b7694b4900b6777da7236ad0608c"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s6",
+          "position": [
+            -0.27247530221939087,
+            0.03548684716224673,
+            0.11934966593980789
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s5",
+          "position": [
+            -0.27247530221939087,
+            0.03548684716224665,
+            -0.2467497438192368
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s4",
+          "position": [
+            9.53674295089968e-09,
+            0.03548684716224673,
+            0.11934966593980789
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            9.53674295089968e-09,
+            0.03548684716224665,
+            -0.2467497438192368
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s2",
+          "position": [
+            0.27247536182403564,
+            0.03548684716224673,
+            0.11934966593980789
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s1",
+          "position": [
+            0.27247536182403564,
+            0.03548684716224665,
+            -0.2467497438192368
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_m2",
+          "position": [
+            0.20247864723205566,
+            0.03548684716224671,
+            -0.07157465070486069
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_m1",
+          "position": [
+            -0.20402419567108154,
+            0.03548684716224671,
+            -0.07157465070486069
+          ],
+          "size": "medium"
+        },
+        {
+          "name": "ContainmentSlot_8",
+          "source": "slot_display_l1",
+          "position": [
+            -7.653784748306183e-18,
+            0.03548684716224671,
+            -0.07157465070486069
+          ],
+          "size": "large"
+        }
+      ],
+      "bounds": [
+        [
+          -0.41753390431404114,
+          -7.106780685717587e-05,
+          -0.40252298116683966
+        ],
+        [
+          0.41753387451171875,
+          0.03477239981293681,
+          0.2788177728652954
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_1C12A7FAFF614721.bin",
+      "source_cres_sha256": "241b363507eaa15e3428ed74f2f33aa2a85ff61770954fc798b745b958704d8a",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_0AC2DA01FF4AD4F6.bin",
+          "sha256": "7136bbbf46fd56689197898aabdcd63cd9a756f8cf969e692eef37906841805c"
+        }
+      ],
+      "triangles": 548
+    },
+    {
+      "label": "GazeEase",
+      "name": "ElanvrOFBGazeEase",
+      "script": "ShopDisplay",
+      "display": "GazeEase Stow ’N’ Show",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 500,
+      "keys": {
+        "Model": 15497993850109149185,
+        "Texture": 12364179511868979379,
+        "Footprint": 3414469181812244955,
+        "Slots": 4422580594162396081,
+        "OBJD": 15381881117673043479,
+        "OBJK": 15381881117673043480,
+        "Name": 9373710347956312440,
+        "Description": 17169048240875942509
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 15497993850109149185,
+          "file": "GazeEase.rig",
+          "sha256": "39fd29e76ea7e3c305c84b3e9c1454f91b0841edf85e8cf27fadc875f34bf4f9"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 12364179511868979379,
+          "file": "GazeEase.dds",
+          "sha256": "9600ea4becbcc3b063a5e219ebcd13f01f3ae373b234d18660acd2a53744a2af"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 15497993850109149185,
+          "file": "GazeEase.modl",
+          "sha256": "5b457ef82b9d80a1cb08009752fc1c7fbaa7f20419c8a8e32f15700c82103ee8"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 15497993850109149185,
+          "file": "GazeEase.mlod",
+          "sha256": "1cdf063899a2d7c7756742b6ec8cbd486b504642daee58640a87b443410f3147"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 3414469181812244955,
+          "file": "GazeEase.ftpt",
+          "sha256": "56d93459a67d00d62bd78ca84a83610d03976cbc82e726f72d2b25c88a2100fd"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 4422580594162396081,
+          "file": "GazeEase.rslt",
+          "sha256": "cdf3d5fc931525409621f150548069f13e6c4a1f707ebc284542f715bf010555"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 15497993850109149185,
+          "file": "GazeEase.vpxy",
+          "sha256": "493ae7025a84b15f70665adcd8087e573f8e50557141111893ad9f24d41359b2"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 15381881117673043479,
+          "file": "GazeEase.objd",
+          "sha256": "c65243a10593713e1e0cbbe955427ba3af81f693de7b03581cc350b03bc964b1"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 15381881117673043480,
+          "file": "GazeEase.objk",
+          "sha256": "0458aef60dae90704196753d6275503ab0c264c47eef3a4e1cbbd07020aeb479"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s0",
+          "position": [
+            -0.25,
+            1.4549999999999998,
+            0.21999999999999997
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s1",
+          "position": [
+            -0.25,
+            1.19636,
+            -0.10000000000000031
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            0.0,
+            1.2916800000000002,
+            0.21999999999999975
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.0,
+            1.18327,
+            -0.10000000000000031
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s4",
+          "position": [
+            0.25,
+            1.05509,
+            0.21999999999999975
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s5",
+          "position": [
+            0.25,
+            1.0212899999999998,
+            -0.10000000000000009
+          ],
+          "size": "small"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5000000596046448,
+          -5.551115123125783e-17,
+          -0.4084374010562899
+        ],
+        [
+          0.40843749046325684,
+          1.5000000000000004,
+          0.5000004768371583
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_252F7D40FF53BE23.bin",
+      "source_cres_sha256": "d70768a6fc3b4ef11f6233c911030395efb3b2183cb2b428da1d415a1956c895",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_B1BDAB46FF76C0CF.bin",
+          "sha256": "b301d779df7528c5bb91cc96355a0bd8ae1ce9e2a993638e69ef8bd012aa7239"
+        }
+      ],
+      "triangles": 424
+    },
+    {
+      "label": "VeggiStuf",
+      "name": "ElanvrOFBVeggiStuf",
+      "script": "ShopDisplay",
+      "display": "VeggiStuf",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+      "price": 500,
+      "keys": {
+        "Model": 12733689425972636428,
+        "Texture": 7190004826029620834,
+        "Footprint": 6105456643031317682,
+        "Slots": 18087526360109153192,
+        "OBJD": 1412230026110932072,
+        "OBJK": 1412230026110932071,
+        "Name": 4450442775556057225,
+        "Description": 4682878379951572214
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 12733689425972636428,
+          "file": "VeggiStuf.rig",
+          "sha256": "abda09afaf8d1b571095c8d94ee119025e3e4c8df8885e0c070d2adee75f7975"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 7190004826029620834,
+          "file": "VeggiStuf.dds",
+          "sha256": "9600ea4becbcc3b063a5e219ebcd13f01f3ae373b234d18660acd2a53744a2af"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 12733689425972636428,
+          "file": "VeggiStuf.modl",
+          "sha256": "740aaf644a01ac45c35b1013efdb2987832ff9b2e0ddf119dbd94a74b274b625"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 12733689425972636428,
+          "file": "VeggiStuf.mlod",
+          "sha256": "d8fbada2381bf1b3b29c1eb37ed139b5e81ae0270bce9a75908313c0a06a1d7a"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 6105456643031317682,
+          "file": "VeggiStuf.ftpt",
+          "sha256": "f43665d8eeeab7d0c702d004ab47e230955225bf8e951a0f1233b30630208267"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 18087526360109153192,
+          "file": "VeggiStuf.rslt",
+          "sha256": "22676491ff7082cb97a3d77f2736bab875456f0b673416c5acc7fc9a0d5175ff"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 12733689425972636428,
+          "file": "VeggiStuf.vpxy",
+          "sha256": "4cf88384603a175525480219889a3c6aa9ccc48a1f098596576fbf5f0390daea"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 1412230026110932072,
+          "file": "VeggiStuf.objd",
+          "sha256": "fb086f9f66cb1d865f53c68c6e6352d610873ade43c685e4ee62b3ce5cb273e6"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 1412230026110932071,
+          "file": "VeggiStuf.objk",
+          "sha256": "275717ff838e2bc8e490ab15a77ad6a75f0854bffd6f4c3946ef249e2e058f0b"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s0",
+          "position": [
+            -0.25,
+            1.4549999999999998,
+            0.21999999999999997
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s1",
+          "position": [
+            -0.25,
+            1.19636,
+            -0.10000000000000031
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            0.0,
+            1.4549999999999998,
+            0.21999999999999997
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.0,
+            1.19636,
+            -0.10000000000000031
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s4",
+          "position": [
+            0.25,
+            1.4549999999999998,
+            0.21999999999999997
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s5",
+          "position": [
+            0.25,
+            1.19636,
+            -0.10000000000000031
+          ],
+          "size": "small"
+        }
+      ],
+      "bounds": [
+        [
+          -0.5000000596046448,
+          -5.551115123125783e-17,
+          -0.4084374010562899
+        ],
+        [
+          0.5,
+          1.5000000000000004,
+          0.5000000596046448
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_9CFA1F69FF9D3975.bin",
+      "source_cres_sha256": "9c956263861787dad61034956a360ed63b4264857ea2a9925318642a1b65a799",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_05DC2023FF839E42.bin",
+          "sha256": "d47c30a812d2bc5c5d8a2116ae345c13014590a8eb25e9bf5cd2c00fbd8063a3"
+        }
+      ],
+      "triangles": 124
+    },
+    {
+      "label": "FoodShrine",
+      "name": "ElanvrOFBFoodShrine",
+      "script": "RefrigeratedDisplay",
+      "display": "Food Shrine · congelador comercial",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+      "price": 1500,
+      "keys": {
+        "Model": 2988776804993021673,
+        "Texture": 7691785236600731771,
+        "Footprint": 13257852752326030803,
+        "Slots": 18093209835703559817,
+        "OBJD": 3131223294899932383,
+        "OBJK": 3131223294899932368,
+        "Name": 7955131997307461388,
+        "Description": 8394378479390773609
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 2988776804993021673,
+          "file": "FoodShrine.rig",
+          "sha256": "b2fc7367c21f2d4f9e1f6857b3eaf28bdca5244cbfae40bef2b04214aae799c5"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 7691785236600731771,
+          "file": "FoodShrine.dds",
+          "sha256": "8afd81008467839b68d0d03ade111d5a97513a745ee9872ccbbbcbec860a0c96"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 2988776804993021673,
+          "file": "FoodShrine.modl",
+          "sha256": "e95e6ddfd35210939aa7a29de32e3676450b9eb7952d97a95a602ce9e1004b67"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 2988776804993021673,
+          "file": "FoodShrine.mlod",
+          "sha256": "74274882540f90244e2fd729ae5fbecd1a04568a800a5e3b1a7576b580c14f32"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 13257852752326030803,
+          "file": "FoodShrine.ftpt",
+          "sha256": "413a0cf4f4790c3cadcf1fd9167ee44111df14a6512cdefcc9bcd9194d8f9f8d"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 18093209835703559817,
+          "file": "FoodShrine.rslt",
+          "sha256": "16fc9ba22f997d1279df4ef4b3873ed976c666edc3d2d336c36438b2be38a593"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 2988776804993021673,
+          "file": "FoodShrine.vpxy",
+          "sha256": "af44299c19af99642f3a379a6845869b1f30c964583a2a53caa95f0345f86d8e"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 3131223294899932383,
+          "file": "FoodShrine.objd",
+          "sha256": "5e55914f04c57dd3f4e8f79cef49315449dc5c2470aa251ca61857c90b20d0f0"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 3131223294899932368,
+          "file": "FoodShrine.objk",
+          "sha256": "50f037d92add36f299ad275ef448a309ba739515915d502a74a957f2fbb474a1"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s0",
+          "position": [
+            -0.22,
+            0.5004199999999999,
+            -0.20000000000000007
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s1",
+          "position": [
+            -0.22,
+            1.00042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.22,
+            1.50042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            -0.22,
+            2.0004200000000005,
+            -0.20000000000000062
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s4",
+          "position": [
+            0.22,
+            0.5004199999999999,
+            -0.20000000000000007
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s5",
+          "position": [
+            0.22,
+            1.00042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s6",
+          "position": [
+            0.22,
+            1.50042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s7",
+          "position": [
+            0.22,
+            2.0004200000000005,
+            -0.20000000000000062
+          ],
+          "size": "small"
+        }
+      ],
+      "bounds": [
+        [
+          -0.500744104385376,
+          0.00010369232040824405,
+          -0.4825066924095156
+        ],
+        [
+          0.5,
+          2.5001037120819096,
+          0.4101265668869019
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": true,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_82248208FF81098A.bin",
+      "source_cres_sha256": "796723e5362764e04eabe46f3a53bfa304f97a4e9eb5e844c1cb3da307be093c",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_018DC88EFFCDD299.bin",
+          "sha256": "765a88bc786d97ae5185836aefb6576b2d788a10492420874f276c0e90856f59"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_018DC88EFFCDD299.bin",
+          "sha256": "765a88bc786d97ae5185836aefb6576b2d788a10492420874f276c0e90856f59"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_018DC88EFFCDD299.bin",
+          "sha256": "765a88bc786d97ae5185836aefb6576b2d788a10492420874f276c0e90856f59"
+        }
+      ],
+      "triangles": 384
+    },
+    {
+      "label": "FoodTemple",
+      "name": "ElanvrOFBFoodTemple",
+      "script": "RefrigeratedDisplay",
+      "display": "Food Temple · congelador comercial",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+      "price": 1500,
+      "keys": {
+        "Model": 18008494118120647323,
+        "Texture": 12929821166468715957,
+        "Footprint": 15265477734246566805,
+        "Slots": 1901305635562861563,
+        "OBJD": 6425295352672674829,
+        "OBJK": 6425295352672674818,
+        "Name": 12697628636480953478,
+        "Description": 14508167108636439519
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 18008494118120647323,
+          "file": "FoodTemple.rig",
+          "sha256": "d79e900ad17534bd148731aac72b7b68e53bb3d96e62980c45106701110b9573"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 12929821166468715957,
+          "file": "FoodTemple.dds",
+          "sha256": "8afd81008467839b68d0d03ade111d5a97513a745ee9872ccbbbcbec860a0c96"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 18008494118120647323,
+          "file": "FoodTemple.modl",
+          "sha256": "a917a88eb243404935207e67931ef20cec1870cd87e286d84cf64f618a53db35"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 18008494118120647323,
+          "file": "FoodTemple.mlod",
+          "sha256": "f86d6f1815eed0bccf7b197188b4c1c7157a3be855b8cc09af44996dd8a493a6"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 15265477734246566805,
+          "file": "FoodTemple.ftpt",
+          "sha256": "2a7935015efc72e644dee399bfe67bb516843ea150dae97be714caa2ca06c96d"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 1901305635562861563,
+          "file": "FoodTemple.rslt",
+          "sha256": "50cd53ea451539edc289c523d05c0824da99d7f79a41d3a7b2be591380983a5d"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 18008494118120647323,
+          "file": "FoodTemple.vpxy",
+          "sha256": "99980be62e9de1a8fa90776532596a7c310ae323c40fd74f21a2fe0d0e7832f9"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 6425295352672674829,
+          "file": "FoodTemple.objd",
+          "sha256": "5d8326e469b8334cf8c84f1a29ea8fb35d8f42e66bdba9e96d23e54ac16967b3"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 6425295352672674818,
+          "file": "FoodTemple.objk",
+          "sha256": "93a3886d1e1c50ddd3c99345a993352379ac94fda9415b82380c9e0574fb8890"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s0",
+          "position": [
+            -0.22,
+            0.5004199999999999,
+            -0.20000000000000007
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s1",
+          "position": [
+            -0.22,
+            1.00042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            -0.22,
+            1.50042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            -0.22,
+            2.0004200000000005,
+            -0.20000000000000062
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s4",
+          "position": [
+            0.22,
+            0.5004199999999999,
+            -0.20000000000000007
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s5",
+          "position": [
+            0.22,
+            1.00042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_6",
+          "source": "slot_display_s6",
+          "position": [
+            0.22,
+            1.50042,
+            -0.20000000000000018
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_7",
+          "source": "slot_display_s7",
+          "position": [
+            0.22,
+            2.0004200000000005,
+            -0.20000000000000062
+          ],
+          "size": "small"
+        }
+      ],
+      "bounds": [
+        [
+          -0.500744104385376,
+          0.00010369232040824405,
+          -0.4825066924095156
+        ],
+        [
+          0.5,
+          2.5001037120819096,
+          0.4101265668869019
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": true,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_17ECE9DBFFCFD8C0.bin",
+      "source_cres_sha256": "dc94c71732dabdae975c075da3f1f950ed569e082911dd4f2099778bc7687e0f",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A35ADEFDFF85C282.bin",
+          "sha256": "63986569b9c0e801b42de20543f19c69d59396f29854c650021f794305ef2cb9"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A35ADEFDFF85C282.bin",
+          "sha256": "63986569b9c0e801b42de20543f19c69d59396f29854c650021f794305ef2cb9"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_A35ADEFDFF85C282.bin",
+          "sha256": "63986569b9c0e801b42de20543f19c69d59396f29854c650021f794305ef2cb9"
+        }
+      ],
+      "triangles": 384
+    },
+    {
+      "label": "PoleAir",
+      "name": "ElanvrOFBPoleAir",
+      "script": "RefrigeratedDisplay",
+      "display": "Pole-Air · congelador comercial",
+      "description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+      "price": 1000,
+      "keys": {
+        "Model": 16044476094514173104,
+        "Texture": 12768259464558036118,
+        "Footprint": 2833106436638776990,
+        "Slots": 9639043529423811020,
+        "OBJD": 17222221936978742140,
+        "OBJK": 17222221936978742131,
+        "Name": 10694835376285085337,
+        "Description": 13814593636503040294
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 16044476094514173104,
+          "file": "PoleAir.rig",
+          "sha256": "b8ced9af9972bab0d464aa3a4fbe1ea41ee294bd2ad047433f8f4b85abc9f506"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 12768259464558036118,
+          "file": "PoleAir.dds",
+          "sha256": "a6a0f572d168d857fc1f7fbb0fd4ffe181fc25efd8ae26cc5444d98f97e6251d"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 16044476094514173104,
+          "file": "PoleAir.modl",
+          "sha256": "3be9ebabe829df99590ddb79bb172b9258795908f061cf35915d42eaa72b47b4"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 16044476094514173104,
+          "file": "PoleAir.mlod",
+          "sha256": "9b793ad746485f1af5f629b1b2866b60a1262acb3dd17256fc96e3bac950127c"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 2833106436638776990,
+          "file": "PoleAir.ftpt",
+          "sha256": "76e34052736da02e38b0c10ffadef9f564f86973687af6702b18a8d51cdeed29"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 9639043529423811020,
+          "file": "PoleAir.rslt",
+          "sha256": "d6ed17bf85b91bf142bd0592864285c5a164ebbdfe32d8d0c220ed5d48452878"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 16044476094514173104,
+          "file": "PoleAir.vpxy",
+          "sha256": "c480046e896ada8f312e610fd1f8532499f8515e8c90b2dfc1f611d38ce64c88"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 17222221936978742140,
+          "file": "PoleAir.objd",
+          "sha256": "4b97c6611e30f97cb459c27a14fcbc621cbfef1372aea7618d42670747b50d9a"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 17222221936978742131,
+          "file": "PoleAir.objk",
+          "sha256": "9543635616fc85bce0585728968c058480b41dba170f862e20f2b86bfbfd5ea6"
+        }
+      ],
+      "slots": [
+        {
+          "name": "ContainmentSlot_0",
+          "source": "slot_display_s0",
+          "position": [
+            -0.1,
+            0.52817,
+            0.22000000000000003
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_1",
+          "source": "slot_display_s1",
+          "position": [
+            -0.1,
+            0.52817,
+            -0.09999999999999998
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_2",
+          "source": "slot_display_s2",
+          "position": [
+            0.5,
+            0.52817,
+            0.22000000000000003
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_3",
+          "source": "slot_display_s3",
+          "position": [
+            0.5,
+            0.52817,
+            -0.09999999999999998
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_4",
+          "source": "slot_display_s4",
+          "position": [
+            1.1,
+            0.52817,
+            0.22000000000000003
+          ],
+          "size": "small"
+        },
+        {
+          "name": "ContainmentSlot_5",
+          "source": "slot_display_s5",
+          "position": [
+            1.1,
+            0.52817,
+            -0.09999999999999998
+          ],
+          "size": "small"
+        }
+      ],
+      "bounds": [
+        [
+          -0.40640103816986084,
+          3.5285950156227486e-07,
+          -0.39989960193634033
+        ],
+        [
+          1.4064010381698608,
+          1.0013911724090578,
+          0.3998993933200837
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": true,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_8BA5E642FFBB252B.bin",
+      "source_cres_sha256": "61c40d7c84a7d34819afb496a56c5b1e90f18a8085f7d0993f670336a8d1e47b",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_547DA352FFFC5FC4.bin",
+          "sha256": "11caa7ec7918dbf200e3df0dd3472ae38380808112ad4cb5e7bfa6a15b344296"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_547DA352FFFC5FC4.bin",
+          "sha256": "11caa7ec7918dbf200e3df0dd3472ae38380808112ad4cb5e7bfa6a15b344296"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_547DA352FFFC5FC4.bin",
+          "sha256": "11caa7ec7918dbf200e3df0dd3472ae38380808112ad4cb5e7bfa6a15b344296"
+        }
+      ],
+      "triangles": 1072
+    },
+    {
+      "label": "ClubCounter",
+      "name": "ElanvrOFBClubCounter",
+      "script": "ClubShopCounter",
+      "display": "Old Boys Club · mostrador comercial",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 710,
+      "keys": {
+        "Model": 13438341222748802610,
+        "Texture": 16707011915676494800,
+        "Footprint": 2331900746730145640,
+        "Slots": 3814511867201501718,
+        "OBJD": 1334273274692910482,
+        "OBJK": 1334273274692910493,
+        "Name": 18318568177517525011,
+        "Description": 9082074742289737628
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 13438341222748802610,
+          "file": "ClubCounter.rig",
+          "sha256": "74adcf8365a10f07328b641ed823c5903119b0a582c9c57b08f56a4dd1a9882c"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 16707011915676494800,
+          "file": "ClubCounter.dds",
+          "sha256": "e75d04f7f9f6b9190e15fe644fbc53a48eed3f5b0bff83dadc484fea78dcfdc8"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 13438341222748802610,
+          "file": "ClubCounter.modl",
+          "sha256": "48cb5383b7a84e89f95c9fc647eaaf5426b49e1831d9fabcb99035770be8a86b"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 13438341222748802610,
+          "file": "ClubCounter.mlod",
+          "sha256": "7d61d5935fd6aa52bb6906551abe24d39137ea24ae39a65af9c7977341f3d2c2"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 2331900746730145640,
+          "file": "ClubCounter.ftpt",
+          "sha256": "41dc073691d56201c5e727fe56469caa142a5920eeec0fdc4b7f6c7f7605113c"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 3814511867201501718,
+          "file": "ClubCounter.rslt",
+          "sha256": "4d5137484cd31c10454ef7d70739775e628470bf0347aaea609f8e21e07ac1d1"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 13438341222748802610,
+          "file": "ClubCounter.vpxy",
+          "sha256": "b14528f9441ac8da077f5302b00df90b814ba663a21e9cee3b41f8a8c9db085f"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 1334273274692910482,
+          "file": "ClubCounter.objd",
+          "sha256": "3e869d468e49e18081965ab22502fdb9aaf4dd52bb5257f8598b78ac2a133ca6"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 1334273274692910493,
+          "file": "ClubCounter.objk",
+          "sha256": "d77e7fe9c20c0d67c368d75718406d53557a89385cc7aee8c0fb96c7e3a21167"
+        },
+        {
+          "type": 3482995406,
+          "group": 0,
+          "instance": 14648592359900369939,
+          "file": "ClubCounter.modlr",
+          "sha256": "089a05c7674235624d05fe53cd42c7cb360a1a0111d597028155662274ef5589"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.5,
+          -9.536742601179427e-08,
+          -0.274872809648514
+        ],
+        [
+          0.49999985098838806,
+          0.9999998807907104,
+          0.4250011742115021
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_314E780BFF6E8F1D.bin",
+      "source_cres_sha256": "0a3e8adf157d3ea4fbf84bd1c66a307f992f66df8dfa98c03b13e5e16234ee60",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        }
+      ],
+      "triangles": 645
+    },
+    {
+      "label": "ClubCounterTop",
+      "name": "ElanvrOFBClubCounterTop",
+      "script": "ClubShopCounter",
+      "display": "Old Boys Club · mostrador comercial",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 710,
+      "keys": {
+        "Model": 16623871471830231521,
+        "Texture": 1927815490134340499,
+        "Footprint": 4867064763676795579,
+        "Slots": 5548458215883478161,
+        "OBJD": 4484659278190811511,
+        "OBJK": 4484659278190811512,
+        "Name": 8944690620010398348,
+        "Description": 10046235190547230697
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 16623871471830231521,
+          "file": "ClubCounterTop.rig",
+          "sha256": "5872df9f002c16dce6da5921a7d618c6e0d5fcb59b85e6b0ec575a6228e90589"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 1927815490134340499,
+          "file": "ClubCounterTop.dds",
+          "sha256": "e75d04f7f9f6b9190e15fe644fbc53a48eed3f5b0bff83dadc484fea78dcfdc8"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 16623871471830231521,
+          "file": "ClubCounterTop.modl",
+          "sha256": "f82c24e512bf35ee2133018ac6c462c892c7566fb06c53eb8f00caebd985e367"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 16623871471830231521,
+          "file": "ClubCounterTop.mlod",
+          "sha256": "f340756bc36cf4dc083b246f05d5044cc246a346327522b1418dbdcd5ceeb7be"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 4867064763676795579,
+          "file": "ClubCounterTop.ftpt",
+          "sha256": "23320f5b34f47f0a4d6a4b747e103187d07183330abf79c01be5b4a51710ffc9"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 5548458215883478161,
+          "file": "ClubCounterTop.rslt",
+          "sha256": "8ebd97babc201a57871315fc1dba5f9f93c318a6b4abe6343d4bf90f86799007"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 16623871471830231521,
+          "file": "ClubCounterTop.vpxy",
+          "sha256": "609e0840529f4ca105298c51c2f8b601a7c73c948d5cf87f8c181f3349bacfa4"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 4484659278190811511,
+          "file": "ClubCounterTop.objd",
+          "sha256": "fa16729d15a9581402ed603abfdc84dd12cbf7e9380ef132fe6822324799dcb3"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 4484659278190811512,
+          "file": "ClubCounterTop.objk",
+          "sha256": "ab4ca09e6ff512a6c846221caba3caad89c6eecc4965e5781e1b1797469e5053"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.5,
+          -9.536742601179427e-08,
+          -0.274872809648514
+        ],
+        [
+          0.49999985098838806,
+          0.9999998807907104,
+          0.4250011742115021
+        ]
+      ],
+      "visible_in_catalog": false,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_314E780BFF6E8F1D.bin",
+      "source_cres_sha256": "0a3e8adf157d3ea4fbf84bd1c66a307f992f66df8dfa98c03b13e5e16234ee60",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_314E80BDFF6669BD.bin",
+          "sha256": "ea6dd16be5fa8a7582c3826c3f4bd0c9d9517cacc796e568d3b7a5d5d12124ec"
+        }
+      ],
+      "triangles": 645
+    },
+    {
+      "label": "ClubCounterCorner",
+      "name": "ElanvrOFBClubCounterCorner",
+      "script": "ClubShopCounter",
+      "display": "Old Boys Club · mostrador comercial · esquina",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 710,
+      "keys": {
+        "Model": 2793678193587569629,
+        "Texture": 822563673710741871,
+        "Footprint": 5004509831415130015,
+        "Slots": 1708498244126679997,
+        "OBJD": 16746321766233953747,
+        "OBJK": 16746321766233953756,
+        "Name": 12384641905386498222,
+        "Description": 12949594313971988183
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 2793678193587569629,
+          "file": "ClubCounterCorner.rig",
+          "sha256": "c854540fd95a08fbf371cd740ac646fd7633c148b0963f28f6a1cb40b7d65f8e"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 822563673710741871,
+          "file": "ClubCounterCorner.dds",
+          "sha256": "19d45ddf44dbfbc42a6bd50027478b36ed0501f2d743d108210b0dbb782995ac"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 2793678193587569629,
+          "file": "ClubCounterCorner.modl",
+          "sha256": "b8d816c6bfa5cdb743746b85c4544bea45a530496f773709928cd005bd5e6451"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 2793678193587569629,
+          "file": "ClubCounterCorner.mlod",
+          "sha256": "a2ba3aae0eb59b0201a0dcfb976f3bca9b2a4ed194dc83a59485a21ecc7c39af"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 5004509831415130015,
+          "file": "ClubCounterCorner.ftpt",
+          "sha256": "6c64834884d9b9732b5f1227733e21e62c592a6ab39d42fee0923b89b7bbbc5c"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 1708498244126679997,
+          "file": "ClubCounterCorner.rslt",
+          "sha256": "466df5a64b799354d1d16284920b8a15bf97531754cc2581eb4a4f14100fe4a9"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 2793678193587569629,
+          "file": "ClubCounterCorner.vpxy",
+          "sha256": "541974499190cbb661757988fa101bc0d95b560643b623009ce26e120b1aed26"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 16746321766233953747,
+          "file": "ClubCounterCorner.objd",
+          "sha256": "1e81d6a0281fd447ae1defd148842d3f4af5b866b28f79b934cd240afcd60236"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 16746321766233953756,
+          "file": "ClubCounterCorner.objk",
+          "sha256": "573d118cab68cf12c6a91ed99c71bb48c1103e23ca62af5bd076636a20366f9a"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.42510345578193665,
+          -9.536742601179427e-08,
+          -0.5000000000000002
+        ],
+        [
+          0.49999985098838806,
+          0.9999997615814211,
+          0.4250010251998902
+        ]
+      ],
+      "visible_in_catalog": false,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_A3D9B99DFF1F491C.bin",
+      "source_cres_sha256": "2f2aceeec9e1a5d8619b7ef57ac1bb903d8317e0fa78247308f1c329eb28cb39",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_8D0E570EFFFA1125.bin",
+          "sha256": "e63cec4934b5bf5170ab5330b305311992c6131c2e85fc894ef7db85bb76542f"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_8D0E570EFFFA1125.bin",
+          "sha256": "e63cec4934b5bf5170ab5330b305311992c6131c2e85fc894ef7db85bb76542f"
+        }
+      ],
+      "triangles": 317
+    },
+    {
+      "label": "LoftCounter",
+      "name": "ElanvrOFBLoftCounter",
+      "script": "LoftShopCounter",
+      "display": "CounterRevolution · mostrador comercial",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 750,
+      "keys": {
+        "Model": 1145143320021274493,
+        "Texture": 2494947139901665807,
+        "Footprint": 4591005922029224255,
+        "Slots": 59681895583562845,
+        "OBJD": 8013741859473406451,
+        "OBJK": 8013741859473406460,
+        "Name": 8202503228990407022,
+        "Description": 8189427420663085975
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 1145143320021274493,
+          "file": "LoftCounter.rig",
+          "sha256": "9ef2d98fd6af79644d40cfb1e4333fa8a2f9109a7fc0226bc06bd65f02a24ffe"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 2494947139901665807,
+          "file": "LoftCounter.dds",
+          "sha256": "0b38eb721eb26a51cb6d7dc58652c9d2c0ff60eb4737fc887b479aa56fe93e86"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 1145143320021274493,
+          "file": "LoftCounter.modl",
+          "sha256": "e0b7ec31487abd9b674ab27d31efe27349876d1a2865322cdfa2845eba1adb4d"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 1145143320021274493,
+          "file": "LoftCounter.mlod",
+          "sha256": "5c1f8e026b48c2568ba952d18ef012d4f6109668eb799973e7e2ec2ba074523f"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 4591005922029224255,
+          "file": "LoftCounter.ftpt",
+          "sha256": "9906cd08f9f06e87d41f3129300e6c5a5eb7e60d7b952c5083c502ba25ad23c9"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 59681895583562845,
+          "file": "LoftCounter.rslt",
+          "sha256": "99a672f08afeed218d5f44df2845eeda0314f74873005a1aa4f88a6a6a22d097"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 1145143320021274493,
+          "file": "LoftCounter.vpxy",
+          "sha256": "bc45bdc1c83311013afb8540c2b620f92c04a7db1a128e59cd7f00a05368bd90"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 8013741859473406451,
+          "file": "LoftCounter.objd",
+          "sha256": "8df7de733d88c65208be323a38840ab1ee808ae637072d1698d8f172800f7b59"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 8013741859473406460,
+          "file": "LoftCounter.objk",
+          "sha256": "09be3429e7fcc639b1bf917f5d3aa9dd2d71a5fb77b23c03d7ce5f95ed7f8764"
+        },
+        {
+          "type": 3482995406,
+          "group": 0,
+          "instance": 3715249882686768588,
+          "file": "LoftCounter.modlr",
+          "sha256": "c1f16f3adb430499db813358fa8951e56ead310a37fc54d7b8fee1d98886a483"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.5000000596046448,
+          -9.536742598403869e-08,
+          -0.2993001937866213
+        ],
+        [
+          0.5001415014266968,
+          0.9999997615814211,
+          0.4250003397464752
+        ]
+      ],
+      "visible_in_catalog": true,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_5F55D8E4FFD69C43.bin",
+      "source_cres_sha256": "2407e67aa29f59874485747229ed372e2907518c182ff536914babddd6ca4b14",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        }
+      ],
+      "triangles": 606
+    },
+    {
+      "label": "LoftCounterTop",
+      "name": "ElanvrOFBLoftCounterTop",
+      "script": "LoftShopCounter",
+      "display": "CounterRevolution · mostrador comercial",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 750,
+      "keys": {
+        "Model": 15883717292791984356,
+        "Texture": 5452707402222736794,
+        "Footprint": 7450384020994006586,
+        "Slots": 17961432356211286320,
+        "OBJD": 3584500373334833152,
+        "OBJK": 3584500373334833167,
+        "Name": 17458485925497073847,
+        "Description": 12129666659110844952
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 15883717292791984356,
+          "file": "LoftCounterTop.rig",
+          "sha256": "6fde3947d7f5ef8e451ec2dbea661247465cad0d38a910e6ead3ebff9c1a0302"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 5452707402222736794,
+          "file": "LoftCounterTop.dds",
+          "sha256": "0b38eb721eb26a51cb6d7dc58652c9d2c0ff60eb4737fc887b479aa56fe93e86"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 15883717292791984356,
+          "file": "LoftCounterTop.modl",
+          "sha256": "f8ecc022a610831a7fea62481ee22efdd10e62439587d00bdfe93c84fa0412a5"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 15883717292791984356,
+          "file": "LoftCounterTop.mlod",
+          "sha256": "5071e7d63f98f869b9904098e9fb484193c553ba554258e99cbde4f50d6cdd89"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 7450384020994006586,
+          "file": "LoftCounterTop.ftpt",
+          "sha256": "fa853f3664f50442acb7a64922dac57205e65b3decb1c83ceb2556432f537a5d"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 17961432356211286320,
+          "file": "LoftCounterTop.rslt",
+          "sha256": "83676925c5ca7fb6aacb9b423fa4b7b78891d1637ff48d4522787fb2225d00f6"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 15883717292791984356,
+          "file": "LoftCounterTop.vpxy",
+          "sha256": "0b7e03879a3656680ca7e9fb71f79f552f3004ff3598dc40fc84942e8328a3f8"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 3584500373334833152,
+          "file": "LoftCounterTop.objd",
+          "sha256": "9860c6433490fad51e4df2f574c1b07762e3fa2bf6b3651a3807bdcd28674e26"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 3584500373334833167,
+          "file": "LoftCounterTop.objk",
+          "sha256": "48b50197f25cf24311ca1e6116ae71a418a49d3e2a7d43ca73d35219ad36011a"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.5000000596046448,
+          -9.536742598403869e-08,
+          -0.2993001937866213
+        ],
+        [
+          0.5001415014266968,
+          0.9999997615814211,
+          0.4250003397464752
+        ]
+      ],
+      "visible_in_catalog": false,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_5F55D8E4FFD69C43.bin",
+      "source_cres_sha256": "2407e67aa29f59874485747229ed372e2907518c182ff536914babddd6ca4b14",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_82760D00FFC9493D.bin",
+          "sha256": "872c698dc4bcb7a2e5b9526c37f1e64e5eab324f45e73f24b66cacc8d22c7dc7"
+        }
+      ],
+      "triangles": 606
+    },
+    {
+      "label": "LoftCounterCorner",
+      "name": "ElanvrOFBLoftCounterCorner",
+      "script": "LoftShopCounter",
+      "display": "CounterRevolution · mostrador comercial · esquina",
+      "description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+      "price": 750,
+      "keys": {
+        "Model": 15097098629276902202,
+        "Texture": 1309927853037259320,
+        "Footprint": 9836333802028754272,
+        "Slots": 8504437545915898158,
+        "OBJD": 7233102138018851898,
+        "OBJK": 7233102138018851893,
+        "Name": 900732291641059099,
+        "Description": 929660025076088212
+      },
+      "resources": [
+        {
+          "type": 2393838558,
+          "group": 0,
+          "instance": 15097098629276902202,
+          "file": "LoftCounterCorner.rig",
+          "sha256": "35836da87ee4e3c2efa5f1a769a38a19199fe0585cb7e5045228434ae117bf93"
+        },
+        {
+          "type": 11720834,
+          "group": 0,
+          "instance": 1309927853037259320,
+          "file": "LoftCounterCorner.dds",
+          "sha256": "3012cd7980e93059c0230ea62f99b9584b15aaa59cd1752c715f62c3d2e2d24b"
+        },
+        {
+          "type": 23466547,
+          "group": 402653185,
+          "instance": 15097098629276902202,
+          "file": "LoftCounterCorner.modl",
+          "sha256": "51f3bd6762e34b0804bd492e9cf27a8accc1647c1a8bbcda0ec52e05b51b33f2"
+        },
+        {
+          "type": 30478132,
+          "group": 402653184,
+          "instance": 15097098629276902202,
+          "file": "LoftCounterCorner.mlod",
+          "sha256": "ddb8b66f9ab5c9a1d5ec7b545fa6bcec74c5abbe23b29b8c3524441cd17d515a"
+        },
+        {
+          "type": 3548561239,
+          "group": 0,
+          "instance": 9836333802028754272,
+          "file": "LoftCounterCorner.ftpt",
+          "sha256": "e55f620f065992b7fe011ce350be5c4bb297acc1db7c1954f12c0642fcedfbed"
+        },
+        {
+          "type": 3540272417,
+          "group": 0,
+          "instance": 8504437545915898158,
+          "file": "LoftCounterCorner.rslt",
+          "sha256": "506eaa9c309055b3a701a2f19c6ea09a9aa768c331afa543e246a159930f8fc4"
+        },
+        {
+          "type": 1936229617,
+          "group": 402653185,
+          "instance": 15097098629276902202,
+          "file": "LoftCounterCorner.vpxy",
+          "sha256": "dcfa9e19e4b49176ff6debe6078f22e7341f28c6e3f098e4961a46b31f0a48a9"
+        },
+        {
+          "type": 832458525,
+          "group": 0,
+          "instance": 7233102138018851898,
+          "file": "LoftCounterCorner.objd",
+          "sha256": "17ce614ac863d52fbf156aff795b057998edb71ec2513c36ed01c946f2bc7085"
+        },
+        {
+          "type": 47985727,
+          "group": 0,
+          "instance": 7233102138018851893,
+          "file": "LoftCounterCorner.objk",
+          "sha256": "659166f732cca8da3a6a596de93faa9df0f7a20e7736399f1f9120a6f81c04c3"
+        }
+      ],
+      "slots": [],
+      "bounds": [
+        [
+          -0.42500022053718567,
+          -9.536742598403869e-08,
+          -0.5000000000000002
+        ],
+        [
+          0.5,
+          0.9999997019767766,
+          0.42500066757202154
+        ]
+      ],
+      "visible_in_catalog": false,
+      "refrigerated": false,
+      "source_cres": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\E519C933_1C0532FA_672B6C5AFF8A24DD.bin",
+      "source_cres_sha256": "e0970b1f0aebb1f3866235a6f730cd45b9365a142f22df5bf3f403b707c76706",
+      "mesh_sources": [
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_740FEA77FFE73320.bin",
+          "sha256": "c154ae4756963c494dc22187056a62833ff567eaa13cf6d67efbfc6073996bad"
+        },
+        {
+          "file": "C:\\Users\\adaf2\\OneDrive\\Documentos\\ChatGPT\\The Sims 3 Modding\\work\\ofb_port\\research\\shop_fixtures\\assets\\AC4F8687_1C0532FA_740FEA77FFE73320.bin",
+          "sha256": "c154ae4756963c494dc22187056a62833ff567eaa13cf6d67efbfc6073996bad"
+        }
+      ],
+      "triangles": 268
+    }
+  ],
+  "resources": [
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 8242489505631940148,
+      "file": "JustShelves.rig",
+      "sha256": "f9cebc8c3445e613ccad6d26d9e3fdf357466ad677de8d594c8f7ca7ef05cd6e"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 14631067831531749002,
+      "file": "JustShelves.dds",
+      "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 8242489505631940148,
+      "file": "JustShelves.modl",
+      "sha256": "e78ab5431e98365b782f7866b8d422b1a932a8bcbe810f4065eb20763b116622"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 8242489505631940148,
+      "file": "JustShelves.mlod",
+      "sha256": "6d8cc1629ae65e6ba80dd213d8d1618dcd4e7894ba31dd5a085ea619fb4e9d13"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 2894344224831898954,
+      "file": "JustShelves.ftpt",
+      "sha256": "9aa95c1bee707489b1f13ec3244212744535f524ab09b61fb82acf04b17408f6"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 16535698685156839328,
+      "file": "JustShelves.rslt",
+      "sha256": "3e1e739394e809f97034c7f4f977a20ec5d349b2726880d00e8387ed99d20741"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 8242489505631940148,
+      "file": "JustShelves.vpxy",
+      "sha256": "d9d9f8e6be42c31cb7139d53581c589695ae2e6bd2c50a56fa4f3df9760e2884"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 12926678771265066800,
+      "file": "JustShelves.objd",
+      "sha256": "687629875f0a5ee20502481a9a3ef8b0f144e7c719749c3a64d230b74f7a4da8"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 12926678771265066815,
+      "file": "JustShelves.objk",
+      "sha256": "dff77d4061062582288f48dcc5f4b2fdfcf502c72e6b00e69fbf613722334351"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 8760712569778349868,
+      "file": "JustShelvesInside.rig",
+      "sha256": "314567ed78ea2ef92b53e50b34b6767d26b189964f4869d22efca6403eb91cd4"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 7959236875812612994,
+      "file": "JustShelvesInside.dds",
+      "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 8760712569778349868,
+      "file": "JustShelvesInside.modl",
+      "sha256": "0e0abe1a32cf23c4e3de07ad1d28b74adf9c0941fa8ae0a11ff4e05a61382e8f"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 8760712569778349868,
+      "file": "JustShelvesInside.mlod",
+      "sha256": "a5fcaae48f0d0c5e36c83d92b5a76faf8e27c7fd75c5f8cc28731c1ddc48d1f5"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 12331357398086881746,
+      "file": "JustShelvesInside.ftpt",
+      "sha256": "be98601a80e3e0173da0d92220e0993fe00f65a1312eab70ebbbe6a8821cc304"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 13869666274128154312,
+      "file": "JustShelvesInside.rslt",
+      "sha256": "29bcd4b46cfe8e4cca38a7f360749b363190df0a19f52599f618f2a8680a4021"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 8760712569778349868,
+      "file": "JustShelvesInside.vpxy",
+      "sha256": "25a2729f48240237262e98656975bbd9ed5c9f053eaa9db4fb9357ced10416a0"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15571708067868178440,
+      "file": "JustShelvesInside.objd",
+      "sha256": "d4aaeb9aef5250fea28b0c35bd08e04807693e162694c92672e97e07f8f7b23a"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 15571708067868178439,
+      "file": "JustShelvesInside.objk",
+      "sha256": "615fc49fa9b7d92499413b6e21041bb27214eafd50a38251fecc47f7e93935fa"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 18285231285617217831,
+      "file": "JustShelvesOutside.rig",
+      "sha256": "d880f415f72961844f2f1f0d4fa0a3d1493f14a8d25ec6d6f4f6347dd88144e6"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 16448963212747093185,
+      "file": "JustShelvesOutside.dds",
+      "sha256": "050eaedc9e575ecfe919396a587aa77672ba3ec9ecc5a578e6dd62c2241248c4"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 18285231285617217831,
+      "file": "JustShelvesOutside.modl",
+      "sha256": "2e499034eb8587e56e25f89405aed16e29ffa30268af6a8a715d33b6ea0b2c35"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 18285231285617217831,
+      "file": "JustShelvesOutside.mlod",
+      "sha256": "ae64d3b90a3c12164af2f6ffc5129590ebf70444eb5a90a21a889ecc26649b52"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 15004770273514831865,
+      "file": "JustShelvesOutside.ftpt",
+      "sha256": "7a7a6f1b96055dd771af2514784f16990c1b1a9c94f9cb31485a8b258dcaefb0"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 11968939049436512791,
+      "file": "JustShelvesOutside.rslt",
+      "sha256": "8ba23bd461a52ad94dbd9d9c06d83dec8a1ad4ea27838868880a6623d7906d61"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 18285231285617217831,
+      "file": "JustShelvesOutside.vpxy",
+      "sha256": "b9d080d4a068dec836467eb286fc7e1012d17c0426c9ac08a216e66a35868880"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 16721839569173338057,
+      "file": "JustShelvesOutside.objd",
+      "sha256": "85c5a67e06a749b63c4b30ca753612724880df1cb7733d67e705aee0b115c518"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 16721839569173338054,
+      "file": "JustShelvesOutside.objk",
+      "sha256": "a6b355503859477251e20072271299db6d65918c7db039235520a87b2b7231d4"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 13195452779921675756,
+      "file": "Roedisplay.rig",
+      "sha256": "d6d49d0acda3d56ed5f22c30786be25b6b04d737d65bf7431f1e2079d26551bd"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 4887085418057355074,
+      "file": "Roedisplay.dds",
+      "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 13195452779921675756,
+      "file": "Roedisplay.modl",
+      "sha256": "dc70965e4a4a5fe28d3edab69c5938334a747ee87a480d21d5cf67d9d166de3e"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 13195452779921675756,
+      "file": "Roedisplay.mlod",
+      "sha256": "8998087fff4a515759f6e75ee55d4f65576889996f62e7e7fca5a7f2a94108a2"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 11055401441268468882,
+      "file": "Roedisplay.ftpt",
+      "sha256": "a5634002ca176078046629c7b75ab14a7a7698698d5d016abfddc454756e71d7"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 102545640348640648,
+      "file": "Roedisplay.rslt",
+      "sha256": "26d294b4bcd8d67b2f706d66fafba52f75149269d8b942d36bb0d37d0ee1f3f9"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 13195452779921675756,
+      "file": "Roedisplay.vpxy",
+      "sha256": "19fa09c969c30a5f3ee816ddeb6da21f90e8bedffbb4fa74583b68cdaeadbf53"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 9403767358532082376,
+      "file": "Roedisplay.objd",
+      "sha256": "2e92e1571b647d5a7a8954a5681d2693a0de04e674e9bf6c6140de652033aec6"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 9403767358532082375,
+      "file": "Roedisplay.objk",
+      "sha256": "40167cc397980b002c82976e5c4165e29490e46a6dfb66fcf9b81ae264adf4ee"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 7761667934260332628,
+      "file": "RoedisplayInside.rig",
+      "sha256": "59592c235d00ef39967df6a46fa9c3f80f721334d68f5afec40efd7831cbd714"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 10779467818335930026,
+      "file": "RoedisplayInside.dds",
+      "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 7761667934260332628,
+      "file": "RoedisplayInside.modl",
+      "sha256": "c14297ebb42d8ba92122ac5b3897f5f0afe7dba62c4316323d05f5e20dd2adf6"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 7761667934260332628,
+      "file": "RoedisplayInside.mlod",
+      "sha256": "dd95bb997c7b380de453f68ba591808e897797b4e6c77f6e96d01c367ad58f30"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 10295345593389834858,
+      "file": "RoedisplayInside.ftpt",
+      "sha256": "09ea077cbe3f931f2aea15f413eaea1a6a8ca01ad873583c9eb0da0d3a0b1a7f"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 16054595638808409792,
+      "file": "RoedisplayInside.rslt",
+      "sha256": "4bb7bcc9ce87adf08eb21def6ff664dd771dfd75e6478826d0ef46e35ad7a0e5"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 7761667934260332628,
+      "file": "RoedisplayInside.vpxy",
+      "sha256": "3aec763cc775c29345083f1fcd7d21da73f4a39b333dc6378c0065bc67916d46"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 17462654591004785872,
+      "file": "RoedisplayInside.objd",
+      "sha256": "313c4a404ac261301b2b679817d4544ef36ad961d758d22259417285b2bac65a"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 17462654591004785887,
+      "file": "RoedisplayInside.objk",
+      "sha256": "49d5e8745437d87247937dde72853efc4c4f0e920788236f057b7d8dae97361f"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 18094130954287029807,
+      "file": "RoedisplayOutside.rig",
+      "sha256": "ae0b2d0ff429b4d1ef454da730474dca5f498c8b1b32cf018a32617281be044d"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 9378024024746760905,
+      "file": "RoedisplayOutside.dds",
+      "sha256": "57f51188a0c017e5e6a8c3828abe0a084b0666884c000546c9a1ea32885d6c93"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 18094130954287029807,
+      "file": "RoedisplayOutside.modl",
+      "sha256": "4d9b6bc1cc3065b325f9dc8c8291b50752de8b2e3a3efd1272104dbe691ad335"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 18094130954287029807,
+      "file": "RoedisplayOutside.mlod",
+      "sha256": "94c20d9191a49de1503aab3cd7d7273449640a355260c92349bb2bcb43d6f55c"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 15830836641023446769,
+      "file": "RoedisplayOutside.ftpt",
+      "sha256": "8192bd561f429070527dc969cbb21c1c47371f78d2a6cfd6d9b7d91f7aff9678"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 4337574888307141327,
+      "file": "RoedisplayOutside.rslt",
+      "sha256": "a5726b9dd24836a48e4fe2f1fefd947a9884c00a89c4f531a3dbae07d7cd603e"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 18094130954287029807,
+      "file": "RoedisplayOutside.vpxy",
+      "sha256": "2c5b9d36f8b4437c4425b4172bea215ca33d454da671a5af89e868a7a96c57af"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 8142981312913649,
+      "file": "RoedisplayOutside.objd",
+      "sha256": "ba5fb8097245037259acd2966529bb790f9d780c7b1d365c4bd7d1e6054dc775"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 8142981312913662,
+      "file": "RoedisplayOutside.objk",
+      "sha256": "9cdabfcf0cde2408ba2eaa02f3e6b8ca75501afea96d11eff0ffb4cca59baaf2"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 535321962176150015,
+      "file": "DecraChill.rig",
+      "sha256": "6948519443344d9c80ad7d90fad9751e7ea9f712d624f8c2c28f86a8a5421428"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 2741715728795317753,
+      "file": "DecraChill.dds",
+      "sha256": "cd552d2037861ffdc3c1af565afb4aa1655e131eb19bc68170783185617e1864"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 535321962176150015,
+      "file": "DecraChill.modl",
+      "sha256": "0f82d977a3da97484b03ae767d234735f6491fa18f28b94fd83477d6e0a0afec"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 535321962176150015,
+      "file": "DecraChill.mlod",
+      "sha256": "2a2f9f3756ab805a63c718e0f109b1cbbb51860e0c97d56158c62c183bad8170"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4338099799441738177,
+      "file": "DecraChill.ftpt",
+      "sha256": "892a06eee700e50f4d063e0de66dd5899d7bbd74661ec5e25de04b7c0a1cb998"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 17389698545928680255,
+      "file": "DecraChill.rslt",
+      "sha256": "39f4e8bfd69282e89f84f8853c7a86acefe933ba9c5f88b7725138e6e74831c1"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 535321962176150015,
+      "file": "DecraChill.vpxy",
+      "sha256": "230f723b9b29fbba94356123ef6446647a4cc5af94152144c6523d6c7a02efc6"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 16625519801513438305,
+      "file": "DecraChill.objd",
+      "sha256": "59312c139e2ff0b3ff9550afafaa2270f23b91caafad91aa877d8c46b784f2d8"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 16625519801513438318,
+      "file": "DecraChill.objk",
+      "sha256": "a91b6ffed3cc777db231d4bc9842a3bab1abce23a8772f729419ddadb4291ba3"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 667416442980394574,
+      "file": "SquatPedestal.rig",
+      "sha256": "48a8be67a76bfbdbf1602af5d477a698f22b99a6684f0b5146be6288d6bbf75b"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 15208388056904754124,
+      "file": "SquatPedestal.dds",
+      "sha256": "80d3e635047c9343d15910d9e9448e08bde1b088251f036203c58ae88d711586"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 667416442980394574,
+      "file": "SquatPedestal.modl",
+      "sha256": "aa5384cc1800ed605a7e14ccb2105af6e6145a0441e259cfa0b06cb4f0ed4c28"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 667416442980394574,
+      "file": "SquatPedestal.mlod",
+      "sha256": "0debf7fa2a166b9ea92fcd64e4537cc80637400154b2eec3ee2bbadffc43d177"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 16381627544899968652,
+      "file": "SquatPedestal.ftpt",
+      "sha256": "de4df2cef5a01967660df28f29081314a84f44efa302df4aa1c79d63cac19fed"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 7310306619052564722,
+      "file": "SquatPedestal.rslt",
+      "sha256": "4d5d2b9107aa6fccb7bb785dbbce1f60107586213b1b848b511e409c56c4927a"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 667416442980394574,
+      "file": "SquatPedestal.vpxy",
+      "sha256": "cb4ae030552d9e48c88920f8e72d219a7ce17f4c760333007447d1414f9efb24"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 6947709311985763662,
+      "file": "SquatPedestal.objd",
+      "sha256": "9b1f2740126ac0d77c52304d7204456df14a01c2eb784186389fde88793bb1b8"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 6947709311985763649,
+      "file": "SquatPedestal.objk",
+      "sha256": "6b9741c3a09fbaa4594b51be4bf3270f90979eed7368430ee6f4b16f8824cb52"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 8129106741626000681,
+      "file": "QuickDisplay.rig",
+      "sha256": "33c3d19b6616a147d717b8b90c9a0e9e9a3ab5c0f9c5112965ba1876d00d70e1"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 1435652482889407419,
+      "file": "QuickDisplay.dds",
+      "sha256": "f6ca53e47dce772bf04729c03fb0dd45055ac2593feabe9189700ccf6aa1c93b"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 8129106741626000681,
+      "file": "QuickDisplay.modl",
+      "sha256": "ff6be6ebf051e4bff27bd3638a83bd18b50fff5773e242f5fd2c1512e5761b90"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 8129106741626000681,
+      "file": "QuickDisplay.mlod",
+      "sha256": "a58e19d5a88c8e27937adf6721a5de4d07604c38d430ac4f5fec9485df347074"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 9478353905058427923,
+      "file": "QuickDisplay.ftpt",
+      "sha256": "7885335708764300a1339c2b9d1152fd31810ea631e9d8f9197da9821e366f9c"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 11021466411696033225,
+      "file": "QuickDisplay.rslt",
+      "sha256": "72fa52950eb0a4a0d0aebaa01135af42a23e1a4c90c3f3b52e8e03150bdb9b8b"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 8129106741626000681,
+      "file": "QuickDisplay.vpxy",
+      "sha256": "0b6a9d9cfa1b97021d18d2da691d3a816610447fd40015c982a6f0cba197f1b4"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 13548152680225067807,
+      "file": "QuickDisplay.objd",
+      "sha256": "84b47ac86dc6e79e96e7e1cac930e9b16a2c48f3a4aa4f53950a28367cb08426"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 13548152680225067792,
+      "file": "QuickDisplay.objk",
+      "sha256": "a7b2b72923891c0b398b63288bed5d8377df5d734db248714e4983b8016458f3"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 3633207806431829169,
+      "file": "StockStackCube.rig",
+      "sha256": "003b8f031d4f841ab6a9ae770784a04c88f20e69955e0f82cfab114406d268a5"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 18229227281073298243,
+      "file": "StockStackCube.dds",
+      "sha256": "47630ae64ebe644845262a75ec9eaa6986f1d56cff21ec23fa884bbf77d7d889"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 3633207806431829169,
+      "file": "StockStackCube.modl",
+      "sha256": "96041e1d7cc2d8da330b2bfaf7ee96e81f8a0ab960e959639e724a5b187bad30"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 3633207806431829169,
+      "file": "StockStackCube.mlod",
+      "sha256": "ea1cdc609cfa622f7bfd25d3b018d1f237c110bb4dc158ff9ad6156183ee89f1"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 14074904683286312075,
+      "file": "StockStackCube.ftpt",
+      "sha256": "0546772a5483a6973a7262b0675c21f773913a0a671003f8ba3b5b840563cd02"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 11113855322491560705,
+      "file": "StockStackCube.rslt",
+      "sha256": "3224c378631b60a55861bcce7524dbc4eb4359ca7ed0cc7fe224e46e1e9c98de"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 3633207806431829169,
+      "file": "StockStackCube.vpxy",
+      "sha256": "07c6e3b7a5f0b233fea94bcb92362cfc1f0d3cdb14f6afaa091c53e0d9df7831"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 9697464035964150119,
+      "file": "StockStackCube.objd",
+      "sha256": "9aaa16807c033be7c9f2a325f73d60c1dca603ed691f1212379ba68ee463c50c"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 9697464035964150120,
+      "file": "StockStackCube.objk",
+      "sha256": "854ddf17451a610031ea4c7a5ac9ab4261ceb9123e3771889ba451ff278ac6d0"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 12168835374189864085,
+      "file": "Magisplay.rig",
+      "sha256": "d5a3bc1a70288497f8573d40d77ebc81ebdad2c9e2416828576473d11a136235"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 9737433431019669575,
+      "file": "Magisplay.dds",
+      "sha256": "043447fd9f640029fed4c4a295ebd7732a7bde845fdcb9c30dee17b106387fe9"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 12168835374189864085,
+      "file": "Magisplay.modl",
+      "sha256": "a9fd7a0f2266552f8984949788ed4a706847cdc5cc480f6ffe848b7569a5bd3b"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 12168835374189864085,
+      "file": "Magisplay.mlod",
+      "sha256": "c77ca4443d3f5eda0e8cb3aa4f72a24efcc93706f0995970b92d60957802f568"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 13618785081090222727,
+      "file": "Magisplay.ftpt",
+      "sha256": "1e7ae3c31dc924518f28a1308f6853df1537f45b6b5538129193aca3b6588713"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 12850472137516220101,
+      "file": "Magisplay.rslt",
+      "sha256": "3ac6950df587618c2e499c1d8eaedd4c81d196e61b6feb65812bb5fd27cdb70d"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 12168835374189864085,
+      "file": "Magisplay.vpxy",
+      "sha256": "1efefcd96aae88fb928c4132a782a38bafac3df3c55d0424dbd9c4ebc0445eba"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 12730903016078913227,
+      "file": "Magisplay.objd",
+      "sha256": "c1ce85097049f85bbfc9a5fabf0ed4f3f276eff264f5c377936e522420cc07f1"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 12730903016078913220,
+      "file": "Magisplay.objk",
+      "sha256": "3f26e3b3e7c056d53ab76e99e6b18e5ee5e7b7694b4900b6777da7236ad0608c"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 15497993850109149185,
+      "file": "GazeEase.rig",
+      "sha256": "39fd29e76ea7e3c305c84b3e9c1454f91b0841edf85e8cf27fadc875f34bf4f9"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 12364179511868979379,
+      "file": "GazeEase.dds",
+      "sha256": "9600ea4becbcc3b063a5e219ebcd13f01f3ae373b234d18660acd2a53744a2af"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 15497993850109149185,
+      "file": "GazeEase.modl",
+      "sha256": "5b457ef82b9d80a1cb08009752fc1c7fbaa7f20419c8a8e32f15700c82103ee8"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 15497993850109149185,
+      "file": "GazeEase.mlod",
+      "sha256": "1cdf063899a2d7c7756742b6ec8cbd486b504642daee58640a87b443410f3147"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 3414469181812244955,
+      "file": "GazeEase.ftpt",
+      "sha256": "56d93459a67d00d62bd78ca84a83610d03976cbc82e726f72d2b25c88a2100fd"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 4422580594162396081,
+      "file": "GazeEase.rslt",
+      "sha256": "cdf3d5fc931525409621f150548069f13e6c4a1f707ebc284542f715bf010555"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 15497993850109149185,
+      "file": "GazeEase.vpxy",
+      "sha256": "493ae7025a84b15f70665adcd8087e573f8e50557141111893ad9f24d41359b2"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 15381881117673043479,
+      "file": "GazeEase.objd",
+      "sha256": "c65243a10593713e1e0cbbe955427ba3af81f693de7b03581cc350b03bc964b1"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 15381881117673043480,
+      "file": "GazeEase.objk",
+      "sha256": "0458aef60dae90704196753d6275503ab0c264c47eef3a4e1cbbd07020aeb479"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 12733689425972636428,
+      "file": "VeggiStuf.rig",
+      "sha256": "abda09afaf8d1b571095c8d94ee119025e3e4c8df8885e0c070d2adee75f7975"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 7190004826029620834,
+      "file": "VeggiStuf.dds",
+      "sha256": "9600ea4becbcc3b063a5e219ebcd13f01f3ae373b234d18660acd2a53744a2af"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 12733689425972636428,
+      "file": "VeggiStuf.modl",
+      "sha256": "740aaf644a01ac45c35b1013efdb2987832ff9b2e0ddf119dbd94a74b274b625"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 12733689425972636428,
+      "file": "VeggiStuf.mlod",
+      "sha256": "d8fbada2381bf1b3b29c1eb37ed139b5e81ae0270bce9a75908313c0a06a1d7a"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 6105456643031317682,
+      "file": "VeggiStuf.ftpt",
+      "sha256": "f43665d8eeeab7d0c702d004ab47e230955225bf8e951a0f1233b30630208267"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 18087526360109153192,
+      "file": "VeggiStuf.rslt",
+      "sha256": "22676491ff7082cb97a3d77f2736bab875456f0b673416c5acc7fc9a0d5175ff"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 12733689425972636428,
+      "file": "VeggiStuf.vpxy",
+      "sha256": "4cf88384603a175525480219889a3c6aa9ccc48a1f098596576fbf5f0390daea"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 1412230026110932072,
+      "file": "VeggiStuf.objd",
+      "sha256": "fb086f9f66cb1d865f53c68c6e6352d610873ade43c685e4ee62b3ce5cb273e6"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 1412230026110932071,
+      "file": "VeggiStuf.objk",
+      "sha256": "275717ff838e2bc8e490ab15a77ad6a75f0854bffd6f4c3946ef249e2e058f0b"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 2988776804993021673,
+      "file": "FoodShrine.rig",
+      "sha256": "b2fc7367c21f2d4f9e1f6857b3eaf28bdca5244cbfae40bef2b04214aae799c5"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 7691785236600731771,
+      "file": "FoodShrine.dds",
+      "sha256": "8afd81008467839b68d0d03ade111d5a97513a745ee9872ccbbbcbec860a0c96"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 2988776804993021673,
+      "file": "FoodShrine.modl",
+      "sha256": "e95e6ddfd35210939aa7a29de32e3676450b9eb7952d97a95a602ce9e1004b67"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 2988776804993021673,
+      "file": "FoodShrine.mlod",
+      "sha256": "74274882540f90244e2fd729ae5fbecd1a04568a800a5e3b1a7576b580c14f32"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 13257852752326030803,
+      "file": "FoodShrine.ftpt",
+      "sha256": "413a0cf4f4790c3cadcf1fd9167ee44111df14a6512cdefcc9bcd9194d8f9f8d"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 18093209835703559817,
+      "file": "FoodShrine.rslt",
+      "sha256": "16fc9ba22f997d1279df4ef4b3873ed976c666edc3d2d336c36438b2be38a593"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 2988776804993021673,
+      "file": "FoodShrine.vpxy",
+      "sha256": "af44299c19af99642f3a379a6845869b1f30c964583a2a53caa95f0345f86d8e"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 3131223294899932383,
+      "file": "FoodShrine.objd",
+      "sha256": "5e55914f04c57dd3f4e8f79cef49315449dc5c2470aa251ca61857c90b20d0f0"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 3131223294899932368,
+      "file": "FoodShrine.objk",
+      "sha256": "50f037d92add36f299ad275ef448a309ba739515915d502a74a957f2fbb474a1"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 18008494118120647323,
+      "file": "FoodTemple.rig",
+      "sha256": "d79e900ad17534bd148731aac72b7b68e53bb3d96e62980c45106701110b9573"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 12929821166468715957,
+      "file": "FoodTemple.dds",
+      "sha256": "8afd81008467839b68d0d03ade111d5a97513a745ee9872ccbbbcbec860a0c96"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 18008494118120647323,
+      "file": "FoodTemple.modl",
+      "sha256": "a917a88eb243404935207e67931ef20cec1870cd87e286d84cf64f618a53db35"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 18008494118120647323,
+      "file": "FoodTemple.mlod",
+      "sha256": "f86d6f1815eed0bccf7b197188b4c1c7157a3be855b8cc09af44996dd8a493a6"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 15265477734246566805,
+      "file": "FoodTemple.ftpt",
+      "sha256": "2a7935015efc72e644dee399bfe67bb516843ea150dae97be714caa2ca06c96d"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 1901305635562861563,
+      "file": "FoodTemple.rslt",
+      "sha256": "50cd53ea451539edc289c523d05c0824da99d7f79a41d3a7b2be591380983a5d"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 18008494118120647323,
+      "file": "FoodTemple.vpxy",
+      "sha256": "99980be62e9de1a8fa90776532596a7c310ae323c40fd74f21a2fe0d0e7832f9"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 6425295352672674829,
+      "file": "FoodTemple.objd",
+      "sha256": "5d8326e469b8334cf8c84f1a29ea8fb35d8f42e66bdba9e96d23e54ac16967b3"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 6425295352672674818,
+      "file": "FoodTemple.objk",
+      "sha256": "93a3886d1e1c50ddd3c99345a993352379ac94fda9415b82380c9e0574fb8890"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 16044476094514173104,
+      "file": "PoleAir.rig",
+      "sha256": "b8ced9af9972bab0d464aa3a4fbe1ea41ee294bd2ad047433f8f4b85abc9f506"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 12768259464558036118,
+      "file": "PoleAir.dds",
+      "sha256": "a6a0f572d168d857fc1f7fbb0fd4ffe181fc25efd8ae26cc5444d98f97e6251d"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 16044476094514173104,
+      "file": "PoleAir.modl",
+      "sha256": "3be9ebabe829df99590ddb79bb172b9258795908f061cf35915d42eaa72b47b4"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 16044476094514173104,
+      "file": "PoleAir.mlod",
+      "sha256": "9b793ad746485f1af5f629b1b2866b60a1262acb3dd17256fc96e3bac950127c"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 2833106436638776990,
+      "file": "PoleAir.ftpt",
+      "sha256": "76e34052736da02e38b0c10ffadef9f564f86973687af6702b18a8d51cdeed29"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 9639043529423811020,
+      "file": "PoleAir.rslt",
+      "sha256": "d6ed17bf85b91bf142bd0592864285c5a164ebbdfe32d8d0c220ed5d48452878"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 16044476094514173104,
+      "file": "PoleAir.vpxy",
+      "sha256": "c480046e896ada8f312e610fd1f8532499f8515e8c90b2dfc1f611d38ce64c88"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 17222221936978742140,
+      "file": "PoleAir.objd",
+      "sha256": "4b97c6611e30f97cb459c27a14fcbc621cbfef1372aea7618d42670747b50d9a"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 17222221936978742131,
+      "file": "PoleAir.objk",
+      "sha256": "9543635616fc85bce0585728968c058480b41dba170f862e20f2b86bfbfd5ea6"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 13438341222748802610,
+      "file": "ClubCounter.rig",
+      "sha256": "74adcf8365a10f07328b641ed823c5903119b0a582c9c57b08f56a4dd1a9882c"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 16707011915676494800,
+      "file": "ClubCounter.dds",
+      "sha256": "e75d04f7f9f6b9190e15fe644fbc53a48eed3f5b0bff83dadc484fea78dcfdc8"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 13438341222748802610,
+      "file": "ClubCounter.modl",
+      "sha256": "48cb5383b7a84e89f95c9fc647eaaf5426b49e1831d9fabcb99035770be8a86b"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 13438341222748802610,
+      "file": "ClubCounter.mlod",
+      "sha256": "7d61d5935fd6aa52bb6906551abe24d39137ea24ae39a65af9c7977341f3d2c2"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 2331900746730145640,
+      "file": "ClubCounter.ftpt",
+      "sha256": "41dc073691d56201c5e727fe56469caa142a5920eeec0fdc4b7f6c7f7605113c"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 3814511867201501718,
+      "file": "ClubCounter.rslt",
+      "sha256": "4d5137484cd31c10454ef7d70739775e628470bf0347aaea609f8e21e07ac1d1"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 13438341222748802610,
+      "file": "ClubCounter.vpxy",
+      "sha256": "b14528f9441ac8da077f5302b00df90b814ba663a21e9cee3b41f8a8c9db085f"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 1334273274692910482,
+      "file": "ClubCounter.objd",
+      "sha256": "3e869d468e49e18081965ab22502fdb9aaf4dd52bb5257f8598b78ac2a133ca6"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 1334273274692910493,
+      "file": "ClubCounter.objk",
+      "sha256": "d77e7fe9c20c0d67c368d75718406d53557a89385cc7aee8c0fb96c7e3a21167"
+    },
+    {
+      "type": 3482995406,
+      "group": 0,
+      "instance": 14648592359900369939,
+      "file": "ClubCounter.modlr",
+      "sha256": "089a05c7674235624d05fe53cd42c7cb360a1a0111d597028155662274ef5589"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 16623871471830231521,
+      "file": "ClubCounterTop.rig",
+      "sha256": "5872df9f002c16dce6da5921a7d618c6e0d5fcb59b85e6b0ec575a6228e90589"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 1927815490134340499,
+      "file": "ClubCounterTop.dds",
+      "sha256": "e75d04f7f9f6b9190e15fe644fbc53a48eed3f5b0bff83dadc484fea78dcfdc8"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 16623871471830231521,
+      "file": "ClubCounterTop.modl",
+      "sha256": "f82c24e512bf35ee2133018ac6c462c892c7566fb06c53eb8f00caebd985e367"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 16623871471830231521,
+      "file": "ClubCounterTop.mlod",
+      "sha256": "f340756bc36cf4dc083b246f05d5044cc246a346327522b1418dbdcd5ceeb7be"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4867064763676795579,
+      "file": "ClubCounterTop.ftpt",
+      "sha256": "23320f5b34f47f0a4d6a4b747e103187d07183330abf79c01be5b4a51710ffc9"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 5548458215883478161,
+      "file": "ClubCounterTop.rslt",
+      "sha256": "8ebd97babc201a57871315fc1dba5f9f93c318a6b4abe6343d4bf90f86799007"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 16623871471830231521,
+      "file": "ClubCounterTop.vpxy",
+      "sha256": "609e0840529f4ca105298c51c2f8b601a7c73c948d5cf87f8c181f3349bacfa4"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 4484659278190811511,
+      "file": "ClubCounterTop.objd",
+      "sha256": "fa16729d15a9581402ed603abfdc84dd12cbf7e9380ef132fe6822324799dcb3"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 4484659278190811512,
+      "file": "ClubCounterTop.objk",
+      "sha256": "ab4ca09e6ff512a6c846221caba3caad89c6eecc4965e5781e1b1797469e5053"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 2793678193587569629,
+      "file": "ClubCounterCorner.rig",
+      "sha256": "c854540fd95a08fbf371cd740ac646fd7633c148b0963f28f6a1cb40b7d65f8e"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 822563673710741871,
+      "file": "ClubCounterCorner.dds",
+      "sha256": "19d45ddf44dbfbc42a6bd50027478b36ed0501f2d743d108210b0dbb782995ac"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 2793678193587569629,
+      "file": "ClubCounterCorner.modl",
+      "sha256": "b8d816c6bfa5cdb743746b85c4544bea45a530496f773709928cd005bd5e6451"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 2793678193587569629,
+      "file": "ClubCounterCorner.mlod",
+      "sha256": "a2ba3aae0eb59b0201a0dcfb976f3bca9b2a4ed194dc83a59485a21ecc7c39af"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 5004509831415130015,
+      "file": "ClubCounterCorner.ftpt",
+      "sha256": "6c64834884d9b9732b5f1227733e21e62c592a6ab39d42fee0923b89b7bbbc5c"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 1708498244126679997,
+      "file": "ClubCounterCorner.rslt",
+      "sha256": "466df5a64b799354d1d16284920b8a15bf97531754cc2581eb4a4f14100fe4a9"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 2793678193587569629,
+      "file": "ClubCounterCorner.vpxy",
+      "sha256": "541974499190cbb661757988fa101bc0d95b560643b623009ce26e120b1aed26"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 16746321766233953747,
+      "file": "ClubCounterCorner.objd",
+      "sha256": "1e81d6a0281fd447ae1defd148842d3f4af5b866b28f79b934cd240afcd60236"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 16746321766233953756,
+      "file": "ClubCounterCorner.objk",
+      "sha256": "573d118cab68cf12c6a91ed99c71bb48c1103e23ca62af5bd076636a20366f9a"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 1145143320021274493,
+      "file": "LoftCounter.rig",
+      "sha256": "9ef2d98fd6af79644d40cfb1e4333fa8a2f9109a7fc0226bc06bd65f02a24ffe"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 2494947139901665807,
+      "file": "LoftCounter.dds",
+      "sha256": "0b38eb721eb26a51cb6d7dc58652c9d2c0ff60eb4737fc887b479aa56fe93e86"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 1145143320021274493,
+      "file": "LoftCounter.modl",
+      "sha256": "e0b7ec31487abd9b674ab27d31efe27349876d1a2865322cdfa2845eba1adb4d"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 1145143320021274493,
+      "file": "LoftCounter.mlod",
+      "sha256": "5c1f8e026b48c2568ba952d18ef012d4f6109668eb799973e7e2ec2ba074523f"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 4591005922029224255,
+      "file": "LoftCounter.ftpt",
+      "sha256": "9906cd08f9f06e87d41f3129300e6c5a5eb7e60d7b952c5083c502ba25ad23c9"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 59681895583562845,
+      "file": "LoftCounter.rslt",
+      "sha256": "99a672f08afeed218d5f44df2845eeda0314f74873005a1aa4f88a6a6a22d097"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 1145143320021274493,
+      "file": "LoftCounter.vpxy",
+      "sha256": "bc45bdc1c83311013afb8540c2b620f92c04a7db1a128e59cd7f00a05368bd90"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 8013741859473406451,
+      "file": "LoftCounter.objd",
+      "sha256": "8df7de733d88c65208be323a38840ab1ee808ae637072d1698d8f172800f7b59"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 8013741859473406460,
+      "file": "LoftCounter.objk",
+      "sha256": "09be3429e7fcc639b1bf917f5d3aa9dd2d71a5fb77b23c03d7ce5f95ed7f8764"
+    },
+    {
+      "type": 3482995406,
+      "group": 0,
+      "instance": 3715249882686768588,
+      "file": "LoftCounter.modlr",
+      "sha256": "c1f16f3adb430499db813358fa8951e56ead310a37fc54d7b8fee1d98886a483"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 15883717292791984356,
+      "file": "LoftCounterTop.rig",
+      "sha256": "6fde3947d7f5ef8e451ec2dbea661247465cad0d38a910e6ead3ebff9c1a0302"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 5452707402222736794,
+      "file": "LoftCounterTop.dds",
+      "sha256": "0b38eb721eb26a51cb6d7dc58652c9d2c0ff60eb4737fc887b479aa56fe93e86"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 15883717292791984356,
+      "file": "LoftCounterTop.modl",
+      "sha256": "f8ecc022a610831a7fea62481ee22efdd10e62439587d00bdfe93c84fa0412a5"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 15883717292791984356,
+      "file": "LoftCounterTop.mlod",
+      "sha256": "5071e7d63f98f869b9904098e9fb484193c553ba554258e99cbde4f50d6cdd89"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 7450384020994006586,
+      "file": "LoftCounterTop.ftpt",
+      "sha256": "fa853f3664f50442acb7a64922dac57205e65b3decb1c83ceb2556432f537a5d"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 17961432356211286320,
+      "file": "LoftCounterTop.rslt",
+      "sha256": "83676925c5ca7fb6aacb9b423fa4b7b78891d1637ff48d4522787fb2225d00f6"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 15883717292791984356,
+      "file": "LoftCounterTop.vpxy",
+      "sha256": "0b7e03879a3656680ca7e9fb71f79f552f3004ff3598dc40fc84942e8328a3f8"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 3584500373334833152,
+      "file": "LoftCounterTop.objd",
+      "sha256": "9860c6433490fad51e4df2f574c1b07762e3fa2bf6b3651a3807bdcd28674e26"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 3584500373334833167,
+      "file": "LoftCounterTop.objk",
+      "sha256": "48b50197f25cf24311ca1e6116ae71a418a49d3e2a7d43ca73d35219ad36011a"
+    },
+    {
+      "type": 2393838558,
+      "group": 0,
+      "instance": 15097098629276902202,
+      "file": "LoftCounterCorner.rig",
+      "sha256": "35836da87ee4e3c2efa5f1a769a38a19199fe0585cb7e5045228434ae117bf93"
+    },
+    {
+      "type": 11720834,
+      "group": 0,
+      "instance": 1309927853037259320,
+      "file": "LoftCounterCorner.dds",
+      "sha256": "3012cd7980e93059c0230ea62f99b9584b15aaa59cd1752c715f62c3d2e2d24b"
+    },
+    {
+      "type": 23466547,
+      "group": 402653185,
+      "instance": 15097098629276902202,
+      "file": "LoftCounterCorner.modl",
+      "sha256": "51f3bd6762e34b0804bd492e9cf27a8accc1647c1a8bbcda0ec52e05b51b33f2"
+    },
+    {
+      "type": 30478132,
+      "group": 402653184,
+      "instance": 15097098629276902202,
+      "file": "LoftCounterCorner.mlod",
+      "sha256": "ddb8b66f9ab5c9a1d5ec7b545fa6bcec74c5abbe23b29b8c3524441cd17d515a"
+    },
+    {
+      "type": 3548561239,
+      "group": 0,
+      "instance": 9836333802028754272,
+      "file": "LoftCounterCorner.ftpt",
+      "sha256": "e55f620f065992b7fe011ce350be5c4bb297acc1db7c1954f12c0642fcedfbed"
+    },
+    {
+      "type": 3540272417,
+      "group": 0,
+      "instance": 8504437545915898158,
+      "file": "LoftCounterCorner.rslt",
+      "sha256": "506eaa9c309055b3a701a2f19c6ea09a9aa768c331afa543e246a159930f8fc4"
+    },
+    {
+      "type": 1936229617,
+      "group": 402653185,
+      "instance": 15097098629276902202,
+      "file": "LoftCounterCorner.vpxy",
+      "sha256": "dcfa9e19e4b49176ff6debe6078f22e7341f28c6e3f098e4961a46b31f0a48a9"
+    },
+    {
+      "type": 832458525,
+      "group": 0,
+      "instance": 7233102138018851898,
+      "file": "LoftCounterCorner.objd",
+      "sha256": "17ce614ac863d52fbf156aff795b057998edb71ec2513c36ed01c946f2bc7085"
+    },
+    {
+      "type": 47985727,
+      "group": 0,
+      "instance": 7233102138018851893,
+      "file": "LoftCounterCorner.objk",
+      "sha256": "659166f732cca8da3a6a596de93faa9df0f7a20e7736399f1f9120a6f81c04c3"
+    },
+    {
+      "type": 4087579504,
+      "group": 0,
+      "instance": 9066314191217122816,
+      "file": "ShopFixtures.ngmp",
+      "sha256": "3bfca5383b2065d9f730ae30ba42a16145ec0a0d40fb967ff2096391105a1ea9"
+    }
+  ],
+  "strings": {
+    "Elanvr.OpenForBusiness.Commercial.JustShelves.Name": "Estante Just Shelves",
+    "Elanvr.OpenForBusiness.Commercial.JustShelves.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.JustShelvesInside.Name": "Just More Corner Shelves",
+    "Elanvr.OpenForBusiness.Commercial.JustShelvesInside.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.JustShelvesOutside.Name": "Just Corner Shelves",
+    "Elanvr.OpenForBusiness.Commercial.JustShelvesOutside.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.Roedisplay.Name": "Roedisplay de Grant Industries",
+    "Elanvr.OpenForBusiness.Commercial.Roedisplay.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.RoedisplayInside.Name": "Roedisplay · esquina cóncava",
+    "Elanvr.OpenForBusiness.Commercial.RoedisplayInside.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.RoedisplayOutside.Name": "Roedisplay · esquina convexa",
+    "Elanvr.OpenForBusiness.Commercial.RoedisplayOutside.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.DecraChill.Name": "Decra-Chill de Refrigifreeze",
+    "Elanvr.OpenForBusiness.Commercial.DecraChill.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+    "Elanvr.OpenForBusiness.Commercial.SquatPedestal.Name": "Pedestal Squat",
+    "Elanvr.OpenForBusiness.Commercial.SquatPedestal.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.QuickDisplay.Name": "Quick Display de Sims Club",
+    "Elanvr.OpenForBusiness.Commercial.QuickDisplay.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.StockStackCube.Name": "Cubo Stock-n-Stack",
+    "Elanvr.OpenForBusiness.Commercial.StockStackCube.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.Magisplay.Name": "Bandeja Magisplay",
+    "Elanvr.OpenForBusiness.Commercial.Magisplay.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.GazeEase.Name": "GazeEase Stow ’N’ Show",
+    "Elanvr.OpenForBusiness.Commercial.GazeEase.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.VeggiStuf.Name": "VeggiStuf",
+    "Elanvr.OpenForBusiness.Commercial.VeggiStuf.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta.",
+    "Elanvr.OpenForBusiness.Commercial.FoodShrine.Name": "Food Shrine · congelador comercial",
+    "Elanvr.OpenForBusiness.Commercial.FoodShrine.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+    "Elanvr.OpenForBusiness.Commercial.FoodTemple.Name": "Food Temple · congelador comercial",
+    "Elanvr.OpenForBusiness.Commercial.FoodTemple.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+    "Elanvr.OpenForBusiness.Commercial.PoleAir.Name": "Pole-Air · congelador comercial",
+    "Elanvr.OpenForBusiness.Commercial.PoleAir.Description": "Expositor original de Abren Negocios. Coloca la mercancía en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounter.Name": "Old Boys Club · mostrador comercial",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounter.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounterTop.Name": "Old Boys Club · mostrador comercial",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounterTop.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounterCorner.Name": "Old Boys Club · mostrador comercial · esquina",
+    "Elanvr.OpenForBusiness.Commercial.ClubCounterCorner.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounter.Name": "CounterRevolution · mostrador comercial",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounter.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounterTop.Name": "CounterRevolution · mostrador comercial",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounterTop.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounterCorner.Name": "CounterRevolution · mostrador comercial · esquina",
+    "Elanvr.OpenForBusiness.Commercial.LoftCounterCorner.Description": "Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia."
+  },
+  "in_game_tested": false,
+  "texture_encoding": "Native DXT5/BC3 with full mip chains; dimensions unchanged; isolated Pillow 12.0.0 encoder."
+}

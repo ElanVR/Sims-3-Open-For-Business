@@ -1,0 +1,68 @@
+{
+  "label": "ClothingParcel",
+  "folder": "modules/clothing/objects/clothing_parcel",
+  "business": "clothing",
+  "script_class": "Sims3.Gameplay.Objects.ElanvrBusiness.ClothingParcel",
+  "scripts": [
+    "modules/clothing/logic/ClothingInteractions.cs",
+    "modules/clothing/logic/ClothingRetail.cs",
+    "modules/clothing/object_adapters/ClothingObjects.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:4AD8A26432ED9477",
+      "category": "textures/diffuse",
+      "sha256": "c358393e29c29120c621714b6cd6d9ca37e8e42ce87522405ab056504e382c5d",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.dds"
+    },
+    {
+      "tgi": "01661233:18000001:4F14ECBAFF377AE5",
+      "category": "models/render",
+      "sha256": "959e45218486eca874beea6f4cadf1e114dbe6c214afc658e5ee215e8cf1cdcd",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingParcel_4F14ECBAFF377AE5.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:4F14ECBAFF377AE5",
+      "category": "models/render",
+      "sha256": "0ee3c48eea9f3d96b0994883d35238d2d5402a5ed275ffd2bf3d75c4e706ec23",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/ClothingParcel_4F14ECBAFF377AE5.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:8AC1CF06491316B4",
+      "category": "catalog/bindings",
+      "sha256": "8d9f4c4212bae94ae089a54fe3d630aa6305e94bdbd8698bd5736bd3853bc00b",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:8AC1CF06491316BB",
+      "category": "catalog/definitions",
+      "sha256": "84fd5bc5d59169248054b589449c2cca94a890b4236fa4069327a3756ca84c45",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:4F14ECBAFF377AE5",
+      "category": "models/references",
+      "sha256": "7ce0c394ee00beb14002f89be36a81fa68cfdecd8909051c9656ed16965b0255",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:4F14ECBAFF377AE5",
+      "category": "models/rig",
+      "sha256": "0279bab578fd0b5ce431984e01086d432e90ffd671bd375e3cb4aa5b699fb6f9",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:53A036CC1A3C9075",
+      "category": "models/placement",
+      "sha256": "9d2758ac2b4529705759daa4ecbc2ad7e762dfc44887f06ba7fc667a7410817e",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.rslt"
+    },
+    {
+      "tgi": "D382BF57:00000000:647D6084F0DF3397",
+      "category": "models/placement",
+      "sha256": "0c6e1293965ffa32108e6cf90bbc1568231368cb0aae4dc8d80b78255861766c",
+      "package_source": "resources/generated/clothing/clothing_objects/ClothingParcel.ftpt"
+    }
+  ],
+  "source_dataset": "resources/generated/clothing/clothing_objects"
+}

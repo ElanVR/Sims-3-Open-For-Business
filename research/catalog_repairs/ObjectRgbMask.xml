@@ -1,0 +1,90 @@
+<complate name="ObjectRgbMask" typeConverter="Medator.ComplateConverter, Medator">
+    <variables>
+        <param type="texture" name="Overlay" hint="($daeFilePath)\($daeFileName)_o.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyOverlay.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Mask" hint="($daeFilePath)\($daeFileName)_mask.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyMask.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="float" name="MaskHeight" hint="-1" default="-1" uiCategory="Textures" />
+        <param type="float" name="MaskWidth" hint="-1" default="-1" uiCategory="Textures" />
+        <param type="texture" name="Multiplier" hint="($daeFilePath)\($daeFileName)_m.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\neutralMultiplier.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Specular" hint="($daeFilePath)\($daeFileName)_s.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\flatWhite.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Stencil A" hint="($daeFilePath)\($daeFileName)_stA.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyOverlay.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Stencil B" hint="($daeFilePath)\($daeFileName)_stB.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyOverlay.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Stencil C" hint="($daeFilePath)\($daeFileName)_stC.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyOverlay.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        <param type="texture" name="Stencil D" hint="($daeFilePath)\($daeFileName)_stD.tga" default="($assetRoot)\InGame\GlobalTextures\Sims\emptyOverlay.tga" uiEditor="Medator.ImageFileEditor, Medator" uiCategory="Textures" />
+        
+        <param type="pattern" name="Pattern A" default="Materials\Miscellaneous\solidColor_1" linked="Pattern A Linked" enabled="Pattern A Enabled" uiEditor="Medator.ClothPatternComplateEditor" uiCategory="Pattern A" />
+        <param type="vec2" name="Pattern A Tiling" default="2.0000,2.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Pattern A" />
+        <param type="float" name="Pattern A Rotation" uiCategory="Pattern A" default="0" />
+        <param type="bool" name="Pattern A Linked" uiCategory="Pattern A" default="False" />
+        <param type="bool" name="Pattern A Enabled" uiCategory="Pattern A" default="True" />
+
+        <param type="pattern" name="Pattern B" default="Materials\Miscellaneous\solidColor_1" linked="Pattern B Linked" enabled="Pattern B Enabled" uiEditor="Medator.ClothPatternComplateEditor" uiCategory="Pattern B" />
+        <param type="vec2" name="Pattern B Tiling" default="2.0000,2.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Pattern B" />
+        <param type="float" name="Pattern B Rotation" uiCategory="Pattern B" default="0" />
+        <param type="bool" name="Pattern B Linked" uiCategory="Pattern B" default="False" />
+        <param type="bool" name="Pattern B Enabled" uiCategory="Pattern B" default="True" />
+
+        <param type="pattern" name="Pattern C" default="Materials\Miscellaneous\solidColor_1" linked="Pattern C Linked" enabled="Pattern C Enabled" uiEditor="Medator.ClothPatternComplateEditor" uiCategory="Pattern C" />
+        <param type="vec2" name="Pattern C Tiling" default="2.0000,2.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Pattern C" />
+        <param type="float" name="Pattern C Rotation" uiCategory="Pattern C" default="0" />
+        <param type="bool" name="Pattern C Linked" uiCategory="Pattern C" default="False" />
+        <param type="bool" name="Pattern C Enabled" uiCategory="Pattern C" default="True" />
+        
+        <param type="vec2" name="Stencil A Tiling" default="1.0000,1.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Stencil A" />
+        <param type="vec2" name="Stencil B Tiling" default="1.0000,1.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Stencil B" />
+        <param type="vec2" name="Stencil C Tiling" default="1.0000,1.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Stencil C" />
+        <param type="vec2" name="Stencil D Tiling" default="1.0000,1.0000" uiEditor="Medator.Vector2TypeEditor" uiCategory="Stencil D" />
+
+        <param type="float" name="Stencil A Rotation" uiCategory="Stencil A" default="0" />
+        <param type="float" name="Stencil B Rotation" uiCategory="Stencil B" default="0" />
+        <param type="float" name="Stencil C Rotation" uiCategory="Stencil C" default="0" />
+        <param type="float" name="Stencil D Rotation" uiCategory="Stencil D" default="0" />
+        
+        <param type="bool" name="Stencil A Enabled" uiCategory="Stencil A" default="True" />
+        <param type="bool" name="Stencil B Enabled" uiCategory="Stencil B" default="True" />
+        <param type="bool" name="Stencil C Enabled" uiCategory="Stencil C" default="True" />
+        <param type="bool" name="Stencil D Enabled" uiCategory="Stencil D" default="True" />
+
+    </variables>
+    <texturePart part="($partType)" uniqueTextureSpace="false">
+        <destination textureName="DiffuseMap">
+            <step type="ColorFill" color="0,0,0,1" colorWrite="Alpha" />
+            <step type="SetTarget" renderTarget="RenderTarget_B" />
+            <step type="ColorFill" color="1,1,1,1" />
+            <step type="ChannelSelect" enabled="($Pattern A Enabled)" texture="($Mask)" select="1,0,0,0" colorWrite="Alpha" />
+            <step type="DrawFabric" enabled="($Pattern A Enabled)" linked="($Pattern A Linked)" rotation="{0.0174532925 * ($Pattern A Rotation)}" pattern="($daeFileName)Pattern A" sourceRect="0,0,($Pattern A Tiling)" enableBlending="true" srcBlend="DestAlpha" dstBlend="InvDestAlpha" colorWrite="Color" />
+            <step type="ChannelSelect" enabled="($Pattern B Enabled)" texture="($Mask)" select="0,1,0,0" colorWrite="Alpha" />
+            <step type="DrawFabric" enabled="($Pattern B Enabled)" linked="($Pattern B Linked)" rotation="{0.0174532925 * ($Pattern B Rotation)}" pattern="($daeFileName)Pattern B" sourceRect="0,0,($Pattern B Tiling)" enableBlending="true" srcBlend="DestAlpha" dstBlend="InvDestAlpha" colorWrite="Color" />
+            <step type="ChannelSelect" enabled="($Pattern C Enabled)" texture="($Mask)" select="0,0,1,0" colorWrite="Alpha" />
+            <step type="DrawFabric" enabled="($Pattern C Enabled)" linked="($Pattern C Linked)" rotation="{0.0174532925 * ($Pattern C Rotation)}" pattern="($daeFileName)Pattern C" sourceRect="0,0,($Pattern C Tiling)" enableBlending="true" srcBlend="DestAlpha" dstBlend="InvDestAlpha" colorWrite="Color" />
+            
+            <step type="DrawImage" texture="($Multiplier)" enableBlending="true" srcBlend="DestColor" dstBlend="SrcColor" colorWrite="Color" />
+            <step type="DrawImage" texture="($Overlay)" enableBlending="true" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" colorWrite="Color" />
+            <step type="DrawImage" texture="($Stencil A)" enableBlending="true" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" colorWrite="Color" enabled="($Stencil A Enabled)" rotation="{0.0174532925 * ($Stencil A Rotation)}" sourceRect="0,0,($Stencil A Tiling)" />
+            <step type="DrawImage" texture="($Stencil B)" enableBlending="true" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" colorWrite="Color" enabled="($Stencil B Enabled)" rotation="{0.0174532925 * ($Stencil B Rotation)}" sourceRect="0,0,($Stencil B Tiling)" />
+            <step type="DrawImage" texture="($Stencil C)" enableBlending="true" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" colorWrite="Color" enabled="($Stencil C Enabled)" rotation="{0.0174532925 * ($Stencil C Rotation)}" sourceRect="0,0,($Stencil C Tiling)" />
+            <step type="DrawImage" texture="($Stencil D)" enableBlending="true" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" colorWrite="Color" enabled="($Stencil D Enabled)" rotation="{0.0174532925 * ($Stencil D Rotation)}" sourceRect="0,0,($Stencil D Tiling)" />
+            
+
+            <step type="SetTarget" renderTarget="RenderTarget_A" />
+            <step type="DrawImage" texture="RenderTexture_B" enableFiltering="false" enableBlending="false" srcBlend="SrcAlpha" dstBlend="InvSrcAlpha" />
+            <step type="DrawImage" texture="($Multiplier)" colorWrite="Alpha" />
+            <step type="DrawImage" texture="($Overlay)" enableBlending="true" srcBlend="One" dstBlend="One" colorWrite="Alpha" />
+
+        </destination>
+        <destination textureName="SpecMap">
+
+            <step type="SetTarget" renderTarget="RenderTarget_B" />
+            <step type="ColorFill" color="1,1,1,1" />
+            <step type="DrawFabric" enabled="($Pattern A Enabled)" rotation="{0.0174532925 * ($Pattern A Rotation)}" pattern="($daeFileName)Pattern A" sourceRect="0,0,($Pattern A Tiling)" enableBlending="true" srcBlend="One" dstBlend="Zero" maskBias="-0.5" maskSelect="1,0,0,0" mask="($Mask)" colorWrite="All" />
+            <step type="DrawFabric" enabled="($Pattern B Enabled)" rotation="{0.0174532925 * ($Pattern B Rotation)}" pattern="($daeFileName)Pattern B" sourceRect="0,0,($Pattern B Tiling)" enableBlending="true" srcBlend="One" dstBlend="Zero" maskBias="-0.5" maskSelect="0,1,0,0" mask="($Mask)" colorWrite="All" />
+            <step type="DrawFabric" enabled="($Pattern C Enabled)" rotation="{0.0174532925 * ($Pattern C Rotation)}" pattern="($daeFileName)Pattern C" sourceRect="0,0,($Pattern C Tiling)" enableBlending="true" srcBlend="One" dstBlend="Zero" maskBias="-0.5" maskSelect="0,0,1,0" mask="($Mask)" colorWrite="All" />
+            <step type="SetTarget" renderTarget="RenderTarget_A" />
+            <step type="ChannelSelect" texture="RenderTexture_B" enableFiltering="false" select="0,0,0,1" colorWrite="Color" />
+            <!--
+        <step type="DrawImage" texture="RenderTexture_B" enableFiltering="false" enableBlending="false" srcBlend="One" dstBlend="Zero" />
+  -->
+            <step type="DrawImage" texture="($Specular)" enableBlending="true" srcBlend="DestColor" dstBlend="Zero" colorWrite="Color" />
+            <step type="DrawImage" texture="($Specular)" enableBlending="true" maskBias="-0.5" maskSelect="0,0,0,1" mask="($Specular)" srcBlend="One" dstBlend="Zero" colorWrite="Color" />
+        </destination>
+    </texturePart>
+</complate>

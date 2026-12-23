@@ -1,0 +1,37 @@
+{
+  "version": "0.25.2",
+  "role": "native_style_commit",
+  "inherits": {
+    "version": "0.25.1",
+    "folder": "modules/retail/objects/pole_air/revisions/0.25.1",
+    "manifest": "modules/retail/objects/pole_air/revisions/0.25.1/manifest.json"
+  },
+  "resources": [
+    {
+      "tgi": "0333406C:00000000:246BAE8086B9CE92",
+      "file": "assets/PoleAir_0333406C_00000000_246BAE8086B9CE92.xml",
+      "sha256": "f9af9779dafb30b2736bbb28060a2f4ed0766ac32697903efd689917a561c169"
+    },
+    {
+      "tgi": "319E4F1D:00000000:EF019F9ABC8ECB7C",
+      "file": "assets/PoleAir_319E4F1D_00000000_EF019F9ABC8ECB7C.objd",
+      "sha256": "1c8cc577b1345431fe855d4ae3741ce581bae809acc236ab9a16e66e17a0a130"
+    },
+    {
+      "tgi": "033A1435:2CC394B0:91A46D7B24F4D263",
+      "file": "assets/PoleAir_033A1435_2CC394B0_91A46D7B24F4D263.txtc",
+      "sha256": "3b19f77d068b85f61e33eab6bbd190b4d5f55994cd6f7f4280cd25c84e556f51"
+    },
+    {
+      "tgi": "033A1435:2CC394B0:05B456C150C04A8A",
+      "file": "assets/PoleAir_033A1435_2CC394B0_05B456C150C04A8A.txtc",
+      "sha256": "3b19f77d068b85f61e33eab6bbd190b4d5f55994cd6f7f4280cd25c84e556f51"
+    },
+    {
+      "tgi": "0341ACC9:2CC394B0:3DDDD75769B72911",
+      "file": "assets/PoleAir_0341ACC9_2CC394B0_3DDDD75769B72911.txcp",
+      "sha256": "639f7cdc06fa74df32ba54547b3df9e27a1cc2d6500dd238fd547b1b9496c9e1"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true
+}

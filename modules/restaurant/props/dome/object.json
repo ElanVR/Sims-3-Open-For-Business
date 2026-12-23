@@ -1,0 +1,62 @@
+{
+  "label": "RestaurantDome",
+  "folder": "modules/restaurant/props/dome",
+  "business": "restaurant",
+  "script_class": null,
+  "scripts": [
+    "modules/restaurant/logic/RestaurantAnimationBridge.cs",
+    "modules/restaurant/logic/RestaurantFlow.cs",
+    "modules/restaurant/logic/RestaurantService.cs"
+  ],
+  "resources": [
+    {
+      "tgi": "00B2D882:00000000:28253C3315EF7FCB",
+      "category": "textures/diffuse",
+      "sha256": "8e8847df4bd322c868aadf292b571b54350bd054f59cf796bcd51c7dc08efcdd",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantTray.dds"
+    },
+    {
+      "tgi": "01661233:18000001:2C57B6B8E1440599",
+      "category": "models/render",
+      "sha256": "4e778d62adc5418acd47ef21eeb0d6d81b314d146d81b10b3ed448edcc82cc21",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantDome_2C57B6B8E1440599.modl"
+    },
+    {
+      "tgi": "01D10F34:18000000:2C57B6B8E1440599",
+      "category": "models/render",
+      "sha256": "a42b0e624553b009baca1e629974da6d2724a275b4e0e50d144ad0b80764607e",
+      "package_source": "resources/generated/overlays/surface_repairs_0_21_3/after/RestaurantDome_2C57B6B8E1440599.mlod"
+    },
+    {
+      "tgi": "02DC343F:00000000:B483A5A3FD0E2860",
+      "category": "catalog/bindings",
+      "sha256": "b5611079e1f415cd2dffe926b1835e1622638456a68ce38fc5bf28762b7fbec1",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantDome.objk"
+    },
+    {
+      "tgi": "319E4F1D:00000000:B483A5A3FD0E286F",
+      "category": "catalog/definitions",
+      "sha256": "00be7b1bfc3483b820f19d8223c3711054217fde569b9e2cee0bfb93e17a91f4",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantDome.objd"
+    },
+    {
+      "tgi": "736884F1:18000001:2C57B6B8E1440599",
+      "category": "models/references",
+      "sha256": "32c0bab18fec41953c78db9e9aa84227afba4b05d8dbd1dbd23da90b6da2e43c",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantDome.vpxy"
+    },
+    {
+      "tgi": "8EAF13DE:00000000:2C57B6B8E1440599",
+      "category": "models/rig",
+      "sha256": "6b2e82cd98a81454b4608362d14ac46a0efba7c242a2505f856d1ba21b944586",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantDome.rig"
+    },
+    {
+      "tgi": "D3044521:00000000:7A7381A1203B76FB",
+      "category": "models/placement",
+      "sha256": "2f34f543ee61fb392d0f7377338eb6b415ad25257fc17dc4a2f555c7fde23838",
+      "package_source": "resources/generated/restaurant/restaurant_completion/RestaurantDome.rslt"
+    }
+  ],
+  "source_dataset": "resources/generated/restaurant/restaurant_completion"
+}

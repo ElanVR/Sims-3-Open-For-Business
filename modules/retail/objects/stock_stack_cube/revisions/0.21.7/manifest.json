@@ -1,0 +1,29 @@
+{
+  "version": "0.21.7",
+  "role": "active_material_override",
+  "resources": [
+    {
+      "tgi": "01661233:18000001:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.modl",
+      "sha256": "14b96d319273c4751189935cb2d90f265eb7f26e13f1840b9111299a0af00628"
+    },
+    {
+      "tgi": "01D10F34:18000000:326BBF40198B9CB1",
+      "file": "assets/StockStackCube.mlod",
+      "sha256": "92460942e58851efd38068fe7fc0baecb3b3da65aa033e7c837d2b585d8d6ccb"
+    },
+    {
+      "tgi": "0333406C:00000000:C7F67817FBC3CE0F",
+      "file": "assets/StockStackCube.xml",
+      "sha256": "f435a93b4bf2926b3c5b55f0a7fcb9d1f192ed08ce50aa190f67feedef0ef7ed"
+    },
+    {
+      "tgi": "D382BF57:00000000:C3541B3CC6C3348B",
+      "file": "assets/StockStackCube.ftpt",
+      "sha256": "00f63d7142e1b88158ab06fd28ae0fcda93c8d880471211cc2cf46607e511212"
+    }
+  ],
+  "base_resources_unchanged_if_not_listed": true,
+  "baseline_version": "0.21.6",
+  "inherits": "../0.21.5/manifest.json"
+}

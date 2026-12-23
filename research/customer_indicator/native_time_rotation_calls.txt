@@ -1,0 +1,12 @@
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.RabbitHoles.CityHall::SetAnimationController -> CreateTimeController @20
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.RabbitHoles.CityHall::SetAnimationController -> SetBoneTimeRotation @41
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.RabbitHoles.CityHall::SetAnimationController -> SetBoneTimeRotation @62
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.Mimics.ClockCity::SetAnimationController -> CreateTimeController @20
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.Mimics.ClockCity::SetAnimationController -> SetBoneTimeRotation @41
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.Mimics.ClockCity::SetAnimationController -> SetBoneTimeRotation @62
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Electronics.AlarmClock::OnStartup -> CreateTimeController @28
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Electronics.AlarmClock::OnStartup -> SetBoneTimeRotation @49
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Electronics.AlarmClock::OnStartup -> SetBoneTimeRotation @70
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.WallClock::SetTimeController -> CreateTimeController @20
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.WallClock::SetTimeController -> SetBoneTimeRotation @41
+Sims3GameplayObjects.dll Sims3.Gameplay.Objects.Decorations.WallClock::SetTimeController -> SetBoneTimeRotation @62
