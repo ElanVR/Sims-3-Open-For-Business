@@ -60,9 +60,10 @@ Antes de cada subida, vuelve a ejecutar los dos primeros comandos: actualizan la
    - Vuelve a crear las junctions cuyo destino existe en ese ordenador.
    - Vuelve a enlazar las copias de compatibilidad, como `src/*.cs` con `modules/` y `ui/`, para que editar una edite también la otra.
 4. Comprueba con `python project.py check` y `python compile.py`.
+5. Para confirmar que el clon compila lo mismo que otro equipo: `python tools/compare_dll.py una.dll otra.dll`. El compilador de TS3 (csc 3.5) cambia en cada compilación la fecha, el MVID y un GUID interno; la herramienta los ignora y exige que el resto sea idéntico. Comprobado el 23/12/2026: clon de GitHub y copia local dan el mismo programa.
 
 ## Notas
 
 - La carpeta está dentro de OneDrive. Git funciona, pero conviene no sincronizar a la vez desde dos equipos mientras se trabaja.
-- `.gitattributes` marca como binarios los formatos del juego, para que Git no altere sus finales de línea.
+- `.gitattributes` (`* -text`) hace que Git guarde y descargue cada archivo byte a byte, sin convertir finales de línea. Los recursos del paquete, los hashes de los manifiestos y la DLL dependen de esos bytes exactos.
 - Unos 460 archivos de documentación y herramientas contienen rutas locales con el nombre de usuario de Windows (`C:/Users/...`). En un repositorio privado no es un problema.
