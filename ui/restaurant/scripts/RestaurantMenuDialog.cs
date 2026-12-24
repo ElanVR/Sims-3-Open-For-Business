@@ -18,12 +18,15 @@ namespace Elanvr.OpenForBusiness
   {
    mActor=actor;mBusiness=business;mParty=party;mDiner=diner;RestaurantMenu.Initialize(business);mFoods=party==null?RestaurantMenu.Available():RestaurantMenu.Included(business);if(party==null)mSelected.AddRange(business.RestaurantMenuGuids);else if(diner!=null&&diner.FoodGuid!=0)mSelected.Add(diner.FoodGuid);
    if(mModalDialogWindow==null)throw new InvalidOperationException("No se pudo cargar la carta de restaurante.");
-   Ts2Skin.PrepareLayout(mModalDialogWindow,"Elanvr.OpenForBusiness.RestaurantMenu");OkayID=Base+1;CancelID=Base+2;SelectedID=CancelID;
-   mModalDialogWindow.Area=OFBUIScale.Center(555,433,4);
+   // 0.40.3 (user 23/12/2026): native TS3 layout (tools/build_perks_menu_native_ui_0403.py): dish card with the skills
+   // panel BubbleMeter (0x53) for the cooking requirement and the Shop dialog text buttons for Añadir / Quitar.
+   OFBLayoutLocalization.Prepare(mModalDialogWindow,"Elanvr.OpenForBusiness.RestaurantMenu");OkayID=Base+1;CancelID=Base+2;SelectedID=CancelID;
+   mModalDialogWindow.Area=OFBUIScale.Center(712,536,0);
+   Set(7,business.Name??string.Empty);Button(3).Caption=global::Elanvr.OpenForBusiness.OFBLocalization.Text("Añadir");Button(4).Caption=global::Elanvr.OpenForBusiness.OFBLocalization.Text("Quitar");
    Hook(1,Accept);Hook(2,OnTriggerCancel);Hook(3,delegate{if(mPreview!=null&&!mSelected.Contains(mPreview.Guid)){if(mParty!=null)mSelected.Clear();mSelected.Add(mPreview.Guid);Draw();}});Hook(4,delegate{if(mPreview!=null&&mSelected.Remove(mPreview.Guid))Draw();});
    for(int n=0;n<8;n++){int row=n;Hook((uint)(0x100+n),delegate{Select(mAvailable,(int)Scroll(0x30).Value+row);});Hook((uint)(0x140+n),delegate{Select(mIncluded,(int)Scroll(0x31).Value+row);});}
    Scroll(0x30).ScrollbarValueChange+=Changed;Scroll(0x31).ScrollbarValueChange+=Changed;
-   Set(8,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Planificar carta"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Elegir plato"));Set(9,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Platos disponibles"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Carta del restaurante"));Set(10,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Carta actual"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Mi pedido"));Draw();
+   Set(8,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Planificar carta"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Elegir plato"));Set(9,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Platos disponibles"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Carta del restaurante"));Set(10,mParty==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Carta actual"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Mi pedido"));UiFontGuard.Prepare(mModalDialogWindow);Draw();
   }
   private WindowBase Child(uint id){return mModalDialogWindow.GetChildByID(Base+id,true);}
   private Button Button(uint id){return Child(id)as Button;}private Scrollbar Scroll(uint id){return Child(id)as Scrollbar;}
@@ -40,7 +43,7 @@ namespace Elanvr.OpenForBusiness
     if(mPreview==null&&mFoods.Count>0)mPreview=mFoods[0];
     Button(3).Enabled=mPreview!=null&&!mSelected.Contains(mPreview.Guid);Button(4).Enabled=mPreview!=null&&mSelected.Contains(mPreview.Guid);Button(1).Enabled=mIncluded.Count>0;
     if(mPreview!=null){Set(0x51,mPreview.Recipe.GenericName+" · §"+RestaurantRules.PercentPrice(mPreview.BaseWholesale,mBusiness.RestaurantPricePercent));Set(0x52,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cocina requerida: {0}/10",mPreview.RequiredSkill));
-     for(uint n=0;n<10;n++){Child(0x80+n).Visible=n<mPreview.RequiredSkill;Child(0x80+n).IgnoreMouse=true;}
+     BubbleMeter meter=Child(0x53)as BubbleMeter;if(meter!=null){meter.Initialize(0,10,Math.Max(0,Math.Min(10,mPreview.RequiredSkill)));meter.IgnoreMouse=true;}
      Window image=Child(0x50)as Window;ImageDrawable drawable=image==null?null:image.Drawable as ImageDrawable;if(drawable!=null){drawable.Image=null;if(mImage!=null)mImage.Dispose();mImage=UIUtils.GetUIImageFromThumbnailKey(mPreview.Recipe.GetThumbnailKey(ThumbnailSize.Large));drawable.Image=mImage;image.IgnoreMouse=true;image.Invalidate();}
     }
    }finally{mDrawing=false;}
@@ -52,7 +55,8 @@ namespace Elanvr.OpenForBusiness
   }
   private void Accept(){mAccepted=(mParty==null?BusinessUI.Valid(mActor,mBusiness):RestaurantFlow.IsLive(mParty)&&mDiner!=null&&!mDiner.Ordered)&&mIncluded.Count>0;EndDialog(OkayID);}
   public override void OnTriggerOk(){Accept();}public override void OnTriggerCancel(){mAccepted=false;EndDialog(CancelID);}
-  public override void Dispose(){Window w=Child(0x50)as Window;if(w!=null&&w.Drawable is ImageDrawable)((ImageDrawable)w.Drawable).Image=null;if(mImage!=null)mImage.Dispose();base.Dispose();}
+  // EndDialog already disposes the dialog (window set to null); the caller's using disposes it again (bench 0.40.3: NRE).
+  public override void Dispose(){if(mModalDialogWindow!=null){Window w=Child(0x50)as Window;if(w!=null&&w.Drawable is ImageDrawable)((ImageDrawable)w.Drawable).Image=null;}if(mImage!=null){mImage.Dispose();mImage=null;}base.Dispose();}
   // The modal result is a gameplay acknowledgement. It must survive a later
   // interruption of the menu put-away animation or its interaction wrapper.
   private static bool ApplySelection(RestaurantParty party,RestaurantDiner diner,bool group,bool accepted,List<uint> selected)

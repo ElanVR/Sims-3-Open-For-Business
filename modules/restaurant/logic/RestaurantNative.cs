@@ -251,18 +251,48 @@ namespace Elanvr.OpenForBusiness
     }
     if(!Actor.RouteToObjectRadius(Target,1.5f))return false;
     if(Data.Party.VisitorFlow){
-     RestaurantDiagnostics.Event(Data.Party,"VISITOR_WAITER_READY",null);Actor.LoopIdle();int cycles=0;
+     RestaurantDiagnostics.Event(Data.Party,"VISITOR_WAITER_READY",null);Actor.LoopIdle();int cycles=0;TalkToTable(true);
      while(Current&&Data.Party.Stage==RestaurantStage.WaitingOrder&&Actor.LotCurrent==Target.LotCurrent&&RestaurantFlow.AssignedTo(Data.Party.Business,Actor.SimDescription.SimDescriptionId,StaffJob.Waiter)&&!Data.Party.OrderSubmitted){
       bool selected=true;foreach(RestaurantDiner d in Data.Party.Diners)if(!d.Removed&&!d.SkipCurrentCourse&&d.FoodGuid==0)selected=false;
       if(selected){Data.Party.OrderSubmitted=true;break;}
       if(cycles++>=10){RestaurantFlow.ExpireVisitorOrderWindow(Data.Party,Actor);return false;}
+      TalkToTable(cycles%2==1);
       if(Actor.WaitForExitReason(1f,ExitReason.Default))break;
      }
      if(!Current||Data.Party.Stage!=RestaurantStage.WaitingOrder||Actor.LotCurrent!=Target.LotCurrent||!RestaurantFlow.AssignedTo(Data.Party.Business,Actor.SimDescription.SimDescriptionId,StaffJob.Waiter)||!Data.Party.OrderSubmitted)return false;
      foreach(RestaurantDiner d in Data.Party.Diners)if(!d.Removed&&!d.SkipCurrentCourse&&(!RestaurantNative.IsSeated(d)||d.FoodGuid==0))return false;
     }
+    else{TalkToTable(true);if(!Current)return false;}
+    Actor.UnregisterGroupTalk();
     using(RestaurantOrderScene scene=new RestaurantOrderScene(Actor,RandomUtil.RandomChance(50))){scene.Initialize();done=scene.Play()&&Current;}return done;
-   }finally{if(Data.Party.VisitorFlow&&Data.Party.WaiterId==Actor.SimDescription.SimDescriptionId)Data.Party.OrderTaking=false;EndCommodityUpdates(done);StandardExit(false,false);}
+   }finally{Actor.UnregisterGroupTalk();if(Data.Party.VisitorFlow&&Data.Party.WaiterId==Actor.SimDescription.SimDescriptionId)Data.Party.OrderTaking=false;EndCommodityUpdates(done);StandardExit(false,false);}
+  }
+  // 0.40.4: 7FE2EAAA:1017/1018. At the table the TS2 server enters a conversation with the
+  // diner, then per cycle runs Conversation - Do and a short idle until everyone has ordered
+  // (at most 10 cycles); NPC tables get one cycle before the notepad. TS3's native group talk
+  // pieces are used directly (a group talk only forms with Sims already in one, so a diner
+  // still reading the menu was never joined): the speaker's topic balloon and GroupTalk overlay,
+  // and on listening cycles the diner's balloon, the relationship update and the waiter's
+  // response overlay. Only the waiter animates; the seated diner is never interrupted.
+  private void TalkToTable(bool speak)
+  {
+   if(!Current||Actor.IsHoldingAnything())return;
+   Sim listener=null;RestaurantDiner leader=RestaurantService.Handles(Data.Party)?RestaurantService.Leader(Data.Party):null;
+   if(leader!=null&&!leader.Removed)listener=leader.Sim;
+   if(listener==null)foreach(RestaurantDiner d in Data.Party.Diners)if(!d.Removed&&d.Sim!=null&&RestaurantNative.IsSeated(d)){listener=d.Sim;break;}
+   if(listener==null||listener.HasBeenDestroyed)return;
+   if(listener.LotCurrent!=Actor.LotCurrent||!Sims3.Gameplay.ActorSystems.Children.ChildUtils.SimCanTalk(Actor)||!Sims3.Gameplay.ActorSystems.Children.ChildUtils.SimCanTalk(listener))return;
+   Sim talker=speak?Actor:listener,hearer=speak?listener:Actor;Sims3.Gameplay.ThoughtBalloons.ThoughtBalloonManager.BalloonData balloon=null;bool reacted=false;
+   try{
+    Actor.LookAtManager.SetInteractionLookAt(listener,Sim.LookAtPriorityForSocializingSim,LookAtJointFilter.TorsoBones|LookAtJointFilter.HeadBones);
+    ActiveTopic topic;string icon=talker.GetGroupTalkSpeechBalloonIcon(hearer.SimDescription,out topic);
+    if(!string.IsNullOrEmpty(icon))balloon=talker.CreateSpeechBalloon(icon,hearer,topic);
+    ReactionTypes reaction=speak?ReactionTypes.GroupTalk:Relationship.UpdateRelationshipForGroupTalk(listener.SimDescription,Actor.SimDescription);
+    reacted=Actor.OverlayComponent!=null&&Actor.OverlayComponent.PlayReaction(reaction,listener,true);
+    if(!reacted)Actor.WaitForExitReason(RandomUtil.GetFloat(2f,4f),ExitReason.Default);
+   }
+   finally{if(balloon!=null&&!talker.HasBeenDestroyed)talker.ThoughtBalloonManager.KillBalloon(balloon);if(!Actor.HasBeenDestroyed)Actor.LookAtManager.ClearInteractionLookAt();}
+   RestaurantDiagnostics.Event(Data.Party,"WAITER_TABLE_TALK speak="+speak+"; balloon="+(balloon!=null)+"; overlay="+reacted,null);
   }
   private bool Cook()
   {

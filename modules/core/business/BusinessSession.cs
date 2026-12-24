@@ -24,7 +24,7 @@ namespace Elanvr.OpenForBusiness
         public List<StockData> Basket=new List<StockData>();
         public List<BasketItem> BasketItems=new List<BasketItem>();
         public int BasketCount{get{return BasketItems!=null&&BasketItems.Count>0?BasketItems.Count:Basket.Count;}}
-        public double Started, NextAction, QueueStarted, AdmissionAccrued;
+        public double Started, NextAction, QueueStarted, AdmissionAccrued, BrowseSince;
         public VisitPhase Phase;
         public int MixedServicesVersion;
         public CustomerActivity Activity,CompletedActivities;
@@ -152,6 +152,7 @@ namespace Elanvr.OpenForBusiness
                     CustomerBehaviour.TickQueue(this,v,now);
                     continue;
                 }
+                if(ShoppingDeadline(v,sim,now,offered))continue;
                 if(HasPendingInteraction(sim)||SalonOffers.Owns(v)||now<v.NextAction)continue;
                 if(!CustomerBehaviour.Brain(v).NeedsHelp)CustomerReview.EndActivity(v);
                 v.Pending=false;v.NativeAction=null;
@@ -318,6 +319,34 @@ namespace Elanvr.OpenForBusiness
             v.Departure=null;v.Stock=null;if(v.Basket!=null)v.Basket.Clear();Customers.Remove(v);
         }
         public void ReleaseStock(StockData s){foreach(VisitData v in Customers){if(v.Basket!=null)v.Basket.Remove(s);if(v.Stock==s){v.Stock=null;v.Pending=false;v.Phase=VisitPhase.Browsing;}}}
+        // 0.40.4 (approved 23/12/2026): a store customer goes to the register with 3 items in the
+        // basket or after 2 game hours of shopping; with nothing picked by then they leave. A busy
+        // customer (long autonomous action) no longer browses all day. Salon, dining and admission
+        // visits keep their own timing.
+        private bool ShoppingDeadline(VisitData v,Sim sim,double now,CustomerActivity offered)
+        {
+            // 0.40.4 bench: the first item takes 85-105 game minutes; 150-180 (per Sim, so a group
+            // does not reach the register together) leaves time for about two items.
+            const int MaxBasketItems=3;double MaxBrowseMinutes=150+(double)(v.SimId%31UL);
+            if(v.BrowseSince<=0||v.BrowseSince>now)v.BrowseSince=now;
+            // Only while the visit is shopping: dining, styling and admission keep their own timing.
+            if(v.DiningParty!=null||SalonOffers.Owns(v)||v.Pending||v.Activity!=CustomerActivity.Shopping&&!(v.Activity==CustomerActivity.None&&v.BasketCount>0))return false;
+            bool late=now-v.BrowseSince>=MaxBrowseMinutes,full=v.BasketCount>=MaxBasketItems&&!HasPendingInteraction(sim);
+            if(!late&&!full)return false;
+            if(v.BasketCount==0){
+                if(TicketAdmission.Controlled(Business)||Business.AdmissionEnabled&&v.AdmissionAccepted)return false;
+                // A mixed lot: shopping is over, but another service still waiting keeps the customer.
+                if((offered&~v.CompletedActivities&~CustomerActivity.Admission&~CustomerActivity.Shopping)!=0){
+                    if(sim.InteractionQueue!=null)foreach(InteractionInstance i in new List<InteractionInstance>(sim.InteractionQueue.InteractionList))if(i.Autonomous||i.GetType().Namespace==typeof(BusinessSession).Namespace)sim.InteractionQueue.CancelInteraction(i,false);
+                    v.CompletedActivities|=CustomerActivity.Shopping;v.Activity=CustomerActivity.None;v.Stock=null;CustomerIndicators.Hide(v);v.NextAction=now+1;
+                    Bootstrap.Trace("CUSTOMER_SHOPPING_DEADLINE; sim="+v.SimId+"; action=next_service; minutes="+(int)(now-v.BrowseSince));return true;
+                }
+                Bootstrap.Trace("CUSTOMER_SHOPPING_DEADLINE; sim="+v.SimId+"; action=leave; minutes="+(int)(now-v.BrowseSince));Remove(v,true);return true;
+            }
+            if(late&&sim.InteractionQueue!=null)foreach(InteractionInstance i in new List<InteractionInstance>(sim.InteractionQueue.InteractionList))if(i.Autonomous||i.GetType().Namespace==typeof(BusinessSession).Namespace)sim.InteractionQueue.CancelInteraction(i,false);
+            Bootstrap.Trace("CUSTOMER_SHOPPING_DEADLINE; sim="+v.SimId+"; action=checkout; basket="+v.BasketCount+"; minutes="+(int)(now-v.BrowseSince));
+            BeginCheckout(v);return true;
+        }
         public void BeginCheckout(VisitData v){CustomerIndicators.Hide(v);if(v==null||v.Completed||v.BasketCount==0)return;if(v.Phase!=VisitPhase.WaitingForCheckout){v.Phase=VisitPhase.WaitingForCheckout;v.QueueStarted=Bootstrap.Now;v.NextAction=Bootstrap.Now;CustomerBrain brain=CustomerBehaviour.Brain(v);brain.Interest=-1;brain.NeedsHelp=false;brain.QueuePatience=50;brain.QueueStage=0;brain.QueueNext=Bootstrap.Now+2;CustomerBehaviour.QueuePosition(this,v);}TryCheckout(v);}
         public static bool HasOurInteraction(Sim sim)
         { if(sim.InteractionQueue==null)return true;foreach(InteractionInstance i in sim.InteractionQueue.InteractionList)if(i.GetType().Namespace==typeof(BusinessSession).Namespace)return true;return false; }

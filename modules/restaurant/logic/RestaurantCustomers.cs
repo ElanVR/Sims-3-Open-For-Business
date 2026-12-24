@@ -79,7 +79,11 @@ namespace Elanvr.OpenForBusiness
    if(!NeedsHelp(p,d))return false;VisitData v=Visit(p,d);CustomerBrain b=CustomerBehaviour.Brain(v);
    if(Ready(p,d)){b.NeedsHelp=false;return false;}
    if(Bootstrap.Now-b.HelpStarted>45){CustomerReview.Change(v,-50);b.WantsToLeave=true;FinishDecision(p,d,false);Reject(s,p,d);return true;}
-   Sim seller=s.Worker(StaffJob.Sales,true);if(seller!=null&&!BusinessSession.HasPendingInteraction(seller)&&!SalesPending(d.Sim))BusinessSocial.Push(seller,d.Sim,BusinessSocial.Mode.Help);
+   Sim seller=s.Worker(StaffJob.Sales,true);
+   // 0.40.4: the diner holds the host at the podium while waiting. With no salesperson the request
+   // lapses at once, and the owner alone gets 10 minutes; the diner then keeps reading the menu.
+   if(seller==null||s.Worker(StaffJob.Sales,false)==null&&Bootstrap.Now-b.HelpStarted>10){b.NeedsHelp=false;CustomerIndicators.Refresh(v);RestaurantDiagnostics.Event(p,"DINING_HELP_LAPSED owner="+(seller!=null),d);return false;}
+   if(!BusinessSession.HasPendingInteraction(seller)&&!SalesPending(d.Sim))BusinessSocial.Push(seller,d.Sim,BusinessSocial.Mode.Help);
    return true;
   }
   public static bool AllowsSales(RestaurantParty p,Sim a,Sim b)

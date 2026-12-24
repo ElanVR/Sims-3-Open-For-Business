@@ -1,5 +1,8 @@
 using System.Collections.Generic;
 using Sims3.Gameplay.Interfaces;
+using Sims3.Gameplay.Abstracts;
+using Sims3.Gameplay;
+using Sims3.Gameplay.Objects;
 using Sims3.Gameplay.Actors;
 using Sims3.Gameplay.Autonomy;
 using Sims3.Gameplay.Interactions;
@@ -104,9 +107,38 @@ namespace Elanvr.OpenForBusiness
    if(!Active)return true;
    if(WashHands())return true;
    Ready=true;StandardEntry(false);BeginCommodityUpdates();bool done=false;
-   try{Actor.LoopIdle();done=DoLoop(ExitReason.Default,Idle,null,.5f);return done||Released;}
+   try{IdleScene();if(!Active)return true;Actor.LoopIdle();done=DoLoop(ExitReason.Default,Idle,null,.5f);return done||Released;}
    finally{Ready=false;EndCommodityUpdates(done);StandardExit(false,false);}
   }
+  // 0.40.4 (approved 23/12/2026, «Portar las de TS2»): the original server idles
+  // a-idle-server-cleanGlass (7FDFFE55:2058 CT - Server - Clean Glass) and a-idle-server-cleanTable,
+  // chosen on a coin flip as in 1016, at most once every IdlePauseMinutes per waiter. Clean table
+  // only at a free table within TableRange; otherwise the glass, at the waiter's place.
+  private const double IdlePauseMinutes=20;private const float TableRange=8f;
+  private static readonly Dictionary<ulong,double> LastIdle=new Dictionary<ulong,double>();
+  private void IdleScene()
+  {
+   ulong id=Actor.SimDescription.SimDescriptionId;double last;if(LastIdle.TryGetValue(id,out last)&&Bootstrap.Now>=last&&Bootstrap.Now-last<IdlePauseMinutes)return;
+   LastIdle[id]=Bootstrap.Now;if(Actor.IsHoldingAnything())return;
+   GameObject table=RandomUtil.CoinFlip()?FreeTable():null;
+   if(table!=null){
+    if(!Actor.RouteToObjectRadius(table,.9f)||!Active)return;Actor.RouteTurnToFace(table.Position);if(!Active)return;
+    Bootstrap.Trace("RESTAURANT_WAITER_IDLE; waiter="+id+"; scene=cleanTable; table="+table.ObjectId);RestaurantWaiterIdleScene.Play(Actor,"ElanvrOFBRestaurantCleanTable",false);
+    if(Active)Actor.RouteToObjectRadialRange(Target,1.5f,3f);return;
+   }
+   Bootstrap.Trace("RESTAURANT_WAITER_IDLE; waiter="+id+"; scene=cleanGlass");RestaurantWaiterIdleScene.Play(Actor,"ElanvrOFBRestaurantCleanGlass",true);
+  }
+  private GameObject FreeTable()
+  {
+   BusinessSession session=Market.Session(Business,false);GameObject best=null;float distance=TableRange;
+   foreach(RestaurantTableInfo t in RestaurantNative.FindTables(Actor.LotCurrent)){
+    if(t.Table==null||t.Table.HasBeenDestroyed||t.Island||t.Occupied||t.Table.RoomId!=Actor.RoomId&&t.Table.RoomId!=Target.RoomId)continue;
+    bool reserved=false;if(session!=null)foreach(RestaurantParty p in session.DiningParties)if(!p.ReservationReleased&&(p.Table==t.Table||ReservedBy(p,t.Table)))reserved=true;if(reserved)continue;
+    float d=(t.Table.Position-Actor.Position).Length();if(d<=distance){distance=d;best=t.Table;}
+   }
+   return best;
+  }
+  private static bool ReservedBy(RestaurantParty p,GameObject table){foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&d.Table==table)return true;return false;}
   private bool WashHands()
   {
    ulong id=Actor.SimDescription.SimDescriptionId;double last;if(LastWash.TryGetValue(id,out last)&&Bootstrap.Now>=last&&Bootstrap.Now-last<WashPauseMinutes)return false;
@@ -146,6 +178,39 @@ namespace Elanvr.OpenForBusiness
    }
   }
   public static void Stop(){LastWash.Clear();}
+ }
+ // 0.40.4: one finite original server idle (Enter/Start/Exit graph of build_waiter_idle_0404.py),
+ // played by the waiter on its own interaction thread. The glass helper follows the original events
+ // 100 (snap to R_Hand_grip) and 101 (to oblivion) and is always destroyed afterwards.
+ internal static class RestaurantWaiterIdleScene
+ {
+  internal static Sim Playing;
+  public static bool Play(Sim actor,string graph,bool glass)
+  {
+   if(actor==null||actor.IsHoldingAnything()||!World.ResourceExists(new ResourceKey(ResourceUtils.HashString64(graph),0x02d5df13,0)))return false;
+   int generation=Bootstrap.Generation;StateMachineClient driver=null;GameObject prop=null;bool ended=false;
+   try{Playing=actor;
+    if(glass){
+     prop=GlobalFunctions.CreateObjectOutOfWorld("ElanvrOFBPropRestaurantWaterGlass",ProductVersion.BaseGame)as GameObject;
+     if(prop==null||prop is FailureObject)return false;prop.SetHiddenFlags(HiddenFlags.Everything);prop.AddToWorld();
+     if(!prop.ParentToSlot(actor,Sim.ContainmentSlots.RightHand))return false;
+    }
+    driver=StateMachineClient.Acquire(actor,graph);if(driver==null)return false;driver.SetActor("x",actor);
+    if(prop!=null){
+     GameObject held=prop;driver.SetActor("glass",held);
+     driver.AddPersistentSynchronousScriptEventHandler(100,delegate(StateMachineClient sm,IEvent e){if(!held.HasBeenDestroyed)held.SetHiddenFlags(HiddenFlags.Nothing);});
+     driver.AddPersistentSynchronousScriptEventHandler(101,delegate(StateMachineClient sm,IEvent e){if(!held.HasBeenDestroyed)held.SetHiddenFlags(HiddenFlags.Everything);});
+    }
+    driver.EnterState("x","Enter");driver.RequestState(true,"x","Start");
+    if(!Bootstrap.Ready||generation!=Bootstrap.Generation||actor.HasBeenDestroyed||actor.HasExitReason(ExitReason.Canceled|ExitReason.RouteFailed))return false;
+    ended=RestaurantAnimationBridge.Exit(actor,driver,generation);return ended;
+   }catch(ResetException){throw;}catch(System.Exception ex){Bootstrap.Error("RestaurantWaiterIdleScene."+graph,ex);return false;}
+   finally{
+    if(Playing==actor)Playing=null;
+    if(driver!=null){try{driver.RemoveAllEventHandlers();if(!ended)driver.Reset();}finally{driver.Dispose();}}
+    if(prop!=null&&!prop.HasBeenDestroyed){if(prop.Parent!=null)prop.UnParent();prop.Destroy();}
+   }
+  }
  }
  #else
  // Test builds (no GAME): the kitchen wait needs native routing and sinks; keep only the type.

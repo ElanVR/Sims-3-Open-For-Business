@@ -12,7 +12,7 @@ B=Path(__file__).resolve().parents[1];sys.path[:0]=[str(B),str(B/'tools')]
 from package_mod import script_resource
 from dbpf import read_index,read_resource
 ROOT=Path('D:/TS3_Modding_Diagnostics/test_bench')
-SCENARIOS={'cas_parity','cas_mouse','pet_cas','awning_icons','signs','produce','produce_look','cook','cook1','cook2','cook3','simmer','prepare','pickup_carry','podium','seated','restaurant','shop','clothing','salon','owned','ticket','workbench','pets','pets_native','salon_native','clothing_buy_native','clothing_try_native','clothing_style_native','uniform_native','employees','hired_salon','hired_restaurant','massage','lemonade','catalog','schedule','manager','massage_business','ui_tour','booth_romance','business_travel','business_devices','post_swap','hire_native','town_bar','staff_cap','town_community','soak','soak_load','estate','formal_job','ofb_gaps','servo_occult'}
+SCENARIOS={'ui_native','cas_parity','cas_mouse','pet_cas','awning_icons','signs','produce','produce_look','cook','cook1','cook2','cook3','simmer','prepare','pickup_carry','podium','seated','restaurant','shop','clothing','salon','owned','ticket','workbench','pets','pets_native','salon_native','clothing_buy_native','clothing_try_native','clothing_style_native','uniform_native','employees','hired_salon','hired_restaurant','massage','lemonade','catalog','schedule','manager','massage_business','ui_tour','booth_romance','business_travel','business_devices','post_swap','hire_native','town_bar','staff_cap','town_community','soak','soak_load','community_soak','estate','formal_job','ofb_gaps','servo_occult'}
 STAND_INS=[('RestaurantServiceScenes.cs','private static bool Keeps(InteractionInstance action){return action is RestaurantBatchAction||action is RestaurantPeerAction;}',
  'private static bool Keeps(InteractionInstance action){return action is RestaurantBatchAction||action is RestaurantPeerAction||action is global::Elanvr.OFBTestBench.BenchAction;}'),
  # Lab-only trace: pelt layers of every generated pet in the purchase window.
@@ -81,6 +81,11 @@ def build(fixture,scenarios,run,installed,mode='test'):
  boot=boot.replace('World.OnWorldLoadFinishedEventHandler+=Loaded;','World.OnWorldLoadFinishedEventHandler+=Loaded;try{Elanvr.OFBTestBench.Bench.Boot();}catch{}')
  boot=boot.replace('Ready=true;','Ready=true;try{Elanvr.OFBTestBench.Bench.OnReady();}catch(Exception ex){Error("TestBench",ex);}')
  boot=boot.replace('[assembly:System.Reflection.AssemblyVersion("','[assembly:System.Reflection.AssemblyVersion("',1)
+ if 'community_soak' in scenarios:
+  a='try { OFBDebug.Register();';b='OFBDebug.Checkpoint("MAINTENANCE_END",false);'
+  i=boot.index(a);j=boot.index(b,i)
+  seg=re.sub(r'(\b[A-Za-z_][A-Za-z_0-9.]*\(\);)',lambda m:m.group(1)+'Elanvr.OFBTestBench.Bench.Mem("'+m.group(1)[:-3]+'");',boot[i+len(a):j])
+  boot=boot[:i]+'try { Elanvr.OFBTestBench.Bench.MemStart();OFBDebug.Register();'+seg+boot[j:]
  (out/'Bootstrap.lab.cs').write_text(boot,encoding='utf8')
  # The bench's BenchAction stands in for the production RestaurantBatchAction
  # (which needs a live party/assignment): the tray posture must treat it alike.

@@ -167,7 +167,7 @@ namespace Elanvr.OpenForBusiness
             if(visit.BasketItems!=null)foreach(BasketItem item in visit.BasketItems)if(item!=null&&!item.Paid&&!item.Returned)return false;
             // A new receipt is created only after the linked checkout has left
             // both interaction queues. A late callback cannot repay the old basket.
-            if(visit.BasketItems!=null)visit.BasketItems.Clear();if(visit.Basket!=null)visit.Basket.Clear();
+            if(visit.BasketItems!=null)visit.BasketItems.Clear();if(visit.Basket!=null)visit.Basket.Clear();visit.BrowseSince=Bootstrap.Now;
             visit.Receipt=new Receipt();visit.Stock=null;visit.RegisterId=0;visit.CashierSimId=0;visit.NativeAction=null;visit.Phase=VisitPhase.Browsing;visit.NextAction=Bootstrap.Now+2;
             CustomerBrain brain=Brain(visit);brain.NewProduct(0,0);brain.NeedsHelp=false;brain.Abandoning=false;brain.QueueRegister=0;brain.QueuePatience=50;brain.QueueStage=0;brain.RouteFailures=0;
             return true;
@@ -258,7 +258,7 @@ namespace Elanvr.OpenForBusiness
             StandardEntry();BeginCommodityUpdates();bool done=false;
             try{
                 while(Bootstrap.Ready&&((Definition)InteractionDefinition).Generation==Bootstrap.Generation&&!visit.Completed&&!visit.Pending&&visit.Phase==VisitPhase.WaitingForCheckout&&!CustomerBehaviour.Brain(visit).Abandoning&&!Target.HasBeenDestroyed&&Actor.LotCurrent==session.Lot){
-                    int position=0;foreach(VisitData other in session.Customers)if(other!=visit&&!other.Completed&&other.Phase==VisitPhase.WaitingForCheckout&&CustomerBehaviour.Brain(other).QueueRegister==Target.ObjectId.Value&&RegisterRules.Before(other.QueueStarted,other.SimId,visit.QueueStarted,visit.SimId))position++;
+                    int position=0;foreach(VisitData other in session.Customers)if(other!=visit&&!other.Completed&&other.Phase==VisitPhase.WaitingForCheckout&&(other.Pending&&other.RegisterId==Target.ObjectId.Value||CustomerBehaviour.Brain(other).QueueRegister==Target.ObjectId.Value&&RegisterRules.Before(other.QueueStarted,other.SimId,visit.QueueStarted,visit.SimId)))position++; // 0.40.4: a buyer already paying here keeps the checkout spot, even one dispatched before joining the line
                     if(position!=previousPosition||Target.CashierSimId!=previousCashier){
                         Sims3.Gameplay.CAS.SimDescription d=Sims3.Gameplay.CAS.SimDescription.Find(Target.CashierSimId);Sim cashier=d==null?null:d.CreatedSim;
                         bool routed=cashier==null?RegisterRouting.RouteQueuedCustomer(Actor,Target,position):RegisterRouting.RouteQueuedCustomer(Actor,Target,position,cashier.Position);

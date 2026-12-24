@@ -48,6 +48,12 @@ namespace Elanvr.OFBTestBench
    World.OnStartupAppEventHandler+=delegate{Progress("BOOT");Simulator.AddObject(new LoadTask());};
   }
   // Called by the lab Bootstrap right after Ready=true.
+  // community_soak: the lab Bootstrap.Tick calls Mem after each subsystem; growth of the script heap per call
+  // (GC.GetTotalMemory, garbage included, negative steps = a collection, ignored) is summed per subsystem.
+  public static long sMemMark;public static readonly Dictionary<string,long> sMemAlloc=new Dictionary<string,long>();public static readonly Dictionary<string,int> sMemCalls=new Dictionary<string,int>();
+  public static void MemStart(){sMemMark=GC.GetTotalMemory(false);}
+  public static void Mem(string key){long now=GC.GetTotalMemory(false),d=now-sMemMark;sMemMark=now;if(d<0)d=0;long v;sMemAlloc.TryGetValue(key,out v);sMemAlloc[key]=v+d;int c;sMemCalls.TryGetValue(key,out c);sMemCalls[key]=c+1;}
+  public static string MemReport(){List<KeyValuePair<string,long>> rows=new List<KeyValuePair<string,long>>(sMemAlloc);rows.Sort(delegate(KeyValuePair<string,long> a,KeyValuePair<string,long> b){return b.Value.CompareTo(a.Value);});string s="";foreach(KeyValuePair<string,long> kv in rows){int c;sMemCalls.TryGetValue(kv.Key,out c);s+=kv.Key+"="+(kv.Value/1048576.0).ToString("0.0")+"MB/"+c+",";}sMemAlloc.Clear();sMemCalls.Clear();return s;}
   public static void OnReady()
   {
    if(!TestWorld){Progress("OTHER_WORLD_LOADED");return;}
@@ -131,7 +137,7 @@ namespace Elanvr.OFBTestBench
   {
    private readonly DateTime Deadline=DateTime.UtcNow.AddMinutes(RealMinutes());
    // 12 min base; the restaurant service needs 50; each business scenario up to 18 more.
-   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
+   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
    public override void Simulate()
    {
     if(sDone||!TestWorld){Simulator.DestroyObject(ObjectId);return;}
@@ -249,8 +255,9 @@ namespace Elanvr.OFBTestBench
     else if(name=="pickup_carry")F.PickupCarry(r);
     else if(name=="podium")F.Podium(r);else if(name=="seated")F.SeatedDiner(r);
     else if(name=="restaurant")F.Restaurant(r);
-    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
+    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
     else if(name=="awning_icons")F.AwningIconsScenario(r);else if(name=="signs")F.SignsScenario(r);else if(name=="produce")F.ProduceScenario(r);else if(name=="produce_look")F.ProduceLookScenario(r);
+    else if(name=="community_soak")F.CommunitySoakScenario(r);
     else r.Detail="unknown scenario";
     Do("end "+name,delegate{Log("SCENARIO_END; "+name+"; ok="+r.Ok+"; detail="+r.Detail);if(r.Ok)sPassed++;else sFailed++;});
     Wait("gap "+name,2);
@@ -982,7 +989,15 @@ namespace Elanvr.OFBTestBench
       foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l.Household!=null||l==home)continue;float dd=(l.GetCenterPosition()-near).Length();if(dd<rd){rd=dd;res=l;}}
       Household k=Household.Create();k.SetName("OFB Bench Staff");
       for(int i=0;i<names.Length;i++){SimDescription d=Genetics.MakeSim(CASAgeGenderFlags.Adult,genders[i],GameUtils.GetCurrentWorld(),uint.MaxValue);if(d==null){Log("EMP_MAKE_FAIL; "+names[i]);continue;}d.FirstName=names[i];d.LastName="Staff";k.Add(d);sPool.Add(d);}
-      if(res!=null){try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){Log("EMP_MOVEIN_FAIL; "+ex.Message);}}else Log("EMP_MOVEIN_FAIL; no free residential lot");
+      if(res!=null){try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){Log("EMP_MOVEIN_FAIL; "+ex.Message);}}
+      else{
+       // 23/12/2026: the test world has no free residential lot left; the pool then lodges in the nearest NPC
+       // household with room (not the active one), so the staff has a home lot and Market.Hire accepts them.
+       Household host=null;float hd=float.MaxValue;
+       foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l==home||l.Household==null||l.Household==Household.ActiveHousehold||l.Household.IsSpecialHousehold||l.Household.NumMembers+names.Length>8)continue;float dd=(l.GetCenterPosition()-near).Length();if(dd<hd){hd=dd;host=l.Household;}}
+       if(host!=null){foreach(SimDescription d in new List<SimDescription>(sPool)){try{k.Remove(d);host.Add(d);}catch(ResetException){throw;}catch(Exception ex){Log("EMP_LODGE_FAIL; "+ex.Message);}}Log("EMP_LODGED; household="+host.Name+"; lot="+(host.LotHome==null?0:host.LotHome.LotId));}
+       else Log("EMP_MOVEIN_FAIL; no free residential lot and no NPC household with room");
+      }
       try{k.ModifyFamilyFunds(1000);}catch(ResetException){throw;}catch(Exception){}
      }
      for(int i=0;i<sPool.Count&&Hired.Count<Jobs.Length;i++){SimDescription d=sPool[i];
@@ -2783,6 +2798,115 @@ namespace Elanvr.OFBTestBench
      if(Samples==0)Issue("no samples");
     }
    }
+   // ---------------------------------------------------------------- community clothing soak (player report)
+   // A player's unowned, visitor-allowed clothing shop ran well for ~30 real minutes, then lagged hard (one
+   // RoleManagerTask.FillForeignRole NRE). An unowned community lot gets counter+register, two racks and a fitting
+   // booth; the mod discovers it (ClothingCommunity.Refresh) and the active Sim stays there at triple speed while
+   // every 5 s logs Sims (world, lot, staff, customers, NPC/tourist households, tourist roles) and the frame gaps.
+   public void CommunitySoakScenario(ScenarioResult r)
+   {
+    CommunitySoak s=new CommunitySoak(this,r,32);
+    Add("community_soak_build",delegate{return s.Build();});
+    Add("community_soak_run",delegate{return s.Tick();});
+    Do("community_soak_report",delegate{s.Report();});
+   }
+   public sealed class CommunitySoak
+   {
+    private readonly Fixture F;private readonly ScenarioResult R;private readonly double Minutes;
+    private Lot Lot;private BusinessData Biz;private Sim Leader;private Vector3 C,Fw,Rt;
+    private DateTime Start,End,NextSample,NextCamera,NextHome,LastTick=DateTime.MinValue,LastSampleAt;private double SimStart,LastSim;
+    private long HeapMax,HeapStart=-1;private int Samples,SimsStart=-1,SimsMax,StaffMax,EverMax,CustMax,NpcMax,TouristMax,TouristRoleMax,Hitches,CameraIndex;private double WorstGap,SlowRate=double.MaxValue;
+    public CommunitySoak(Fixture f,ScenarioResult r,double minutes){F=f;R=r;Minutes=minutes;R.Ok=true;}
+    private bool Failed,Placed;private DateTime DiscoverUntil;
+    private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+="community_soak="+why+"; ";Log("COMSOAK_FAIL; "+why);return true;}
+    private GameObject Put(GameObject o,Vector3 at,Vector3 fw,string what)
+    {
+     if(o==null){Log("COMSOAK_OBJECT_FAIL; what="+what);return null;}F.Owned.Add(o);o.SetForward(fw);
+     if(!GlobalFunctions.PlaceAtGoodLocation(o,new World.FindGoodLocationParams(at),false)){Log("COMSOAK_PLACE_FAIL; what="+what);return null;}
+     o.SetForward(fw);o.AddToWorld();Log("COMSOAK_OBJECT; what="+what+"; type="+o.GetType().Name+"; id="+o.ObjectId+"; onLot="+(o.LotCurrent==Lot));return o;
+    }
+    private GameObject Place(ulong key,Vector3 at,Vector3 fw,string what)
+    {GameObject o=null;try{o=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(key,0x319E4F1D,0))as GameObject;}catch(ResetException){throw;}catch(Exception ex){Log("COMSOAK_OBJECT_FAIL; what="+what+"; "+ex.Message);}return Put(o,at,fw,what);}
+    private void Teleport(Sim s)
+    {if(s==null||s.HasBeenDestroyed)return;try{s.InteractionQueue.CancelAllInteractions();}catch(ResetException){throw;}catch(Exception){}Vector3 pos,fw;World.FindGoodLocationParams p=new World.FindGoodLocationParams(C+Fw*1.5f);if(!GlobalFunctions.FindGoodLocation(s,p,out pos,out fw))pos=C+Fw*1.5f;s.SetPosition(pos);Log("COMSOAK_TELEPORT; sim="+s.FullName+"; onLot="+(s.LotCurrent==Lot));}
+    private static void Speed(){try{Sims3.Gameplay.Gameflow.SetGameSpeed(Sims3.SimIFace.Gameflow.GameSpeed.Triple,Sims3.Gameplay.Gameflow.SetGameSpeedContext.User);}catch(ResetException){throw;}catch(Exception){}}
+    public bool Build()
+    {
+     if(Placed)return Discover();
+     Leader=Sim.ActiveActor;if(Leader==null)return Fail("no active Sim");
+     Lot home=Leader.LotHome;Vector3 origin=home!=null?home.GetCenterPosition():Leader.Position;Lot best=null;float bestScore=float.MaxValue;
+     foreach(object o in LotManager.AllLots){
+      Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsCommunityLot||!ClothingCommunity.Unowned(l)||Registry.At(l)!=null)continue;
+      Vector3 c,f,r;float hf,hr;Service.Frame(l,out c,out f,out r,out hf,out hr);float score=(c-origin).Length()+(hf>=8f&&hr>=8f?0:10000);if(score<bestScore){bestScore=score;best=l;}
+     }
+     if(best==null)return Fail("no unowned community lot");Lot=best;
+     float HF,HR;Service.Frame(Lot,out C,out Fw,out Rt,out HF,out HR);Cardinal(ref Fw,ref Rt);
+     Log("COMSOAK_LOT; lot="+Lot.LotId+"; name="+Lot.Name+"; type="+Lot.CommercialLotSubType+"; halfDepth="+HF+"; halfWidth="+HR);
+     float back=Math.Min(HF-2.5f,3.5f);
+     GameObject counter=Place(0x12844A795B5E3D92,C-Fw*back,Fw,"counter");GameObject register=null;
+     if(counter!=null){GameObject reg=null;try{reg=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0xCA216BABA0CF1E4D,0x319E4F1D,0))as GameObject;}catch(ResetException){throw;}catch(Exception){}
+      if(reg!=null){F.Owned.Add(reg);reg.AddToWorld();Sims3.Gameplay.Objects.Counters.Counter top=counter as Sims3.Gameplay.Objects.Counters.Counter;
+       List<Slot> order=new List<Slot>();if(top!=null)order.Add(top.MapSlot(Sims3.Gameplay.Objects.Counters.Cabinetry.kContainmentSlotCenterBase));order.AddRange(counter.GetContainmentSlots());
+       foreach(Slot s in order){if(s==Slot.None||counter.GetContainedObject(s)!=null)continue;try{if(reg.ParentToSlot(counter,s)&&reg.Parent==counter)break;}catch(ResetException){throw;}catch(Exception){}}
+       register=reg.Parent==counter?reg:null;}}
+     GameObject rack=Place(0x989B2F9797586185UL,C-Rt*2.5f,Fw,"rack"),rack2=Place(0xD7101B81F3F76088UL,C+Rt*2.5f,Fw,"rack2"),booth=Place(0x642CAF73AFC35DC3UL,C+Fw*2.5f+Rt*3.5f,-Fw,"booth");
+     if(register==null||rack==null||rack2==null)return Fail("objects register="+(register!=null)+"; rack="+(rack!=null)+"; rack2="+(rack2!=null)+"; booth="+(booth!=null));
+     Placed=true;DiscoverUntil=DateTime.UtcNow.AddSeconds(90);return false;
+    }
+    // Fresh objects reach the native object queries a few frames later: retry the discovery for 90 s.
+    private bool Discover()
+    {
+     ClothingCommunity.Refresh();Biz=Registry.At(Lot);
+     if(Biz==null||!Biz.PublicCommunity||!Biz.PublicClothing){Biz=null;if(DateTime.UtcNow<DiscoverUntil)return false;return Fail("community clothing shop not discovered");}
+     Log("COMSOAK_BUSINESS; name="+Biz.Name+"; open="+Biz.Open+"; waitedSeconds="+(90-(DiscoverUntil-DateTime.UtcNow).TotalSeconds).ToString("0"));
+     Teleport(Leader);
+     Start=DateTime.UtcNow;End=Start.AddMinutes(Minutes);NextSample=Start;NextCamera=Start;NextHome=Start.AddMinutes(2);LastSampleAt=Start;SimStart=Bootstrap.Now;LastSim=SimStart;
+     SimsStart=SimCount();SimsMax=SimsStart;Speed();return true;
+    }
+    private static int SimCount(){int n=0;foreach(Sim s in Sims3.Gameplay.Queries.GetObjects<Sim>())if(s!=null&&!s.HasBeenDestroyed)n++;return n;}
+    public bool Tick()
+    {
+     if(Failed||Biz==null)return true;DateTime now=DateTime.UtcNow;
+     if(LastTick!=DateTime.MinValue){double gap=(now-LastTick).TotalSeconds;if(gap>WorstGap)WorstGap=gap;if(gap>=1.5){Hitches++;if(Hitches<=60)Log("COMSOAK_HITCH; gapSeconds="+gap.ToString("0.00")+"; realMinute="+(now-Start).TotalMinutes.ToString("0.0")+"; time="+SimClock.CurrentTime());}}
+     LastTick=now;
+     if(now>=NextSample){NextSample=now.AddSeconds(5);Samples++;try{Sample(now);}catch(ResetException){throw;}catch(Exception ex){Log("COMSOAK_SAMPLE_ERROR; "+ex.GetType().Name+": "+ex.Message);}if(Samples%6==0)Speed();}
+     if(now>=NextCamera){NextCamera=now.AddSeconds(20);try{Camera();}catch(ResetException){throw;}catch(Exception ex){Log("COMSOAK_CAMERA_ERROR; "+ex.Message);}}
+     if(now>=NextHome){NextHome=now.AddMinutes(2);Household home=Household.ActiveHousehold;if(home!=null)foreach(Sim s in home.Sims)if(s!=null&&!s.HasBeenDestroyed&&s.Motives!=null)s.Motives.MaxEverything();if(Leader!=null&&!Leader.HasBeenDestroyed&&Leader.LotCurrent!=Lot)Teleport(Leader);}
+     LastTick=DateTime.UtcNow;return now>=End;
+    }
+    private void Sample(DateTime now)
+    {
+     int sims=SimCount(),onLot=0,staff=0,ever=Biz.Employees.Count,cust=0,npc=0,tourist=0,touristRoles=0,roles=0;
+     Dictionary<string,int> byHousehold=new Dictionary<string,int>();
+     foreach(Sim s in Lot.GetSims()){if(s==null||s.HasBeenDestroyed)continue;onLot++;string h=s.Household==null?"none":s.Household==Household.NpcHousehold?"npc":s.Household.IsTouristHousehold?"tourist":s.Household==Household.ActiveHousehold?"active":"other";int c;byHousehold.TryGetValue(h,out c);byHousehold[h]=c+1;}
+     foreach(StaffData e in Biz.Employees)if(!e.Quit)staff++;
+     BusinessSession ses=Market.Session(Biz,false);if(ses!=null)cust=ses.Customers.Count;
+     if(Household.NpcHousehold!=null)npc=Household.NpcHousehold.AllSimDescriptions.Count;
+     if(Household.TouristHousehold!=null)tourist=Household.TouristHousehold.AllSimDescriptions.Count;
+     foreach(Sim s in Sims3.Gameplay.Queries.GetObjects<Sim>()){if(s==null||s.HasBeenDestroyed||s.SimDescription==null||s.SimDescription.AssignedRole==null)continue;roles++;if(s.SimDescription.AssignedRole.Type==Sims3.Gameplay.Roles.Role.RoleType.Tourist)touristRoles++;}
+     double simNow=Bootstrap.Now,real=(now-LastSampleAt).TotalSeconds,rate=real>0?(simNow-LastSim)/real:0;LastSampleAt=now;LastSim=simNow;
+     if(Samples>2&&rate<SlowRate)SlowRate=rate;
+     if(sims>SimsMax)SimsMax=sims;if(staff>StaffMax)StaffMax=staff;if(ever>EverMax)EverMax=ever;if(cust>CustMax)CustMax=cust;if(npc>NpcMax)NpcMax=npc;if(tourist>TouristMax)TouristMax=tourist;if(touristRoles>TouristRoleMax)TouristRoleMax=touristRoles;
+     string split="";foreach(KeyValuePair<string,int> kv in byHousehold)split+=kv.Key+"="+kv.Value+",";
+     long heap=GC.GetTotalMemory(false)/1048576;if(heap>HeapMax)HeapMax=heap;if(HeapStart<0)HeapStart=heap;int objects=0;foreach(GameObject g in Sims3.Gameplay.Queries.GetObjects<GameObject>())objects++;int sessions=0,visits=0;foreach(BusinessSession x in Market.Sessions){sessions++;visits+=x.Customers.Count;}
+     if(Samples%6==0)Log("COMSOAK_ALLOC; realMinute="+(now-Start).TotalMinutes.ToString("0.0")+"; "+Bench.MemReport());
+     Log("COMSOAK_MEMORY; realMinute="+(now-Start).TotalMinutes.ToString("0.0")+"; heapMB="+heap+"; objects="+objects+"; businesses="+Registry.Data.Businesses.Count+"; stock="+Registry.Data.Stock.Count+"; talents="+Registry.Data.Talents.Count+"; sessions="+sessions+"; visits="+visits+"; customerRecords="+Biz.Customers.Count);
+     Log("COMSOAK_SAMPLE; realMinute="+(now-Start).TotalMinutes.ToString("0.0")+"; simMinutes="+(int)(simNow-SimStart)+"; simMinPerSec="+rate.ToString("0.00")+"; worldSims="+sims+"; onLot="+onLot+"; split="+split+"; staff="+staff+"; staffEver="+ever+"; customers="+cust+"; npcHousehold="+npc+"; touristHousehold="+tourist+"; roles="+roles+"; touristRoles="+touristRoles+"; leaderOnLot="+(Leader!=null&&Leader.LotCurrent==Lot)+"; open="+Biz.Open+"; revenue="+Biz.Revenue+"; time="+SimClock.CurrentTime());
+    }
+    private void Camera()
+    {
+     int k=CameraIndex++%3;Vector3 target=k==2&&Leader!=null&&!Leader.HasBeenDestroyed?Leader.Position:C;Vector3 off=k==0?new Vector3(9f,11f,9f):new Vector3(-12f,16f,6f);
+     CameraController.SetPositionAndTarget(target+off,target);
+    }
+    public void Report()
+    {
+     if(Biz==null){Log("COMSOAK_REPORT; built=false");return;}
+     int sims=SimCount();
+     Log("COMSOAK_REPORT; samples="+Samples+"; simMinutes="+(int)(Bootstrap.Now-SimStart)+"; simsStart="+SimsStart+"; simsMax="+SimsMax+"; simsEnd="+sims+"; staffMax="+StaffMax+"; staffEverMax="+EverMax+"; customersMax="+CustMax+"; npcHouseholdMax="+NpcMax+"; touristHouseholdMax="+TouristMax+"; touristRolesMax="+TouristRoleMax+"; hitches="+Hitches+"; worstGap="+WorstGap.ToString("0.00")+"; slowestSimMinPerSec="+(SlowRate==double.MaxValue?0:SlowRate).ToString("0.00")+"; heapStartMB="+HeapStart+"; heapMaxMB="+HeapMax);
+     R.Detail+="community_soak: simsStart="+SimsStart+" max="+SimsMax+" staffEver="+EverMax+" customersMax="+CustMax+" hitches="+Hitches+" worstGap="+WorstGap.ToString("0.0")+"; ";
+     if(Samples==0)Fail("no samples");
+    }
+   }
    // 0.38.37 playtest: extra properties and other households. The active household buys a community lot (venue,
    // paid) and a residential lot (native PurchasePrivateLot, paid) and registers a business on each. A second
    // household owns a community shop run only by its manager (owner at home, automatic 24 h schedule); the active
@@ -3553,6 +3677,16 @@ namespace Elanvr.OFBTestBench
     Add("ui_final",delegate{return t.Final();});
     Do("ui_report",delegate{t.Report();});
    }
+   // 0.40.3: only the two windows rebuilt with native art (perks from the tracker icon, the restaurant menu).
+   public void UiNativeScenario(ScenarioResult r)
+   {
+    Tour t=new Tour(this,r);t.NoStaff=true;
+    Add("ui_build",delegate{return t.Build();});
+    Add("ui_hud",delegate{return t.Hud();});
+    Add("ui_perks",delegate{return t.Perks();});
+    Add("ui_menu",delegate{return t.Menu();});
+    Do("ui_report",delegate{t.Report();});
+   }
    // A shop on the home lot (sign, counter with the OFB register, three employees). Each ported
    // window is opened from its real entry point and clicked with UIManager.ProcessEvent:
    // tracker (phone "info": every view, staff tabs, row selection, price wedge, puck cycle,
@@ -3579,7 +3713,7 @@ namespace Elanvr.OFBTestBench
     internal static string Cursor(){Vector2 c=UIManager.GetCursorPosition();return c.x.ToString("0")+","+c.y.ToString("0");}
     private readonly List<uint> RealIds=new List<uint>();private int RealIdx,RealBefore;private DateTime RealUntil;private bool RealWaiting,RealFirst,RealLogged;
     private int OwnedStart=-1,Step,Count0,Perk0,Points0,Price0,WageWant=-1;private bool Failed;private DateTime At,Deadline;private ulong WageId,UniId;
-    public Tour(Fixture f,ScenarioResult r){F=f;R=r;}
+    public bool NoStaff;public Tour(Fixture f,ScenarioResult r){F=f;R=r;}
     private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+="ui="+why+"; ";Log("UI_BENCH_FAIL; "+why);sKeepModal=DateTime.MinValue;return true;}
     private void Note(string s){Results.Add(s);Log("UI_BENCH_RESULT; "+s);}
     private void Issue(string s){Issues.Add(s);Log("UI_BENCH_ISSUE; "+s);}
@@ -3678,7 +3812,7 @@ namespace Elanvr.OFBTestBench
      if(Sign==null||Register==null)return Fail("objects sign="+(Sign!=null)+"; register="+(Register!=null));
      if(Leader.LotCurrent!=Home)Massage.Move(Leader,c-rt*1.5f);
      B=Market.Create(Leader,Home,BusinessKind.Retail,"Tienda del banco");if(B==null)return Fail("Market.Create refused the home lot");
-     Staff=new Staffing(F,B,Leader,Sign,Home,new StaffJob[]{StaffJob.Sales,StaffJob.Restock,StaffJob.Clean});if(!Staff.Hire(Home,c))return Fail(Staff.Why);
+     Staff=new Staffing(F,B,Leader,Sign,Home,new StaffJob[]{StaffJob.Sales,StaffJob.Restock,StaffJob.Clean});if(!NoStaff&&!Staff.Hire(Home,c))return Fail(Staff.Why);
      for(int i=0;i<Staff.Hired.Count;i++){StaffData e=B.Employee(Staff.Hired[i]);if(e!=null){e.Job=Staff.JobOf(i);e.Unassigned=false;}}
      try{Leader.Household.ModifyFamilyFunds(20000);}catch(ResetException){throw;}catch(Exception){}
      TalentData t=Registry.Talents(B.OwnerSimId);if(t.PerkPoints<2)t.PerkPoints=2;
@@ -3778,6 +3912,23 @@ namespace Elanvr.OFBTestBench
      }catch(ResetException){throw;}catch(Exception ex){Log("UI_BENCH_TOOLS_ERROR; "+ex.Message);UnhookTools();}
     }
     // ---------------------------------------------------------------- perks (tracker icon)
+    // 0.40.3: the native restaurant menu (Planificar carta), opened as the business menu does, from a task.
+    public bool Menu()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;const uint MB=0xD0FB3000;WindowBase w=Modal(MB,0x50);
+     switch(Step){
+      case 0:{Sim a=Leader;BusinessData b=B;sKeepModal=now.AddSeconds(120);Simulator.AddObject(new Sims3.UI.OneShotFunctionTask(new Sims3.UI.Function(delegate{try{RestaurantMenuDialog.Show(a,b);}catch(ResetException){throw;}catch(Exception ex){Log("UI_BENCH_MENU_FAIL; "+ex.Message);}})));Step=1;Deadline=now.AddSeconds(15);At=now.AddSeconds(2);return false;}
+      case 1:if(w==null){if(now>Deadline)return Skip("menu: dialog did not open");return false;}Note("menu_open(native_meter="+Vis(w,MB,0x53)+"; add="+On(w,MB,3)+"; remove="+On(w,MB,4)+"; accept="+On(w,MB,1)+"; text="+Dump(w,MB)+")");Step=2;At=now.AddSeconds(5);return false;
+     }
+     if(Step<5&&w==null)return Skip("menu: dialog closed early at step "+Step);
+     switch(Step){
+      case 2:if(!Click(w,MB,0x101))Issue("menu: second dish row not clickable");Step=3;At=now.AddSeconds(4);return false;
+      case 3:Note("menu_preview(name="+Cap(w,MB,0x51)+"; cook="+Cap(w,MB,0x52)+"; row1="+Sel(w,MB,0x101)+"; add="+On(w,MB,3)+")");if(!Sel(w,MB,0x101))Issue("menu: chosen dish not marked");if(!Click(w,MB,3))Issue("menu: add disabled");Step=4;At=now.AddSeconds(5);return false;
+      case 4:Note("menu_added(menu0="+Cap(w,MB,0x160)+"; remove="+On(w,MB,4)+"; accept="+On(w,MB,1)+")");if(!Click(w,MB,2))return Skip("menu: cancel missing");Step=5;Deadline=now.AddSeconds(10);At=now.AddSeconds(1);return false;
+      case 5:if(w!=null){if(now>Deadline)return Skip("menu: dialog did not close");return false;}Note("menu_cancelled(menu="+B.RestaurantMenuGuids.Count+")");return Done();
+     }
+     return false;
+    }
     public bool Perks()
     {
      if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;WindowBase w=Modal(HudBase,0x1A1);TalentData t=Registry.Talents(B.OwnerSimId);int track=(int)PerkTrack.Connections;
@@ -4488,7 +4639,7 @@ namespace Elanvr.OFBTestBench
      foreach(float v in new float[]{1.6f,-1.2f})foreach(float u in new float[]{-side,side}){GameObject t=Table(At(u,v));if(t!=null)Tables.Add(t);}
      // The waiter's native table cleanup needs a usable sink or dishwasher on the lot (0.12.8).
      GameObject sink=null;
-     foreach(string n in new string[]{"SinkPedestalModerate","SinkPedestalTraditional","DishwasherCheap","DishwasherExpensive"})foreach(Vector3 at in new Vector3[]{At(-side,-back),At(side,-back),At(-side,0f),At(side,0f),At(0f,-back+1.5f),At(-side,front-1f),At(side,front-1f)}){
+     foreach(string n in new string[]{"SinkPedestalModerate","SinkPedestalTraditional","DishwasherCheap","DishwasherExpensive"})foreach(Vector3 at in /* 23/12/2026: positions that never touch a stove routing slot come first */new Vector3[]{At(-side,0f),At(side,0f),At(-side,front-1f),At(side,front-1f),At(0f,-back+1.5f),At(-side,-back),At(side,-back)}){
       if(sink!=null)break;GameObject o=Make(new string[]{n});if(o==null)break;sink=Put(o,at,Fw,"sink:"+n);if(sink==null&&!o.HasBeenDestroyed){F.Owned.Remove(o);o.Destroy();}}
      if(sink==null)return Fail("objects sink=false");
      if(Podium==null||Stoves.Count==0||Tables.Count==0)return Fail("objects podium="+(Podium!=null)+"; stoves="+Stoves.Count+"; tables="+Tables.Count);
@@ -4753,6 +4904,8 @@ namespace Elanvr.OFBTestBench
     {
      Vector3 p=s.Position,f=s.ForwardVector;f.y=0;if(f.Length()<1e-3f)f=Fw;f.Normalize();Vector3 r=new Vector3(-f.z,0,f.x);
      float h=s.SimDescription.TeenOrAbove?0.95f:0.6f;Vector3 eye=p+f*2.6f+r*1.1f+new Vector3(0,h+0.7f,0),target=p+new Vector3(0,h,0);
+     // 0.40.4: idle scenes face a stove or table; look over the shoulder instead of through it.
+     if(key!=null&&key.StartsWith("idle_scene"))eye=p-f*1.9f+r*1.3f+new Vector3(0,h+1.1f,0);
      try{CameraController.SetPositionAndTarget(eye,target);}catch(Exception ex){Log("CAMERA_ERROR; "+ex.Message);}
      if(log)Log("CAMERA_SHOT; key="+key+"; subject="+s.FullName+"; "+Pose(s));
     }
@@ -4780,6 +4933,9 @@ namespace Elanvr.OFBTestBench
      if(Business!=null)foreach(StaffData e in Business.Employees){
       if(e.Quit)continue;SimDescription sd=SimDescription.Find(e.SimId);Sim s=sd==null?null:sd.CreatedSim;if(s==null||s.HasBeenDestroyed)continue;
       if(s.GetObjectInRightHand() is RestaurantTray)shots.Add(new Shot{Key="tray:"+e.SimId,Subject=s,Priority=85,Seconds=8,Follow=true});
+      // 0.40.4: frame the waiter's table chat and idle scenes.
+      if(RestaurantWaiterIdleScene.Playing==s)shots.Add(new Shot{Key="idle_scene:"+e.SimId,Subject=s,Priority=140,Seconds=9,Follow=true});
+      if(e.Job==StaffJob.Waiter)foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.OrderTaking&&p.Stage==RestaurantStage.WaitingOrder){shots.Add(new Shot{Key="order_talk:"+e.SimId,Subject=s,Priority=130,Seconds=10,Follow=true});break;}
       if(e.Job==StaffJob.Chef)foreach(RestaurantStove st in Stoves)if((s.Position-st.Position).Length()<2.2f){foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.ChefId==e.SimId&&(p.Stage==RestaurantStage.WaitingFood||p.Stage==RestaurantStage.ReadyToServe)){shots.Add(new Shot{Key="chef:"+e.SimId,Subject=s,Stove=st,Priority=75,Seconds=10});break;}break;}
       if(e.Job==StaffJob.Host)foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.HostId==e.SimId&&(!p.HostWelcomed||p.EscortStarted&&!p.EscortArrived)){shots.Add(new Shot{Key="host:"+e.SimId,Subject=s,Priority=78,Seconds=8,Follow=true});break;}
      }
