@@ -61,7 +61,7 @@ namespace Elanvr.OpenForBusiness
     // A customer's Be Seated already seats the whole native group (TS2 has a
     // single Be Seated); the group variant stays an owner-directed tool.
     if(Action==Command.BeSeatedGroup&&!Registry.Owns(a,b))return false;
-    if(Action==Command.BeSeated||Action==Command.BeSeatedGroup||Action==Command.BeSeatedBar){if(!b.Open||party!=null||!(t is RestaurantHostStand)&&(!(t is Sim)||Registry.Owns(a,b)||!CustomerStaff(b,(Sim)t)))return false;if(!MixedBusiness.CanStartService(Market.Visit(a,b))){tooltip=delegate{return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Termina y paga la compra o el servicio pendiente antes de pedir mesa.");};return false;}return true;}
+    if(Action==Command.BeSeated||Action==Command.BeSeatedGroup||Action==Command.BeSeatedBar){if(!b.Open||party!=null||!(t is RestaurantHostStand)&&(!(t is Sim)||Registry.Owns(a,b)||!CustomerStaff(b,(Sim)t)))return false;if(!MixedBusiness.CanStartService(Market.Visit(a,b))){string reason=MixedBusiness.BusyReason(Market.Visit(a,b),false)??global::Elanvr.OpenForBusiness.OFBLocalization.Text("Termina y paga la compra o el servicio pendiente antes de pedir mesa.");tooltip=delegate{return reason;};return false;}return true;}
     if(Action==Command.OrderMore)return party!=null&&party.VisitorFlow&&RestaurantCourses.CanOrder(party)&&(t is RestaurantHostStand||t is Sim&&RestaurantFlow.AssignedTo(b,((Sim)t).SimDescription.SimDescriptionId,StaffJob.Waiter));
 #if GAME
     if(Action==Command.UseCoupon)return party!=null&&party.VisitorFlow&&RestaurantCoupons.CanRedeem(a,party)&&CustomerSettlementTarget(b,t,party);

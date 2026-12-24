@@ -33,12 +33,12 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   public bool Fresh;public double MadeAt;public ulong SellerId;
   public bool Spoiled{get{return Bootstrap.Now-MadeAt>=LemonadeRules.SpoilMinutes;}}
   public override void OnStartup(){base.OnStartup();foreach(uint footprint in GetFootprintNameHashes())DisableFootprint(footprint);Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);}
-  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}
+  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}public override bool CanBeRepossessed(bool doInUseCheck){return false;}
  }
  public abstract class MassageLemonadeProp:GameObject
  {
   public override void OnStartup(){base.OnStartup();foreach(uint footprint in GetFootprintNameHashes())DisableFootprint(footprint);Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);}
-  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}
+  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}public override bool CanBeRepossessed(bool doInUseCheck){return false;}
  }
  [Persistable]public sealed class LemonadeSpoon:MassageLemonadeProp{}
  [Persistable]public sealed class MassageOilBottle:MassageLemonadeProp{}

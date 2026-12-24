@@ -92,7 +92,7 @@ namespace Elanvr.OpenForBusiness
     {
         internal StockData Stock=null;internal ClothingParcel Parcel;
         [DoesntRequireTuning]public sealed class Definition:InteractionDefinition<Sim,GameObject,ClothingSuggestedPurchase>
-        {protected override string GetInteractionName(Sim actor,GameObject target,InteractionObjectPair pair){return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Considerar ropa sugerida");}protected override bool Test(Sim actor,GameObject target,bool autonomous,ref GreyedOutTooltipCallback tip){return ClothingActions.CanShop(actor,target,Registry.StockFor(target));}}
+        {protected override string GetInteractionName(Sim actor,GameObject target,InteractionObjectPair pair){return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Considerar ropa sugerida");}protected override bool Test(Sim actor,GameObject target,bool autonomous,ref GreyedOutTooltipCallback tip){return ClothingActions.TestShop(actor,target,Registry.StockFor(target),autonomous,ref tip);}}
         protected override bool Run(){if(Parcel!=null&&!Parcel.HasBeenDestroyed){ClothingActions.Release(Parcel);Parcel.Destroy();Parcel=null;}return Stock!=null&&Stock.Available&&Actor.InteractionQueue.AddNext(new ClothingBrowse.Definition(Stock).CreateInstance(Stock.Display,Actor,GetPriority(),false,true));}
     }
 }

@@ -88,7 +88,7 @@ class MixedBusinessRuntimeTests
 namespace Sims3.Gameplay{public static class RandomUtil{public static int Roll;public static int GetInt(int a,int z){return Roll;}}}
 namespace Sims3.Gameplay.Utilities{}
 namespace Sims3.SimIFace{}
-namespace Sims3.Gameplay.Autonomy{public enum CommodityKind{Hunger}}
+namespace Sims3.Gameplay.Autonomy{public enum CommodityKind{Hunger}public delegate string GreyedOutTooltipCallback();}
 namespace Sims3.Gameplay.Interactions{public class InteractionInstance{public Sim InstanceActor;} }
 namespace Sims3.Gameplay.Abstracts{public class GameObject{public bool HasBeenDestroyed,InWorld,InUse;public GameObject Parent;public void UnParent(){}public void Destroy(){HasBeenDestroyed=true;}}}
 namespace Sims3.Gameplay.Core{public class Lot{public object Register;public RestaurantHostStand Podium;public List<GameObject> Objects=new List<GameObject>();public IEnumerable<T> GetObjects<T>()where T:GameObject{foreach(GameObject obj in Objects)if(obj is T)yield return (T)obj;}}}

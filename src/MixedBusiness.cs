@@ -38,6 +38,20 @@ namespace Elanvr.OpenForBusiness
         // an unpaid basket does not stop them browsing another pet display (0.36.23).
         public static bool CanBrowsePets(VisitData visit)
         {return visit==null||MixedBusinessRules.CanStartService(visit.DiningParty!=null,visit.Pending,visit.Phase==VisitPhase.WaitingForCheckout,visit.Completed,0);}
+        // 0.40.5: while a mixed-business visit runs one service the others stay visible but greyed,
+        // with the reason. Null when nothing of the visit blocks (closed shop, completed visit and
+        // other refusals keep their usual result). allowBasket: an unpaid basket does not block.
+        public static string BusyReason(VisitData visit,bool allowBasket)
+        {
+            if(visit==null)return null;
+            if(visit.DiningParty!=null)return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Termina tu visita al restaurante para poder hacer esto.");
+            if(visit.Pending&&visit.Activity==CustomerActivity.Styling)return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Termina tu servicio de estilismo para poder hacer esto.");
+            if(visit.Phase==VisitPhase.WaitingForCheckout||!allowBasket&&UnpaidItems(visit)>0)return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Paga primero tu compra en la caja para poder hacer esto.");
+            if(!allowBasket&&visit.Pending)return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Termina primero la compra o el servicio pendiente.");
+            return null;
+        }
+        public static bool Busy(Sim actor,BusinessData business,bool allowBasket,ref GreyedOutTooltipCallback tip)
+        {string reason=actor==null||business==null?null:BusyReason(Market.Visit(actor,business),allowBasket);if(reason==null)return false;tip=delegate{return reason;};return true;}
         public static bool CanShop(Sim sim,BusinessData business)
         {VisitData visit=Market.Visit(sim,business);return visit==null||visit.DiningParty==null&&!(visit.Activity==CustomerActivity.Styling&&visit.Pending)&&!visit.Completed&&visit.Phase!=VisitPhase.WaitingForCheckout;}
         public static string DiagnosticDescription(BusinessData business)

@@ -5,6 +5,7 @@ namespace Sims3.SimIFace{
  public struct Vector2{public float x,y;public Vector2(float a,float b){x=a;y=b;}}
  public struct Rect{public Vector2 TopLeft;public float Right,Bottom;public Rect(float x,float y,float r,float b){TopLeft=new Vector2(x,y);Right=r;Bottom=b;}public float Width{get{return Right-TopLeft.x;}}public float Height{get{return Bottom-TopLeft.y;}}}
  public enum ThumbnailSize{Large}public enum ThumbnailCamera{Body}
+ public static class ThumbnailManager{public static int Invalidated;public static void InvalidateThumbnail(ThumbnailKey key){Invalidated++;}}
  public struct ThumbnailKey{public ulong Id;public uint Flags;public int Preset;public ThumbnailCamera Camera;public ThumbnailKey(ResourceKey p,int preset,uint body,uint flags,ThumbnailSize size){Id=p.InstanceId;Flags=flags;Preset=preset;Camera=ThumbnailCamera.Body;}public ThumbnailKey(SimOutfit o,int index,ThumbnailSize size,ThumbnailCamera camera,uint flags){Id=o.Key.InstanceId;Flags=flags;Preset=index;Camera=camera;}}
 }
 namespace Sims3.UI{

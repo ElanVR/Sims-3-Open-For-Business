@@ -124,7 +124,7 @@ namespace Elanvr.OpenForBusiness
             public override string[] GetPath(bool female){return new string[0];}
             protected override string GetInteractionName(Sim a,GameObject o,InteractionObjectPair p){StockData s=Stock??Registry.StockFor(o);return s==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Examinar mercancía"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar");}
             protected override bool Test(Sim a,GameObject o,bool autonomous,ref GreyedOutTooltipCallback tooltip)
-            {StockData s=Stock??Registry.StockFor(o);BusinessData b=Registry.ForStock(s);return Bootstrap.Ready&&s!=null&&!s.Clothing&&!s.Pets&&!ClothingRetail.IsFixture(o)&&s.Available&&b!=null&&b.Open&&!Registry.Owns(a,b);}
+            {StockData s=Stock??Registry.StockFor(o);BusinessData b=Registry.ForStock(s);return Bootstrap.Ready&&s!=null&&!s.Clothing&&!s.Pets&&!ClothingRetail.IsFixture(o)&&s.Available&&b!=null&&b.Open&&!Registry.Owns(a,b)&&!(!autonomous&&a.IsSelectable&&MixedBusiness.Busy(a,b,true,ref tooltip));}
         }
         public static readonly InteractionDefinition Singleton=new Definition();
         protected override bool Run()

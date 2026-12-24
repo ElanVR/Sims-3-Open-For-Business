@@ -137,7 +137,7 @@ namespace Elanvr.OFBTestBench
   {
    private readonly DateTime Deadline=DateTime.UtcNow.AddMinutes(RealMinutes());
    // 12 min base; the restaurant service needs 50; each business scenario up to 18 more.
-   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
+   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_tiles")m+=10;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
    public override void Simulate()
    {
     if(sDone||!TestWorld){Simulator.DestroyObject(ObjectId);return;}
@@ -255,7 +255,7 @@ namespace Elanvr.OFBTestBench
     else if(name=="pickup_carry")F.PickupCarry(r);
     else if(name=="podium")F.Podium(r);else if(name=="seated")F.SeatedDiner(r);
     else if(name=="restaurant")F.Restaurant(r);
-    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
+    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_tiles")F.CasTilesScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
     else if(name=="awning_icons")F.AwningIconsScenario(r);else if(name=="signs")F.SignsScenario(r);else if(name=="produce")F.ProduceScenario(r);else if(name=="produce_look")F.ProduceLookScenario(r);
     else if(name=="community_soak")F.CommunitySoakScenario(r);
     else r.Detail="unknown scenario";
@@ -2131,6 +2131,8 @@ namespace Elanvr.OFBTestBench
     }
    }
    // ------------------------------------------------------------ 0.39.6 native CAS parity (no real mouse)
+   // 0.40.7: no holes in the CAS mosaics, and a Create a Style recolour on the selected tile and in the basket.
+   public void CasTilesScenario(ScenarioResult r){CasParity s=new CasParity(r);s.Tiles();Add("cas_tiles_tour",delegate{return s.Run();});Do("cas_tiles_report",delegate{s.Report();});}
    public void CasParityScenario(ScenarioResult r){CasParity s=new CasParity(r);Add("cas_parity_tour",delegate{return s.Run();});Do("cas_parity_report",delegate{s.Report();});}
    // 0.39.8 the same windows with the REAL mouse (tools/bench_mouse.py, user 19/12/2026: "usa el ratón"): fabric cells,
    // saved / favourite / delete, the downloaded-content filter, colour wheel and swatches, the makeup opacity slider.
@@ -2190,7 +2192,17 @@ namespace Elanvr.OFBTestBench
      "design:m1:7:design_accept","salon:m34:5:hats_off",
      "salon:m41:6:makeup","salon:m105:7:blush_tile","salon:m36@.3,.5:6:opacity_click","salon:m4:6:page2","salon:m3:6:page1","salon:m1:9:salon_accept",
      "buy:open:7:buy_open","buy:m20:6:tops","buy:m101:6:top_tile","buy:m25:9:buy_design_open","design:m2b@.078,.07:7:buy_fabric","design:m1:7:buy_design_accept","buy:m32:6:add_cart","buy:m2:6:buy_cancel"};
-    private readonly string[] Seq;private readonly bool Mouse;
+    private string[] Seq;private readonly bool Mouse;private bool TilesOnly;
+    private static readonly string[] TilesSeq={
+     "buy:open:7:buy_open","buy:20:6:buy_tops","buy:4:5:buy_tops2","buy:3:5:buy_tops1","buy:101:6:buy_tile","buy:25:8:buy_design","design:pick:5:buy_recolour","design:1:7:buy_design_accept","buy:32:5:buy_add","buy:41:7:buy_male","buy:40:7:buy_female","buy:102:6:buy_tile2","buy:22:7:buy_outfits","buy:21:7:buy_bottoms","buy:23:7:buy_shoes","buy:24:7:buy_accessories","buy:2:6:buy_cancel",
+     "style:open:7:style_open","style:20:6:style_tops","style:22:6:style_outfits","style:2:6:style_cancel",
+     "uniform:open:7:uniform_open","uniform:20:6:uniform_tops","uniform:103:7:uniform_tile","uniform:25:8:uniform_design","design:pick:5:uniform_recolour","design:1:7:uniform_design_accept","uniform:21:6:uniform_bottoms","uniform:2:6:uniform_cancel",
+     "salon:open:6:salon_open","salon:42:6:glasses","salon:101:7:glasses_tile","salon:37:8:salon_design","design:pick:5:salon_recolour","design:1:7:salon_design_accept","salon:40:6:hair","salon:34:6:hats_on","salon:100:6:hat_tile","salon:41:6:makeup","salon:43:6:costume","salon:2:6:salon_cancel"};
+    public void Tiles(){Seq=TilesSeq;TilesOnly=true;}
+    // A visible tile after an empty slot is a hole; a visible tile without an image drew nothing.
+    private void CheckTiles(WindowBase w,string kind,string step)
+    {uint b=BaseOf(kind);bool gap=false;string holes="",blank="";for(uint n=0;n<12;n++){if(!Tour.Vis(w,b,0x100+n)){gap=true;continue;}if(gap)holes+=" "+n;Window p=Tour.Get(w,b,0x120+n)as Window;ImageDrawable d=p==null?null:p.Drawable as ImageDrawable;if(d==null||d.Image==null)blank+=" "+n;}
+     Log("CAS_TILES; "+step+"; holes="+holes+"; blank="+blank);if(holes.Length>0)Issue(step+" holes at"+holes);if(blank.Length>0)Issue(step+" tiles without picture"+blank);}
     private static readonly string[] TourSeq={
      "salon:open:6:salon_open","salon:101:6:hair_tile","salon:34:6:hats_on","salon:100:6:hat_tile","salon:37:8:design_open","design:60:12:design_fabrics","design:60:4:design_colour1","design:23:4:design_wheel","design:22:4:design_swatches","design:1:6:design_accept","salon:34:6:hats_off","salon:102:6:hair_tile2",
      "salon:35:7:colour_open","colour:25:4:highlights","colour:23:4:wheel_tab","colour:26:4:roots","colour:22:4:swatch_tab","colour:1:6:colour_accept",
@@ -2249,8 +2261,8 @@ namespace Elanvr.OFBTestBench
     public bool Run()
     {
      DateTime now=DateTime.UtcNow;if(now<At)return false;
-     if(Leader==null){Leader=Sim.ActiveActor;if(Leader==null){Issue("no active Sim");return true;}sKeepModal=now.AddMinutes(20);if(!Mouse)try{Catalogs();}catch(ResetException){throw;}catch(Exception ex){Issue("catalog check failed: "+ex.Message);}}
-     if(Idx>0){string[] last=Seq[Idx-1].Split(':');if(last[3].StartsWith("calibrate"))Tour.Calibrate();WindowBase lw=Win(last[0]);Log("UI_BENCH_RESULT; cas_"+last[3]+"("+(lw==null?"<window closed>":State(lw,last[0]))+")");}
+     if(Leader==null){Leader=Sim.ActiveActor;if(Leader==null){Issue("no active Sim");return true;}sKeepModal=now.AddMinutes(20);if(!Mouse&&!TilesOnly)try{Catalogs();}catch(ResetException){throw;}catch(Exception ex){Issue("catalog check failed: "+ex.Message);}}
+     if(Idx>0){string[] last=Seq[Idx-1].Split(':');if(last[3].StartsWith("calibrate"))Tour.Calibrate();WindowBase lw=Win(last[0]);Log("UI_BENCH_RESULT; cas_"+last[3]+"("+(lw==null?"<window closed>":State(lw,last[0]))+")");if(TilesOnly&&lw!=null&&last[0]!="design"&&last[0]!="colour")CheckTiles(lw,last[0],last[3]);}
      if(Idx>=Seq.Length){sKeepModal=DateTime.MinValue;return true;}
      string[] a=Seq[Idx].Split(':');
      if(a[1]=="open"){if(!Waiting){Error=null;Open(a[0]);Waiting=true;At=now.AddSeconds(2);return false;}
@@ -2258,7 +2270,8 @@ namespace Elanvr.OFBTestBench
       Waiting=false;Idx++;At=now.AddSeconds(double.Parse(a[2],System.Globalization.CultureInfo.InvariantCulture));return false;}
      WindowBase w=Win(a[0]);if(w==null){Issue("step "+a[3]+": window "+a[0]+" not open"+(Error!=null?": "+Error:""));Idx++;At=now.AddSeconds(1);return false;}
      uint bs=BaseOf(a[0]);
-     if(a[1].StartsWith("m")){string[] at=a[1].Substring(1).Split('@');WindowBase c=Tour.Get(w,bs,Convert.ToUInt32(at[0],16));
+     if(a[1]=="pick"){ColorPicker cp=Tour.Get(w,bs,0x29)as ColorPicker;int before=SalonAppearanceDialog.DesignColorDialog.ColourChanges;if(cp!=null){FieldInfo ev=typeof(ColorPicker).GetField("ColorChanged",BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic);ColorPicker.ColorChangedHandler raise=ev==null?null:ev.GetValue(cp)as ColorPicker.ColorChangedHandler;if(raise!=null)raise(new Vector3(1f,0f,.9f));}if(SalonAppearanceDialog.DesignColorDialog.ColourChanges==before)Issue(a[3]+": the picker did not change the colour");}
+     else if(a[1].StartsWith("m")){string[] at=a[1].Substring(1).Split('@');WindowBase c=Tour.Get(w,bs,Convert.ToUInt32(at[0],16));
       if(c==null||!c.Visible)Issue("control 0x"+at[0]+" ("+a[3]+") not visible for the real mouse");else if(!c.Enabled&&!(c is Text))Issue("control 0x"+at[0]+" ("+a[3]+") disabled");
       else if(at.Length>1){string[] f=at[1].Split(',');Tour.MouseAskAt(c,a[3],float.Parse(f[0],System.Globalization.CultureInfo.InvariantCulture),float.Parse(f[1],System.Globalization.CultureInfo.InvariantCulture));}else Tour.MouseAsk(c,a[3]);}
      else if(a[1].StartsWith("op")){Slider o=Tour.Get(w,bs,0x36)as Slider;if(o==null||!o.Visible||!o.Enabled)Issue("opacity slider not usable");else o.Value=int.Parse(a[1].Substring(2));}
@@ -4573,7 +4586,7 @@ namespace Elanvr.OFBTestBench
     private readonly Dictionary<long,double> Received=new Dictionary<long,double>(),Expired=new Dictionary<long,double>();
     private readonly Dictionary<ulong,double> LeftAt=new Dictionary<ulong,double>();private readonly List<ulong> Lingered=new List<ulong>();private readonly List<ulong> Declined=new List<ulong>();private int Readmits;
     private DateTime Start,Deadline,StaffDeadline,NextStaffLog,ShotUntil,NextCamera,DoneAt=DateTime.MinValue,PlayerAt,PlayerDeadline;
-    private string Player="seat",PlayerWhy="";private RestaurantParty P;
+    private string Player="seat",PlayerWhy="";private RestaurantParty P;private bool CancelTested;
     private string ShotKey="";private Sim Follow;private readonly Dictionary<string,DateTime> Shown=new Dictionary<string,DateTime>();
     public Service(Fixture f,ScenarioResult r){F=f;R=r;}
     public Service(Fixture f,ScenarioResult r,bool hired){F=f;R=r;Hired=hired;}
@@ -4796,8 +4809,21 @@ namespace Elanvr.OFBTestBench
      }
      if(P==null)P=RestaurantFlow.Find(Leader);
      if(Player=="seat_wait"){
-      if(P!=null){string who="";foreach(RestaurantDiner d in P.Diners)who+=Name(d.SimId)+",";Log("SERVICE_PLAYER_PARTY; party="+P.Id+"; diners="+who+"; visitorFlow="+P.VisitorFlow);Player="order_wait";PlayerDeadline=now.AddMinutes(8);return;}
+      if(P!=null){string who="";foreach(RestaurantDiner d in P.Diners)who+=Name(d.SimId)+",";Log("SERVICE_PLAYER_PARTY; party="+P.Id+"; diners="+who+"; visitorFlow="+P.VisitorFlow);Player=CancelTested?"order_wait":"host_wait";PlayerDeadline=now.AddMinutes(CancelTested?8:3);return;}
       if(now>PlayerDeadline)PlayerFail("Pedir mesa created no party");return;
+     }
+     // 0.40.5: the queue entry "Esperando a ser atendido" appears at the podium; the player's X
+     // (InteractionQueue.CancelInteraction(id) = UserCanceled) must release the party completely.
+     if(Player=="host_wait"){
+      InteractionInstance wait=null;if(P!=null)foreach(InteractionInstance i in Leader.InteractionQueue.InteractionList){RestaurantNativeAction.Definition d=i.InteractionDefinition as RestaurantNativeAction.Definition;if(d!=null&&d.Task==RestaurantTask.WaitHost){wait=i;break;}}
+      if(wait!=null){Log("SERVICE_PLAYER_WAIT_HOST; name="+wait.GetInteractionName()+"; head="+(Leader.CurrentInteraction==wait)+"; stage="+P.Stage);CancelTested=true;Leader.InteractionQueue.CancelInteraction(wait.Id);Player="cancel_wait";PlayerDeadline=now.AddSeconds(30);PlayerAt=now.AddSeconds(1);return;}
+      if(P==null||P.Stage!=RestaurantStage.WaitingHost||now>PlayerDeadline){CancelTested=true;Log("SERVICE_PLAYER_WARN; no wait entry before reception; stage="+(P==null?"none":P.Stage.ToString()));Player="order_wait";PlayerDeadline=now.AddMinutes(8);return;}
+      return;
+     }
+     if(Player=="cancel_wait"){
+      if(RestaurantFlow.Find(Leader)==null){Log("SERVICE_PLAYER_WAIT_CANCELLED; released="+(P==null||P.ReservationReleased)+"; visit="+(Market.Visit(Leader)!=null));P=null;Player="seat";PlayerAt=now.AddSeconds(6);return;}
+      if(now>PlayerDeadline){PlayerFail("cancelling the host wait did not release the party");return;}
+      return;
      }
      if(P==null){PlayerFail("party lost");return;}
      if(Player=="order_wait"){

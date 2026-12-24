@@ -30,7 +30,7 @@ namespace Elanvr.OpenForBusiness
    foreach(uint filter in categories)foreach(CASPart part in OutfitUtils.GetCachedParts(recipient.AgeGenderSpecies,body,filter,uint.MaxValue)){if(seen.ContainsKey(part.Key))continue;seen.Add(part.Key,true);if(salon&&!ClothingCollection.CasVisible(part,recipient,true,worn))continue;
     bool hat=body==BodyTypes.Hair&&ClothingCollection.IsHat(part);if(hats.HasValue&&hat!=hats.Value)continue;List<ClothingGarment> target=hat&&!hats.HasValue?hatRows:result;
     if(tinted&&!hat){target.Add(new ClothingGarment{Part=part.Key,Body=(int)body,AgeGenderSpecies=(uint)part.AgeGenderSpecies,Category=(int)category,PresetIndex=ClothingCollection.DefaultDesign});continue;}
-    uint count=Math.Max(1,CASUtils.PartDataNumPresets(part.Key));for(uint n=0;n<count;n++)target.Add(new ClothingGarment{Part=part.Key,Body=(int)body,AgeGenderSpecies=(uint)part.AgeGenderSpecies,Category=(int)category,PresetIndex=n});}
+    uint count=Math.Max(1,ClothingCollection.DesignCount(part.Key));for(uint n=0;n<count;n++)target.Add(new ClothingGarment{Part=part.Key,Body=(int)body,AgeGenderSpecies=(uint)part.AgeGenderSpecies,Category=(int)category,PresetIndex=n});}
    result.AddRange(hatRows);return result;}
   public static List<ClothingGarment> Copy(IList<ClothingGarment> parts){List<ClothingGarment> result=new List<ClothingGarment>();if(parts!=null)foreach(ClothingGarment g in parts)result.Add(g.Copy());return result;}
   private static bool Fits(CASAgeGenderFlags available,CASAgeGenderFlags required)

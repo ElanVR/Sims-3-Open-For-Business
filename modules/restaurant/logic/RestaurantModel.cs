@@ -11,7 +11,7 @@ namespace Elanvr.OpenForBusiness
  // Runtime phases belong to the dining controller, separately from the
  // retained retail VisitPhase and the original TS2 Dining State constants.
  public enum RestaurantStage{WaitingHost,Seating,WaitingOrder,WaitingFood,ReadyToServe,Eating,WaitingBill,Paid,Leaving,Reception,ClearingCourse}
- public enum RestaurantTask{Seat,TakeOrder,Cook,Serve,Eat,Bill,Clean,Host,Pass,ArrivePodium,BrowseMenu,FollowHost,ReturnToPodium,PrepareBatch,ServeBatch,ReturnTray,DrinkWater,TipServer,LeaveWithoutPaying,CatchDiner,DropTray,Greet}
+ public enum RestaurantTask{Seat,TakeOrder,Cook,Serve,Eat,Bill,Clean,Host,Pass,ArrivePodium,BrowseMenu,FollowHost,ReturnToPodium,PrepareBatch,ServeBatch,ReturnTray,DrinkWater,TipServer,LeaveWithoutPaying,CatchDiner,DropTray,Greet,WaitHost}
  [Persistable]
  public sealed class RestaurantDiner
  {

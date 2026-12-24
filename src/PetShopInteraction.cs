@@ -25,7 +25,7 @@ namespace Elanvr.OpenForBusiness
     if(auto||!Bootstrap.Ready||ModRemoval.InProgress||a==null||t==null||t.HasBeenDestroyed||!t.InWorld||BusinessTravel.LotOf(a)!=t.LotCurrent||a.SimDescription==null||!a.SimDescription.ChildOrAbove||!a.SimDescription.IsHuman)return false;
     if(!PetShop.Installed){tip=delegate{return OFBLocalization.Text("Necesitas Los Sims 3 ¡Vaya fauna! para usar este objeto.");};return false;}
     BusinessData b=Registry.At(t.LotCurrent);
-    if(Action==Command.Buy||Action==Command.Browse){if(b==null||!b.Open||Registry.StockFor(t)==null||t.NotForSale||!t.Ready||!a.IsSelectable||Registry.Owns(a,b)||t.ReservedBy!=0||!MixedBusiness.CanStartService(Market.Visit(a,b)))return false;
+    if(Action==Command.Buy||Action==Command.Browse){if(b==null||!b.Open||Registry.StockFor(t)==null||t.NotForSale||!t.Ready||!a.IsSelectable||Registry.Owns(a,b)||t.ReservedBy!=0)return false;if(!MixedBusiness.CanStartService(Market.Visit(a,b))){MixedBusiness.Busy(a,b,false,ref tip);return false;}
      if(!PetOwnership.CanAccept(a.Household,t.Species,0)){tip=delegate{return OFBLocalization.Text("Lo siento, pero en casa no nos queda sitio para otra mascota.");};return false;}return true;}
     bool allowed=b!=null&&(Registry.Owns(a,b)||b.Employee(a.SimDescription.SimDescriptionId)!=null);
     return allowed&&t.ReservedBy==0&&(Action==Command.Restock?!t.Stocked:Registry.Owns(a,b)&&t.Stocked&&!t.NotForSale&&Registry.StockFor(t)!=null);

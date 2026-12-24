@@ -67,7 +67,7 @@ namespace Elanvr.OpenForBusiness
   // hairstyles one tile each, GarmentGrid); the tile of the uniform's garment is selected and its page opened.
   private readonly Dictionary<int,List<int[]>> mPages=new Dictionary<int,List<int[]>>();
   private BodyTypes CatalogBody{get{return mCategory==0?BodyTypes.Hair:Bodies[mBody];}}
-  private List<int[]> Pages{get{int key=mCategory*4+mBody;List<int[]> pages;if(!mPages.TryGetValue(key,out pages)){pages=GarmentGrid.Pages(Rows,4,PerPage/4,!EmployeeUniforms.HairColoured(CatalogBody));mPages.Add(key,pages);}return pages;}}
+  private List<int[]> Pages{get{int key=mCategory*4+mBody;List<int[]> pages;if(!mPages.TryGetValue(key,out pages)){pages=GarmentGrid.Pages(Rows,4,PerPage/4);mPages.Add(key,pages);}return pages;}}
   private int PageCount{get{return mSaved?Math.Max(1,(Saved.Count+PerPage-1)/PerPage):Pages.Count;}}
   private int Slot(int tile){List<int[]> pages=Pages;return mPage<pages.Count&&tile<pages[mPage].Length?pages[mPage][tile]:-1;}
   private int WornIndex(){if(mSaved)return mHighlight;ClothingGarment worn=null;foreach(ClothingGarment g in mLook)if(g.Body==(int)CatalogBody)worn=g;try{return GarmentGrid.Worn(Rows,worn);}catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Uniform worn tile",ex);return -1;}}
@@ -82,8 +82,8 @@ namespace Elanvr.OpenForBusiness
   {
    int slot=DesignSlot();if(slot<0)return;ClothingGarment current=mLook[slot],design=current.Copy();string start=current.NativePreset??current.Preset;List<ClothingGarment> look=mLook;
    Rect area=mModalDialogWindow.Area;
-   GarmentDesign.Open(start,area.TopLeft.x+area.Width*.66f,area.TopLeft.y+area.Height*.5f,delegate(string live){if(mModalDialogWindow==null||mModalDialogWindow.Disposed||mAccepted||!object.ReferenceEquals(look,mLook))return;design.NativePreset=live;design.Preset=ClothingCollection.CanonicalPreset(live);mLook[slot]=design;QueueRebuild();},
-    delegate(string picked){if(mModalDialogWindow==null||mModalDialogWindow.Disposed||mAccepted||!object.ReferenceEquals(look,mLook))return;if(picked!=null){design.NativePreset=picked;design.Preset=ClothingCollection.CanonicalPreset(picked);mLook[slot]=design;mChosen=null;}else mLook[slot]=current;QueueRebuild();});
+   mDesignShown=current.Copy();GarmentDesign.Open(start,area.TopLeft.x+area.Width*.66f,area.TopLeft.y+area.Height*.5f,delegate(string live){if(mModalDialogWindow==null||mModalDialogWindow.Disposed||mAccepted||!object.ReferenceEquals(look,mLook))return;design.NativePreset=live;design.Preset=ClothingCollection.CanonicalPreset(live);mLook[slot]=design;QueueRebuild();},
+    delegate(string picked){mDesignShown=null;if(mModalDialogWindow==null||mModalDialogWindow.Disposed||mAccepted||!object.ReferenceEquals(look,mLook))return;if(picked!=null){design.NativePreset=picked;design.Preset=ClothingCollection.CanonicalPreset(picked);mLook[slot]=design;mChosen=null;}else mLook[slot]=current;QueueRebuild();});
   }
   private void Rebuild(){if(mPreview!=null){if(mViewer!=null)mViewer.Retire(mPreview);else mPreview.Uncache();mPreview=null;}mPreview=EmployeeUniforms.Compose(mTarget.SimDescription,mEmployee,mLook);}
   private void Select(int index)
@@ -96,9 +96,8 @@ namespace Elanvr.OpenForBusiness
   private void Add(){if(mPreview==null)return;mChosen=SaveLook();mSaved=true;mPage=Saved.IndexOf(mChosen)/PerPage;mHighlight=Saved.IndexOf(mChosen);Draw();}
   private void Delete(){if(mChosen==null||EmployeeUniforms.InUse(mBusiness,mChosen.Id))return;mLibrary.Remove(mChosen);mChosen=null;mHighlight=-1;Draw();}
   private void ClearImages(){for(int n=0;n<mWindows.Count;n++){ImageDrawable draw=mWindows[n].Drawable as ImageDrawable;if(draw!=null)draw.Image=null;}mWindows.Clear();foreach(UIImage image in mImages)image.Dispose();mImages.Clear();}
-  // 0.38.10: a CAS ThumbnailKey takes the preset ID (CASUtils.PartDataGetPresetId), not the preset index
-  // (catalog rows keep the index); with the index the tile showed another colour than the one applied.
-  private static int ThumbPreset(ClothingGarment g){try{if(g.PresetIndex<CASUtils.PartDataNumPresets(g.Part)){uint id=CASUtils.PartDataGetPresetId(g.Part,g.PresetIndex);return id==uint.MaxValue?-1:(int)id;}}catch(Exception ex){Bootstrap.Error("Garment thumbnail preset",ex);}return -1;}
+  // The worn tile shows the uniform's own design (Create a Style), the rest the part's presets.
+  private readonly GarmentThumbnails mThumbs=new GarmentThumbnails();private ClothingGarment mDesignShown;
   private void Picture(uint id,ThumbnailKey key){Window w=Child(id)as Window;ImageDrawable draw=w==null?null:w.Drawable as ImageDrawable;if(draw==null)return;UIImage image=UIUtils.GetUIImageFromThumbnailKey(key);if(image==null)return;draw.Image=image;mImages.Add(image);mWindows.Add(w);w.IgnoreMouse=true;w.Invalidate();}
   private void Draw(){if(mDrawing)return;mDrawing=true;try{DrawBody();}finally{mDrawing=false;}}
   private void DrawBody()
@@ -108,13 +107,13 @@ namespace Elanvr.OpenForBusiness
    for(uint n=0;n<7;n++){Button(0x40+n).Visible=!mSaved;Mark(0x40+n,mCategory==n);}if(Child(0x25)!=null)Child(0x25).Visible=!mSaved&&DesignTarget()!=null;if(!mSaved)Child(0x40+(uint)mCategory).MoveToFront();for(uint n=0;n<4;n++){Button(0x20+n).Visible=!mSaved&&mCategory!=0;Mark(0x20+n,mBody==n);}
    for(uint n=0;n<PerPage;n++){int index=mSaved?mPage*PerPage+(int)n:Slot((int)n);bool present=index>=0&&index<count;Button(0x100+n).Visible=present;Child(0x120+n).Visible=present;if(!present)continue;Button(0x100+n).Selected=index==mHighlight;
     if(mSaved){BusinessUniformData u=Saved[index];SimOutfit thumbnail;if(!mLibraryPreviews.TryGetValue(u.Id,out thumbnail)){thumbnail=EmployeeUniforms.Compose(mTarget.SimDescription,mEmployee,u.Parts);if(thumbnail!=null)mLibraryPreviews.Add(u.Id,thumbnail);}if(thumbnail!=null)Picture(0x120+n,new ThumbnailKey(thumbnail,-4,ThumbnailSize.Large,ThumbnailCamera.Body,(uint)mTarget.SimDescription.AgeGenderSpecies));Tip(0x100+n,u.Name);}
-    else{ClothingGarment g=Rows[index];Button(0x100+n).Selected=index==worn;Picture(0x120+n,new ThumbnailKey(g.Part,ThumbPreset(g),(uint)g.Body,(uint)mTarget.SimDescription.AgeGenderSpecies,ThumbnailSize.Large));}
+    else{ClothingGarment g=Rows[index];Button(0x100+n).Selected=index==worn;ClothingGarment own=index==worn?mDesignShown??DesignTarget():null;if(own!=null&&own.Part!=g.Part)own=null;Picture(0x120+n,mThumbs.Key(own??g,mTarget.SimDescription.AgeGenderSpecies,own!=null));}
    }
    Button(3).Enabled=mPage>0;Button(4).Enabled=mPage+1<pages;Button(1).Enabled=mPreview!=null&&(!mSaved||mChosen!=null);Child(6).Caption=(mPage+1)+" / "+pages;Child(7).Caption=mChosen==null?mTarget.FullName:mChosen.Name;Child(6).IgnoreMouse=true;Child(7).IgnoreMouse=true;
    if(mViewer!=null)mViewer.Show(mTarget.SimDescription,mPreview);
   }
   protected override bool OnEnd(uint id){if(id==Base+1){if(mPreview==null||mSaved&&mChosen==null)return false;if(!mSaved)mChosen=SaveLook();mAccepted=true;}else mAccepted=false;return base.OnEnd(id);}
-  public override void Dispose(){try{if(mViewer!=null)mViewer.Dispose();ClearImages();foreach(SimOutfit outfit in mLibraryPreviews.Values)outfit.Uncache();mLibraryPreviews.Clear();if(mPreview!=null){mPreview.Uncache();mPreview=null;}}finally{base.Dispose();}}
+  public override void Dispose(){try{if(mViewer!=null)mViewer.Dispose();ClearImages();mThumbs.Dispose();foreach(SimOutfit outfit in mLibraryPreviews.Values)outfit.Uncache();mLibraryPreviews.Clear();if(mPreview!=null){mPreview.Uncache();mPreview=null;}}finally{base.Dispose();}}
   public static BusinessUniformData Show(Sim actor,Sim target,BusinessData b,StaffData employee)
   {if(!ModalDialog.EnableModalDialogs||!target.SimDescription.IsHuman||target.SimDescription.IsEP11Bot||target.SimDescription.IsUsingMaternityOutfits)return null;int generation=Bootstrap.Generation;
    using(BusinessUniformDialog dialog=new BusinessUniformDialog(target,b,employee)){dialog.StartModal();BusinessData current;StaffData staff;if(!dialog.mAccepted||!Bootstrap.Ready||generation!=Bootstrap.Generation||!EmployeeManagement.Context(actor,target,out current,out staff)||current!=b||staff!=employee)return null;BusinessSession session=Market.Session(b,false);if(session!=null&&(session.CheckoutReserved(employee.SimId)||RestaurantFlow.ReservedWorker(employee.SimId)))return null;b.Uniforms=dialog.mLibrary;b.UniformSerial=dialog.mSerial;return dialog.mChosen;}

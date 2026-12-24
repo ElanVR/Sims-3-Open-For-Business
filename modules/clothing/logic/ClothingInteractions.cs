@@ -20,7 +20,7 @@ namespace Elanvr.OpenForBusiness
 
    protected override string GetInteractionName(Sim actor,GameObject target,InteractionObjectPair pair){StockData stock=Stock??Registry.StockFor(target);return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Mirar ropa{0}",(stock==null?"":" · §"+stock.Price));}
 
-   protected override bool Test(Sim actor,GameObject target,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(actor,target,auto))return ClothingActions.CanShop(actor,target,Stock??Registry.StockFor(target));}
+   protected override bool Test(Sim actor,GameObject target,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(actor,target,auto))return ClothingActions.TestShop(actor,target,Stock??Registry.StockFor(target),auto,ref tip);}
 
   }
 
@@ -120,7 +120,7 @@ namespace Elanvr.OpenForBusiness
 
    protected override string GetInteractionName(Sim actor,GameObject target,InteractionObjectPair pair){StockData stock=Registry.StockFor(target);return (Category.HasValue?ClothingCategoryMenu.Label(Category.Value):ForOther?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar ropa para..."):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar ropa"))+(stock==null?"":" · §"+stock.Price);}
 
-   protected override bool Test(Sim actor,GameObject target,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(actor,target,auto))return !auto&&actor.IsSelectable&&ClothingActions.CanShop(actor,target,Registry.StockFor(target));}
+   protected override bool Test(Sim actor,GameObject target,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(actor,target,auto))return !auto&&actor.IsSelectable&&ClothingActions.TestShop(actor,target,Registry.StockFor(target),auto,ref tip);}
 
    protected override void AddInteractions(InteractionObjectPair pair,Sim actor,GameObject target,List<InteractionObjectPair> results){if(Category.HasValue){results.Add(pair);return;}foreach(ClothingCategory category in ClothingCategoryMenu.Categories(null)){if(ClothingCategoryMenu.Allowed(actor.SimDescription,category))results.Add(new InteractionObjectPair(new Definition(false,category),target));results.Add(new InteractionObjectPair(new Definition(true,category),target));}}
 
@@ -175,6 +175,10 @@ namespace Elanvr.OpenForBusiness
   public static bool RouteRack(Sim actor,ClothingRack rack)
 
   {return ClothingRackUse.Route(actor,rack);}
+
+  // 0.40.5: shown greyed (with the reason) when another service of the mixed visit blocks.
+  public static bool TestShop(Sim actor,GameObject target,StockData stock,bool auto,ref GreyedOutTooltipCallback tip)
+  {if(CanShop(actor,target,stock))return true;BusinessData business=Registry.ForStock(stock);if(!auto&&actor!=null&&stock!=null&&stock.Clothing&&stock.Available&&business!=null&&business.Open&&!Registry.Owns(actor,business))MixedBusiness.Busy(actor,business,true,ref tip);return false;}
 
   public static bool CanShop(Sim actor,GameObject target,StockData stock)
 

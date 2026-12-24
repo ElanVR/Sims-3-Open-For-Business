@@ -179,7 +179,7 @@ namespace Elanvr.OpenForBusiness
    public Definition(){}
    public Definition(RestaurantParty party,RestaurantDiner diner,RestaurantTask task){Party=party;Diner=diner;Task=task;}
    protected override string GetInteractionName(Sim actor,GameObject target,InteractionObjectPair pair)
-   {switch(Task){case RestaurantTask.ArrivePodium:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Presentarse en la recepción");case RestaurantTask.BrowseMenu:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Revisar la carta del restaurante");case RestaurantTask.FollowHost:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Seguir al recepcionista");case RestaurantTask.ReturnToPodium:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Volver al podio");case RestaurantTask.Host:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Acompañar a la mesa");case RestaurantTask.Seat:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Sentarse en la mesa reservada");case RestaurantTask.TakeOrder:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Tomar pedidos");case RestaurantTask.Cook:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Preparar pedido del restaurante");case RestaurantTask.Pass:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Dejar pedido para el camarero");case RestaurantTask.Serve:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Servir pedido en la mesa");case RestaurantTask.Eat:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comer pedido del restaurante");case RestaurantTask.Bill:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Pagar cuenta del restaurante");default:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Limpiar la mesa");}}
+   {switch(Task){case RestaurantTask.ArrivePodium:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Presentarse en la recepción");case RestaurantTask.WaitHost:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Esperando a ser atendido");case RestaurantTask.BrowseMenu:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Revisar la carta del restaurante");case RestaurantTask.FollowHost:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Seguir al recepcionista");case RestaurantTask.ReturnToPodium:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Volver al podio");case RestaurantTask.Host:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Acompañar a la mesa");case RestaurantTask.Seat:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Sentarse en la mesa reservada");case RestaurantTask.TakeOrder:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Tomar pedidos");case RestaurantTask.Cook:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Preparar pedido del restaurante");case RestaurantTask.Pass:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Dejar pedido para el camarero");case RestaurantTask.Serve:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Servir pedido en la mesa");case RestaurantTask.Eat:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comer pedido del restaurante");case RestaurantTask.Bill:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Pagar cuenta del restaurante");default:return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Limpiar la mesa");}}
    protected override bool Test(Sim actor,GameObject target,bool autonomous,ref GreyedOutTooltipCallback tooltip)
    {return actor!=null&&target!=null&&!target.HasBeenDestroyed&&RestaurantFlow.IsLive(Party);}
   }
@@ -201,6 +201,7 @@ namespace Elanvr.OpenForBusiness
     RestaurantNative.FoldUmbrella(Actor);
     switch(Data.Task){
      case RestaurantTask.ArrivePodium:success=RestaurantReception.Arrive(Actor,Data.Party,Data.Diner);break;
+     case RestaurantTask.WaitHost:success=WaitHost();break;
      case RestaurantTask.BrowseMenu:success=RestaurantReception.Browse(Actor,Data.Party,Data.Diner,delegate{return Current;});break;
      case RestaurantTask.FollowHost:success=RestaurantReception.Follow(Actor,Data.Party,Data.Diner,delegate{return Current;});break;
      case RestaurantTask.ReturnToPodium:success=Actor.RouteToSlotAndCheckInUse(Target,Slot.RoutingSlot_0);break;
@@ -223,9 +224,11 @@ namespace Elanvr.OpenForBusiness
     success=success&&Current;return success;
    }catch(ResetException){throw;}
    catch(Exception ex){Bootstrap.Error("Restaurant.Native."+(Data==null?"missing":Data.Task.ToString()),ex);return false;}
-   finally{if(Data!=null){RestaurantFlow.SetRunning(Data.Party,this,false);if(Data.Diner!=null&&Data.Party.VisitorFlow&&Actor==Data.Diner.Sim&&Actor.HasExitReason(ExitReason.UserCanceled))RestaurantFlow.CancelVisitorDining(Data.Party,Actor);}Notify(success);}
+   finally{if(Data!=null){RestaurantFlow.SetRunning(Data.Party,this,false);bool reception=Data.Task==RestaurantTask.ArrivePodium||Data.Task==RestaurantTask.WaitHost;if(reception&&Data.Diner!=null&&Actor==Data.Diner.Sim&&Actor.HasExitReason(ExitReason.UserCanceled))RestaurantFlow.CancelReception(Data.Party,Actor);else if(Data.Diner!=null&&Data.Party.VisitorFlow&&Actor==Data.Diner.Sim&&Actor.HasExitReason(ExitReason.UserCanceled))RestaurantFlow.CancelVisitorDining(Data.Party,Actor);}Notify(success);}
   }
-  public override void Cleanup(){try{Notify(false);}finally{base.Cleanup();}}
+  // 0.40.5: an entry cancelled by the player while still queued never runs (no Run finally):
+  // the queue marks it Cancelled/UserCanceled and only calls Cleanup.
+  public override void Cleanup(){try{if(Data!=null&&Cancelled&&(CancelledReason&ExitReason.UserCanceled)!=0&&(Data.Task==RestaurantTask.WaitHost||Data.Task==RestaurantTask.ArrivePodium)&&Data.Diner!=null&&Actor==Data.Diner.Sim)RestaurantFlow.CancelReception(Data.Party,Actor);Notify(false);}finally{base.Cleanup();}}
   private bool RunNative(InteractionInstance native)
   {
    if(native==null)return false;RestaurantFlow.SetNativeChild(Data.Party,this,native);
@@ -237,6 +240,20 @@ namespace Elanvr.OpenForBusiness
    if(RestaurantNative.IsSeated(Data.Diner))return true;
    InteractionInstance native=Sit.Singleton.CreateInstance(Target,Actor,GetPriority(),false,true);
    return RunNative(native)&&RestaurantNative.IsSeated(Data.Diner);
+  }
+  // 0.40.5: the active Sim stands in the podium queue with a visible queue entry. It ends by
+  // itself when the host takes the party (Reception); cancelling it (Run's finally) leaves the
+  // queue and releases the whole party through RestaurantFlow.CancelReception.
+  private bool WaitHost()
+  {
+   RestaurantParty p=Data.Party;if(p.Stage!=RestaurantStage.WaitingHost)return Current;
+   StandardEntry(false);
+   try{
+    if(Target!=null&&!Target.HasBeenDestroyed)Actor.RouteTurnToFace(Target.Position);
+    Actor.LoopIdle();
+    while(Current&&p.Stage==RestaurantStage.WaitingHost)if(Actor.WaitForExitReason(1f,ExitReason.Default))break;
+    return Current;
+   }finally{StandardExit(false,false);}
   }
   public bool TakesOrderFor(RestaurantParty party){return Data!=null&&Data.Party==party&&Data.Task==RestaurantTask.TakeOrder;}
   private bool TakeOrder()
@@ -420,10 +437,45 @@ namespace Elanvr.OpenForBusiness
   {
    RestaurantDiner diner=Data.Diner;ServingContainerSingle plate=Target as ServingContainerSingle;
    if(diner==null||plate==null||diner.Plate!=plate||!diner.Eaten&&!(Data.Party.VisitorFlow&&(Data.Party.Stage==RestaurantStage.ClearingCourse||Data.Party.Stage==RestaurantStage.Paid||Data.Party.Stage==RestaurantStage.Leaving))||!RestaurantFlow.AssignedTo(Data.Party.Business,Actor.SimDescription.SimDescriptionId,StaffJob.Waiter))return false;
+   // 0.40.5: TS2 servers clear a plate while the diner is still seated. TS3's dish clean-up routes
+   // to the plate through the chair (SurfaceSlotWithChairRouting -> RouteToForSitting), which the
+   // seated diner blocks (route failure balloon), and then chains every other empty dish of the
+   // room, seated tables included. With anyone seated at this table the waiter stands beside
+   // the plate, lifts it without the chair route and takes it straight to the native washer.
+   if(plate.Parent==diner.Table&&SeatedAt(diner.Table)){
+    GameObject washer=Washer();
+    if(washer!=null){
+     StandardEntry(false);bool done=false;
+     try{
+      if(Actor.IsHoldingAnything()||!Actor.RouteToPointRadialRange(plate.Position,.45f,1f)||!Current||plate.Parent!=diner.Table)return false;
+      Actor.RouteTurnToFace(plate.Position);
+      if(!CarrySystem.PickUpWithoutRouting(Actor,plate)||Actor.GetObjectInRightHand()!=plate)return false;
+      InteractionInstance wash=washer is Dishwasher?Actor.InteractionQueue.PushAsContinuation(Dishwasher.UseDishwasher.Singleton,washer,true):Actor.InteractionQueue.PushAsContinuation(Sims3.Gameplay.Objects.Plumbing.Sink.WashDishes.Singleton,washer,true);
+      RestaurantDiagnostics.NativeStep(Data.Party,diner,Actor,"CLEAR_SEATED_PLATE washer="+washer.GetType().Name+"; queued="+(wash!=null&&Actor.InteractionQueue.HasInteraction(wash)));
+      done=Current;return done;
+     }finally{StandardExit(false,false);}
+    }
+   }
    foreach(InteractionObjectPair pair in plate.Interactions)if(pair.InteractionDefinition.GetType().FullName.IndexOf("CleanUp",StringComparison.Ordinal)>=0){
     InteractionInstance native=pair.InteractionDefinition.CreateInstance(plate,Actor,GetPriority(),false,true);
     return RunNative(native)&&(plate.HasBeenDestroyed||plate.Parent!=diner.Table);
    }return false;
+  }
+  private static bool SeatedAt(GameObject table)
+  {
+   IEatingSurface surface=table as IEatingSurface;if(surface==null||surface.FoodSlotPairs==null)return false;
+   foreach(SlotPair pair in surface.FoodSlotPairs){if(pair==null)continue;ISittable chair=SittingHelpers.CastToSittable(table.GetContainedObject(pair.ChairSlot) as GameObject);
+    if(chair!=null&&chair.PartComponent!=null&&chair.PartComponent.PartDataList!=null)foreach(PartData part in chair.PartComponent.PartDataList.Values){SitData seat=part as SitData;if(seat!=null&&seat.ContainedSim!=null)return true;}}
+   return false;
+  }
+  // The native clean-up's own choice (GetBestObjectToWashDishes): a working dishwasher or sink, closest first.
+  private GameObject Washer()
+  {
+   GameObject best=null;float distance=float.MaxValue;if(Actor.LotCurrent==null)return null;
+   foreach(Dishwasher d in Actor.LotCurrent.GetObjects<Dishwasher>())if(d.InWorld&&!d.HasBeenDestroyed&&!d.Repairable.Broken&&!d.Charred){float l=(d.Position-Actor.Position).LengthSqr();if(l<distance){distance=l;best=d;}}
+   if(best!=null)return best;
+   foreach(Sims3.Gameplay.Objects.Plumbing.Sink s in Actor.LotCurrent.GetObjects<Sims3.Gameplay.Objects.Plumbing.Sink>())if(s.InWorld&&!s.HasBeenDestroyed&&!s.Repairable.Broken&&!s.Charred){float l=(s.Position-Actor.Position).LengthSqr();if(l<distance){distance=l;best=s;}}
+   return best;
   }
  }
 

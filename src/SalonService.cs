@@ -213,7 +213,7 @@ namespace Elanvr.OpenForBusiness
    protected override bool Test(Sim a,SalonChair t,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(a,t,auto))return TestHere(a,t,auto,ref tip);}private bool TestHere(Sim a,SalonChair t,bool auto,ref GreyedOutTooltipCallback tip)
    {
     if(auto||!Bootstrap.Ready||ModRemoval.InProgress||t==null||!SalonService.EligibleCustomer(a))return false;
-    BusinessData b=Registry.At(t.LotCurrent);if(Command==0)return b!=null&&b.Open&&!Registry.Owns(a,b)&&t.Available;
+    BusinessData b=Registry.At(t.LotCurrent);if(Command==0)return b!=null&&b.Open&&!Registry.Owns(a,b)&&t.Available&&!MixedBusiness.Busy(a,b,false,ref tip);
     if(Command==1)return SalonOffers.Allowed(a,t,false);if(Command==2)return SalonOffers.Allowed(a,t,true);
     return b!=null&&Registry.Owns(a,b)&&t.Cycle==null;
    }

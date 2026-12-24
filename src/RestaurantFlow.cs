@@ -186,6 +186,7 @@ namespace Elanvr.OpenForBusiness
    foreach(RestaurantOwnerDuty duty in session.DiningDuties){SimDescription desc=SimDescription.Find(duty.SimId);Sim owner=desc==null?null:desc.CreatedSim;if(owner==null)continue;if(duty.Active&&owner.LotCurrent==session.Lot&&Registry.Owns(owner,session.Business)&&(!EmployeeDuty.UrgentNeed(owner)||ReservedWorker(duty.SimId)))session.HoldRestaurantOwner(owner);else if(!ReservedWorker(duty.SimId))session.ReleaseEmployee(duty.SimId);}
    // Actual native action disappearance is a refusal, never completion.
    foreach(RestaurantAction action in new List<RestaurantAction>(Actions))if(action.Party.Business==session.Business&&action.Generation==Bootstrap.Generation){Sim sim=action.Instance.InstanceActor;if(sim==null||sim.HasBeenDestroyed||!action.Running&&!Queued(sim,action.Instance)&&!(action.NativeChild!=null&&Queued(sim,action.NativeChild)))Completed(action.Party,action.Diner,action.Task,false,action.Instance);}
+   foreach(RestaurantParty party in new List<RestaurantParty>(Cancelled))if(party.Business==session.Business){Cancelled.Remove(party);if(IsLive(party)&&(party.Stage==RestaurantStage.WaitingHost||party.Stage==RestaurantStage.Reception))Release(session,party,false);}
    List<RestaurantParty> work=new List<RestaurantParty>(session.DiningParties);work.Sort(delegate(RestaurantParty a,RestaurantParty b){int c=ServicePriority(a).CompareTo(ServicePriority(b));return c!=0?c:a.Id.CompareTo(b.Id);});
    foreach(RestaurantParty party in work){
     if(!IsLive(party)){if(!party.ReservationReleased)Release(session,party,false);continue;}
@@ -353,6 +354,17 @@ namespace Elanvr.OpenForBusiness
    RestaurantSeating.Release(party);party.SeatingReserved=false;
    Stage(party,RestaurantStage.WaitingBill,99);party.OriginalDiningState=99;RestaurantDiagnostics.Event(party,"VISITOR_END_DINING: unpaid account retained",Member(party,actor.SimDescription.SimDescriptionId));
   }
+  // 0.40.5: the player cancelled "Esperando a ser atendido" (or the walk to the podium): leave
+  // the podium queue and end the dining request completely. Released by the next Tick, never
+  // from inside the cancelled wrapper (Release cancels the party's queue entries).
+  public static void CancelReception(RestaurantParty party,Sim actor)
+  {
+   if(!IsLive(party)||!party.PlayerParty||actor==null||Member(party,actor.SimDescription.SimDescriptionId)==null)return;
+   if(party.Stage!=RestaurantStage.WaitingHost&&party.Stage!=RestaurantStage.Reception)return;
+   if(Cancelled.Contains(party))return;Cancelled.Add(party);
+   RestaurantDiagnostics.Event(party,"RECEPTION_CANCELLED_BY_PLAYER",Member(party,actor.SimDescription.SimDescriptionId));
+  }
+  private static readonly List<RestaurantParty> Cancelled=new List<RestaurantParty>();
   public static void RemoveMember(BusinessSession session,VisitData visit)
   {RestaurantParty party=visit.DiningParty;if(party==null)return;RestaurantDiner diner=Member(party,visit.SimId);if(diner!=null){RestaurantCustomers.EndActivity(party,diner);RestaurantAccounting.AutomaticMember(party,diner);diner.Removed=true;RestaurantNative.FinishWait(party,diner.Sim);}visit.DiningParty=null;bool any=false;foreach(RestaurantDiner d in party.Diners)if(!d.Removed)any=true;if(!any)Release(session,party,false);}
   public static void Release(BusinessSession session,RestaurantParty party,bool sendHome)
@@ -389,6 +401,6 @@ namespace Elanvr.OpenForBusiness
     else if(!party.VisitorFlow&&!party.AllSeated&&!party.AllEaten){Stage(party,RestaurantStage.Seating,RestaurantRules.SeatingState);if(party.ReceptionFlow){party.HostCompleted=false;party.HostReturned=false;party.HostReserved=true;party.EscortStarted=party.EscortArrived=party.EscortFailed=false;foreach(RestaurantDiner d in party.Diners)if(!d.Seated)d.Followed=false;}}
    }
   }
-  public static void Stop(){RestaurantSeating.Stop();RestaurantPeers.Stop();RestaurantDiningSocials.Stop();Actions.Clear();RestaurantScene.Stop();RestaurantDiagnostics.Shutdown();}
+  public static void Stop(){Cancelled.Clear();RestaurantSeating.Stop();RestaurantPeers.Stop();RestaurantDiningSocials.Stop();Actions.Clear();RestaurantScene.Stop();RestaurantDiagnostics.Shutdown();}
  }
 }

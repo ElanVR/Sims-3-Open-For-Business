@@ -45,6 +45,7 @@ namespace Elanvr.OpenForBusiness
     if(auto)return false;
     if(Invitation)return Bootstrap.Ready&&!ModRemoval.InProgress&&SalonService.EligibleCustomer(a)&&t!=null&&!t.HasBeenDestroyed&&t.InWorld;
     if(!CanAsk(a,t,Free))return false;
+    if(!Free&&MixedBusiness.Busy(a,Registry.At(t.LotCurrent),false,ref tip))return false;
     if(StylistId==0)return true;
     SimDescription d=SimDescription.Find(StylistId);return d!=null&&d.CreatedSim!=a&&SalonService.Provider(d.CreatedSim,t,Registry.At(t.LotCurrent));
    }

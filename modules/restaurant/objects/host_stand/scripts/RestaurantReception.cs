@@ -21,6 +21,8 @@ namespace Elanvr.OpenForBusiness
    if(party.ReservationReleased)return true;
    if(party.Stage==RestaurantStage.WaitingHost){
     bool present=true;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&(!party.VisitorFlow||d.SimId==party.LeaderId)&&!d.AtPodium){present=false;if(!RestaurantFlow.HasTask(party,d,RestaurantTask.ArrivePodium)&&Bootstrap.Now>=d.NextAction)RestaurantNative.QueueReception(d.Sim,party.Podium,party,d,RestaurantTask.ArrivePodium);}
+    // 0.40.5: a selectable Sim at the podium shows "Esperando a ser atendido" in its queue.
+    foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&d.AtPodium&&d.Sim!=null&&d.Sim.IsSelectable&&!RestaurantFlow.HasTask(party,d,RestaurantTask.WaitHost)&&!RestaurantFlow.HasTask(party,d,RestaurantTask.ArrivePodium)&&Bootstrap.Now>=d.NextAction)RestaurantNative.QueueReception(d.Sim,party.Podium,party,d,RestaurantTask.WaitHost);
     if(!present)return true;
     if(party.PodiumQueued<=0){party.PodiumQueued=Bootstrap.Now;RestaurantDiagnostics.Event(party,"PODIUM_QUEUED",null);}
     if(!QueueHead(session,party))return true;

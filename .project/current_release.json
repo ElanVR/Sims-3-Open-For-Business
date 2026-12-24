@@ -1,10 +1,10 @@
 {
-  "version": "0.40.4",
+  "version": "0.40.7",
   "candidate": true,
-  "package": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.40.4/Elanvr_OpenForBusiness_TS3.package",
-  "sha256": "a8cf48d43a25b5fcd3902912bbad668692d52305f53630552bda1393fc0f5791",
+  "package": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.40.7/Elanvr_OpenForBusiness_TS3.package",
+  "sha256": "f1018392ae18e57a073008bfa01c3a525b8447417d3ba411b9025ae495f8aa1f",
   "asset_manifest": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.36.24/Elanvr_OpenForBusiness_TS3.manifest.json",
-  "assembly_version": "0.40.4.0",
+  "assembly_version": "0.40.7.0",
   "embedded_3d_enabled": true,
   "native_render_status": "user_confirmed_0.26.5_renderer_unchanged",
   "orientation_status": "0.26.7_resources_preserved",
@@ -17,17 +17,17 @@
   "carry_recovery_status": "fresh_native_enter_to_carry_at_both_route_boundaries",
   "rejected_0_26_12_evidence": "D:\\TS3_Modding_Build\\OFB\\clothing_recovery_0_26_13\\native_carry_contract.json",
   "installation": {
-    "version": "0.40.4",
+    "version": "0.40.7",
     "installed_package": "D:\\Sims 3 Saves\\Los Sims 3\\Mods\\Packages\\Elanvr_OpenForBusiness_TS3.package",
-    "installed_sha256": "a8cf48d43a25b5fcd3902912bbad668692d52305f53630552bda1393fc0f5791",
-    "replaced_version": "0.40.3",
-    "backup": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.40.3\\Elanvr_OpenForBusiness_TS3.package",
-    "backup_sha256": "45c1058e9f815ee0987fbafae1bce26fa4bca4dcd39a4e32c8eb97cb8279fa3d",
+    "installed_sha256": "f1018392ae18e57a073008bfa01c3a525b8447417d3ba411b9025ae495f8aa1f",
+    "replaced_version": "0.40.6",
+    "backup": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.40.6\\Elanvr_OpenForBusiness_TS3.package",
+    "backup_sha256": "a30b5f15a6a9e23084ad86360856ecc6dcc54d0d2ac914717fe016bff5becfe0",
     "game_was_closed": true,
-    "in_game_tested": "bench shop (checkout rule) and restaurant (host, waiter chat and idle) before packaging; user validation pending",
+    "in_game_tested": "bench cas_tiles (clothing purchase, style, uniform, salon windows) before packaging; user validation pending",
     "saves_changed": false,
     "caches_moved": {},
-    "installed_at": "2026-12-23T22:03:41.617559-06:00"
+    "installed_at": "2026-12-24T15:20:23.533671-06:00"
   },
   "awning_status": "wall_mount_visibility_ctrl_only_candidate",
   "awning_orientation_status": "original_broad_junction_masks_corrected_visual_validation_pending",
@@ -397,5 +397,5 @@
   "conversation_scale_status": "03842_bench_pass",
   "servo_occult_status": "03843_bench_pass",
   "servo_cheats_status": "03844_bench_pass",
-  "elanvr_status": "0404_installed"
+  "elanvr_status": "0407_installed"
 }

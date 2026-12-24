@@ -37,9 +37,9 @@ namespace Elanvr.OpenForBusiness
   private BodyTypes Body{get{return Bodies[Tab][Sub];}}
   private bool HatView{get{return Tab==0&&Hats;}}
   private int Key{get{return (int)Body*2+(HatView?1:0);}}
-  // Hair-coloured bodies: a tile per style; hats and the rest: a part's designs in one row (GarmentGrid).
+  // Hair-coloured bodies: a tile per style; hats and the rest: a tile per design (GarmentGrid).
   private List<ClothingGarment> Rows{get{List<ClothingGarment> rows;if(!Catalogs.TryGetValue(Key,out rows)){rows=EmployeeUniforms.Catalog(Customer.SimDescription,ClothingCategory.Everyday,Body,Body==BodyTypes.Hair?(bool?)Hats:null,true,Worn);Catalogs.Add(Key,rows);}return rows;}}
-  private List<int[]> Pages{get{List<int[]> pages;if(!Layouts.TryGetValue(Key,out pages)){pages=GarmentGrid.Pages(Rows,4,3,!HatView&&!EmployeeUniforms.HairColoured(Body));Layouts.Add(Key,pages);}return pages;}}
+  private List<int[]> Pages{get{List<int[]> pages;if(!Layouts.TryGetValue(Key,out pages)){pages=GarmentGrid.Pages(Rows,4,3);Layouts.Add(Key,pages);}return pages;}}
   private ClothingGarment Wearing{get{for(int n=Look.Count-1;n>=0;n--)if(Look[n].Body==(int)Body&&(Body!=BodyTypes.Hair||ClothingCollection.IsHat(new CASPart(Look[n].Part))==HatView))return Look[n];return null;}}
   private int WornIndex(){try{return GarmentGrid.Worn(Rows,Wearing);}catch(Exception ex){Bootstrap.Error("Salon worn tile",ex);return -1;}}
   // CAS opens a panel on the page of what the Sim wears.
@@ -111,9 +111,9 @@ namespace Elanvr.OpenForBusiness
   {
    ClothingGarment worn=DesignTarget();if(worn==null)return;string native=worn.NativePreset,canonical=worn.Preset,start=native??canonical;Rect area=mModalDialogWindow.Area;Vector2 at=new Vector2(area.TopLeft.x+area.Width*.663f,area.TopLeft.y+area.Height*.5f);
    Simulator.AddObject(new Sims3.UI.OneShotFunctionTask(delegate{
-    if(Disposed||!Current)return;string picked=null;
+    if(Disposed||!Current)return;string picked=null;DesignShown=worn.Copy();
     try{picked=DesignColorDialog.Pick(start,at,delegate(string live){if(Disposed)return;worn.NativePreset=live;worn.Preset=ClothingCollection.CanonicalPreset(live);QueueRebuild();});}catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Salon Create a Style",ex);}
-    if(Disposed)return;if(picked!=null){worn.NativePreset=picked;worn.Preset=ClothingCollection.CanonicalPreset(picked);}else{worn.NativePreset=native;worn.Preset=canonical;}QueueRebuild();
+    DesignShown=null;if(Disposed)return;if(picked!=null){worn.NativePreset=picked;worn.Preset=ClothingCollection.CanonicalPreset(picked);}else{worn.NativePreset=native;worn.Preset=canonical;}QueueRebuild();
    }));
   }
   private void OpenColors()
@@ -150,9 +150,8 @@ namespace Elanvr.OpenForBusiness
    Viewer.Show(Customer.SimDescription,Preview);
   }
   private void ClearImages(){foreach(Window w in Pictures){ImageDrawable d=w.Drawable as ImageDrawable;if(d!=null)d.Image=null;}Pictures.Clear();foreach(UIImage image in Images)image.Dispose();Images.Clear();}
-  // 0.38.10: a CAS ThumbnailKey takes the preset ID (CASUtils.PartDataGetPresetId), not the preset index
-  // (catalog rows keep the index); with the index the tile showed another colour than the one applied.
-  private static int ThumbPreset(ClothingGarment g){try{if(g.PresetIndex<CASUtils.PartDataNumPresets(g.Part)){uint id=CASUtils.PartDataGetPresetId(g.Part,g.PresetIndex);return id==uint.MaxValue?-1:(int)id;}}catch(Exception ex){Bootstrap.Error("Garment thumbnail preset",ex);}return -1;}
+  // The worn tile shows the Sim's own design (Create a Style on hats and glasses), the rest the part's presets.
+  private readonly GarmentThumbnails Thumbs=new GarmentThumbnails();private ClothingGarment DesignShown;
   private void Picture(uint id,ThumbnailKey key){Window w=Child(id)as Window;ImageDrawable d=w==null?null:w.Drawable as ImageDrawable;if(d==null)return;UIImage image=UIUtils.GetUIImageFromThumbnailKey(key);if(image==null)return;d.Image=image;Images.Add(image);Pictures.Add(w);w.IgnoreMouse=true;w.Invalidate();}
   private void Draw()
   {
@@ -164,12 +163,12 @@ namespace Elanvr.OpenForBusiness
     if(opacity!=null){opacity.Visible=Makeup;opacity.Enabled=level>=0;opacity.Value=(int)Math.Round((level<0?1:level)*100);}
     string zone=Tab==1?Detail[Sub]:global::Elanvr.OpenForBusiness.OFBLocalization.Text("Zona {0}",(Sub+1));Button(0x30).Visible=Bodies[Tab].Length>1;
     if(Native){Child(0x32).Visible=Child(0x33).Visible=Bodies[Tab].Length>1;Child(0x33).Caption=zone;}else{Button(0x30).Caption=zone;Button(0x31).Caption=global::Elanvr.OpenForBusiness.OFBLocalization.Text("Quitar");}
-    for(uint n=0;n<12;n++){int index=layout[Page][n];bool present=index>=0&&index<count;Button(0x100+n).Visible=present;Child(0x120+n).Visible=present;if(!present)continue;ClothingGarment g=Rows[index];Mark(0x100+n,index==worn);Picture(0x120+n,new ThumbnailKey(g.Part,ThumbPreset(g),(uint)g.Body,(uint)Customer.SimDescription.AgeGenderSpecies,ThumbnailSize.Large));}
+    for(uint n=0;n<12;n++){int index=layout[Page][n];bool present=index>=0&&index<count;Button(0x100+n).Visible=present;Child(0x120+n).Visible=present;if(!present)continue;ClothingGarment g=Rows[index];Mark(0x100+n,index==worn);ClothingGarment own=index==worn?DesignShown??DesignTarget():null;if(own!=null&&own.Part!=g.Part)own=null;Picture(0x120+n,Thumbs.Key(own??g,Customer.SimDescription.AgeGenderSpecies,own!=null));}
     Button(3).Enabled=Page>0;Button(4).Enabled=Page+1<pages;Button(1).Enabled=Preview!=null&&Preview.IsValid;Child(6).Caption=(Page+1)+" / "+pages;Child(7).Caption=(HatView?HatsName:Names[Tab])+(count==0?global::Elanvr.OpenForBusiness.OFBLocalization.Text(" — Sin opciones compatibles"):"");Child(6).IgnoreMouse=Child(7).IgnoreMouse=true;
    }finally{Drawing=false;}
   }
   protected override bool OnEnd(uint id){Cancelled=id==Base+2&&Current&&!Failed;Accepted=id==Base+1&&Current&&!Failed&&Preview!=null&&Preview.IsValid;if(Accepted){SimOutfit copy=SalonAppearance.Copy(Preview,Customer.SimDescription,"ModalSelected");if(copy==null)return false;Result=new SalonAppearance.Selection(copy,new SalonAppearance.Colors(ColorsSource));}return base.OnEnd(id);}
-  public override void Dispose(){if(Disposed)return;Disposed=true;try{ClearImages();if(Preview!=null){if(Viewer!=null)Viewer.Retire(Preview);else Preview.Uncache();Preview=null;}if(Viewer!=null){Viewer.Dispose();Viewer=null;}if(ColorsSource!=null){ColorsSource.ClearOutfits(false);ColorsSource.Dispose(false);}}finally{base.Dispose();}}
+  public override void Dispose(){if(Disposed)return;Disposed=true;try{ClearImages();Thumbs.Dispose();if(Preview!=null){if(Viewer!=null)Viewer.Retire(Preview);else Preview.Uncache();Preview=null;}if(Viewer!=null){Viewer.Dispose();Viewer=null;}if(ColorsSource!=null){ColorsSource.ClearOutfits(false);ColorsSource.Dispose(false);}}finally{base.Dispose();}}
   // 0.39.6: CAS's advanced hair colour window (CASHairAdvancedDialog) on the native modal frame (CAS frames stay in CAS):
   // its hair diagram (base / highlights / roots / tips buttons and tinted regions), the swatches / wheel tabs and TS3's
   // ColorPicker control (Init as CASHairAdvancedDialog: natural hair swatches). The native class needs CAS (it writes

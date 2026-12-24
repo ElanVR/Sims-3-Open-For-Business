@@ -123,7 +123,7 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   }
   // 0.36.30: no Sim ever uses the body; a stale use list would mark its base "in use" (ContainsObjectInUse).
   public override void OnStartup(){base.OnStartup();ClearUseList();foreach(uint footprint in GetFootprintNameHashes())DisableFootprint(footprint);Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);if(!(RoutingComponent is WorkbenchRobotRouting)){if(RoutingComponent!=null)RemoveComponent<RoutingComponent>();if(!AddComponent<WorkbenchRobotRouting>(new object[0]))Bootstrap.Trace("ROBOT_ROUTING_CREATION_FAILED; body="+ObjectId);}}
-  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}
+  public override bool HandToolAllowUserPickup(){return false;}public override bool CanBeSold(){return false;}public override bool CanBeRepossessed(bool doInUseCheck){return false;}
   public override string GetLocalizedName(){return Home==null?base.GetLocalizedName():Home.GetLocalizedName();}
   public override System.Collections.Generic.List<Sims3.Gameplay.Autonomy.InteractionObjectPair> GetAllInteractionsForActor(IActor actor){return Home!=null&&!Home.HasBeenDestroyed?Home.GetAllInteractionsForActor(actor):base.GetAllInteractionsForActor(actor);}
   public override void Dispose(){try{WorkbenchRobots.Release(this);}finally{base.Dispose();}}

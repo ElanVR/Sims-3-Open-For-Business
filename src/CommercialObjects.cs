@@ -17,7 +17,7 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   public bool ToolMade,TileRoot;public bool ToolPreview;public int TileX,TileZ,Style,DeckLevel;public int ToolOrientationVersion;public int ToolSupportVersion;public bool WallViewHidden;public float BaseHeight;public ulong ToolModel;
   public int CustomPrice{get{return ToolMade?(ToolPreview?0:TileRoot?AwningGrid.Price(Style):0):Math.Max(0,PurchasedPrice+ValueModifier);}}
   public override bool HandToolAllowUserPickup(){return !ToolMade&&base.HandToolAllowUserPickup();}
-  public override bool CanBeSold(){return !ToolMade&&base.CanBeSold();}
+  public override bool CanBeSold(){return !ToolMade&&base.CanBeSold();}public override bool CanBeRepossessed(bool doInUseCheck){return !ToolMade&&base.CanBeRepossessed(doInUseCheck);}
   public void RefreshToolModel(){if(ToolMade&&ToolModel!=0){SetModel(new ResourceKey(ToolModel,0x01661233,0x18000001));Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);}}
   public override void OnStartup(){base.OnStartup();Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);RefreshToolModel();AwningBuilder.RecoverOrientation(this);AwningVisibility.Bind(this);}
  }

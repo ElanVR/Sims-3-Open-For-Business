@@ -4164,22 +4164,6 @@
       "format_signature": []
     },
     {
-      "id": "C4E156B6014EDEA2",
-      "source": "Retirada completada. Guarda ahora con «Guardar como» en una ranura nueva. Sal del juego normalmente y retira Elanvr_OpenForBusiness_TS3.package de Mods/Packages. Conserva la partida anterior como respaldo.",
-      "aliases": [],
-      "context": [
-        {
-          "file": "modules/core/lifecycle/ModRemoval.cs",
-          "line": 98,
-          "boundary": "display-call:Notify[1]"
-        }
-      ],
-      "private_key": "Elanvr/OpenForBusiness/Localization:C4E156B6014EDEA2",
-      "private_stbl_key": "45FC5A8C8F6DA6CE",
-      "stbl_keys": [],
-      "format_signature": []
-    },
-    {
       "id": "287A487C832AB6CC",
       "source": "Food Stand Pineapple Surprise",
       "aliases": [],
@@ -12142,6 +12126,22 @@
       "format_signature": []
     },
     {
+      "id": "700FA71E3F8C4DEE",
+      "source": "Paga primero tu compra en la caja para poder hacer esto.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/MixedBusiness.cs",
+          "line": 49,
+          "boundary": "greyed-tooltip"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:700FA71E3F8C4DEE",
+      "private_stbl_key": "3BA31B22840D7364",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "7071E623625775B7",
       "source": "Versión {0} cargada. Usa ofbdebug on para registrar el diagnóstico completo y ofbdebug off para cerrarlo.",
       "aliases": [],
@@ -14724,6 +14724,22 @@
       "format_signature": []
     },
     {
+      "id": "8AABCB9BB53639F9",
+      "source": "Termina tu visita al restaurante para poder hacer esto.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/MixedBusiness.cs",
+          "line": 47,
+          "boundary": "greyed-tooltip"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:8AABCB9BB53639F9",
+      "private_stbl_key": "641691C182BF7C0E",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "8ABE1ABB28DD8BFB",
       "source": "Girar plataforma",
       "aliases": [],
@@ -16445,6 +16461,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:9B196FC44FEE4212",
       "private_stbl_key": "83C50FB1C29F78F6",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "9B69890F1A0ADB66",
+      "source": "Termina tu servicio de estilismo para poder hacer esto.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/MixedBusiness.cs",
+          "line": 48,
+          "boundary": "greyed-tooltip"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:9B69890F1A0ADB66",
+      "private_stbl_key": "AAA18A85E30B8603",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -20192,6 +20224,22 @@
       "format_signature": []
     },
     {
+      "id": "BD04C69D0E7AA209",
+      "source": "Esperando a ser atendido",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/restaurant/logic/RestaurantNative.cs",
+          "line": 182,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:BD04C69D0E7AA209",
+      "private_stbl_key": "99B8E677DBB41598",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "BD0D04FB72EF5BFE",
       "source": "Cambiar cuerpo",
       "aliases": [],
@@ -20852,6 +20900,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:C4AADDB7251537C4",
       "private_stbl_key": "1DDDAA35168A797B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "C4E156B6014EDEA2",
+      "source": "Retirada completada. Guarda ahora con «Guardar como» en una ranura nueva. Sal del juego normalmente y retira Elanvr_OpenForBusiness_TS3.package de Mods/Packages. Conserva la partida anterior como respaldo.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/lifecycle/ModRemoval.cs",
+          "line": 98,
+          "boundary": "display-call:Notify[1]"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:C4E156B6014EDEA2",
+      "private_stbl_key": "45FC5A8C8F6DA6CE",
       "stbl_keys": [],
       "format_signature": []
     },

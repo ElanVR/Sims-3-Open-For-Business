@@ -10,8 +10,7 @@ using Sims3.UI;
 namespace Elanvr.OpenForBusiness
 {
     // 0.39.6: the native CAS lays a part's designs out in one row (CASClothingRow: the part, then its presets). Pages
-    // of tiles, row by row: with byPart a part starts a new row and one with more designs than columns goes on in the
-    // next row; otherwise (one tile per style: hair, hats) tiles fill every slot. A page lists catalog indices, -1 = empty.
+    // of tiles, row by row; consecutive designs of a part stay together. A page lists catalog indices, -1 = empty.
     // 0.39.6: the clothing and uniform windows reach the Create a Style window (SalonAppearanceDialog.DesignColorDialog)
     // by name, so the clothing sources keep compiling on their own (managed test hosts): without it the Design button
     // just stays hidden.
@@ -24,17 +23,12 @@ namespace Elanvr.OpenForBusiness
     }
     public static class GarmentGrid
     {
-        public static List<int[]> Pages(IList<ClothingGarment> rows,int columns,int lines,bool byPart)
+        // 0.40.7 (user 24/12/2026): designs fill every slot. Until 0.40.6 a garment with several designs started a new row
+        // (as CASClothingRow), which left holes in the mosaic at the end of nearly every row.
+        public static List<int[]> Pages(IList<ClothingGarment> rows,int columns,int lines)
         {
-            // A garment with several designs gets its own row (CASClothingRow); single-design garments share rows,
-            // so makeup and plain garments do not leave mostly empty pages.
-            List<int[]> pages=new List<int[]>();int size=columns*lines,slot=size;int[] page=null;int run=0,last=0;
-            for(int i=0;i<rows.Count;i++){
-                bool start=i==0||rows[i].Part!=rows[i-1].Part;if(start){last=run;run=1;while(i+run<rows.Count&&rows[i+run].Part==rows[i].Part)run++;}
-                if(byPart&&i>0&&start&&(run>1||last>1)&&slot%columns!=0)slot+=columns-slot%columns;
-                if(page==null||slot>=size){page=Empty(size);pages.Add(page);slot=0;}
-                page[slot++]=i;
-            }
+            List<int[]> pages=new List<int[]>();int size=columns*lines;int[] page=null;
+            for(int i=0;i<rows.Count;i++){if(i%size==0){page=Empty(size);pages.Add(page);}page[i%size]=i;}
             if(pages.Count==0)pages.Add(Empty(size));return pages;
         }
         private static int[] Empty(int size){int[] page=new int[size];for(int k=0;k<size;k++)page[k]=-1;return page;}
@@ -43,13 +37,13 @@ namespace Elanvr.OpenForBusiness
         // whose preset matches (CASUtils.DesignPresetCompare, as CASClothingRow); else the part's first tile.
         public static int Worn(IList<ClothingGarment> rows,ClothingGarment worn)
         {
-            if(worn==null)return -1;int first=-1;string design=worn.NativePreset??worn.Preset;
-            for(int i=0;i<rows.Count;i++){ClothingGarment g=rows[i];if(g.Part!=worn.Part)continue;if(first<0)first=i;
+            if(worn==null)return -1;int first=-1,same=-1;string design=worn.NativePreset??worn.Preset;
+            for(int i=0;i<rows.Count;i++){ClothingGarment g=rows[i];if(g.Part!=worn.Part)continue;if(first<0)first=i;if(same<0&&g.PresetIndex==worn.PresetIndex)same=i;
                 if(g.PresetIndex==ClothingCollection.DefaultDesign||string.IsNullOrEmpty(design))return first;
                 if(g.Preset!=null&&worn.Preset!=null&&string.Equals(g.Preset,worn.Preset,StringComparison.Ordinal))return i;
                 try{if(g.PresetIndex<CASUtils.PartDataNumPresets(g.Part)){string candidate=CASUtils.PartDataGetPreset(g.Part,g.PresetIndex);if(string.Equals(candidate,design,StringComparison.Ordinal)||!string.IsNullOrEmpty(candidate)&&CASUtils.DesignPresetCompare(design,candidate))return i;}}
                 catch(Exception ex){Bootstrap.Error("Worn design",ex);return first;}}
-            return first;
+            return same>=0?same:first; // a recoloured design stays on the tile it was made from
         }
     }
     [Persistable] public sealed class ClothingGarment
@@ -166,6 +160,11 @@ namespace Elanvr.OpenForBusiness
         // 0.39.6: PresetIndex of a tile that shows the part's default design (CASUtils.PartDataGetDefaultPreset), as
         // the native CAS hair grid does (CASHair.PopulateTypesGrid). Not persisted: chosen designs keep their preset text.
         public const uint DefaultDesign=uint.MaxValue;
+        // 0.40.7: presets the open window registered only to draw a recoloured garment's thumbnail (GarmentThumbnails; the
+        // game appends them after the part's own). They are not designs of the store: catalogs do not list them.
+        public static readonly List<KeyValuePair<ResourceKey,uint>> ThumbnailPresets=new List<KeyValuePair<ResourceKey,uint>>();
+        public static uint DesignCount(ResourceKey part)
+        {uint count=CASUtils.PartDataNumPresets(part);foreach(KeyValuePair<ResourceKey,uint> p in ThumbnailPresets)if(p.Key==part&&count>0)count--;return count;}
         // 0.39.6: what the native CAS lists (CASLogic.LoadDB): a part flagged hidden in CAS (0x1000000: NPC, mascot,
         // career and service outfits) only when the Sim wears it or the household wardrobe has it, or, in a stylist's
         // chair, when it is also flagged for stylists (0x400). PassportChallenges unlocks are not reproduced.
@@ -180,7 +179,7 @@ namespace Elanvr.OpenForBusiness
             List<ClothingGarment> result=new List<ClothingGarment>();
             foreach(CASPart part in OutfitUtils.GetCachedParts(flags,body,(uint)ClothingOutfits.NativeCategory(category),uint.MaxValue)){
                 if(!CasVisible(part,owner,false,null))continue;
-                uint count=CASUtils.PartDataNumPresets(part.Key);if(count==0)count=1;
+                uint count=DesignCount(part.Key);if(count==0)count=1;
                 // Keep just resource keys/preset indices until a tile is chosen.
                 for(uint n=0;n<count;n++)result.Add(new ClothingGarment{Part=part.Key,PresetIndex=n,Category=(int)category,Body=(int)body,AgeGenderSpecies=(uint)part.AgeGenderSpecies});
             }return result;
