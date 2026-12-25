@@ -276,3 +276,31 @@ python project.py test --suite all
 ## Credits
 
 *The Sims*, *The Sims 2: Open for Business* and *The Sims 3* are trademarks of Electronic Arts. This is an unofficial fan project, not affiliated with or endorsed by EA.
+
+The original objects, animations, textures, texts and game code belong to **Electronic Arts / Maxis**.
+
+This project would not exist without the work of the Sims modding community.
+
+**Code included in this repository.** These files keep their own licenses and copyright notices:
+
+| Project | Authors | License | Where |
+|---|---|---|---|
+| [s3pi](https://github.com/marcos4503/sims3-package-interface) (Sims 3 Package Interface) | Peter L Jones | GPL-3.0 | `research/` |
+| [s3py](https://github.com/garthand/s3py) | garthand | GPL-3.0 | `research/animations/vendor/` ([license](research/animations/vendor/LICENSE)) |
+| [SimPE](https://github.com/simtactics/SimPE) and [PJSE](https://github.com/frankwilco/PJSE) | Ambertation, Peter L Jones, GramzeSweatShop and contributors | GPL-2.0 or later, as stated in the files | `research/` |
+| [OpenTS2](https://github.com/LazyDuchess/OpenTS2) | LazyDuchess and contributors | MPL-2.0 | `research/animations/` |
+
+**Ideas and behavior**
+
+- **simler90**, for the *Massage Business Mod* for The Sims 2. The massage business follows its rules.
+- **A friend of the author**, whose robot mod inspired the MunchieBot's restaurant trips and the way robots choose where to go.
+
+**Tools and references**
+
+- [io_ts2_gmdc](https://github.com/djalex88/io_ts2_gmdc) by djalex88, for reading The Sims 2 models.
+- [opensims2](https://github.com/opensims2/opensims2-public), for checking The Sims 2 animation format.
+- [NRaas](https://github.com/Chain-Reaction/NRaas), by Twallan, Chain Reaction and contributors, for its public source code and the ErrorTrap logs.
+- [Mod The Sims](https://modthesims.info), for its wiki and tutorials on the game's file formats.
+- [ILSpy](https://github.com/icsharpcode/ILSpy), [NumPy](https://numpy.org), [Pillow](https://python-pillow.org) and [FFmpeg](https://ffmpeg.org).
+
+If your work is used here and is missing or credited incorrectly, please open an [issue](https://github.com/ElanVR/Sims-3-Open-For-Business/issues).
