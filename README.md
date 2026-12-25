@@ -2,7 +2,7 @@
 
 A port of *The Sims 2: Open for Business* to The Sims 3. Your Sims can own and run shops, clothing stores, restaurants, salons, ticketed venues and factories, at home or on community lots. It uses the original TS2 objects, animations and rules, adapted to the TS3 open world and interface.
 
-Current version: **0.40.7**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
+Current version: **0.40.8**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
 
 > [!WARNING]
 > **This mod is in beta.** Expect bugs and unfinished details, and expect some systems to change between versions.

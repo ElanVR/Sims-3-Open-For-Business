@@ -464,7 +464,9 @@ namespace Elanvr.OpenForBusiness
   private static bool SeatedAt(GameObject table)
   {
    IEatingSurface surface=table as IEatingSurface;if(surface==null||surface.FoodSlotPairs==null)return false;
-   foreach(SlotPair pair in surface.FoodSlotPairs){if(pair==null)continue;ISittable chair=SittingHelpers.CastToSittable(table.GetContainedObject(pair.ChairSlot) as GameObject);
+   foreach(SlotPair pair in surface.FoodSlotPairs){if(pair==null)continue;GameObject seatObject=table.GetContainedObject(pair.ChairSlot) as GameObject;
+    if(seatObject==null)continue; // 0.40.8: a place without a chair; the native cast fails on null and the waiter could never clear the table.
+    ISittable chair=SittingHelpers.CastToSittable(seatObject);
     if(chair!=null&&chair.PartComponent!=null&&chair.PartComponent.PartDataList!=null)foreach(PartData part in chair.PartComponent.PartDataList.Values){SitData seat=part as SitData;if(seat!=null&&seat.ContainedSim!=null)return true;}}
    return false;
   }

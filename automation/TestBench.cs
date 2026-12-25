@@ -4614,12 +4614,13 @@ namespace Elanvr.OFBTestBench
     private GameObject Table(Vector3 at)
     {
      GameObject t=Put(Make(new string[]{"TableDiningClub","TableDiningCountryRound","TableDiningModern","TableDiningCheap"}),at,Rt,"table");if(t==null)return null;
-     IEatingSurface s=t as IEatingSurface;int n=0;
+     IEatingSurface s=t as IEatingSurface;int n=0,empty=0;
+     // 0.40.8: chairs go to the last places, so the first ones stay without a chair (the user's two-chair tables).
      if(s!=null&&s.FoodSlotPairs!=null)foreach(SlotPair pair in s.FoodSlotPairs){
-      if(pair==null||n>=2)continue;GameObject c=Make(ChairNames);if(c==null)break;F.Owned.Add(c);c.AddToWorld();
+      if(pair==null||n>=2)continue;if(empty<s.FoodSlotPairs.Length-2){empty++;continue;}GameObject c=Make(ChairNames);if(c==null)break;F.Owned.Add(c);c.AddToWorld();
       try{if(t.GetContainedObject(pair.ChairSlot)==null&&c.ParentToSlot(t,pair.ChairSlot)&&c.Parent==t)n++;}catch(ResetException){throw;}catch(Exception ex){Log("SERVICE_CHAIR_FAIL; "+ex.Message);}
      }
-     Log("SERVICE_TABLE; id="+t.ObjectId+"; chairs="+n);return n>0?t:null;
+     Log("SERVICE_TABLE; id="+t.ObjectId+"; chairs="+n+"; emptyFirst="+empty);return n>0?t:null;
     }
     private bool Spot(Vector3 want,out Vector3 pos)
     {Vector3 fw;World.FindGoodLocationParams p=new World.FindGoodLocationParams(want);if(Leader!=null&&GlobalFunctions.FindGoodLocation(Leader,p,out pos,out fw))return true;pos=want;return false;}

@@ -17,13 +17,13 @@ using Sims3.UI;
 
 [assembly:Tunable]
 [assembly:PersistableStatic]
-[assembly:System.Reflection.AssemblyVersion("0.40.7.0")]
+[assembly:System.Reflection.AssemblyVersion("0.40.8.0")]
 namespace Elanvr.OpenForBusiness
 {
     public static class Bootstrap
     {
         // TS3 Mono: Assembly.GetName() throws in the startup lambda; keep in step with AssemblyVersion.
-        public const string VersionText="0.40.7";
+        public const string VersionText="0.40.8";
         [Tunable] private static bool kInstantiator=false;
         public static int Generation;
         public static bool Ready;

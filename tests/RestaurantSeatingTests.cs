@@ -31,6 +31,12 @@ class RestaurantSeatingTests
   W.Unsit(diner.Chair);server=new Sim();Check(!RestaurantService.RouteToDiner(server,diner)&&server.Plans==0,"unseated customer cannot acknowledge service route");
   W.Reset();party=W.Party(1);table=W.Table(2,false);RestaurantFlow.Reserve(W.Session,party);party.Diners[0].Served=true;W.Sit(new Sim(),table.Seats[1].Chair);RestaurantSeating.Refresh(W.Session,party);Bootstrap.Now+=25;Check(RestaurantSeating.Refresh(W.Session,party)&&!party.RecoveryInvalid,"outsider at spare seat cannot cancel already delivered food");
   W.Reset();party=W.Party(1);table=W.Table(2,false);spare=W.Table(3,false);RestaurantFlow.Reserve(W.Session,party);var otherParty=W.Party(1);RestaurantFlow.Reserve(W.Session,otherParty);RestaurantSeating.Release(party);Check(otherParty.Diners[0].Chair.IsActorUsingMe(otherParty.Diners[0].Sim)&&otherParty.SeatHolds.Count==3,"releasing one party leaves other table booking intact");
+  // 0.40.8 (user 24/12/2026): a table with an empty chair place (2 chairs of 4) must still be cleared.
+  W.Reset();table=W.Table(4,false);var places=((Sims3.Gameplay.Objects.TableObject)table.Table).FoodSlotPairs;table.Table.Items.Remove(places[0].ChairSlot);table.Table.Items.Remove(places[2].ChairSlot);
+  Check(!RestaurantPlateClearing.SeatedAt(table.Table),"table with missing chairs and nobody seated reports empty without failing");
+  W.Sit(new Sim(),table.Seats[3].Chair);Check(RestaurantPlateClearing.SeatedAt(table.Table),"diner found past the empty chair places");
+  W.Unsit(table.Seats[3].Chair);Check(!RestaurantPlateClearing.SeatedAt(table.Table),"table empty again once the diner stands up");
+  foreach(SlotPair place in places)table.Table.Items.Remove(place.ChairSlot);places[1]=null;Check(!RestaurantPlateClearing.SeatedAt(table.Table)&&!RestaurantPlateClearing.SeatedAt(new GameObject()),"no chairs, null place or non-table never fails");
   Console.WriteLine("Restaurant native seating/recovery/routing production PASS; checks="+checks+"; native_game_executed=false");
  }
 }
@@ -54,7 +60,7 @@ namespace Sims3.SimIFace
  public class RouteResult{public bool Success=true;public bool Succeeded(){return Success;}}public class Route{Sim actor;public RouteResult PlanResult=new RouteResult();public Vector3 Destination;public Route(Sim sim){actor=sim;}public void PlanToPointRadialRange(Vector3 point,float min,float max){actor.Plans++;Destination=point;PlanResult.Success=!actor.BlockBoth&&!(actor.BlockRight&&point.x>0);}}
 }
 namespace Sims3.Gameplay.Abstracts{public class GameObject{static ulong id;public ObjectGuid ObjectId=new ObjectGuid(++id);public GameObject Parent;public bool HasBeenDestroyed;public Dictionary<Slot,GameObject> Items=new Dictionary<Slot,GameObject>();public List<Sim> ActorsUsingMe=new List<Sim>();public GameObject GetContainedObject(Slot s){GameObject v;Items.TryGetValue(s,out v);return v;}public bool IsActorUsingMe(Sim sim){return ActorsUsingMe.Contains(sim);}public void AddToUseList(Sim sim){ActorsUsingMe.Add(sim);}public void RemoveFromUseList(Sim sim){ActorsUsingMe.Remove(sim);}}}
-namespace Sims3.Gameplay.ActorSystems{public class Posture{public GameObject Container;}public static class SittingHelpers{public static Sims3.Gameplay.Interfaces.ISittable CastToSittable(GameObject c){return c as Sims3.Gameplay.Interfaces.ISittable;}}}
+namespace Sims3.Gameplay.ActorSystems{public class Posture{public GameObject Container;}public static class SittingHelpers{public static Sims3.Gameplay.Interfaces.ISittable CastToSittable(GameObject c){if(c==null)throw new NullReferenceException("native CastToSittable(null)");return c as Sims3.Gameplay.Interfaces.ISittable;}}}
 namespace Sims3.Gameplay.ObjectComponents{public class PartData{}public class SitData:PartData{public Sim ContainedSim;}public class PartComponent{public Dictionary<int,PartData> PartDataList=new Dictionary<int,PartData>();}}
 namespace Sims3.Gameplay.Interfaces{public interface ISittable{Sims3.Gameplay.ObjectComponents.PartComponent PartComponent{get;}}}
 namespace Sims3.Gameplay.Objects.CookingObjects{public class SlotPair{public Slot ChairSlot,FoodSlot;}public interface IEatingSurface{SlotPair[] FoodSlotPairs{get;}}}
