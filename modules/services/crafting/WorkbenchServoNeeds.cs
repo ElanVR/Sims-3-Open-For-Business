@@ -27,7 +27,7 @@ namespace Elanvr.OpenForBusiness
  {
   private sealed class Lease
   {
-   public Sim Sim;public WorkbenchServoState State;public long Minute,PowerBucket;public bool SoftFrozen;
+   public Sim Sim;public WorkbenchServoState State;public long Minute,PowerBucket,FaultHour;public bool SoftFrozen;
    public readonly Dictionary<CommodityKind,Motive> Motives=new Dictionary<CommodityKind,Motive>();
    public readonly Dictionary<CommodityKind,bool> Decay=new Dictionary<CommodityKind,bool>();
    public readonly Dictionary<CommodityKind,float> Values=new Dictionary<CommodityKind,float>();
@@ -55,7 +55,7 @@ namespace Elanvr.OpenForBusiness
     Release(old);Leases.Remove(state.SimId);
    }
    if(!WorkbenchServoOccultMotives.Attach(sim))return false;
-   Lease lease=new Lease{Sim=sim,State=state,Minute=(long)Math.Floor(Bootstrap.Now),PowerBucket=WorkbenchServoRules.PowerBucket(Bootstrap.Now)};
+   Lease lease=new Lease{Sim=sim,State=state,Minute=(long)Math.Floor(Bootstrap.Now),PowerBucket=WorkbenchServoRules.PowerBucket(Bootstrap.Now),FaultHour=WorkbenchServoRules.FaultHour(Bootstrap.Now)};
    foreach(CommodityKind kind in Soft){Motive motive=sim.Motives.GetMotive(kind);if(motive!=null){float value;if(carry!=null&&carry.TryGetValue(kind,out value)){motive.Value=value;motive.UpdateUIValue();}lease.Motives.Add(kind,motive);lease.Decay.Add(kind,motive.HasDecay);}}
    Leases.Add(state.SimId,lease);state.Recharging=false;state.Malfunctioning=false;sim.SimDescription.AgingEnabled=false;Apply(lease);return true;
   }
@@ -106,9 +106,11 @@ namespace Elanvr.OpenForBusiness
     if(generation!=Bootstrap.Generation)return;if(!state.Committed)continue;if(state.Source!=null)WorkbenchServoCreation.Consume(state);SimDescription description=SimDescription.Find(state.SimId);Sim sim=description==null?null:description.CreatedSim;
     if(!Bind(sim)){Lease gone;if(Leases.TryGetValue(state.SimId,out gone)){Release(gone);Leases.Remove(state.SimId);}continue;}
     WorkbenchServoCommand.CheckBoot(sim,state);Lease lease=Leases[state.SimId];long minute=(long)Math.Floor(Bootstrap.Now),bucket=WorkbenchServoRules.PowerBucket(Bootstrap.Now);
-    if(minute<lease.Minute){lease.Minute=minute;lease.PowerBucket=bucket;}if(minute==lease.Minute){Apply(lease);continue;}
+    if(minute<lease.Minute){lease.Minute=minute;lease.PowerBucket=bucket;lease.FaultHour=WorkbenchServoRules.FaultHour(minute);}if(minute==lease.Minute){Apply(lease);continue;}
     // One update per simulated minute, as original controller Main. A low-LOD
     // or unloaded interval is not replayed as a burst of water/power damage.
+    // 0.40.10 (user, TS2 difference 27): one malfunction draw per hour, not per minute. Skipped minutes cannot lose or repeat it.
+    long faultHour=WorkbenchServoRules.FaultHour(minute);bool draw=faultHour!=lease.FaultHour;lease.FaultHour=faultHour;
     lease.Minute=minute;state.Environment=RoomValue(sim);
     if(state.Broken){state.PoweredDown=true;state.Recharging=false;Apply(lease);WorkbenchServoCommand.Queue(sim,WorkbenchServoCommand.Command.Wait);
 #if GAME
@@ -128,7 +130,7 @@ namespace Elanvr.OpenForBusiness
 #endif
     }
     Apply(lease);
-    if(!state.PoweredDown&&WorkbenchServoFault.TryQueue(sim,state,minute))continue;
+    if(!state.PoweredDown&&(draw||state.MalfunctionPending)&&WorkbenchServoFault.TryQueue(sim,state,minute))continue;
     if(state.PoweredDown)WorkbenchServoCommand.Queue(sim,WorkbenchServoCommand.Command.Wait);
     else if(!state.Recharging&&WorkbenchServoRules.RechargeNeeded(state.Power))WorkbenchServoCommand.Queue(sim,WorkbenchServoRules.EmergencyShutdown(state.Power)?WorkbenchServoCommand.Command.PowerDown:WorkbenchServoCommand.Command.Recharge);
     else WorkbenchServoChores.Tick(sim,state);

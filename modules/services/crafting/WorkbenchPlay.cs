@@ -18,6 +18,7 @@ namespace Elanvr.OpenForBusiness
     public sealed class WorkbenchPlay : Interaction<Sim, WorkbenchArtifact>
     {
         [Persistable(false)]internal bool WaterActive;
+        [Persistable(false)]internal bool Popped;
         public enum PlayMode { Play, Practice, Show, Slow, Medium, Fast, Repair, Watch }
 
         [DoesntRequireTuning]
@@ -45,6 +46,7 @@ namespace Elanvr.OpenForBusiness
 
             protected override bool Test(Sim actor, WorkbenchArtifact toy, bool autonomous, ref GreyedOutTooltipCallback tip)
             {
+                if (autonomous && Mode == PlayMode.Watch && IsJack(toy) && actor.Motives.GetValue(CommodityKind.Fun) > (actor.SimDescription.Toddler ? 90 : 40)) return false;
                 return Available(actor, toy, Mode, autonomous);
             }
         }
@@ -72,6 +74,7 @@ namespace Elanvr.OpenForBusiness
             {
                 toy.AddInteraction(new Definition(PlayMode.Play));
                 if (toy is CraftToyRobot) toy.AddInteraction(new Definition(PlayMode.Repair));
+                if (IsJack(toy)) toy.AddInteraction(new Definition(PlayMode.Watch));
             }
         }
 
@@ -84,6 +87,8 @@ namespace Elanvr.OpenForBusiness
                 && toy.LotCurrent != null && toy.LotCurrent == actor.LotCurrent && !SaleUse.Blocked(toy);
         }
 
+        private static bool IsJack(WorkbenchArtifact toy) { return toy is CraftJackBox || toy is CraftJackBoxEvil; }
+
         private static bool OutdoorToy(WorkbenchArtifact toy)
         {
             return toy is CraftKite || toy is CraftKiteEvil || toy is CraftSprinkler || toy is CraftSprinklerEvil;
@@ -91,9 +96,12 @@ namespace Elanvr.OpenForBusiness
 
         private static bool Available(Sim actor, WorkbenchArtifact toy, PlayMode mode, bool autonomous)
         {
-            if (actor == null || actor.SimDescription == null || actor.SimDescription.ToddlerOrBelow) return false;
+            // 0.40.10 (user, TS2 difference 33): toddlers can crank and watch the clown, 7FE1FE8A:2005 and 2007.
+            if (actor == null || actor.SimDescription == null || actor.SimDescription.ToddlerOrBelow && !(actor.SimDescription.Toddler
+                && IsJack(toy) && (mode == PlayMode.Play || mode == PlayMode.Watch))) return false;
+            if (autonomous && IsJack(toy) && Afraid(actor)) return false;
             if (!ValidTarget(actor, toy) || mode == PlayMode.Watch && toy.User == actor) return false;
-            if (mode == PlayMode.Watch) return toy.User != null && !actor.SimDescription.ToddlerOrBelow;
+            if (mode == PlayMode.Watch) return toy.User != null && !(IsJack(toy) && HasPopped(toy.User));
             if (toy.User != null || toy.UseCount > 0) return false;
             if (autonomous && (mode != PlayMode.Play && mode != PlayMode.Medium || actor.Motives.GetValue(CommodityKind.Fun) > 40))
                 return false;
@@ -103,7 +111,16 @@ namespace Elanvr.OpenForBusiness
             if (mode == PlayMode.Practice) return toy is CraftBrick && toy.PlayPractice < 100 && !actor.SimDescription.ToddlerOrBelow;
             if (toy is CraftTwirl)
                 return WorkbenchToyRules.CanSpin(actor.SimDescription.Child, actor.SimDescription.Toddler) && toy.Parent == null;
-            return !actor.SimDescription.ToddlerOrBelow || toy is CraftFireTruck || toy is CraftToyRobot;
+            return true;
+        }
+
+        // The native moodlet stands for the TS2 memory of fear of the clown.
+        private static bool Afraid(Sim sim) { return sim.BuffManager != null && sim.BuffManager.HasElement(BuffNames.Scared); }
+
+        private static bool HasPopped(Sim holder)
+        {
+            WorkbenchPlay play = holder.CurrentInteraction as WorkbenchPlay;
+            return play != null && play.Popped;
         }
 
         private bool Live(int generation, Sim holder)
@@ -136,8 +153,10 @@ namespace Elanvr.OpenForBusiness
 
                 StandardEntry();
                 entered = true;
+                // Natively a toddler "standing" sits on the floor.
+                if (Actor.SimDescription.Toddler && !ChildUtils.FixToddlerPosture(Actor, CommodityKind.Standing, Target)) return false;
                 if (mode == PlayMode.Show) InviteWatchers();
-                if (mode == PlayMode.Watch) return Watch(generation, holder);
+                if (mode == PlayMode.Watch) return IsJack(Target) ? WatchJack(generation, holder) : Watch(generation, holder);
                 if (!scene.Start(mode==PlayMode.Repair))return false;
                 bool result = mode == PlayMode.Repair ? Repair(generation) : Play(generation, mode);
                 return scene.Finish() && result;
@@ -171,30 +190,101 @@ namespace Elanvr.OpenForBusiness
             bool brick=Target is CraftBrick;
             bool water=Target is CraftSprinkler||Target is CraftSprinklerEvil;
             WaterActive=water;
-            int cycles=jack||mode==PlayMode.Show?2:6;
+            bool kite=Target is CraftKite||Target is CraftKiteEvil;CraftToyRobot robot=Target as CraftToyRobot;
+            // As in the original, play goes on until this toy cannot give more fun.
+            int cycles=jack?WorkbenchToyRules.CrankTurns(RandomUtil.GetInt(0,6)):mode==PlayMode.Show?2:brick||!Actor.Motives.HasMotive(CommodityKind.Fun)?6:120;
             for(int cycle=0;cycle<cycles&&Live(generation,Actor);cycle++){
+                if(robot!=null){
+                    if(robot.Defective){if(!scene.Phase("Bad"))return false;Actor.Motives.ChangeValue(CommodityKind.Fun,-25);break;}
+                    if(WorkbenchRobotWear.AfterPlay(robot))break;
+                }
+                if(kite&&WorkbenchToyRules.Struck(Target.Defective,Actor.SimDescription.TeenOrAbove,RandomUtil.GetInt(0,99)))return Lightning(generation);
+                if(jack)AttractToddlers();
                 string phase=brick?(mode==PlayMode.Practice?"Teach":"Perform"):jack?"Crank":cycle%2==0?"Play1":"Play2";
                 double before=Bootstrap.Now;
                 if(!scene.Phase(phase))return false;
-                Actor.Motives.ChangeValue(CommodityKind.Fun,(float)Math.Max(0,Bootstrap.Now-before)*.75f);
+                AddFun(before);
                 if(mode==PlayMode.Practice){Target.PlayPractice=Math.Min(100,Target.PlayPractice+17);if(Target.PlayPractice==100)break;}
                 if(water){
-                    PuddleManager.AddPuddle(Actor.PositionOnFloor);
+                    // Only the faulty one leaves puddles, 7F05E901:200C.
+                    if(Target.Defective)PuddleManager.AddPuddle(Actor.PositionOnFloor);
                     if(Actor.BuffManager!=null)Actor.BuffManager.AddElement(BuffNames.Soaked,Origin.None);
-                    if(Target.Defective)Actor.Motives.ChangeValue(CommodityKind.Hygiene,-5);
                 }
-                if(Target is CraftToyRobot&&Target.Defective&&RandomUtil.GetInt(0,99)<35){
-                    if(!scene.Phase("Bad"))return false;Actor.Motives.ChangeValue(CommodityKind.Fun,-25);break;
-                }
-                if(Actor.Motives.GetValue(CommodityKind.Fun)>=100)break;
+                if(Actor.Motives.GetValue(CommodityKind.Fun)>=WorkbenchToyRules.FunCap(Target.RecipeId))break;
             }
             if(!Live(generation,Actor))return false;
             if(jack){
+                Popped=true;
                 if(!scene.Phase(Target.Defective?"Bad":"Good"))return false;
-                if(Target.Defective)Actor.Motives.ChangeValue(CommodityKind.Fun,-25);
+                if(Target.Defective)Scare(Actor);
                 return scene.Phase(Target.Defective?"CloseBad":"CloseGood");
             }
             return scene.Phase("Stop");
+        }
+
+        private void AddFun(double since)
+        {
+            float gain=WorkbenchToyRules.FunGain(Target.RecipeId,Bootstrap.Now-since,Actor.Motives.GetValue(CommodityKind.Fun));
+            if(gain>0)Actor.Motives.ChangeValue(CommodityKind.Fun,gain);
+        }
+
+        // 0.40.10 (user, TS2 difference 28): lightning strikes the faulty kite, 7FEF86EB:200A. Same discharge as the Servo's: it never kills.
+        private bool Lightning(int generation)
+        {
+            if(!scene.Phase("Strike")||!scene.Finish())return false;
+            scene.Dispose();
+            List<VisualEffect> effects=new List<VisualEffect>();
+            try
+            {
+                using(WorkbenchSecondaryScene shock=new WorkbenchSecondaryScene(this,Actor,null,"KiteShocka",delegate{return Live(generation,Actor);}))
+                {
+                    if(!shock.Start())return false;
+                    foreach(string name in new string[]{"r_hand_elec1","l_forearmtarget_elec1"}){
+                        VisualEffect effect=VisualEffect.Create(name);
+                        if(effect!=null){effects.Add(effect);effect.ParentTo(Actor,name[0]=='r'?Sim.FXJoints.RightHand:Sim.FXJoints.LeftHand);effect.Start();}
+                    }
+                    if(!shock.Phase("Shock"))return false;
+                    StopEffects(effects);
+                    foreach(CommodityKind kind in new CommodityKind[]{CommodityKind.Hunger,CommodityKind.Energy,CommodityKind.Bladder,CommodityKind.Hygiene,CommodityKind.Fun})
+                        if(Actor.Motives.HasMotive(kind))Actor.Motives.ChangeValue(kind,WorkbenchToyRules.ShockDamage);
+                    if(Actor.BuffManager!=null){
+                        Actor.BuffManager.AddElement(BuffNames.Dazed,Origin.FromElectrocution);
+                        if(WorkbenchServoNeeds.Find(Actor)==null)Actor.BuffManager.AddElement(BuffNames.SingedElectricity,Origin.FromElectrocution);
+                    }
+                    Bootstrap.Trace("KITE_LIGHTNING; sim="+Actor.SimDescription.SimDescriptionId);
+                    return shock.Phase("Stop")&&shock.Finish();
+                }
+            }
+            finally{StopEffects(effects);}
+        }
+
+        private static void StopEffects(List<VisualEffect> effects)
+        {
+            foreach(VisualEffect effect in effects)try{effect.Stop();effect.Dispose();}catch(Exception ex){Bootstrap.Error("Toy.KiteFX",ex);}
+            effects.Clear();
+        }
+
+        // 0.40.10 (user, TS2 difference 33): every turn of the crank calls the idle toddlers of the room, 7FE1FE8A:2002.
+        private void AttractToddlers()
+        {
+            foreach (Sim other in Target.LotCurrent.GetSims())
+            {
+                if (other == null || other == Actor || other.SimDescription == null || !other.SimDescription.Toddler || other.CurrentInteraction != null
+                    || other.InteractionQueue == null || other.InteractionQueue.Count > 0 || other.RoomId != Actor.RoomId || other.Level != Actor.Level
+                    || (other.Position - Target.Position).Length() > WorkbenchToyRules.AttractDistance
+                    || !Available(other, Target, PlayMode.Watch, true)) continue;
+                other.InteractionQueue.Add(new Definition(PlayMode.Watch).CreateInstance(Target, other,
+                    new InteractionPriority(InteractionPriorityLevel.Autonomous), true, true));
+            }
+        }
+
+        // 0.40.10 (user, TS2 difference 13): the scare of the faulty clown; the native "Scared" moodlet replaces the TS2 memory of fear.
+        private static void Scare(Sim sim)
+        {
+            if(sim.TraitManager==null||!WorkbenchToyRules.Scares(CustomerAttention.Personality(sim,true)))return;
+            sim.Motives.ChangeValue(CommodityKind.Fun,WorkbenchToyRules.ScareFun);
+            if(sim.Motives.HasMotive(CommodityKind.Bladder))sim.Motives.ChangeValue(CommodityKind.Bladder,WorkbenchToyRules.ScareBladder);
+            if(sim.BuffManager!=null)sim.BuffManager.AddElement(BuffNames.Scared,Origin.None);
         }
 
         private void InviteWatchers()
@@ -209,17 +299,48 @@ namespace Elanvr.OpenForBusiness
             }
         }
 
+        // 0.40.10 (user, TS2 difference 13): "Watch" on the Clown-in-a-Box, 7FE1FE8A:2005. The watcher waits for the clown and
+        // then finishes its own reaction even if the player has already left.
+        private bool WatchJack(int generation, Sim holder)
+        {
+            bool toddler = Actor.SimDescription.Toddler, afraid = toddler && Afraid(Actor);
+            Actor.LoopIdle();
+            double before = Bootstrap.Now;
+            while (!afraid && Live(generation, holder) && !HasPopped(holder))
+            {
+                Simulator.Sleep(15u);
+                if (Bootstrap.Now - before >= 1) { AddFun(before); before = Bootstrap.Now; }
+            }
+            if (generation != Bootstrap.Generation || !Live(generation, holder)) return false;
+            if (!afraid) AddFun(before);
+            bool faulty = Target.Defective;
+            int nice = Actor.TraitManager == null ? 500 : CustomerAttention.Personality(Actor, true);
+            int[] rolls = new int[4];
+            for (int n = 0; n < rolls.Length; n++) rolls[n] = RandomUtil.GetInt(0, 5);
+            using (WorkbenchSecondaryScene spectator = new WorkbenchSecondaryScene(this, Actor, null,
+                "JackWatch" + (toddler ? "p" : Actor.SimDescription.Child ? "c" : "a"), delegate { return ValidTarget(Actor, Target); }))
+            {
+                if (!spectator.Start()) return false;
+                if (faulty && !toddler) Scare(Actor);
+                foreach (string phase in toddler ? WorkbenchToyRules.ToddlerWatchPhases(faulty || afraid) : WorkbenchToyRules.WatchPhases(faulty, nice, rolls))
+                    if (!spectator.Phase(phase)) return false;
+                Bootstrap.Trace("JACK_WATCHED; sim=" + Actor.SimDescription.SimDescriptionId + "; faulty=" + faulty + "; nice=" + nice + "; toddler=" + toddler + "; afraid=" + afraid);
+                return spectator.Finish();
+            }
+        }
+
         private bool Watch(int generation, Sim holder)
         {
             using(WorkbenchSecondaryScene spectator=new WorkbenchSecondaryScene(this,Actor,null,
                 "Watch"+(Actor.SimDescription.Child?"c":"a"),delegate{return Live(generation,holder);})){ 
+                double before=Bootstrap.Now;
                 if(!spectator.Start())return false;
                 int draw=RandomUtil.GetInt(0,99);
                 string reaction=Actor.SimDescription.Child?(draw<50?"Shrug":"Nod")
                     :draw<50?"Shrug":draw<75?"Approval":"Nod";
                 if(!spectator.Phase(reaction)||!Live(generation,holder)
                     ||!spectator.Phase("Start")||!spectator.Phase("Clap")||!spectator.Phase("Stop"))return false;
-                if(Live(generation,holder))Actor.Motives.ChangeValue(CommodityKind.Fun,4);
+                if(Live(generation,holder))AddFun(before);
                 return Live(generation,holder)&&spectator.Finish();
             }
         }
@@ -233,6 +354,8 @@ namespace Elanvr.OpenForBusiness
             if(!scene.Phase("RepairStop"))return false;
             if (!Live(generation, Actor)) return false;
             Target.Defective = false;
+            CraftToyRobot robot = Target as CraftToyRobot;
+            if (robot != null) WorkbenchRobotWear.Protect(robot);
             return true;
         }
     }

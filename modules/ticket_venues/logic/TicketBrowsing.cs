@@ -63,7 +63,7 @@ namespace Elanvr.OpenForBusiness
    int rate=AcceptedRate(v,v.Business.AdmissionHourly);int occurrence=b.RecordSale(seller.SimDescription.SimDescriptionId,s.Machine.GetResourceKey().InstanceId,(int)technique);
    int points=CustomerSalesRules.BuyBar(technique,accepted);if(talent.Perks[(int)PerkTrack.Perception]>=4)points+=points*30/100;
    b.Interest=CustomerRules.ClampSocialInterest(b.Interest+CustomerRules.SocialInterest(points,rate,occurrence));
-   CustomerReview.Change(v,CustomerSalesRules.Loyalty(technique,accepted));if(relation!=null)relation.LTR.UpdateLiking(CustomerSalesRules.Relationship(technique,accepted));
+   CustomerReview.Change(v,CustomerSalesRules.Loyalty(technique,accepted));CustomerAttention.Relate(seller,customer,relation,technique,accepted);
    if(accepted&&technique==SalesTechnique.Discount){b.BargainPrice=CustomerSalesRules.DiscountedPrice(rate,v.Business.AdmissionBaseRate);b.InterestPrice=b.BargainPrice;}
    if(accepted&&technique==SalesTechnique.Dazzle)b.ForceGoodDeal=4;
    if(technique==SalesTechnique.Dazzle)seller.Motives.SetValue(CommodityKind.Energy,Math.Max(-100,seller.Motives.GetValue(CommodityKind.Energy)-15));

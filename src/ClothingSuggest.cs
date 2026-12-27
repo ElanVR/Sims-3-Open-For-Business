@@ -72,8 +72,9 @@ namespace Elanvr.OpenForBusiness
             int generation=Bootstrap.Generation;
             try{
                 if(!ClothingSuggest.Customer(Actor,Target,Stock))return false;VisitData visit=Market.Visit(Target,Registry.ForStock(Stock));if(visit==null)return false;
-                bool decision=false;if(!OriginalScene(delegate{decision=CustomerAttention.Decide(Actor,Target,visit,BusinessSocial.Mode.Show);return BusinessSocial.SceneName(BusinessSocial.Mode.Show,decision);},null)||!Bootstrap.Ready||generation!=Bootstrap.Generation||!ClothingSuggest.Customer(Actor,Target,Stock))return false;
+                bool decision=false,cannotPay=false;if(!OriginalScene(delegate{cannotPay=CustomerAttention.CannotPay(visit,Stock);if(cannotPay){decision=CustomerCantAffordRules.Accepted(Registry.Talents(Actor.SimDescription.SimDescriptionId).Badge(BadgeKind.Sales));return BusinessSocial.CantAffordScene(decision);}decision=CustomerAttention.Decide(Actor,Target,visit,BusinessSocial.Mode.Show);return BusinessSocial.SceneName(BusinessSocial.Mode.Show,decision);},null)||!Bootstrap.Ready||generation!=Bootstrap.Generation||!ClothingSuggest.Customer(Actor,Target,Stock))return false;
                 if(mRetailVisit!=null&&(visit!=mRetailVisit||visit.Receipt!=mRetailReceipt))return false;
+                if(cannotPay){CustomerAttention.ApplyCantAfford(Actor,Target,visit,Stock,decision);return true;}
                 bool accepted=CustomerAttention.Apply(Actor,Target,visit,BusinessSocial.Mode.Show,Stock,this,decision);
                 Bootstrap.Trace("CLOTHING_SUGGESTION; buyer="+visit.SimId+"; category="+Category+"; accepted="+accepted);
                 Bootstrap.Notify(Actor,accepted?global::Elanvr.OpenForBusiness.OFBLocalization.Text("{0} va a considerar la ropa sugerida.",Target.FullName):global::Elanvr.OpenForBusiness.OFBLocalization.Text("{0} ha rechazado la sugerencia.",Target.FullName),false);

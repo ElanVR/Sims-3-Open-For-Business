@@ -236,6 +236,10 @@
     "new": "modules/shared/customers/CustomerAttention.cs"
   },
   {
+    "old": "src/BusinessMemories.cs",
+    "new": "modules/shared/customers/BusinessMemories.cs"
+  },
+  {
     "old": "src/CustomerAward.cs",
     "new": "modules/shared/objects/customer_award/scripts/CustomerAward.cs"
   },
@@ -418,6 +422,10 @@
   {
     "old": "src/RestaurantHostDuty.cs",
     "new": "modules/restaurant/objects/host_stand/scripts/RestaurantHostDuty.cs"
+  },
+  {
+    "old": "src/RestaurantHostIdle.cs",
+    "new": "modules/restaurant/objects/host_stand/scripts/RestaurantHostIdle.cs"
   },
   {
     "old": "src/RestaurantHostStand.cs",
@@ -1132,6 +1140,10 @@
     "new": "modules/services/crafting/WorkbenchServoRunOverlay.cs"
   },
   {
+    "old": "src/WorkbenchServoTuneUp.cs",
+    "new": "modules/services/crafting/WorkbenchServoTuneUp.cs"
+  },
+  {
     "old": "src/RestaurantCoupons.cs",
     "new": "modules/restaurant/logic/RestaurantCoupons.cs"
   },
@@ -1204,6 +1216,10 @@
     "new": "modules/core/business/BusinessSuccession.cs"
   },
   {
+    "old": "src/BusinessTransfer.cs",
+    "new": "modules/core/business/BusinessTransfer.cs"
+  },
+  {
     "old": "src/EmployeeOccupation.cs",
     "new": "modules/shared/employees/EmployeeOccupation.cs"
   },
@@ -1234,5 +1250,29 @@
   {
     "old": "src/PetDesigner.cs",
     "new": "ui/pets/PetDesigner.cs"
+  },
+  {
+    "old": "src/CustomerComplaint.cs",
+    "new": "modules/shared/customers/CustomerComplaint.cs"
+  },
+  {
+    "old": "src/EmployeeFeelings.cs",
+    "new": "modules/shared/employees/EmployeeFeelings.cs"
+  },
+  {
+    "old": "src/WorkbenchWholesale.cs",
+    "new": "modules/services/crafting/WorkbenchWholesale.cs"
+  },
+  {
+    "old": "src/VenueRules.cs",
+    "new": "modules/services/venue_posts/VenueRules.cs"
+  },
+  {
+    "old": "src/VenuePosts.cs",
+    "new": "modules/services/venue_posts/VenuePosts.cs"
+  },
+  {
+    "old": "src/VenueInteractions.cs",
+    "new": "modules/services/venue_posts/VenueInteractions.cs"
   }
 ]

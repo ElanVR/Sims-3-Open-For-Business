@@ -120,7 +120,7 @@ namespace Elanvr.OpenForBusiness
      Relationship relationship=Relationship.Get(Actor,Target,true);
      accepted=CustomerSalesRules.Accept(SalesTechnique.Show,Registry.Talents(Actor.SimDescription.SimDescriptionId).Badge(BadgeKind.Sales),Target.MoodManager.MoodValue,relationship==null?0:relationship.LTR.Liking,CustomerAttention.Personality(Actor,false),false);
      business.Customer(Target.SimDescription.SimDescriptionId).Change(CustomerSalesRules.Loyalty(SalesTechnique.Show,accepted));
-     if(relationship!=null)relationship.LTR.UpdateLiking(CustomerSalesRules.Relationship(SalesTechnique.Show,accepted));
+     CustomerAttention.Relate(Actor,Target,relationship,SalesTechnique.Show,accepted);
      TalentBadges.Sale(Actor,(int)SalesTechnique.Show,accepted);
     }
     Bootstrap.Trace("SALON_OFFER; customer="+Target.SimDescription.SimDescriptionId+"; seller="+Actor.SimDescription.SimDescriptionId+"; chair="+Chair.ObjectId+"; free="+Free+"; accepted="+accepted);

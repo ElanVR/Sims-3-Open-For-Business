@@ -61,7 +61,7 @@ for pack in ['EP3','EP9']:
 report=json.loads((O/'EP9_logic.json').read_text(encoding='utf8'));res=report['resources']
 prices=next(r for r in res if r['group']=='7FE10572' and r['instance']=='2002' and 'values' in r)
 category_tree=next(r for r in res if r['group']=='7FE10572' and r['instance']=='2001' and 'nodes' in r)
-map_names=['Everyday','Swim','Formal','Sleep','Athletic','Underwear','Outerwear'];tariffs=[]
+map_names=['Everyday','Swim','Formal','Sleep','Underwear','Athletic','Outerwear'];tariffs=[]
 for label,comparison,assignment in zip(map_names,[0,2,4,6,8,10,13],[1,3,5,7,9,11,14]):
  cmp=category_tree['nodes'][comparison];asn=category_tree['nodes'][assignment]
  category=int(cmp['expression'].rsplit('=',1)[1][:-1]);encoded=struct.unpack_from('<H',bytes.fromhex(asn['operands']),2)[0];price=prices['values'][encoded&127]

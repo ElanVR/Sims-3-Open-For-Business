@@ -49,7 +49,7 @@ namespace Elanvr.OpenForBusiness
    protected override bool Test(Sim a,GameObject t,bool auto,ref GreyedOutTooltipCallback tip){using(BusinessTravel.Assume(a,t,auto))return TestHere(a,t,auto,ref tip);}private bool TestHere(Sim a,GameObject t,bool auto,ref GreyedOutTooltipCallback tip)
    {
     if(auto||!Bootstrap.Ready||a==null||t==null||BusinessTravel.LotOf(a)!=t.LotCurrent)return false;BusinessData b=Registry.At(t.LotCurrent);
-    if(Action==Command.Light)return true;if(Action==Command.Create)return b==null&&Market.OwnsLot(a,t.LotCurrent);
+    if(Action==Command.Light)return true;if(Action==Command.Create)return b==null&&BusinessUI.CanCreate(a,t.LotCurrent);
     if(Action==Command.Subscribe){VisitData v=Market.Visit(a,b);return b!=null&&b.Open&&b.AdmissionEnabled&&!TicketAdmission.Exempt(a,b)&&(v==null||!v.AdmissionPending&&v.AdmissionTicket==0);}
     if(Action==Command.Unsubscribe){VisitData v=Market.Visit(a,b);return v!=null&&v.AdmissionTicket!=0;}
     if(Action==Command.BuyCar){CarDisplay display=t as CarDisplay;StockData stock=display==null?null:Registry.StockFor(display.GetContainedObject(Slot.ContainmentSlot_0)as GameObject);return b!=null&&b.Open&&!Registry.Owns(a,b)&&stock!=null&&stock.Available;}

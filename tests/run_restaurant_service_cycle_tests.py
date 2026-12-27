@@ -39,7 +39,7 @@ def method(decl):
  start=native.index(decl);pos=native.index('{',start)+1;depth=1;end=pos
  while depth:depth+=(native[end]=='{')-(native[end]=='}');end+=1
  return native[start:end]
-wait='public partial class RestaurantDiningWait{'+method('private bool WaitSceneCurrent()')+method('private bool SeatedCurrent()')+'internal static bool PeerQueued(Sim actor,RestaurantParty party){return false;}}'
+wait='public partial class RestaurantDiningWait{'+method('private bool WaitSceneCurrent()')+method('private bool SeatedCurrent()')+'internal static bool PeerQueued(Sim actor,RestaurantParty party){return false;}internal static bool PlayerOrder(Sim actor,RestaurantParty party){return false;}}'
 host=B/'build/RestaurantSceneProductionHost.cs';host.write_text(text[:text.index('namespace Elanvr.OpenForBusiness')]+'namespace Elanvr.OpenForBusiness{'+scene+wait+'}')
 exe=B/'build/RestaurantServiceCycleTests.exe'
 args=[r'C:\Windows\Microsoft.NET\Framework\v3.5\csc.exe','/nologo','/out:'+str(exe),str(host),str(B/'src/RestaurantAnimationBridge.cs'),str(B/'tests/RestaurantServiceCycleTests.cs')]

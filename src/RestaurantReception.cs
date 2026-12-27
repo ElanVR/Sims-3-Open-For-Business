@@ -33,6 +33,8 @@ namespace Elanvr.OpenForBusiness
    if(party.Stage==RestaurantStage.Reception){
     SimDescription desc=SimDescription.Find(party.HostId);Sim host=desc==null?null:desc.CreatedSim;
     if(host==null||host.LotCurrent!=session.Lot||!RestaurantFlow.AssignedTo(session.Business,party.HostId,StaffJob.Host)||EmployeeDuty.UrgentNeed(host)){party.HostReserved=false;party.Stage=RestaurantStage.WaitingHost;return true;}
+    // 0.40.10 (user, TS2 difference 42): the table is looked for before anything else, 7F57A034:100B.
+    if(!party.SeatingReserved&&!RestaurantFlow.ReserveReception(session,party)){NoTable(session,party);return true;}
     bool decided=true;
     foreach(RestaurantDiner d in party.Diners)if(!d.Removed){
      if(party.VisitorFlow&&d.SimId!=party.LeaderId)continue;
@@ -46,17 +48,13 @@ namespace Elanvr.OpenForBusiness
      if(RestaurantFlow.HasTask(party,d,RestaurantTask.BrowseMenu))decided=false;
     }
     if(party.ReservationReleased)return true;
-    if(!decided)return true;
-    if(party.VisitorFlow&&!party.SeatingReserved&&!RestaurantFlow.ReserveReception(session,party)){
-     RestaurantDiner leader=RestaurantFlow.Member(party,party.LeaderId);if(leader!=null&&leader.Sim!=null)Bootstrap.Notify(leader.Sim,OFBLocalization.Text("No hay mesas disponibles para este grupo."),false);
-     RestaurantDiagnostics.Event(party,"VISITOR_NO_SEATS",leader);RestaurantFlow.Release(session,party,false);return true;
-    }
+    if(!decided){HostSale(session,party,host);return true;}
     if(party.VisitorFlow&&!party.HostWelcomed){
      RestaurantDiner leader=RestaurantFlow.Member(party,party.LeaderId);
      if(leader==null){foreach(RestaurantDiner member in party.Diners)if(!member.Removed){leader=member;break;}}
      if(leader!=null&&!RestaurantPeers.HasPending(party)&&Bootstrap.Now>=party.NextAction){RestaurantHostDuty.Release(host);RestaurantPeers.Greet(party,leader,host);}return true;
     }
-    if(party.VisitorFlow)RestaurantFlow.StartEscort(party);else if(!RestaurantFlow.Reserve(session,party))return true;
+    RestaurantFlow.StartEscort(party);
     party.ReceptionComplete=true;party.EscortStarted=false;party.EscortArrived=false;party.EscortFailed=false;
     RestaurantHostDuty.Release(host);RestaurantNative.QueueHost(host,party);return true;
    }
@@ -72,6 +70,48 @@ namespace Elanvr.OpenForBusiness
     if(!party.AllSeated||!party.HostCompleted)return true;
    }
    return false;
+  }
+  // Nobody to receive: the menu readers decide by themselves.
+  static bool Reading(RestaurantParty party)
+  {foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&RestaurantFlow.HasTask(party,d,RestaurantTask.BrowseMenu)&&(d.MenuDecision==1||!d.MenuReviewed&&d.MenuDecision==0))return true;return false;}
+  public static bool HostWanted(BusinessData business,RestaurantHostStand podium)
+  {
+   BusinessSession session=Market.Session(business,false);if(session==null)return false;
+   foreach(RestaurantParty party in session.DiningParties){
+    if(party.ReservationReleased||!party.ReceptionFlow||party.Podium!=podium)continue;
+    if(party.Stage==RestaurantStage.WaitingHost&&party.PodiumQueued>0||party.Stage==RestaurantStage.Reception&&!Reading(party))return true;
+   }
+   return false;
+  }
+  // 0.40.10 (user, TS2 difference 44): 7F57A034:100C and 100D, the host sells the menu to whoever is reading it.
+  static void HostSale(BusinessSession session,RestaurantParty party,Sim host)
+  {
+   if(party.Business.PublicCommunity||host.IsSelectable||Bootstrap.Now<party.NextHostSale)return;
+   party.NextHostSale=Bootstrap.Now+RestaurantRules.HostIdleMinutes;RestaurantHostDuty.Return(session,host,party.Podium as RestaurantHostStand);
+   int badge=Registry.Talents(party.HostId).Badge(BadgeKind.Sales);if(!RestaurantHostDuty.AtStation(host,party.Podium)||!RestaurantHostDuty.OnlyDutyPending(host)||RandomUtil.GetInt(0,99)>=RestaurantRules.HostSaleChance(badge))return;
+   List<RestaurantDiner> readers=new List<RestaurantDiner>();foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&d.AtPodium&&d.MenuDecision==1&&d.Sim!=null&&!d.Sim.IsSelectable&&RestaurantFlow.HasTask(party,d,RestaurantTask.BrowseMenu)&&!RestaurantCustomers.NeedsHelp(party,d)&&!RestaurantCustomers.SalesPending(d.Sim))readers.Add(d);
+   if(readers.Count==0)return;
+   // The techniques a badge does not allow yet are not offered.
+   BusinessSocial.Mode[] modes={BusinessSocial.Mode.Sell,BusinessSocial.Mode.Discount,BusinessSocial.Mode.HardSell,BusinessSocial.Mode.Dazzle};BusinessSocial.Mode mode=modes[RandomUtil.GetInt(0,Math.Max(0,Math.Min(3,badge)))];
+   RestaurantDiner reader=readers[RandomUtil.GetInt(0,readers.Count-1)];RestaurantHostDuty.Release(host);RestaurantDiagnostics.Event(party,"HOST_SALE "+mode,reader);BusinessSocial.Push(host,reader.Sim,mode);
+  }
+  // The one who asked pays: 50 of loyalty in an owned business, and no new request for a while (7F57A034:1016).
+  static void NoTable(BusinessSession session,RestaurantParty party)
+  {
+   RestaurantDiner leader=RestaurantFlow.Member(party,party.LeaderId);
+   if(leader!=null){RestaurantCustomers.NoTable(party,leader);if(!party.Business.PublicCommunity)RestaurantCustomers.Change(party,leader,RestaurantRules.NoTablePenalty);}
+   foreach(RestaurantDiner d in party.Diners)if(!d.Removed)party.Business.Customer(d.SimId).DiningLockUntil=Bootstrap.Now+RestaurantRules.NoTableLockMinutes;
+   party.TurnedAway=true;RestaurantDiagnostics.Event(party,"NO_TABLE",leader);RestaurantFlow.Release(session,party,!party.PlayerParty);
+  }
+  // 0.40.10 (user, TS2 difference 41): 7FDFFE55:2004 judges the leader's wait from the podium to the chair, only in owned businesses.
+  public static void SeatWait(RestaurantParty party,bool seated)
+  {
+   if(party.SeatWaitClosed||party.PodiumQueued<=0||party.Business.PublicCommunity||party.Stage!=RestaurantStage.WaitingHost&&party.Stage!=RestaurantStage.Reception&&party.Stage!=RestaurantStage.Seating)return;
+   RestaurantDiner leader=RestaurantFlow.Member(party,party.LeaderId);if(leader==null||leader.Removed)return;
+   int elapsed=(int)System.Math.Max(0,Bootstrap.Now-party.PodiumQueued),units;
+   int delta=RestaurantRules.WaitLoyaltyDelta(RestaurantRules.SeatingState,elapsed,party.SeatWaitUnits,out units);party.SeatWaitUnits=units;
+   if(seated){party.SeatWaitClosed=true;delta+=RestaurantRules.FastSeatLoyaltyDelta(elapsed);}
+   if(delta!=0)RestaurantCustomers.Change(party,leader,delta);
   }
   // 7FDFFE55:2008 Queue - Get Next Person: the first selectable Sim in the
   // podium array, otherwise array[0]; the array is appended on arrival (2006).
@@ -115,7 +155,9 @@ namespace Elanvr.OpenForBusiness
   {
    if(actor==null||party.Podium==null||party.Podium.HasBeenDestroyed)return false;
    int index=party.Diners.IndexOf(diner);Vector3 front=party.Podium.Position+party.Podium.ForwardVector*(1.2f+Math.Min(index,2)*.8f);
-   return actor.RouteToPointRadialRange(front,.1f,.6f)&&actor.LotCurrent==party.Podium.LotCurrent&&(actor.Position-party.Podium.Position).Length()<=4;
+   // 0.40.10: with several parties waiting, the spot in front of the podium is taken; the next try accepts a wider circle.
+   float reach=.6f;if(diner.NativeFailures>0){front=party.Podium.Position+party.Podium.ForwardVector*1.4f;reach=2.4f;}
+   return actor.RouteToPointRadialRange(front,.1f,reach)&&actor.LotCurrent==party.Podium.LotCurrent&&(actor.Position-party.Podium.Position).Length()<=4;
   }
   public static bool Browse(Sim actor,RestaurantParty party,RestaurantDiner diner,Validator valid)
   {
@@ -197,6 +239,7 @@ namespace Elanvr.OpenForBusiness
   public void Initialize()
   {
    try{
+    RestaurantNative.FoldCane(mActor);
     if(mActor.IsHoldingAnything())throw new InvalidOperationException("El comensal necesita una mano libre para la carta.");
     mMenu=GlobalFunctions.CreateObjectOutOfWorld("ElanvrOFBPropRestaurantMenu",ProductVersion.BaseGame)as BusinessAnimationProp;
     if(mMenu==null)throw new InvalidOperationException("No se pudo crear la carta original.");

@@ -58,6 +58,7 @@ namespace Elanvr.OpenForBusiness
   public GameObject Table,SecondTable,Podium;
   public RestaurantStage Stage;
   public double Started,StageStarted,WaitStarted,LastLoyaltyMinute,NextAction;
+  public double NextHostSale;
   public ulong LeaderId,HostId,WaiterId;
   public int MenuPricePercent;
   public int OriginalDiningState;
@@ -92,6 +93,8 @@ namespace Elanvr.OpenForBusiness
   public int ReceptionWaitCycles,ReceptionSocialWaitCycles;public double ReceptionNextWait;public bool ReceptionWaitStarted;
   // 7FDFFE55:2006 appends the arriving leader to the podium queue; 0 = not queued.
   public double PodiumQueued;
+  // 0.40.10: the wait until seated is judged once per visit; TurnedAway groups stay in the business.
+  public bool SeatWaitClosed,TurnedAway;public int SeatWaitUnits;
   public bool AllSeated{get{foreach(RestaurantDiner d in Diners)if(!d.Removed&&!d.Seated)return false;return Diners.Count>0;}}
   public bool AllOrdered{get{foreach(RestaurantDiner d in Diners)if(!d.Removed&&!d.SkipCurrentCourse&&!d.Ordered)return false;return Diners.Count>0;}}
   public bool AllServed{get{foreach(RestaurantDiner d in Diners)if(!d.Removed&&!d.SkipCurrentCourse&&!d.Served)return false;return Diners.Count>0;}}

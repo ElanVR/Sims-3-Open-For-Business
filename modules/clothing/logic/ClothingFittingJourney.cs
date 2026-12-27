@@ -49,7 +49,7 @@ namespace Elanvr.OpenForBusiness
                 StopCarry();mParcel.UnParent();mParcel.Destroy();mParcel=null;
                 if(mLine!=null){mTrial=new ClothingTrial(mActor,mBooth,mLine);Stage("preview clothes");if(!motion.Change(delegate{if(!mTrial.Apply())throw new InvalidOperationException("No se pudo mostrar la ropa de prueba.");}))return false;}
                 Stage("inside booth");mBooth.TrialRack=mRack;mBooth.AcceptingJoin=true;
-                try{for(int minute=0;minute<4;minute++){
+                try{for(int minute=0;minute<ClothingRules.TryOnMinutes;minute++){
                     if(!mWait(1))return false;
                     if(mBooth.RequestedPartner!=null){mHandedOff=ClothingBoothSocials.QueueFromInside(mBooth,mActor,mBooth.RequestedPartner,mBooth.RequestedBaby,mBooth.RequestedAccepted);if(mHandedOff){if(mTrial!=null)mTrial.Restore();motion.Stop();mDone=true;return true;}mBooth.RequestedPartner=null;}
                 }}

@@ -72,6 +72,13 @@ namespace Elanvr.OpenForBusiness
    Notify(heir.CreatedSim,TownBusinessText.Text(TownBusinessText.Inherited,heir.FullName,b.Name));
    return true;
   }
+  // 0.40.10: the owner gives the business away in life (BusinessTransfer).
+  internal static bool Transfer(BusinessData b,Household from,SimDescription receiver)
+  {
+   if(b==null||!CanTakeDeed(receiver)||receiver.Household==from||!MoveDeed(Registry.Lot(b),from,receiver.Household))return false;
+   ulong previous=b.OwnerSimId;b.OwnerSimId=receiver.SimDescriptionId;b.OwnerHouseholdId=receiver.Household.HouseholdId;Family.Remove(previous);Family[receiver.SimDescriptionId]=Relatives(receiver);
+   ReleaseFamilyStaff(b);Bootstrap.Trace("BUSINESS_TRANSFERRED; lot="+b.LotId+"; from="+previous+"; to="+receiver.SimDescriptionId+"; household="+receiver.Household.HouseholdId);return true;
+  }
   // An employee who belongs to the owning household cannot keep working for wages in the family business (hiring never
   // offers them): after a succession to another household (an heir or relatives already on the staff) or after moving in,
   // the contract ends as when fired (pending wage settled, sent home).

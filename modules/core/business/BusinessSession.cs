@@ -20,6 +20,7 @@ namespace Elanvr.OpenForBusiness
     {
         public BusinessData Business;
         public ulong SimId;
+        public bool FromOutside; // 0.40.10: came from another lot, so the motives are set on arrival
         public StockData Stock;
         public List<StockData> Basket=new List<StockData>();
         public List<BasketItem> BasketItems=new List<BasketItem>();
@@ -79,7 +80,7 @@ namespace Elanvr.OpenForBusiness
             if(sim==null||sim.Household==null||Registry.Owns(sim,Business)||sim.IsSelectable||!sim.SimDescription.ChildOrAbove||Business.Employee(sim.SimDescription.SimDescriptionId)!=null||TicketAdmission.RefusedHere(Business,sim.SimDescription.SimDescriptionId))return null;
             VisitData v=Find(sim.SimDescription.SimDescriptionId);if(v!=null)return v;
             v=new VisitData();v.Business=Business;v.SimId=sim.SimDescription.SimDescriptionId;v.Started=Bootstrap.Now;v.Phase=VisitPhase.Arriving;MixedBusinessRules.Migrate(Business);v.MixedServicesVersion=1;v.AdmissionAccepted=Business.AdmissionEnabled&&!Business.TicketAdmissionEnabled;
-            v.WasGreeted=sim.IsGreetedOnLot(Lot);v.OriginalMeta=sim.Autonomy.AllowedToRunMetaAutonomy;
+            v.FromOutside=ArrivalNeeds.Comes(sim,Lot);v.WasGreeted=sim.IsGreetedOnLot(Lot);v.OriginalMeta=sim.Autonomy.AllowedToRunMetaAutonomy;
             Customers.Add(v);if(!sim.Autonomy.SituationComponent.Situations.Contains(this))sim.AssignRole(this);v.Held=true;sim.Autonomy.AllowedToRunMetaAutonomy=false;
             if(!v.WasGreeted&&Lot.IsResidentialLot)sim.GreetSimOnLot(Lot);
             CustomerData customer=Business.Customer(v.SimId);customer.Visits++;customer.LastVisitMinutes=Bootstrap.Now;
@@ -124,12 +125,13 @@ namespace Elanvr.OpenForBusiness
             if(MixedBusiness.HasDining(Business)||DiningParties.Count>0||DiningDuties.Count>0||Business.RestaurantDebts!=null&&Business.RestaurantDebts.Count>0)RestaurantFlow.Tick(this);
             CustomerActivity offered=MixedBusiness.Offers(this);
             CustomerWindowShopping.Tick(this);
-            TicketVisitors.Observe(this);
+            TicketVisitors.Observe(this);VenuePosts.Tick(this);
             foreach(VisitData v in new List<VisitData>(Customers)) {
                 Sim sim=v.Sim;
-                if(sim==null||sim.HasBeenDestroyed||v.Phase==VisitPhase.Leaving){Remove(v,false);continue;}
+                if(sim==null||sim.HasBeenDestroyed||v.Phase==VisitPhase.Leaving){Remove(v,sim!=null&&!sim.HasBeenDestroyed&&sim.LotCurrent==Lot);continue;} // 0.40.10: a customer the game reset during the visit goes home instead of standing on the lot.
                 if(VisitLifecycle.Prune(this,v,false))continue;
                 MixedBusiness.RecoverVisit(v);
+                if(!sim.IsSelectable)EmployeeDuty.ReleaseCarried(sim);
                 CustomerDuty.Refresh(v);
                 CustomerBag bag=v.ShoppingBag as CustomerBag;if(bag!=null&&!bag.HasBeenDestroyed){bag.RefreshPlacement();if(sim.GetObjectInRightHand()==bag)ShoppingBagPosture.Hold(sim,bag);}
                 CustomerIndicators.Refresh(v);
@@ -144,7 +146,7 @@ namespace Elanvr.OpenForBusiness
                     continue;
                 } // player owns their shopping decisions
                 if(sim.IsSelectable||(sim.Occupation!=null&&sim.Occupation.IsAtWork)){Remove(v,false);continue;}
-                if(v.Phase==VisitPhase.Arriving){if(sim.LotCurrent==Lot)v.Phase=VisitPhase.Browsing;else if(!HasPendingInteraction(sim))QueueTravel(sim);continue;}
+                if(v.Phase==VisitPhase.Arriving){if(sim.LotCurrent==Lot){v.Phase=VisitPhase.Browsing;if(v.FromOutside){v.FromOutside=false;ArrivalNeeds.Set(sim,false);}}else if(!HasPendingInteraction(sim))QueueTravel(sim);continue;}
                 if(sim.LotCurrent!=Lot){Remove(v,false);continue;}
                 // Admission accrues independently of shopping, dining and styling.
                 if(v.Completed){if(!HasPendingInteraction(sim)){CustomerReview.EndActivity(v);CustomerReview.Publish(v);bool leave=!TicketAdmission.Remains(v)&&(CustomerRules.LeavesAfterPayment(RandomUtil.GetInt(0,100))||CustomerBehaviour.WantsToLeave(v)||!Business.Open);CustomerActivity finished=v.Activity==CustomerActivity.Styling?CustomerActivity.Styling:CustomerActivity.Shopping;if(leave||!CustomerBehaviour.ResumeShopping(v))Remove(v,leave);else if(!MixedBusiness.FinishService(v,finished,offered)){if(finished!=CustomerActivity.Shopping)Remove(v,true);else v.Activity=CustomerActivity.Shopping;}}continue;}
@@ -153,6 +155,7 @@ namespace Elanvr.OpenForBusiness
                     continue;
                 }
                 if(ShoppingDeadline(v,sim,now,offered))continue;
+                if(CustomerComplaint.Launch(this,v,now))continue;
                 if(HasPendingInteraction(sim)||SalonOffers.Owns(v)||now<v.NextAction)continue;
                 if(!CustomerBehaviour.Brain(v).NeedsHelp)CustomerReview.EndActivity(v);
                 v.Pending=false;v.NativeAction=null;
@@ -160,8 +163,9 @@ namespace Elanvr.OpenForBusiness
                 // The dispatcher keeps the selected activity stable across ticks.
 
             }
-            if(Business.Open&&(!Business.PublicCommunity||(Business.PublicRestaurant||Business.PublicSalon)&&ClothingCommunity.Occupied(this))&&now-Business.LastRecruit>=10){Business.LastRecruit=now;Recruit();}
+            if(Business.Open&&(!Business.PublicCommunity||(Business.PublicRestaurant||Business.PublicSalon)&&ClothingCommunity.Occupied(this))&&now-Business.LastRecruit>=Math.Max(CustomerRules.MinimumArrivalDelay,Business.RecruitDelay)){Business.LastRecruit=now;Recruit();}
         }
+        private double mSalesIdle;
         private void TickWorkers(double now,double elapsed)
         {
             foreach(StaffData e in Business.Employees) {
@@ -175,25 +179,28 @@ namespace Elanvr.OpenForBusiness
                 if(!EmployeeEmployment.Ensure(Business,e)){ReleaseWorker(e.SimId);continue;}
                 if(sim.IsSelectable||(sim.Occupation!=null&&sim.Occupation.IsAtWork)||d.AssignedRole!=null){ReleaseWorker(e.SimId);continue;}
                 // Breaks remain paid while the employee is physically at work (TS2 controller 1002).
-                Sim present=sim;if(present!=null&&present.LotCurrent==Lot&&!present.IsSelectable&&(present.Occupation==null||!present.Occupation.IsAtWork)){e.Accrue(elapsed);if(e.UnpaidWages>=e.HourlyWage)Market.SettleWage(Business,e);}
+                Sim present=sim;if(present!=null&&present.LotCurrent==Lot&&!present.IsSelectable&&(present.Occupation==null||!present.Occupation.IsAtWork)){if(e.Arriving){e.Arriving=false;if(!Business.PublicCommunity)ArrivalNeeds.Set(present,true);}e.Accrue(elapsed);if(e.UnpaidWages>=e.HourlyWage)Market.SettleWage(Business,e);}
                 if(e.OnBreak){if(present!=null&&present.LotCurrent==Lot&&EmployeeNeeds.Review(present,Business,e,now)){EmployeeResign.Request(Business,e,present);continue;}ReleaseWorker(e.SimId,true);if(now>=e.BreakUntil&&present!=null&&!EmployeeNeeds.MustStop(present,Business,e,now)){e.OnBreak=false;EmployeeBreaks.Clear(e.SimId);}else{if(EmployeeBreaks.Unrecoverable(Business,e,present,now))Market.SendEmployeeHome(Business,e);continue;}}
                 // Generated public service NPCs retain their established service policy;
                 // the employee work/needs contract applies to a hired, owned business.
                 if(Business.PublicCommunity){foreach(CommodityKind kind in new[]{CommodityKind.Hunger,CommodityKind.Energy,CommodityKind.Bladder,CommodityKind.Hygiene,CommodityKind.Social,CommodityKind.Fun})if(sim.Motives.GetValue(kind)<0)sim.Motives.SetValue(kind,50);e.Satisfaction=100;}
-                if(!Business.PublicCommunity&&EmployeeNeeds.MustStop(sim,Business,e,now)){if(CheckoutReserved(e.SimId)||RestaurantFlow.ReservedWorker(e.SimId)||SalonService.ReservedWorker(e.SimId))continue;EmployeeNeeds.StartBreak(e,now,true);ReleaseWorker(e.SimId,true);continue;}
+                // 0.40.10: somebody on the way to the shift gets the arrival motives first; the needs at home do not cancel it.
+                if(!Business.PublicCommunity&&!e.Arriving&&EmployeeNeeds.MustStop(sim,Business,e,now)){if(CheckoutReserved(e.SimId)||RestaurantFlow.ReservedWorker(e.SimId)||SalonService.ReservedWorker(e.SimId))continue;EmployeeNeeds.StartBreak(e,now,true);ReleaseWorker(e.SimId,true);continue;}
                 EmployeeBreaks.Clear(e.SimId);e.AutomaticNeedBreak=false;
-                HoldWorker(sim);EmployeeManagement.ApplyUniform(sim,e);EmployeeDuty.CancelDistractions(sim);EmployeeDuty.CancelIncomingSocials(sim);
+                HoldWorker(sim);EmployeeManagement.ApplyUniform(sim,e);EmployeeDuty.ReleaseCarried(sim);EmployeeDuty.CancelDistractions(sim);EmployeeDuty.CancelIncomingSocials(sim);
                 if(sim.LotCurrent!=Lot){if(!HasPendingInteraction(sim))QueueTravel(sim);continue;}
                 if(!CheckoutReserved(e.SimId)&&!RestaurantFlow.ReservedWorker(e.SimId)&&!SalonService.ReservedWorker(e.SimId)&&EmployeeNeeds.Review(sim,Business,e,now)){EmployeeResign.Request(Business,e,sim);continue;}
                 if(e.Unassigned||StaffOrders.Contains(e.SimId)||HasPendingInteraction(sim))continue;
+                if(VenueRules.Is(e.Job)){VenuePosts.Work(Business,e,sim);continue;}
                 if(!Business.Open){if((e.Job==StaffJob.Cashier)&&PendingCheckouts>0){BusinessRegister register=Market.Register(Business,sim);if(register!=null)sim.InteractionQueue.Add(WorkRegister.Singleton.CreateInstance(register,sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));}else{if(e.Job==StaffJob.Restock)RestockNext(sim);if((e.Job==StaffJob.Clean)&&!CustomerBasket.RequestCleanup(sim,Business))Crafting.RequestClean(sim,Business);}continue;}
                 if(e.Job==StaffJob.Stylist){foreach(SalonChair chair in Lot.GetObjects<SalonChair>())if(SalonWork.Maintain(sim,chair,Business))break;continue;}
                 if(e.Job==StaffJob.Cashier){BusinessRegister register=Market.Register(Business,sim);if(register!=null)sim.InteractionQueue.Add(WorkRegister.Singleton.CreateInstance(register,sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));if(e.Job==StaffJob.Cashier||register!=null)continue;}
                 if(e.Job==StaffJob.Restock)RestockNext(sim);
-                if(e.Job==StaffJob.Sales){VisitData v=NextCustomer();if(v!=null&&v.Sim!=null){
+                if(e.Job==StaffJob.Sales){VisitData v=NextCustomer();if(v==null&&now-mSalesIdle>=10){mSalesIdle=now;string seen="";foreach(VisitData c in Customers)seen+=c.SimId+":"+c.Phase+"/"+c.Activity+"/stock="+(c.Stock!=null)+"/considering="+RetailConsideration.Considering(c)+" ";Bootstrap.Trace("SALES_IDLE; seller="+e.SimId+"; customers="+seen);}if(v!=null&&v.Sim!=null){
                     BusinessSocial.Mode action=BusinessSocial.Mode.Help;
                     if(!CustomerBehaviour.Brain(v).NeedsHelp){SalesTechnique technique=CustomerSalesRules.Automatic(Registry.Talents(e.SimId).Badge(BadgeKind.Sales),RandomUtil.GetInt(0,99));action=technique==SalesTechnique.Dazzle?BusinessSocial.Mode.Dazzle:technique==SalesTechnique.HardSell?BusinessSocial.Mode.HardSell:BusinessSocial.Mode.Sell;}
-                    BusinessSocial.Push(sim,v.Sim,action);
+                    bool pushed=BusinessSocial.Push(sim,v.Sim,action);
+                    Bootstrap.Trace("SALES_DISPATCH; seller="+e.SimId+"; customer="+v.SimId+"; action="+action+"; queued="+pushed);
                 }}
                 if(e.Job==StaffJob.Clean&&!CustomerBasket.RequestCleanup(sim,Business))Crafting.RequestClean(sim,Business);
                 if(e.Job==StaffJob.Craft)Crafting.RequestCraft(sim,Business);
@@ -214,7 +221,7 @@ namespace Elanvr.OpenForBusiness
         {
             Market.ReleaseRegisters(Business,id);
             foreach(WorkerHold h in mWorkers)if(h.SimId==id&&(h.Held||h.BreakActive)){SimDescription d=SimDescription.Find(id);Sim sim=d==null?null:d.CreatedSim;
-                if(sim!=null){EmployeeDuty.Release(sim,h);if(h.Held){while(sim.Autonomy.SituationComponent.Situations.Contains(this))sim.RemoveRole(this);CancelOurInteractions(sim);}h.Held=false;h.BreakActive=needBreak;if(needBreak)sim.Autonomy.AllowedToRunMetaAutonomy=false;else if(!h.WasGreeted&&Lot!=null)sim.RemoveSimGreetedOnLot(Lot);}else{h.Held=false;h.AutonomyLocked=false;h.BreakActive=false;}}
+                if(sim!=null){EmployeeDuty.Release(sim,h);if(h.Held){while(sim.Autonomy.SituationComponent.Situations.Contains(this))sim.RemoveRole(this);CancelOurInteractions(sim);StaffData post=Business.Employee(id);if(post!=null&&VenueRules.Is(post.Job))VenuePosts.Leave(sim);}h.Held=false;h.BreakActive=needBreak;if(needBreak)sim.Autonomy.AllowedToRunMetaAutonomy=false;else if(!h.WasGreeted&&Lot!=null)sim.RemoveSimGreetedOnLot(Lot);}else{h.Held=false;h.AutonomyLocked=false;h.BreakActive=false;}}
         }
         public void RecoverOnLoad()
         {
@@ -240,21 +247,24 @@ namespace Elanvr.OpenForBusiness
         public void WakeStaff(){if(!SituationExited&&Business!=null&&Business.StaffOnDuty)TickWorkers(Bootstrap.Now,0);}
         private void Recruit()
         {
-            int target=CustomerRules.TargetPopulation(Business.Rank,Business.ReviewScore);
+            CustomerReview.Daily(Business,RandomUtil.GetInt(0,99));
+            Business.RecruitDelay=CustomerRules.ArrivalDelay(Business.Rank,BusinessRules.Rank(Business.TotalStars+1)>Business.Rank,Business.ReviewScore,RandomUtil.GetInt(0,9));
             int hourly=CustomerRules.HourlyCap((int)SimClock.HoursPassedOfDay,RandomUtil.GetInt(0,99),RandomUtil.RandomChance(50),RandomUtil.GetInt(0,99999));
-            int cap=Math.Max(0,Math.Min(target,hourly));if(Customers.Count>=cap)return;
-            List<SimDescription> candidates=new List<SimDescription>();
+            int size=CustomerRules.PartySize(CustomerRules.Population(Business.Rank,Business.ReviewScore,hourly)-Customers.Count,RandomUtil.GetInt(0,99999));if(size<=0)return;
+            List<SimDescription> candidates=new List<SimDescription>();List<ulong> households=new List<ulong>();List<bool> returning=new List<bool>();
             foreach(Household household in Household.sHouseholdList)foreach(SimDescription description in household.SimDescriptions){
                 if(description==null||description.IsDead||!description.IsHuman||!description.ChildOrAbove||description.LotHome==null||household.HouseholdId==Business.OwnerHouseholdId||Market.IsEmployeeAnywhere(description.SimDescriptionId)||description.AssignedRole!=null||TicketAdmission.RefusedHere(Business,description.SimDescriptionId))continue;
                 Sim sim=description.CreatedSim;
                 if(sim!=null&&(sim.HasBeenDestroyed||sim.IsSelectable||sim.IsSleeping||Market.Visit(sim)!=null||(sim.Occupation!=null&&sim.Occupation.IsAtWork)||!sim.Autonomy.AllowedToRunMetaAutonomy))continue;
                 if(description.CareerManager!=null&&description.CareerManager.School!=null&&description.CareerManager.School.IsAtWork)continue;
                 int stars=0;foreach(CustomerData previous in Business.Customers)if(previous.SimId==description.SimDescriptionId){stars=previous.Stars;break;}
-                if(CustomerRules.Returns(stars,RandomUtil.GetInt(0,99)))candidates.Add(description);
+                candidates.Add(description);households.Add(household.HouseholdId);returning.Add(CustomerRules.Returns(stars,RandomUtil.GetInt(0,99)));
             }
-            if(candidates.Count==0)return;
-            SimDescription chosen=RandomUtil.GetRandomObjectFromList(candidates);Sim customer=chosen.CreatedSim??chosen.Instantiate(chosen.LotHome);
-            if(customer==null)return;Bootstrap.Bind(customer);VisitData visit=Admit(customer);if(visit!=null){if(!Business.ReviewIssuedThisSession&&RandomUtil.RandomChance(18))CustomerReview.Start(visit);QueueTravel(customer);}
+            foreach(int index in CustomerRules.Party(households,returning,size,delegate(int count){return RandomUtil.GetInt(0,count-1);})){
+                SimDescription chosen=candidates[index];Sim customer=chosen.CreatedSim??chosen.Instantiate(chosen.LotHome);if(customer==null)continue;
+                Bootstrap.Bind(customer);VisitData visit=Admit(customer);if(visit==null)continue;
+                if(Business.CriticPending)CustomerReview.Start(visit);QueueTravel(customer);
+            }
         }
         private void QueueTravel(Sim sim)
         {if(sim==null||sim.InteractionQueue==null)return;InteractionDefinition def=Lot.IsCommunityLot?VisitCommunityLot.Singleton:GoToLot.Singleton;InteractionInstance action=def.CreateInstance(Lot,sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true);VisitData arriving=Find(sim.SimDescription.SimDescriptionId);if(arriving!=null&&arriving.Phase==VisitPhase.Arriving){arriving.ArrivalAttempted=true;arriving.ArrivalAction=action;}sim.InteractionQueue.Add(action);}
@@ -306,7 +316,7 @@ namespace Elanvr.OpenForBusiness
             if(v.DiningParty!=null)RestaurantFlow.RemoveMember(this,v);
             CustomerDuty.Release(v);
             v.Phase=VisitPhase.Leaving;Sim sim=v.Sim;
-            RetailConsideration.Forget(v);TicketBrowsing.Forget(v);CustomerIndicators.Hide(v);CustomerBasket.RemoveCarry(v);Market.ReturnBasket(v);
+            CustomerComplaint.Forget(v);RetailConsideration.Forget(v);TicketBrowsing.Forget(v);CustomerIndicators.Hide(v);CustomerBasket.RemoveCarry(v);Market.ReturnBasket(v);
             if(sim!=null) {
                 if(v.NativeAction!=null&&sim.InteractionQueue!=null)sim.InteractionQueue.CancelInteraction(v.NativeAction,false);
                 v.NativeAction=null;
@@ -314,7 +324,7 @@ namespace Elanvr.OpenForBusiness
                 if(v.Held){v.Held=false;if(!another)sim.Autonomy.AllowedToRunMetaAutonomy=v.OriginalMeta;while(sim.Autonomy.SituationComponent.Situations.Contains(this))sim.RemoveRole(this);if(!v.WasGreeted&&Lot!=null)sim.RemoveSimGreetedOnLot(Lot);}
                 bool resumed=CustomerDeparture.Resume(v,settled);
                 if(sendHome&&!resumed&&!sim.IsSelectable&&sim.LotHome!=null){InteractionTestResult test;bool fallback;string detail;bool queued=LeaveForHome.Send(sim,out test,out fallback,out detail);Bootstrap.Trace("VISIT_SEND_HOME; sim="+v.SimId+"; queued="+queued+"; test="+test+"; fallback="+fallback+"; "+detail+"; home="+sim.LotHome.LotId+"; current="+(sim.LotCurrent==null?0:sim.LotCurrent.LotId)+"; head="+(sim.InteractionQueue.GetHeadInteraction()==null?"none":sim.InteractionQueue.GetHeadInteraction().GetType().Name));}
-                else if(sendHome)Bootstrap.Trace("VISIT_SEND_HOME_SKIPPED; sim="+v.SimId+"; resumed="+resumed+"; selectable="+sim.IsSelectable+"; home="+(sim.LotHome!=null));
+                if(sendHome&&!resumed)CustomerSendHome.Watch(sim,v.SimId,Lot);if(sendHome&&(resumed||sim.IsSelectable||sim.LotHome==null))Bootstrap.Trace("VISIT_SEND_HOME_SKIPPED; sim="+v.SimId+"; resumed="+resumed+"; selectable="+sim.IsSelectable+"; home="+(sim.LotHome!=null));
             }
             v.Departure=null;v.Stock=null;if(v.Basket!=null)v.Basket.Clear();Customers.Remove(v);
         }
@@ -384,8 +394,36 @@ namespace Elanvr.OpenForBusiness
             ulong id=sim.SimDescription.SimDescriptionId;Bootstrap.Defer(delegate{if(!SituationExited)ReleaseWorker(id);});
         }
         protected override void OnParticipantDeleted(Sim sim){VisitData v=Find(sim.SimDescription.SimDescriptionId);if(v!=null)v.Phase=VisitPhase.Leaving;}
-        public override void Destructor(){foreach(VisitData v in new List<VisitData>(Customers))Remove(v,false);foreach(WorkerHold h in new List<WorkerHold>(mWorkers))ReleaseWorker(h.SimId);mWorkers.Clear();base.Destructor();}
-        public static void ReleaseAll(){foreach(Situation s in new List<Situation>(Situation.sAllSituations))if(s is BusinessSession)s.Exit();}
+        public override void Destructor(){if(!HandOver()){foreach(VisitData v in new List<VisitData>(Customers))Remove(v,false);foreach(WorkerHold h in new List<WorkerHold>(mWorkers))ReleaseWorker(h.SimId);mWorkers.Clear();}base.Destructor();}
+        private static bool sReleasing;
+        public static void ReleaseAll(){sReleasing=true;try{foreach(Situation s in new List<Situation>(Situation.sAllSituations))if(s is BusinessSession)s.Exit();}finally{sReleasing=false;}}
+        // 0.40.9: resetting one Sim from outside (NRaas StoryProgression does it every hour to starving or
+        // miserable Sims, MasterController on request) exits every situation of that Sim. For a business that
+        // meant dropping all its guests, meals and staff because one worn-out employee was reset. The mod's own
+        // exits always leave the business closed and without staff, so any other exit hands everything over to a
+        // new session. Roles are given back on the next step: whoever is resetting never sees the new session.
+        private bool ExitedFromOutside{get{return !sReleasing&&Bootstrap.Ready&&!GameStates.IsGameShuttingDown&&Business!=null&&(Business.Open||Business.StaffOnDuty)&&Market.Sessions.Contains(this)&&Registry.Data.Businesses.Contains(Business)&&Lot!=null&&Registry.Lot(Business)==Lot&&Market.OwnsBusinessProperty(Business);}}
+        private bool HandOver()
+        {
+            if(!ExitedFromOutside)return false;
+            BusinessSession next=new BusinessSession(Business,Lot);next.Customers=Customers;next.DiningParties=DiningParties;next.DiningDuties=DiningDuties;next.mWorkers=mWorkers;
+            Customers=new List<VisitData>();DiningParties=new List<RestaurantParty>();DiningDuties=new List<RestaurantOwnerDuty>();mWorkers=new List<WorkerHold>();
+            List<ulong> here=new List<ulong>();
+            foreach(VisitData v in next.Customers)Leave(v.Sim,v.SimId,here);
+            foreach(WorkerHold h in next.mWorkers){SimDescription d=SimDescription.Find(h.SimId);Leave(d==null?null:d.CreatedSim,h.SimId,here);}
+            Market.Sessions.Add(next);Bootstrap.Trace("SESSION_HANDED_OVER; lot="+Business.LotId+"; customers="+next.Customers.Count+"; parties="+next.DiningParties.Count+"; staff="+next.mWorkers.Count);
+            Bootstrap.Defer(delegate{next.Resume(here);});return true;
+        }
+        private void Leave(Sim sim,ulong id,List<ulong> here)
+        {if(sim==null||sim.HasBeenDestroyed)return;if(sim.LotCurrent==Lot)here.Add(id);if(sim.Autonomy!=null)while(sim.Autonomy.SituationComponent.Situations.Contains(this))sim.RemoveRole(this);}
+        // Only the Sim who was taken off the lot is let go; everybody else carries on.
+        private void Resume(List<ulong> here)
+        {
+            if(SituationExited)return;
+            foreach(VisitData v in new List<VisitData>(Customers)){Sim sim=v.Sim;if(!v.Held||sim==null||sim.HasBeenDestroyed)continue;if(here.Contains(v.SimId)&&sim.LotCurrent!=Lot)Remove(v,false);else Rejoin(sim);}
+            foreach(WorkerHold h in new List<WorkerHold>(mWorkers)){if(!h.Held)continue;SimDescription d=SimDescription.Find(h.SimId);Sim sim=d==null?null:d.CreatedSim;if(sim==null||sim.HasBeenDestroyed||here.Contains(h.SimId)&&sim.LotCurrent!=Lot)ReleaseWorker(h.SimId);else Rejoin(sim);}
+        }
+        private void Rejoin(Sim sim){if(!sim.IsSelectable&&!sim.Autonomy.SituationComponent.Situations.Contains(this))sim.AssignRole(this);}
     }
     // TS2 guests leave the lot once the venue releases them. The native GoHome
     // is tried first. When TS3 refuses it only for motive, mood or stress
@@ -432,5 +470,64 @@ namespace Elanvr.OpenForBusiness
             fallback=true;bool queued=sim.InteractionQueue.Add(own);
             detail="instanceTest="+before+"; afterAdd="+after+"; ownTest="+ownTest+"; own="+queued;return queued;
         }
+    }
+    // 0.40.10: a reaction or a chat can interrupt the way home of a dismissed customer, who then stood on the lot.
+    // They are told again every 10 minutes, three times at most, unless they came back as customers or staff.
+    public static class CustomerSendHome
+    {
+        private sealed class Entry{public double Next;public int Left;public ulong LotId;}
+        private const double RetryMinutes=10;private const int Retries=3;
+        private static readonly Dictionary<ulong,Entry> Watched=new Dictionary<ulong,Entry>();
+        private static int sGeneration=-1;
+        public static void Watch(Sim sim,ulong id,Lot lot)
+        {
+            if(sGeneration!=Bootstrap.Generation){sGeneration=Bootstrap.Generation;Watched.Clear();}
+            if(sim==null||lot==null||sim.IsSelectable||sim.LotHome==null||sim.LotHome==lot)return;
+            Watched[id]=new Entry{Next=Bootstrap.Now+RetryMinutes,Left=Retries,LotId=lot.LotId};
+        }
+        public static void Tick(BusinessData b,Lot lot,double now)
+        {
+            if(Watched.Count==0||lot==null||sGeneration!=Bootstrap.Generation)return;
+            foreach(ulong id in new List<ulong>(Watched.Keys)){
+                Entry entry=Watched[id];if(entry.LotId!=lot.LotId)continue;
+                SimDescription d=SimDescription.Find(id);Sim sim=d==null?null:d.CreatedSim;
+                if(sim==null||sim.HasBeenDestroyed||sim.IsSelectable||sim.InteractionQueue==null||sim.LotCurrent!=lot||sim.LotHome==null||b.Employee(id)!=null||Market.Visit(sim)!=null){Watched.Remove(id);continue;}
+                if(now<entry.Next&&entry.Next-now<=RetryMinutes||EmployeeDeparture.Leaving(sim))continue;
+                if(entry.Left--<=0){Watched.Remove(id);continue;}
+                entry.Next=now+RetryMinutes;EmployeeDuty.CancelBreakSocials(sim);
+                InteractionTestResult test;bool fallback;string detail;bool queued=LeaveForHome.Send(sim,out test,out fallback,out detail);
+                Bootstrap.Trace("VISIT_SEND_HOME_AGAIN; sim="+id+"; left="+entry.Left+"; queued="+queued+"; test="+test+"; "+detail);
+            }
+        }
+    }
+    // 0.40.9: staff sent home got one native GoHome, which TS3 refuses to a Sim this tired or unhappy,
+    // so they stood on the lot for hours. They now leave like the customers do, and are told again
+    // until they are off the lot or called back.
+    public static class EmployeeDeparture
+    {
+        private const double RetryMinutes=10;
+        private static readonly Dictionary<ulong,double> Next=new Dictionary<ulong,double>();
+        private static int sGeneration=-1;
+        public static void Send(Sim sim,ulong id)
+        {
+            if(sGeneration!=Bootstrap.Generation){sGeneration=Bootstrap.Generation;Next.Clear();}
+            if(sim==null||sim.IsSelectable||sim.LotHome==null||sim.InteractionQueue==null)return;
+            Next[id]=Bootstrap.Now+RetryMinutes;EmployeeDuty.CancelBreakSocials(sim);if(Leaving(sim))return;
+            InteractionTestResult test;bool fallback;string detail;bool queued=LeaveForHome.Send(sim,out test,out fallback,out detail);
+            Bootstrap.Trace("EMPLOYEE_SEND_HOME; sim="+id+"; queued="+queued+"; test="+test+"; fallback="+fallback+"; "+detail);
+        }
+        public static void Tick(BusinessData b,Lot lot,double now)
+        {
+            if(Next.Count==0||sGeneration!=Bootstrap.Generation)return;
+            foreach(StaffData e in b.Employees){
+                double next;if(!Next.TryGetValue(e.SimId,out next))continue;
+                SimDescription d=SimDescription.Find(e.SimId);Sim sim=d==null?null:d.CreatedSim;
+                if(!e.SentHome||sim==null||sim.HasBeenDestroyed||sim.IsSelectable||sim.LotCurrent!=lot||sim.LotHome==lot){Next.Remove(e.SimId);continue;}
+                if(now<next&&next-now<=RetryMinutes)continue;
+                Send(sim,e.SimId);
+            }
+        }
+        internal static bool Leaving(Sim sim)
+        {if(sim.CurrentInteraction is GoHome)return true;foreach(InteractionInstance i in sim.InteractionQueue.InteractionList)if(i is GoHome&&!i.Cancelled)return true;return false;}
     }
 }

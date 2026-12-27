@@ -56,11 +56,12 @@ namespace Elanvr.OpenForBusiness
    if(!Bootstrap.Ready||generation!=Bootstrap.Generation||CancelledOffer||Target.CurrentInteraction!=mReceiver)return false;
    mDriver.RequestState(true,null,"Exit");return Bootstrap.Ready&&generation==Bootstrap.Generation&&!CancelledOffer;
   }
+  // 7F710547:1000 and 1004: Social 10 or -4 for both; relationship 5 or -8 (0.40.10, TS2 difference 46).
   public static void ApplySocial(Sim actor,Sim target,bool accepted)
   {
-   Relationship relation=Relationship.Get(actor,target,true);if(relation!=null){relation.MakeAcquaintances();relation.LTR.UpdateLiking(accepted?10:-4);}
+   Relationship relation=Relationship.Get(actor,target,true);if(relation!=null){relation.MakeAcquaintances();relation.LTR.UpdateLiking(accepted?5:-8);}
    actor.Motives.SetValue(CommodityKind.Social,Math.Max(-100,Math.Min(100,actor.Motives.GetValue(CommodityKind.Social)+(accepted?10:-4))));
-   target.Motives.SetValue(CommodityKind.Social,Math.Max(-100,Math.Min(100,target.Motives.GetValue(CommodityKind.Social)+(accepted?5:-8))));
+   target.Motives.SetValue(CommodityKind.Social,Math.Max(-100,Math.Min(100,target.Motives.GetValue(CommodityKind.Social)+(accepted?10:-4))));
   }
   protected override bool Run()
   {

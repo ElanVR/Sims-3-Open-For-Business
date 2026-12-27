@@ -25,7 +25,7 @@ namespace Elanvr.OpenForBusiness
    if(!Protected(visit)){Release(visit);return;}Acquire(visit);
    Sim sim=visit.Sim;if(sim==null||sim.IsSelectable||sim.InteractionQueue==null)return;
    foreach(InteractionInstance action in new List<InteractionInstance>(sim.InteractionQueue.InteractionList)){
-    if(action==null||action.GetType().Namespace==typeof(CustomerDuty).Namespace)continue;
+    if(action==null||action.GetType().Namespace==typeof(CustomerDuty).Namespace||EmployeeDuty.ChildCare(action))continue;
     if(!action.Autonomous&&!(action is SocialInteraction))continue;
     string type=action.GetType().FullName;
     // Resets and emergencies must be able to interrupt the shopping role.

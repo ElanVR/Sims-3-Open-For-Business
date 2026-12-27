@@ -20,12 +20,15 @@ namespace Elanvr.OpenForBusiness
                 case ClothingCategory.Formal:return 4;
                 case ClothingCategory.Sleep:return 5;
                 case ClothingCategory.Swim:return 2;
-                case ClothingCategory.Athletic:return 11;
+                case ClothingCategory.Athletic:return 3;
                 case ClothingCategory.Outerwear:return 13;
-                case ClothingCategory.Underwear:return 3;
+                case ClothingCategory.Underwear:return 11;
                 default:throw new ArgumentOutOfRangeException("category");
             }
         }
+        // 0.40.10 (user, TS2 difference 37): the original stays about twelve minutes; the user chose eight.
+        public const int TryOnMinutes=8;
+        public const float RefusalLiking=-5f;
         public static int CommunityCategoryPrice(ClothingCategory category)
         {
             switch(category)
@@ -34,9 +37,9 @@ namespace Elanvr.OpenForBusiness
                 case ClothingCategory.Formal:return 400;
                 case ClothingCategory.Sleep:return 75;
                 case ClothingCategory.Swim:return 150;
-                case ClothingCategory.Athletic:return 50;
+                case ClothingCategory.Athletic:return 100;
                 case ClothingCategory.Outerwear:return 300;
-                case ClothingCategory.Underwear:return 100;
+                case ClothingCategory.Underwear:return 50;
                 default:throw new ArgumentOutOfRangeException("category");
             }
         }
@@ -70,7 +73,8 @@ namespace Elanvr.OpenForBusiness
         { return selectable || suggested; }
         public static bool ChangesOutfitWhileTrying(bool autonomous, bool servo)
         { return !autonomous && !servo; }
+        // 0.40.10 (user, TS2 difference 36): 3 is Gym Clothes and 11 Undies, 7FE10572:2012 and 2060 with STR 12E.
         public static bool CanTryCategory(ClothingCategory category,bool child,bool showing)
-        {return (!child||category!=ClothingCategory.Underwear)&&(!showing||(category!=ClothingCategory.Everyday&&category!=ClothingCategory.Formal&&category!=ClothingCategory.Athletic));}
+        {return (!child||category!=ClothingCategory.Athletic)&&(!showing||(category!=ClothingCategory.Everyday&&category!=ClothingCategory.Formal&&category!=ClothingCategory.Underwear));}
     }
 }

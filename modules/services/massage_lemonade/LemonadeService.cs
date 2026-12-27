@@ -37,6 +37,10 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   // the Mean-Spirited trait. TS2's chance has no TS3 counterpart; 2% per 10-minute tick per Sim near the stand.
   public const int MeanSmashChance=2;
   public const float AlarmMinutes=10f;
+  // 0.40.10 (user, TS2 difference 35): a Sim who buys on his own waits three hours before buying again, 7F9C13A1:1029.
+  public const double RebuyMinutes=180;
+  // The clock can go back (another save or world): a wait longer than the rule is an old one.
+  public static bool Rested(double now,double until){return now>=until||until-now>RebuyMinutes;}
   // Stand - Decide to Buy: markup percent against the 13 default -> autonomy ad.
   public static int BuyAd(int price)
   {
@@ -228,6 +232,13 @@ namespace Elanvr.OpenForBusiness
    InteractionInstance work=new LemonadeOperate.Definition(LemonadeOperate.Command.Assigned).CreateInstance(stand,sim,new InteractionPriority(InteractionPriorityLevel.High),false,true);
    bool added=work!=null&&sim.InteractionQueue.Add(work);if(added)Bootstrap.Trace("LEMONADE_POST; stand="+stand.ObjectId+"; employee="+e.SimId);return added;
   }
+  private static readonly Dictionary<ulong,double> Rebuy=new Dictionary<ulong,double>();
+  private static bool Rested(Sim sim){double until;return !Rebuy.TryGetValue(sim.SimDescription.SimDescriptionId,out until)||LemonadeRules.Rested(Bootstrap.Now,until);}
+  private static void Rest(Sim sim)
+  {
+   foreach(ulong id in new List<ulong>(Rebuy.Keys))if(LemonadeRules.Rested(Bootstrap.Now,Rebuy[id]))Rebuy.Remove(id);
+   Rebuy[sim.SimDescription.SimDescriptionId]=Bootstrap.Now+LemonadeRules.RebuyMinutes;
+  }
   private static void Tick(LemonadeStand stand)
   {
    try{
@@ -240,13 +251,14 @@ namespace Elanvr.OpenForBusiness
      if(b!=null&&b.Employee(sim.SimDescription.SimDescriptionId)!=null)continue;
      if(sim.CurrentInteraction is LemonadeBuy||sim.InteractionQueue.HasInteractionOfType(LemonadeBuy.Singleton))continue;
      if(stand.Price>0&&sim.Household.FamilyFunds<stand.Price)continue;
+     if(!Rested(sim))continue;
      bool near=(sim.Position-stand.Position).Length()<=LemonadeRules.WalkbyRadius;
-     if(near&&sim.SimDescription.SimDescriptionId!=stand.LastWalkbyBuyer){chosen=sim;walkby=true;break;}
+     if(near){chosen=sim;walkby=true;break;}
      if(chosen==null&&RandomUtil.GetInt(0,199)<ad)chosen=sim;
     }
     if(chosen==null)return;
     InteractionInstance buy=LemonadeBuy.Singleton.CreateInstance(stand,chosen,new InteractionPriority(InteractionPriorityLevel.Autonomous),true,true);
-    if(buy!=null&&chosen.InteractionQueue.Add(buy)){if(walkby)stand.LastWalkbyBuyer=chosen.SimDescription.SimDescriptionId;Bootstrap.Trace("LEMONADE_BUYER; stand="+stand.ObjectId+"; sim="+chosen.SimDescription.SimDescriptionId+"; walkby="+walkby+"; ad="+ad);}
+    if(buy!=null&&chosen.InteractionQueue.Add(buy)){Rest(chosen);if(walkby)stand.LastWalkbyBuyer=chosen.SimDescription.SimDescriptionId;Bootstrap.Trace("LEMONADE_BUYER; stand="+stand.ObjectId+"; sim="+chosen.SimDescription.SimDescriptionId+"; walkby="+walkby+"; ad="+ad);}
    }catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Lemonade stand tick",ex);}
   }
  }

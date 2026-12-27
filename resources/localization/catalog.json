@@ -401,6 +401,22 @@
       "format_signature": []
     },
     {
+      "id": "038806C1E752B995",
+      "source": "Barista",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 36,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:038806C1E752B995",
+      "private_stbl_key": "E43D81B2E8A50E7E",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "03BFF00131666D50",
       "source": "Cambiar responsable",
       "aliases": [],
@@ -836,6 +852,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:08325A07B4EB21AC",
       "private_stbl_key": "75F3096A9A6B7D79",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "08326407B4EB32AB",
+      "source": "DJ",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 36,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:08326407B4EB32AB",
+      "private_stbl_key": "6A398775045422F0",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -1540,6 +1572,22 @@
       "format_signature": []
     },
     {
+      "id": "0E73CA74EFD68C8B",
+      "source": "Pedir café",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenueInteractions.cs",
+          "line": 83,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:0E73CA74EFD68C8B",
+      "private_stbl_key": "795790DF09E579F7",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "0E770061B08F1E8D",
       "source": "Permite conocer contactos del cliente conversando.",
       "aliases": [],
@@ -2164,6 +2212,22 @@
       "format_signature": []
     },
     {
+      "id": "140F824E083BFB72",
+      "source": "Trabajar como barista",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenueInteractions.cs",
+          "line": 57,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:140F824E083BFB72",
+      "private_stbl_key": "D798A727871EB6BD",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "144DB9FEBBAF93D4",
       "source": "Ofrecer aumento",
       "aliases": [],
@@ -2436,6 +2500,22 @@
       "format_signature": []
     },
     {
+      "id": "16AD8AAFAACFCBAC",
+      "source": "Especialista en ventas",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 33,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:16AD8AAFAACFCBAC",
+      "private_stbl_key": "24BFC3E11085894B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "17A005AB753B80A8",
       "source": "Aceptar extras",
       "aliases": [],
@@ -2562,6 +2642,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:1910ECE6980D0487",
       "private_stbl_key": "ADEB0ADF9BBD18CB",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "192BDF2BCD12D358",
+      "source": "Especialista en preparación de flores",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 37,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:192BDF2BCD12D358",
+      "private_stbl_key": "04BA7862CD6F22EB",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -3149,6 +3245,28 @@
       "private_stbl_key": "5128466B7D53701C",
       "stbl_keys": [],
       "format_signature": []
+    },
+    {
+      "id": "1F785F0BE62E327F",
+      "source": "¿Prescindir de {0} en buenos términos y liquidar su salario pendiente?",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/employees/EmployeeOrder.cs",
+          "line": 109,
+          "boundary": "display-call:Show[0]"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:1F785F0BE62E327F",
+      "private_stbl_key": "7745F25EF3A7A3D2",
+      "stbl_keys": [],
+      "format_signature": [
+        [
+          "0",
+          "",
+          null
+        ]
+      ]
     },
     {
       "id": "1F9F08652563AC65",
@@ -5366,6 +5484,22 @@
       "format_signature": []
     },
     {
+      "id": "324B2B8FC73E411D",
+      "source": "Transferir propiedad del solar",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/BusinessTransfer.cs",
+          "line": 23,
+          "boundary": "transfer-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:324B2B8FC73E411D",
+      "private_stbl_key": "7A66D6D64ADF5DC8",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "32793205AE444A30",
       "source": "{0} ({1} de {2})",
       "aliases": [],
@@ -5732,6 +5866,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:350C0E156A34ABCC",
       "private_stbl_key": "C44D32B2F991E346",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "3528C60784A4455D",
+      "source": "Ganó el premio «Lo mejor de lo mejor»",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 27,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:3528C60784A4455D",
+      "private_stbl_key": "7DBE5EB9CDF102B8",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -6137,6 +6287,22 @@
       "format_signature": []
     },
     {
+      "id": "3A8A39759C70B106",
+      "source": "Asignar DJ",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 37,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:3A8A39759C70B106",
+      "private_stbl_key": "E7C6F52B7D25552A",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "3AB983759C989FC2",
       "source": "Asignar...",
       "aliases": [],
@@ -6235,6 +6401,22 @@
       "stbl_keys": [
         "4827C9BA17DF1EEF"
       ],
+      "format_signature": []
+    },
+    {
+      "id": "3B428BA8E0306602",
+      "source": "Especialista en caja",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 34,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:3B428BA8E0306602",
+      "private_stbl_key": "C32F33A138D2EC03",
+      "stbl_keys": [],
       "format_signature": []
     },
     {
@@ -6588,6 +6770,22 @@
       "format_signature": []
     },
     {
+      "id": "3F5DAFD25567B1EA",
+      "source": "Coger el dinero... dar el cambio... meter las compras en la bolsa... ¡Siguiente!",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 34,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:3F5DAFD25567B1EA",
+      "private_stbl_key": "A431F5B143B0C9AE",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "3F6D03746E2FEBE3",
       "source": "Borrar toldos · arrastra o mantén Ctrl",
       "aliases": [],
@@ -6639,6 +6837,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:3FBAA7654E7DAA3A",
       "private_stbl_key": "B2EB73A4AA5A090A",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "3FE7DD2D8CE4941F",
+      "source": "Vender a precio de coste",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/crafting/WorkbenchWholesale.cs",
+          "line": 19,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:3FE7DD2D8CE4941F",
+      "private_stbl_key": "B719DB425BAFA500",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -7715,6 +7929,28 @@
       "private_stbl_key": "79043A6CC09C56F1",
       "stbl_keys": [],
       "format_signature": []
+    },
+    {
+      "id": "48E7B501A5125188",
+      "source": "{0} no tiene dinero suficiente para este producto.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/CustomerAttention.cs",
+          "line": 33,
+          "boundary": "display-call:Notify"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:48E7B501A5125188",
+      "private_stbl_key": "5231B9E9EB28AAFC",
+      "stbl_keys": [],
+      "format_signature": [
+        [
+          "0",
+          "",
+          null
+        ]
+      ]
     },
     {
       "id": "49179E712DEE4D4C",
@@ -9829,6 +10065,22 @@
       ]
     },
     {
+      "id": "58DE0FCA684CBBD7",
+      "source": "Especialista en reposición",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 35,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:58DE0FCA684CBBD7",
+      "private_stbl_key": "2E912393B2145685",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "590EEC16D36B0EC5",
       "source": "Ajustar precio para este tipo de artículo",
       "aliases": [],
@@ -10946,6 +11198,38 @@
       "format_signature": []
     },
     {
+      "id": "64FC6EC5C0F62920",
+      "source": "Especialista en estilismo",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 36,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:64FC6EC5C0F62920",
+      "private_stbl_key": "A279F1BC3523108B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "6523C6A540EE8785",
+      "source": "Asignar barman",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 37,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:6523C6A540EE8785",
+      "private_stbl_key": "2F2072CEE5DF8440",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "6525D0D1281077BC",
       "source": "Página anterior",
       "aliases": [],
@@ -11333,6 +11617,22 @@
           null
         ]
       ]
+    },
+    {
+      "id": "6AB29BAB56E082D6",
+      "source": "Especialista en fabricación de juguetes",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 38,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:6AB29BAB56E082D6",
+      "private_stbl_key": "D5A8F4AFC7605E42",
+      "stbl_keys": [],
+      "format_signature": []
     },
     {
       "id": "6AD5DF5C12FF6080",
@@ -13818,6 +14118,22 @@
       "format_signature": []
     },
     {
+      "id": "7EA5C43462686AF9",
+      "source": "¡La verdad es que vale la pena llevar un negocio de éxito! Me pregunto dónde colocaré el premio...",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 27,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:7EA5C43462686AF9",
+      "private_stbl_key": "551548852CDBBD2B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "7EC2467229B7093B",
       "source": "Atender la cocina del restaurante",
       "aliases": [],
@@ -14294,6 +14610,38 @@
       "format_signature": []
     },
     {
+      "id": "83FB9910A86AA66C",
+      "source": "Prescindir de empleado",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/employees/EmployeeManagement.cs",
+          "line": 18,
+          "boundary": "display-label-array:Names"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:83FB9910A86AA66C",
+      "private_stbl_key": "0EBD19FD6D15A0F5",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "843E8F70F111DBC6",
+      "source": "Poner a punto",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/crafting/WorkbenchServoTuneUp.cs",
+          "line": 19,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:843E8F70F111DBC6",
+      "private_stbl_key": "DE78B7747D1DAB3C",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "8468D59A81FA2893",
       "source": "Reposición",
       "aliases": [],
@@ -14654,6 +15002,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:89622E23D4150261",
       "private_stbl_key": "E843CB033A70E61B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "89A75618784CE94B",
+      "source": "Tanto estornudar y pincharse con las espinas no fue en vano... ¡Ahora domino este campo!",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 37,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:89A75618784CE94B",
+      "private_stbl_key": "19F8E1DCF8193CF6",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -16867,6 +17231,22 @@
       "format_signature": []
     },
     {
+      "id": "9EEA6C35ACCEFC48",
+      "source": "Abrió su primer negocio",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 22,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:9EEA6C35ACCEFC48",
+      "private_stbl_key": "91100255EED89957",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "9F1D44E73C78DE45",
       "source": "Aún está explorando",
       "aliases": [],
@@ -17541,6 +17921,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:A49B2EB086EE32E5",
       "private_stbl_key": "BE08261369A31921",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "A49C13B2A38D8B04",
+      "source": "Ahora que domino estos procesos, me pregunto qué puede hacer Servo por mí.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 39,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:A49C13B2A38D8B04",
+      "private_stbl_key": "73C4D657B27354B6",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -18575,6 +18971,22 @@
       "format_signature": []
     },
     {
+      "id": "ADFF6D55C77EAACC",
+      "source": "Barman",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 36,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:ADFF6D55C77EAACC",
+      "private_stbl_key": "62E82905AB2D52B2",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "AE0961C516E47094",
       "source": "Fidelidad: {0} · Compras: {1}",
       "aliases": [],
@@ -18616,6 +19028,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:AE0C86D65EBC7573",
       "private_stbl_key": "D90A4DDDEC8B5213",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "AE0C895643454525",
+      "source": "¡Abrir aquel negocio fue emocionante! Quiero abrir más negocios.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 22,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:AE0C895643454525",
+      "private_stbl_key": "FCD88E6C71FDE17A",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -18987,6 +19415,22 @@
       "stbl_keys": [
         "F106E98DB57CB78A"
       ],
+      "format_signature": []
+    },
+    {
+      "id": "B054791367F9E51D",
+      "source": "He fabricado más juguetes que Papá Noel... ¡Ahora esto es un juego para mí!",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 38,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:B054791367F9E51D",
+      "private_stbl_key": "DFFA43C3847F209D",
+      "stbl_keys": [],
       "format_signature": []
     },
     {
@@ -19450,6 +19894,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:B4D7BBA0145C8792",
       "private_stbl_key": "381D3892699299B0",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "B50CC462BF780456",
+      "source": "Logró llevar un negocio a la máxima categoría",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 25,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:B50CC462BF780456",
+      "private_stbl_key": "EA021BF21AA3F9A6",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -20094,6 +20554,22 @@
           null
         ]
       ]
+    },
+    {
+      "id": "BB9E1CC18DD2279D",
+      "source": "Especialista en robótica",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 39,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:BB9E1CC18DD2279D",
+      "private_stbl_key": "5B2FA77790E2C949",
+      "stbl_keys": [],
+      "format_signature": []
     },
     {
       "id": "BBC952E96CB6DCA8",
@@ -21048,6 +21524,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:C564A8FF38C3ABE7",
       "private_stbl_key": "9E9C580978F2D768",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "C57E8F0031DFBF17",
+      "source": "Pones el objeto del que no hay existencias aquí, pones el objeto del que no hay existencias allá, y así hasta reponerlo todo...",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 35,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:C57E8F0031DFBF17",
+      "private_stbl_key": "4D17B935E97D7477",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -25384,6 +25876,22 @@
       "format_signature": []
     },
     {
+      "id": "E97E646F418F22A7",
+      "source": "Quejarse",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/CustomerComplaint.cs",
+          "line": 25,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:E97E646F418F22A7",
+      "private_stbl_key": "85B20AC2227ED628",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "E98FA1A43DC3C17B",
       "source": "Versión 0.29.5 cargada. Usa ofbdebug on para registrar el diagnóstico completo y ofbdebug off para cerrarlo.",
       "aliases": [],
@@ -25472,6 +25980,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:EACB69CC038786CC",
       "private_stbl_key": "5A85E1AB361C023B",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "EB15B9CD6756CC22",
+      "source": "Asignar barista",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/services/venue_posts/VenuePosts.cs",
+          "line": 37,
+          "boundary": "interaction-name"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:EB15B9CD6756CC22",
+      "private_stbl_key": "F9916CAEF7F2A6C0",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -25601,6 +26125,22 @@
       "format_signature": []
     },
     {
+      "id": "ED345ED49BC66E44",
+      "source": "hoy no quiere venir; súbele el sueldo o mejora vuestra relación",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/Market.cs",
+          "line": 157,
+          "boundary": "staff-unavailable-reason"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:ED345ED49BC66E44",
+      "private_stbl_key": "803D035500A4B296",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "EDB2861767330A4E",
       "source": "Virgo",
       "aliases": [],
@@ -25725,6 +26265,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:EE22FD883687E08B",
       "private_stbl_key": "CCB7254D216E07C6",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "EE5A94186C9CC117",
+      "source": "Tu pelo y tu rostro son el lienzo con el que yo juego...",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 36,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:EE5A94186C9CC117",
+      "private_stbl_key": "DAC3FD8C61959BAE",
       "stbl_keys": [],
       "format_signature": []
     },
@@ -25908,6 +26464,22 @@
       "format_signature": []
     },
     {
+      "id": "F0734225607D72A1",
+      "source": "Invertir tanto esfuerzo en este negocio lo ha elevado a la máxima categoría. Es hora de que mis ganancias se disparen...",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 25,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:F0734225607D72A1",
+      "private_stbl_key": "7A3CBD08F7DBB734",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "F0CC0F5E7FDDC417",
       "source": "Ayuda económica del negocio",
       "aliases": [],
@@ -25943,6 +26515,33 @@
       "private_stbl_key": "FF70A86017119186",
       "stbl_keys": [],
       "format_signature": []
+    },
+    {
+      "id": "F11B9C39BF714B11",
+      "source": "«{0}» y su solar pertenecen ahora a {1}.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/BusinessTransfer.cs",
+          "line": 57,
+          "boundary": "transfer-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:F11B9C39BF714B11",
+      "private_stbl_key": "EECD1EA54E0BF389",
+      "stbl_keys": [],
+      "format_signature": [
+        [
+          "0",
+          "",
+          null
+        ],
+        [
+          "1",
+          "",
+          null
+        ]
+      ]
     },
     {
       "id": "F132D5554E76A974",
@@ -25993,6 +26592,33 @@
       "private_stbl_key": "3805D856528AA934",
       "stbl_keys": [],
       "format_signature": []
+    },
+    {
+      "id": "F1AD85636BBCF73D",
+      "source": "¿Seguro que quieres transferir «{0}» y su solar a {1}? No recibirás nada a cambio y no se puede deshacer.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/core/business/BusinessTransfer.cs",
+          "line": 52,
+          "boundary": "transfer-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:F1AD85636BBCF73D",
+      "private_stbl_key": "B3D822C5807D26A2",
+      "stbl_keys": [],
+      "format_signature": [
+        [
+          "0",
+          "",
+          null
+        ],
+        [
+          "1",
+          "",
+          null
+        ]
+      ]
     },
     {
       "id": "F1B5C4AEC2535863",
@@ -26150,6 +26776,22 @@
       "stbl_keys": [
         "EB9E15288D9D9981"
       ],
+      "format_signature": []
+    },
+    {
+      "id": "F3F2040622978A80",
+      "source": "¿Duda? ¿No logra decidirse? No es problema... He aprendido todo lo que hace falta sobre el juego de las ventas.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/shared/customers/BusinessMemories.cs",
+          "line": 33,
+          "boundary": "memory-text"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:F3F2040622978A80",
+      "private_stbl_key": "43D85198CDEB0849",
+      "stbl_keys": [],
       "format_signature": []
     },
     {

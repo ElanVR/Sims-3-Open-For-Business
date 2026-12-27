@@ -33,7 +33,8 @@ namespace Elanvr.OpenForBusiness
   {if(e.NextConditionsReview<=0||e.NextConditionsReview>now+60)e.NextConditionsReview=(Math.Floor(now/60)+1)*60;if(now<e.NextConditionsReview)return false;e.NextConditionsReview=(Math.Floor(now/60)+1)*60;
    e.Satisfaction=EmployeeNeedsRules.MoodPercent(sim.MoodManager==null?0:sim.MoodManager.MoodValue);if(b.PublicCommunity||!OwnerPresent(b,sim))return false;
    Sim owner=Registry.Owner(b);Relationship relation=owner==null?null:Relationship.Get(sim,owner,false);double liking=relation==null?0:relation.LTR.Liking;double shortTerm=relation!=null&&relation.STC!=null&&relation.STC.InNegativeContext?Math.Min(-30,liking):liking;
-   int wage=SignRules.WageLevel(e.HourlyWage,Market.FairWage(sim.SimDescription));return RandomUtil.GetInt(0,99)<(int)EmployeeNeedsRules.QuitChance(sim.MoodManager==null?0:sim.MoodManager.MoodValue,shortTerm,liking,wage,e.PaymentShortfall);
+   int wage=SignRules.WageLevel(e.HourlyWage,Market.FairWage(sim.SimDescription));double chance=EmployeeNeedsRules.QuitChance(sim.MoodManager==null?0:sim.MoodManager.MoodValue,shortTerm,liking,wage,e.PaymentShortfall);if(RandomUtil.GetInt(0,99)>=(int)chance)return false;
+   Bootstrap.Trace("EMPLOYEE_QUITS; employee="+e.SimId+"; chance="+(int)chance+"; mood="+(sim.MoodManager==null?0:sim.MoodManager.MoodValue)+"; liking="+liking+"; shortTerm="+shortTerm+"; wageLevel="+wage+"; unpaid="+e.PaymentShortfall);return true;
   }
   public static void StartBreak(StaffData e,double now,bool automatic)
   {e.OnBreak=true;e.AutomaticNeedBreak=automatic;e.BreakUntil=automatic?now:now+60;}

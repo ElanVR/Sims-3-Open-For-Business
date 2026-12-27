@@ -10,13 +10,15 @@ namespace Elanvr.OpenForBusiness
 {
  public sealed class EmployeeOrder:OriginalBusinessSocial
  {
-  public EmployeeManagement.Definition Order;public int Wage=-1;public BusinessUniformData Uniform;
+  public EmployeeManagement.Definition Order;public int Wage=-1;private WageReaction Reaction;public BusinessUniformData Uniform;
   // Manager AI "Sell Lemonade": after the scene the worker is sent to this stand.
   internal object Stand;
   // 0.38.31 (user: «si falla 3 veces que pruebes mover a los empleados de lugar para dar espacio»): when the owner
   // cannot reach the employee (boxed in between objects), the employee steps into open space and the order is
   // tried again, three times in all.
   internal int Attempt;
+  // 0.40.10: how the employee took the order; it chooses the scene and the relationship change.
+  private bool Accepted=true;
   [DoesntRequireTuning]public new sealed class Definition:SocialInteractionA.Definition
   {
    public string Name;public Definition():base("Chat",new string[0],null,false){}public Definition(string name):this(){Name=name;}
@@ -72,6 +74,7 @@ namespace Elanvr.OpenForBusiness
    InteractionInstance current=Target==null?null:Target.CurrentInteraction;bool idle=false;
    LemonadeOperate stand=current as LemonadeOperate;if(stand!=null&&stand.Target!=null&&stand.Target.Waiting==null)idle=true;
    MassageAttend table=current as MassageAttend;if(table!=null&&table.Target!=null&&table.Target.Session==null)idle=true;
+   if(VenuePosts.Waiting(Target))idle=true;
    // Waiting duties (no customer reserved: Busy() is checked before the order runs) end too.
    BusinessData b;StaffData e;if((current is WorkRegister||current is SalonWork||current is RestaurantChefDuty||current is RestaurantHostDuty||current is RestaurantWaiterDuty)&&EmployeeManagement.Context(Actor,Target,out b,out e)&&!EmployeeManagement.Busy(b,e))idle=true;
    if(!idle||Target.InteractionQueue==null)return;
@@ -81,7 +84,11 @@ namespace Elanvr.OpenForBusiness
   protected override bool Run()
   {
    ulong called=Target==null?0:Target.SimDescription.SimDescriptionId;BusinessUI.Ordering.Add(called);
-   try{Bootstrap.Trace("EMPLOYEE_ORDER_RUN; employee="+called+"; target="+(Target==null||Target.CurrentInteraction==null?"idle":Target.CurrentInteraction.GetType().Name));YieldPost();return RunOrder();}finally{BusinessUI.Ordering.Remove(called);}
+   try{Bootstrap.Trace("EMPLOYEE_ORDER_RUN; employee="+called+"; target="+(Target==null||Target.CurrentInteraction==null?"idle":Target.CurrentInteraction.GetType().Name));YieldPost();
+    // An autonomous social reaction (High) cut the order's conversation and the order was lost without a word
+    // (bench 20261226 post_swap); cancelling it still works.
+    if(GetPriority().Level<InteractionPriorityLevel.High)SetPriority(new InteractionPriority(InteractionPriorityLevel.High));
+    return RunOrder();}finally{BusinessUI.Ordering.Remove(called);}
   }
   private bool Retry(StaffData employee)
   {
@@ -102,13 +109,14 @@ namespace Elanvr.OpenForBusiness
    bool done=OriginalScene(delegate{
     if(!EmployeeManagement.Context(Actor,Target,out b,out e)||b!=expected||e!=employee||EmployeeManagement.Busy(b,e))return null;
     EmployeeManagement.Command action=Order.Action;
-    if(action==EmployeeManagement.Command.Wage){int? chosen=WageDialog.Show(Actor,Target,b,e);if(chosen==null)return null;Wage=BusinessRules.ClampWage(chosen.Value);return Wage>=e.HourlyWage?"WagePositiveAppreciative":"WageNegativeDisappointed";}
-    if(action==EmployeeManagement.Command.Fire){if(!TwoButtonDialog.Show(OFBLocalization.Text("¿Despedir a {0} y liquidar su salario pendiente?",Target.FullName),OFBLocalization.Text("Despedir"),OFBLocalization.Text("Cancelar")))return null;return "FireAngry";}
+    if(action==EmployeeManagement.Command.Wage){int? chosen=WageDialog.Show(Actor,Target,b,e);if(chosen==null)return null;Wage=BusinessRules.ClampWage(chosen.Value);Reaction=EmployeeFeelings.React(Target,e.HourlyWage,Wage);return "Wage"+Reaction;}
+    if(action==EmployeeManagement.Command.Fire){if(!TwoButtonDialog.Show(OFBLocalization.Text("¿Despedir a {0} y liquidar su salario pendiente?",Target.FullName),OFBLocalization.Text("Despedir"),OFBLocalization.Text("Cancelar")))return null;Accepted=EmployeeFeelings.TakesItWell(Actor,Target,true);return Accepted?"FireCry":"FireAngry";}
+    if(action==EmployeeManagement.Command.LayOff){if(!TwoButtonDialog.Show(OFBLocalization.Text("¿Prescindir de {0} en buenos términos y liquidar su salario pendiente?",Target.FullName),OFBLocalization.Text("Aceptar"),OFBLocalization.Text("Cancelar")))return null;Accepted=EmployeeFeelings.TakesItWell(Actor,Target,false);return Accepted?"LayOffDisappointed":"LayOffAngry";}
     if(action==EmployeeManagement.Command.Uniform){Uniform=BusinessUniformDialog.Show(Actor,Target,b,e);if(Uniform==null)return null;return "OrderAccept";}
     if(action==EmployeeManagement.Command.Assign||action==EmployeeManagement.Command.RemoveUniform)return "OrderAccept";
     if(action==EmployeeManagement.Command.Demote)return "Demote";
     if(action==EmployeeManagement.Command.Home)return "GoHome";
-    if(action==EmployeeManagement.Command.Resume)return EmployeeNeeds.MustStop(Target,b,e,Bootstrap.Now)?"ResumeReject":"ResumeAccept";
+    if(action==EmployeeManagement.Command.Resume){Accepted=!EmployeeNeeds.MustStop(Target,b,e,Bootstrap.Now);return Accepted?"ResumeAccept":"ResumeReject";}
     return "Appreciate";
    },null);
    bool context=generation==Bootstrap.Generation&&EmployeeManagement.Context(Actor,Target,out b,out e)&&b==expected&&e==employee;
@@ -116,6 +124,8 @@ namespace Elanvr.OpenForBusiness
    if(!done&&OriginalRouteFailed&&context&&!EmployeeManagement.Busy(b,e)&&Attempt<2&&Retry(employee))return false;
    if(!done||!context||EmployeeManagement.Busy(b,e))return false;
    bool applied=EmployeeManagement.Apply(Actor,Target,Order,this);
+   if(applied&&Order.Action==EmployeeManagement.Command.Wage)EmployeeFeelings.Bond(Actor,Target,WageReactionRules.Relationship(Reaction),WageReactionRules.Social(Reaction));
+   else if(applied)EmployeeFeelings.Order(expected,Actor.SimDescription,Target.SimDescription,Order.Action.ToString(),Accepted);
    Bootstrap.Trace("EMPLOYEE_ORDER_APPLIED; action="+Order.Action+"; employee="+employee.SimId+"; result="+applied+"; job="+employee.Job+"; unassigned="+employee.Unassigned);
    return applied;
   }

@@ -172,7 +172,7 @@ namespace Elanvr.OpenForBusiness
    if(session==null||session.SituationExited||!session.Business.Open)return;
    foreach(StaffData staff in session.Business.Employees){
     if(staff.Job!=StaffJob.Waiter||StaffOrders.Contains(staff.SimId))continue;
-    Sim waiter=RestaurantFlow.WorkerById(session,StaffJob.Waiter,staff.SimId);if(waiter==null||waiter.IsSelectable||OnlyDutyPending(waiter)||RestaurantNative.HandsBusy(waiter))continue;
+    Sim waiter=RestaurantFlow.WorkerById(session,StaffJob.Waiter,staff.SimId);if(waiter==null||waiter.IsSelectable||RestaurantNative.HandsBusy(waiter)||Upkeep.ClearTable(waiter,session.Business)||OnlyDutyPending(waiter))continue;
     RestaurantStove stove=Kitchen(session,waiter);if(stove==null)continue;
     waiter.InteractionQueue.Add(new Definition(session.Business).CreateInstance(stove,waiter,new InteractionPriority(InteractionPriorityLevel.CriticalNPCBehavior),false,true));
    }

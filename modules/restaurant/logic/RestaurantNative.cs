@@ -37,12 +37,20 @@ namespace Elanvr.OpenForBusiness
   // open with the native put-away (Umbrella.PopUmbrellaPostureIfNecessary), as the
   // register does since 0.36.23. Dispatch ignores an umbrella, any other prop still blocks.
   internal static bool HandsBusy(Sim sim)
-  {if(sim==null)return false;object l=sim.GetObjectInLeftHand(),r=sim.GetObjectInRightHand();return l!=null&&!(l is Sims3.Gameplay.Objects.Umbrella)||r!=null&&!(r is Sims3.Gameplay.Objects.Umbrella);}
+  {if(sim==null)return false;object l=sim.GetObjectInLeftHand(),r=sim.GetObjectInRightHand();return l!=null&&!(l is Sims3.Gameplay.Objects.Umbrella)&&!(sim.Posture is Sims3.Gameplay.Objects.Cane.HoldingCanePosture)||r!=null&&!(r is Sims3.Gameplay.Objects.Umbrella);}
   internal static void FoldUmbrella(Sim sim)
   {
-   if(sim==null||sim.HasBeenDestroyed)return;
+   if(sim==null||sim.HasBeenDestroyed)return;FoldCane(sim);
    try{if(Sims3.Gameplay.Objects.Umbrella.SearchForHoldingUmbrellaPosture(sim)==null)return;Sims3.Gameplay.Objects.Umbrella.PopUmbrellaPostureIfNecessary(sim,false);Bootstrap.Trace("RESTAURANT_UMBRELLA_FOLDED; sim="+sim.SimDescription.SimDescriptionId);}
    catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Restaurant.FoldUmbrella",ex);}
+  }
+  // 0.40.9: an elder who stopped with the cane out (HoldingCanePosture, cane in the left hand) could
+  // never open the menu and kept the podium busy forever. Same native put-away as the umbrella.
+  internal static void FoldCane(Sim sim)
+  {
+   if(sim==null||sim.HasBeenDestroyed)return;
+   try{if(!(sim.Posture is Sims3.Gameplay.Objects.Cane.HoldingCanePosture))return;sim.PopCanePostureIfNecessary();Bootstrap.Trace("RESTAURANT_CANE_FOLDED; sim="+sim.SimDescription.SimDescriptionId+"; free="+!sim.IsHoldingAnything());}
+   catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Restaurant.FoldCane",ex);}
   }
   public static List<RestaurantTableInfo> FindTables(Lot lot)
   {return FindTables(lot,false,null);}
@@ -121,8 +129,15 @@ namespace Elanvr.OpenForBusiness
   public static bool QueueWater(RestaurantParty p,RestaurantDiner d)
   {if(d==null||!d.WaterRequested||!RestaurantBatchRules.CanBeginEating(p,d)||!IsSeated(d)||RestaurantFlow.HasTask(p,d,RestaurantTask.DrinkWater)||RestaurantDiningSocials.IsParticipant(p,d.Sim))return false;FinishWait(p,d.Sim);return Queue(d.Sim,d.Chair,p,d,RestaurantTask.DrinkWater);}
   public static bool QueueDash(Sim actor,RestaurantParty p){return Queue(actor,p.Podium,p,null,RestaurantTask.LeaveWithoutPaying);}
+  // 0.40.9: with no sink or dishwasher within reach the native clean-up walked the plate to another
+  // table and started again. The plate now stays where it is and the waiter asks again later.
+  internal const double WasherRetryMinutes=5;
+  private static readonly Dictionary<RestaurantDiner,double> WasherRetry=new Dictionary<RestaurantDiner,double>();
+  internal static void PostponeClean(RestaurantDiner diner){if(diner==null)return;if(WasherRetry.Count>64)WasherRetry.Clear();WasherRetry[diner]=Bootstrap.Now+WasherRetryMinutes;}
+  private static bool CleanPostponed(RestaurantDiner diner)
+  {double until;if(!WasherRetry.TryGetValue(diner,out until))return false;if(Bootstrap.Now<until&&until-Bootstrap.Now<=WasherRetryMinutes)return true;WasherRetry.Remove(diner);return false;}
   public static bool QueueClean(Sim worker,RestaurantParty party,RestaurantDiner diner)
-  {return worker!=null&&party!=null&&diner!=null&&(diner.Eaten||party.VisitorFlow&&(party.Stage==RestaurantStage.ClearingCourse||party.Stage==RestaurantStage.Paid||party.Stage==RestaurantStage.Leaving))&&RestaurantFlow.AssignedTo(party.Business,worker.SimDescription.SimDescriptionId,StaffJob.Waiter)&&Queue(worker,diner.Plate,party,diner,RestaurantTask.Clean);}
+  {return diner!=null&&!CleanPostponed(diner)&&worker!=null&&party!=null&&diner!=null&&(diner.Eaten||party.VisitorFlow&&(party.Stage==RestaurantStage.ClearingCourse||party.Stage==RestaurantStage.Paid||party.Stage==RestaurantStage.Leaving))&&RestaurantFlow.AssignedTo(party.Business,worker.SimDescription.SimDescriptionId,StaffJob.Waiter)&&Queue(worker,diner.Plate,party,diner,RestaurantTask.Clean);}
   public static bool QueueWait(RestaurantParty party,RestaurantDiner diner)
   {
    Sim sim=diner==null?null:diner.Sim;if(sim==null||!IsSeated(diner)||!RestaurantFlow.IsLive(party))return false;
@@ -131,6 +146,7 @@ namespace Elanvr.OpenForBusiness
    if(party.Stage==RestaurantStage.Paid||party.Stage==RestaurantStage.Leaving||party.OriginalDiningState==RestaurantRules.CancelledState||diner.Removed)return false;
    if(RestaurantFlow.HasTask(party,diner,RestaurantTask.Seat)||RestaurantFlow.HasTask(party,diner,RestaurantTask.Eat)||RestaurantFlow.HasTask(party,diner,RestaurantTask.DrinkWater))return false;
    if(RestaurantBatchRules.CanBeginEating(party,diner)&&!RestaurantDiningSocials.IsParticipant(party,sim))return false;
+   if(RestaurantDiningWait.PlayerOrder(sim,party))return false;
    foreach(InteractionInstance item in sim.InteractionQueue.InteractionList){RestaurantDiningWait wait=item as RestaurantDiningWait;if(wait!=null&&wait.Party==party&&wait.Diner==diner)return true;}
    InteractionPriority priority=new InteractionPriority(sim.IsSelectable?InteractionPriorityLevel.UserDirected:InteractionPriorityLevel.CriticalNPCBehavior);
    return sim.InteractionQueue.Add(new RestaurantDiningWait.Definition(party,diner).CreateInstance(diner.Chair,sim,priority,false,true));
@@ -159,7 +175,12 @@ namespace Elanvr.OpenForBusiness
    InteractionPriority priority=new InteractionPriority(actor.IsSelectable?InteractionPriorityLevel.UserDirected:InteractionPriorityLevel.CriticalNPCBehavior);
    InteractionInstance action=definition.CreateInstance(target,actor,priority,false,true);
    RestaurantFlow.RegisterAction(party,diner,task,action);
-   try{if(actor.InteractionQueue.Add(action))return true;}
+   try{
+    if(actor.InteractionQueue.Add(action))return true;
+    #if GAME
+    InteractionInstanceParameters refused=action.GetInteractionParameters();GreyedOutTooltipCallback tip=null;Bootstrap.Trace("RESTAURANT_ACTION_REFUSED; task="+task+"; sim="+actor.SimDescription.SimDescriptionId+"; test="+definition.Test(ref refused,ref tip));
+    #endif
+   }
    catch(ResetException){RestaurantFlow.Completed(party,diner,task,false,action);throw;}
    catch(Exception ex){Bootstrap.Error("Restaurant.Queue."+task,ex);}
    RestaurantFlow.Completed(party,diner,task,false,action);return false;
@@ -174,6 +195,10 @@ namespace Elanvr.OpenForBusiness
   public string GreyedOutTooltipText(Sim a,Sim b){return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Está atendiendo un pedido del restaurante.");}
   [DoesntRequireTuning]
   public sealed class Definition:InteractionDefinition<Sim,GameObject,RestaurantNativeAction>
+   // FollowHost targets the host Sim: native tests refuse it to zombies unless marked (0.40.10, as in Checkout).
+   #if GAME
+   ,IZombieAllowedDefinition
+   #endif
   {
    public RestaurantParty Party;public RestaurantDiner Diner;public RestaurantTask Task;
    public Definition(){}
@@ -416,10 +441,12 @@ namespace Elanvr.OpenForBusiness
    if(diner==null||food==null||Target!=diner.Plate)return false;
    bool seated=RestaurantNative.IsSeated(diner),parent=Target.Parent==diner.Table,slot=diner.Table!=null&&diner.Table.GetContainedObject(diner.FoodSlot)==Target;
    RestaurantDiagnostics.NativeStep(Data.Party,diner,Actor,"EAT_GATE seated="+seated+"; parent="+parent+"; slot="+slot+"; empty="+food.IsEmpty);
-   if(!seated||!parent||!slot)return false;
    // A cancelled final cleanup may leave a physically consumed original plate.
    // Only that exact served dish can acknowledge completion on the next attempt.
-   if(food.IsEmpty)return Current;
+   // 0.40.9: also when somebody already moved it off the table; it was checked after the
+   // slot, so an eaten plate standing elsewhere refused the meal forever.
+   if(food.IsEmpty&&diner.Served)return Current;
+   if(!seated||!parent||!slot)return false;
    InteractionInstance native=EatHeldFood.Singleton.CreateInstance(food,Actor,GetPriority(),false,true);
    if(native==null)return false;
    // This adapter is exclusively dining-in at the assigned chair. Native Run
@@ -442,9 +469,10 @@ namespace Elanvr.OpenForBusiness
    // seated diner blocks (route failure balloon), and then chains every other empty dish of the
    // room, seated tables included. With anyone seated at this table the waiter stands beside
    // the plate, lifts it without the chair route and takes it straight to the native washer.
+   GameObject washer=Washer();
+   if(washer==null){RestaurantNative.PostponeClean(diner);RestaurantDiagnostics.NativeStep(Data.Party,diner,Actor,"CLEAR_POSTPONED no reachable washer");return false;}
    if(plate.Parent==diner.Table&&SeatedAt(diner.Table)){
-    GameObject washer=Washer();
-    if(washer!=null){
+    {
      StandardEntry(false);bool done=false;
      try{
       if(Actor.IsHoldingAnything()||!Actor.RouteToPointRadialRange(plate.Position,.45f,1f)||!Current||plate.Parent!=diner.Table)return false;
@@ -471,14 +499,20 @@ namespace Elanvr.OpenForBusiness
    return false;
   }
   // The native clean-up's own choice (GetBestObjectToWashDishes): a working dishwasher or sink, closest first.
-  private GameObject Washer()
+  // 0.40.9: and reachable now (CheckInUseAndRoutable); one in use is only a second choice.
+  private GameObject Washer(){return FindWasher(Actor);}
+  internal static GameObject FindWasher(Sim actor)
   {
-   GameObject best=null;float distance=float.MaxValue;if(Actor.LotCurrent==null)return null;
-   foreach(Dishwasher d in Actor.LotCurrent.GetObjects<Dishwasher>())if(d.InWorld&&!d.HasBeenDestroyed&&!d.Repairable.Broken&&!d.Charred){float l=(d.Position-Actor.Position).LengthSqr();if(l<distance){distance=l;best=d;}}
-   if(best!=null)return best;
-   foreach(Sims3.Gameplay.Objects.Plumbing.Sink s in Actor.LotCurrent.GetObjects<Sims3.Gameplay.Objects.Plumbing.Sink>())if(s.InWorld&&!s.HasBeenDestroyed&&!s.Repairable.Broken&&!s.Charred){float l=(s.Position-Actor.Position).LengthSqr();if(l<distance){distance=l;best=s;}}
-   return best;
+   if(actor==null||actor.LotCurrent==null)return null;
+   List<GameObject> all=new List<GameObject>();
+   foreach(Dishwasher d in actor.LotCurrent.GetObjects<Dishwasher>())if(d.InWorld&&!d.HasBeenDestroyed&&!d.Repairable.Broken&&!d.Charred)all.Add(d);
+   foreach(Sims3.Gameplay.Objects.Plumbing.Sink s in actor.LotCurrent.GetObjects<Sims3.Gameplay.Objects.Plumbing.Sink>())if(s.InWorld&&!s.HasBeenDestroyed&&!s.Repairable.Broken&&!s.Charred)all.Add(s);
+   Vector3 from=actor.Position;
+   all.Sort(delegate(GameObject a,GameObject b){int c=WasherOrder(a,actor).CompareTo(WasherOrder(b,actor));return c!=0?c:(a.Position-from).LengthSqr().CompareTo((b.Position-from).LengthSqr());});
+   foreach(GameObject candidate in all){Dishwasher d=candidate as Dishwasher;if(d!=null?d.CanRouteToDishwasher(actor):((Sims3.Gameplay.Objects.Plumbing.Sink)candidate).CanRouteToSink(actor))return candidate;}
+   return null;
   }
+  private static int WasherOrder(GameObject washer,Sim actor){return (washer.InUse&&!washer.IsActorUsingMe(actor)?2:0)+(washer is Dishwasher?0:1);}
  }
 
  public sealed class RestaurantDiningWait:Interaction<Sim,GameObject>,IPreventSocialization,Sims3.Gameplay.Interfaces.IInteractionPreventsRoutingWithUmbrellaSometimes
@@ -583,7 +617,16 @@ namespace Elanvr.OpenForBusiness
   // TS2 206C yields through Subqueue - Check (2032); its drop needs no diner action.
   internal static bool PeerQueued(Sim actor,RestaurantParty party)
   {if(actor==null||actor.InteractionQueue==null||party==null)return false;foreach(InteractionInstance item in actor.InteractionQueue.InteractionList){RestaurantPeerAction peer=item as RestaurantPeerAction;if(peer!=null&&peer.Party==party)return true;}return false;}
-  private bool SeatedCurrent(){return !Released&&!PeerQueued(Actor,Party)&&WaitSceneCurrent()&&!Party.Receipt.Completed&&Party.DashStarted<0&&Party.OriginalDiningState!=RestaurantRules.CancelledState&&Party.Stage!=RestaurantStage.Paid&&Party.Stage!=RestaurantStage.Leaving&&!(RestaurantBatchRules.CanBeginEating(Party,Diner)&&!RestaurantDiningSocials.IsParticipant(Party,Actor));}
+  // 0.40.9: with nothing left to serve (WaitingBill: the meal is over or the order window expired) the
+  // seat is only held for company, so an order the player queued for this Sim goes first. The
+  // account stays open: this is not "leave the table" (CancelVisitorDining).
+  internal static bool PlayerOrder(Sim actor,RestaurantParty party)
+  {
+   if(actor==null||party==null||party.Stage!=RestaurantStage.WaitingBill||!actor.IsSelectable||actor.InteractionQueue==null)return false;
+   foreach(InteractionInstance item in actor.InteractionQueue.InteractionList)if(item!=null&&!(item is RestaurantDiningWait)&&!(item is RestaurantPeerAction)&&!item.Autonomous&&!item.Cancelled&&item.GetPriority().Level>=InteractionPriorityLevel.UserDirected)return true;
+   return false;
+  }
+  private bool SeatedCurrent(){return !Released&&!PlayerOrder(Actor,Party)&&!PeerQueued(Actor,Party)&&WaitSceneCurrent()&&!Party.Receipt.Completed&&Party.DashStarted<0&&Party.OriginalDiningState!=RestaurantRules.CancelledState&&Party.Stage!=RestaurantStage.Paid&&Party.Stage!=RestaurantStage.Leaving&&!(RestaurantBatchRules.CanBeginEating(Party,Diner)&&!RestaurantDiningSocials.IsParticipant(Party,Actor));}
   private void WaitLoop(StateMachineClient smc,LoopData data)
   {
    if(Released||PeerQueued(Actor,Party)||mGeneration!=Bootstrap.Generation||!RestaurantFlow.IsLive(Party)||!RestaurantNative.IsSeated(Diner)||Diner.Removed||(Diner.Served&&(Party.ServiceVersion==0||Party.BatchDelivered))||Party.Stage==RestaurantStage.WaitingBill||Party.Stage==RestaurantStage.Paid||Party.Stage==RestaurantStage.Leaving){Actor.AddExitReason(ExitReason.StageComplete);return;}

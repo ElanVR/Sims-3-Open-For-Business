@@ -119,6 +119,9 @@ namespace Elanvr.OpenForBusiness
             RecordMemory(pair,true);
         }
         private static bool IsPublic(BoothPair pair){BusinessData business=Registry.At(pair.Booth.LotCurrent);return pair.Booth.LotCurrent!=null&&(pair.Booth.LotCurrent.LotType==LotType.Commercial||business!=null&&business.Open);}
+        // 0.40.10 (user, TS2 difference 38): being turned away from the booth costs 5 of relationship, 7F48AF7A:2001.
+        internal static void Refused(Sim decider,Sim other)
+        {Relationship relation=Relationship.Get(decider,other,true);if(relation==null)return;relation.LTR.UpdateLiking(ClothingRules.RefusalLiking);Bootstrap.Trace("CLOTHING_REFUSED; decider="+decider.SimDescription.SimDescriptionId+"; other="+other.SimDescription.SimDescriptionId+"; liking="+relation.LTR.Liking);}
         internal static void RecordJoinRefusal(Sim joiner,Sim occupant,FittingBooth booth,bool baby)
         {if(Registry.Data.ClothingMemories==null)Registry.Data.ClothingMemories=new List<ClothingBoothMemory>();BusinessData business=Registry.At(booth.LotCurrent);Registry.Data.ClothingMemories.Add(new ClothingBoothMemory{Lead=occupant.SimDescription.SimDescriptionId,Partner=joiner.SimDescription.SimDescriptionId,Time=Bootstrap.Now,Accepted=false,TryForBaby=baby,Public=booth.LotCurrent!=null&&(booth.LotCurrent.LotType==LotType.Commercial||business!=null&&business.Open)});}
         internal static void RecordMemory(BoothPair pair,bool accepted)
@@ -315,7 +318,7 @@ namespace Elanvr.OpenForBusiness
                 if(!Pair.Motion.LeaveBooth("RejectedOut",Pair.Partner))return false;
                 ClosePairScene();if(!AwaitPartnerRoute(true))return false;
                 OpenPairScene();if(!Pair.Motion.LeaveBooth("FirstOut",Pair.Lead))return false;
-                Pair.Partner.PlayReaction(ReactionTypes.WhyMe,Pair.Lead,ReactionSpeed.NowOrLater);ClothingBoothSocials.RecordMemory(Pair,false);return true;
+                Pair.Partner.PlayReaction(ReactionTypes.WhyMe,Pair.Lead,ReactionSpeed.NowOrLater);ClothingBoothSocials.RecordMemory(Pair,false);ClothingBoothSocials.Refused(Pair.Lead,Pair.Partner);return true;
             }
             Pair.PublicBroadcast=ClothingBoothSocials.PublicReaction(Target,Pair);
             Pair.LeadJealousy=new ReactionBroadcaster(Pair.Lead,Conversation.ReactToSocialParams,SocialComponent.ReactToJealousEventHigh);
@@ -380,6 +383,7 @@ namespace Elanvr.OpenForBusiness
             Bootstrap.Trace("CLOTHING_JOIN_DECISION; joiner="+Actor.SimDescription.SimDescriptionId+"; occupant="+occupant.SimDescription.SimDescriptionId+"; free="+free+"; accepted="+accepted+"; baby="+definition.Baby);
             if(accepted && booth.RequestJoin(Actor,definition.Baby,true))return true;
             if(free)ClothingBoothSocials.RecordJoinRefusal(Actor,occupant,booth,definition.Baby);
+            if(free&&!accepted)ClothingBoothSocials.Refused(Actor,occupant);
             // The refused Sim reacts on the entrance and then steps aside, so the occupant
             // never walks out through it (she waits while EntranceUser is set).
             booth.EntranceUser=Actor;

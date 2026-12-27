@@ -9,7 +9,7 @@ namespace Elanvr.OpenForBusiness
 {
     public enum BusinessKind { Retail, Restaurant, Salon, Venue }
     // 0.38.31 (user: «Opción A»): the lemonade stand and the massage table are tasks of their own, appended so saved values keep their meaning.
-    public enum StaffJob { Sales, Cashier, Restock, Clean, Craft, Chef, Stylist, Manager, Waiter, Host, Lemonade, Masseuse }
+    public enum StaffJob { Sales, Cashier, Restock, Clean, Craft, Chef, Stylist, Manager, Waiter, Host, Lemonade, Masseuse, Bartender, Barista, DJ }
     // 0.38.31: employees the owner is walking up to with an order (EmployeeOrder.Run). Their posts must not take
     // them back meanwhile, and their duty interactions let the owner's order through.
     public static class StaffOrders
@@ -38,6 +38,7 @@ namespace Elanvr.OpenForBusiness
         public double BadgeBoostUntil;
         public double MoodBoostUntil;
         public bool ReputationSeeded;
+        public bool FirstBusinessRemembered;
         public List<ulong> KnownRelationships=new List<ulong>();
         // TS2 massage tokens (Acupressure/Deep Tissue/Hot Stone learned): bit 1<<MassageKind.
         public int MassageKnown;
@@ -139,6 +140,8 @@ namespace Elanvr.OpenForBusiness
         public int Loyalty, Purchases, Visits;
         public double LastVisitMinutes, LastNetwork=-1440;
         public double LoyaltyLockUntil;
+        // 0.40.10: TS2 "Be Seated Lockout", until when this customer does not ask for a table again.
+        public double DiningLockUntil;
         public List<CustomerProduct> OwnedProducts=new List<CustomerProduct>();
         public List<ulong> ConsideredProducts=new List<ulong>();
         public int Stars { get { return BusinessRules.LoyaltyStars(Loyalty); } }
@@ -178,12 +181,18 @@ namespace Elanvr.OpenForBusiness
         }
         public bool PublicSkillsPrepared,PublicUniformAssigned;public int PublicUniformJob;
         public ulong PreferredRegisterId;
+        // 0.40.10: the bar, barista bar or DJ booth of a bartender, barista or DJ (native objects hold no mod data).
+        public ulong VenuePostId;
         public int HourlyWage=15, Satisfaction=80;
         public double UnpaidWages, WorkedMinutes, BreakUntil;
         public double ShiftWorkedMinutes, LastSentHomeMinutes;
         public double WorkPressureUntil, NextConditionsReview;public bool PaymentShortfall;
         // 0.38.39: convinced to stay after a dream-job offer; until then the offer is taken back silently.
         public double DreamLoyalUntil;
+        // 0.40.10: one roll per day of an employee unhappy with the wage and the owner (TS2 7F028F29:1058).
+        public int ContentDay;public bool StaysHome;
+        // 0.40.10: called to work from another lot; the motives are set when the shift starts here.
+        public bool Arriving;
         public ulong BusinessUniformId, UniformOutfitInstance;public uint UniformOutfitType,UniformOutfitGroup;
         public int RestDurationMinutes;
         public bool RestRecorded;
@@ -292,7 +301,9 @@ namespace Elanvr.OpenForBusiness
         public Sims3.Gameplay.Abstracts.GameObject AwardObject;
         public Sims3.Gameplay.Abstracts.GameObject FirstSimoleonObject;
 #endif
-        public bool ReviewIssuedThisSession;
+        public bool ReviewIssuedThisSession; // before 0.40.10; kept for older saves
+        // 0.40.10: day (plus one) of the last critic roll, critic due with the next arrival, minutes until that arrival.
+        public int CriticDay;public bool CriticPending;public int RecruitDelay;
         public double LastTick, LastRecruit, LastReview, LastMotivation;
         public double LastLoyaltyPoll=-1;
         public double SessionStarted;
@@ -359,7 +370,11 @@ namespace Elanvr.OpenForBusiness
         public long[] CashBars()
         {long[] bars=new long[6];int count=Math.Min(5,CashSessions.Count);for(int n=0;n<count;n++)bars[5-count+n]=CashSessions[CashSessions.Count-count+n].Total;bars[5]=CashTotal;return bars;}
         public void AwardRank(TalentData owner)
-        { int rank=Rank; if(rank<=HighestRank)return; owner.PerkPoints+=rank-HighestRank; HighestRank=rank; }
+        { int rank=Rank; if(rank<=HighestRank)return; int before=HighestRank; owner.PerkPoints+=rank-HighestRank; HighestRank=rank;
+#if GAME
+          if(before<10&&rank>=10)BusinessMemories.TopRank(this);
+#endif
+        }
     }
 
     // These small arrays are tuning numbers, not copied SimAntics bytecode.
@@ -379,6 +394,11 @@ namespace Elanvr.OpenForBusiness
         public const int BoostMinutes=180,MoodBoost=50,RallyCycles=3,RallyRange=5;
         public static readonly int[] PerkUpCosts={0,25,0,0,25,0};
         public static readonly int[] SpeechCosts={0,35,0,0,20,0};
+        // 0.40.10 (user, TS2 difference 48): BCON 1000 and 1004 of 7F182A83, 7F629EAA, 7F182A34 and 7FCECBBD.
+        // The first pair is a contact or a lesson; the second, cheering up or a motivational speech.
+        public static int TalkRelationship(bool encouraging,bool accepted){return encouraging?(accepted?3:-5):(accepted?5:-7);}
+        public static int NetworkSocial(bool accepted){return accepted?20:-10;}
+        public static int LessonSocial(bool accepted){return accepted?15:0;}
         public static readonly int[] ManipulationCosts={35,35,35,35,35,35};
     }
     // EP3 global BCON 0x157: loyalty bounds and rank thresholds;

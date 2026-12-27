@@ -62,6 +62,15 @@ namespace Elanvr.OpenForBusiness
             if(player){if(!visit.AdmissionAccepted||!session.Business.AdmissionEnabled)return false;visit.Activity=CustomerActivity.None;visit.Phase=VisitPhase.Browsing;return true;}
             return !visit.Sim.IsSelectable&&(TicketAdmission.Remains(visit)||!CustomerBehaviour.WantsToLeave(visit))&&FinishService(visit,CustomerActivity.Dining,Offers(session));
         }
+        // 0.40.10: a customer who gets no table leaves the queue, not the business (TS2 100B only locks the request).
+        public static bool KeepBrowsing(BusinessSession session,VisitData visit)
+        {
+            if(!session.Business.Open||visit.Sim==null||visit.Sim.IsSelectable||!TicketAdmission.Remains(visit)&&CustomerBehaviour.WantsToLeave(visit))return false;
+            CustomerIndicators.Hide(visit);CustomerReview.EndActivity(visit);
+            visit.Activity=CustomerActivity.None;visit.Stock=null;visit.Phase=VisitPhase.Browsing;visit.NextAction=Bootstrap.Now+5;
+            CustomerBrain brain=CustomerBehaviour.Brain(visit);brain.NewProduct(0,0);brain.NeedsHelp=false;
+            return true;
+        }
         public static void RecoverVisit(VisitData visit)
         {
             if(visit==null||visit.MixedServicesVersion>0)return;
@@ -84,7 +93,8 @@ namespace Elanvr.OpenForBusiness
             // Merchandise in escrow always completes the proven checkout flow.
             if(UnpaidItems(visit)>0){visit.Activity=CustomerActivity.Shopping;CustomerBehaviour.Think(session,visit,now);return;}
             if(TicketAdmission.Remains(visit)&&CustomerBehaviour.Brain(visit).Shopping>=100){visit.Activity=CustomerActivity.Admission;visit.NextAction=now+5;return;}
-            visit.Activity=MixedBusinessRules.Choose(visit.Activity,visit.CompletedActivities,offered,visit.Sim.Motives.GetValue(CommodityKind.Hunger)<0,RandomUtil.GetInt(0,100));
+            CustomerActivity open=now<visit.Business.Customer(visit.SimId).DiningLockUntil?offered&~CustomerActivity.Dining:offered;
+            visit.Activity=MixedBusinessRules.Choose(visit.Activity,visit.CompletedActivities,open,visit.Sim.Motives.GetValue(CommodityKind.Hunger)<0,RandomUtil.GetInt(0,100));
             if(visit.Activity==CustomerActivity.Dining){Services.RequestDining(visit);visit.NextAction=now+15;return;}
             if(visit.Activity==CustomerActivity.Styling){
                 if(SalonService.HasChairs(session.Business)){SalonService.Request(visit);visit.NextAction=now+10;return;}

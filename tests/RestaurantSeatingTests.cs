@@ -37,13 +37,25 @@ class RestaurantSeatingTests
   W.Sit(new Sim(),table.Seats[3].Chair);Check(RestaurantPlateClearing.SeatedAt(table.Table),"diner found past the empty chair places");
   W.Unsit(table.Seats[3].Chair);Check(!RestaurantPlateClearing.SeatedAt(table.Table),"table empty again once the diner stands up");
   foreach(SlotPair place in places)table.Table.Items.Remove(place.ChairSlot);places[1]=null;Check(!RestaurantPlateClearing.SeatedAt(table.Table)&&!RestaurantPlateClearing.SeatedAt(new GameObject()),"no chairs, null place or non-table never fails");
+  // 0.40.9: a free chair nobody can walk to.
+  W.Reset();party=W.Party(1);table=W.Table(2,false);RestaurantFlow.Reserve(W.Session,party);chair=party.Diners[0].Chair;party.Diners[0].Ordered=true;
+  RestaurantSeating.SeatResult(party.Diners[0],false);RestaurantSeating.SeatResult(party.Diners[0],false);Check(RestaurantSeating.Refresh(W.Session,party)&&party.Diners[0].Chair==chair,"two refusals keep the chair");
+  RestaurantSeating.SeatResult(party.Diners[0],false);W.OtherAction=true;Check(RestaurantSeating.Refresh(W.Session,party)&&party.Diners[0].Chair==chair,"never moves while another restaurant step runs");
+  W.OtherAction=false;Check(!RestaurantSeating.Refresh(W.Session,party)&&party.Diners[0].Chair!=chair&&party.Table==table.Table&&party.Diners[0].Ordered,"third refusal moves to the free chair of the table, order kept");
+  Check(RestaurantSeating.Avoided(party,chair)&&!RestaurantSeating.Avoided(W.Party(1),chair),"only this group avoids the chair");
+  Bootstrap.Now+=61;Check(!RestaurantSeating.Avoided(party,chair),"the chair is usable again later");
+  W.Reset();party=W.Party(1);table=W.Table(1,false);RestaurantFlow.Reserve(W.Session,party);chair=party.Diners[0].Chair;for(int n=0;n<5;n++)RestaurantSeating.SeatResult(party.Diners[0],false);
+  Check(RestaurantSeating.Refresh(W.Session,party)&&party.Diners[0].Chair==chair&&!party.RecoveryInvalid,"without other seats keeps trying, order not cancelled");
+  spare=W.Table(1,false);Bootstrap.Now+=6;party.Diners[0].Served=true;Check(RestaurantSeating.Refresh(W.Session,party)&&party.Diners[0].Chair==chair,"served food is never left behind");
+  party.Diners[0].Served=false;Check(!RestaurantSeating.Refresh(W.Session,party)&&party.Table==spare.Table,"moves when a table appears");
+  RestaurantSeating.SeatResult(party.Diners[0],true);Check(!RestaurantSeating.Avoided(party,chair),"sitting down clears the refusals");
   Console.WriteLine("Restaurant native seating/recovery/routing production PASS; checks="+checks+"; native_game_executed=false");
  }
 }
 static class W
 {
- public static BusinessSession Session;public static List<RestaurantTableInfo> Tables=new List<RestaurantTableInfo>();public static bool Busy;
- public static void Reset(){Market.Sessions.Clear();Tables.Clear();Sim.All.Clear();Busy=false;Bootstrap.Now=100;Session=new BusinessSession();Market.Sessions.Add(Session);}
+ public static BusinessSession Session;public static List<RestaurantTableInfo> Tables=new List<RestaurantTableInfo>();public static bool Busy,OtherAction;
+ public static void Reset(){Market.Sessions.Clear();Tables.Clear();Sim.All.Clear();Busy=OtherAction=false;Bootstrap.Now=100;Session=new BusinessSession();Market.Sessions.Add(Session);}
  public static RestaurantParty Party(int count){var p=new RestaurantParty{Business=new BusinessData()};for(int n=0;n<count;n++){var sim=new Sim();p.Diners.Add(new RestaurantDiner{SimId=sim.Id});}Session.DiningParties.Add(p);return p;}
  public static RestaurantTableInfo Table(int count,bool bar){var t=new RestaurantTableInfo{Table=bar?(GameObject)new Counter():new TableObject(),Island=bar};var pairs=new List<SlotPair>();for(int n=0;n<count;n++){var chair=new Chair{Parent=t.Table};Slot c=(Slot)(n+1),f=(Slot)(n+20);t.Table.Items[c]=chair;pairs.Add(new SlotPair{ChairSlot=c,FoodSlot=f});t.Seats.Add(new RestaurantSeatInfo{Chair=chair,FoodSlot=f});}((Sims3.Gameplay.Objects.TableObject)t.Table).FoodSlotPairs=pairs.ToArray();Tables.Add(t);return t;}
  public static Sim Occupant(GameObject c){return c is Chair?((SitData)((Chair)c).PartComponent.PartDataList[1]).ContainedSim:null;}
@@ -78,7 +90,7 @@ namespace Elanvr.OpenForBusiness
  public static class Bootstrap{public static double Now;}
  public static class RestaurantDiagnostics{public static void Event(RestaurantParty p,string s,RestaurantDiner d){}public static void Fault(RestaurantParty p,string a,string s){}}
  public static class RestaurantDiningSocials{public static int Cancelled;public static void Cancel(RestaurantParty p){Cancelled++;}public static void Stop(){}public static bool IsParticipant(RestaurantParty p,Sims3.Gameplay.Actors.Sim s){return false;}}public static class RestaurantPeers{public static bool HasPending(RestaurantParty p){return W.Busy;}}
- public static partial class RestaurantFlow{public static bool HasActiveAction(RestaurantParty p){return W.Busy;}public static RestaurantParty Find(Sim s){return W.Session.DiningParties[0];}}
+ public static partial class RestaurantFlow{public static bool HasActiveAction(RestaurantParty p){return W.Busy;}public static bool OnlyHostActive(RestaurantParty p){return !W.OtherAction;}public static RestaurantParty Find(Sim s){return W.Session.DiningParties[0];}}
  public class RestaurantSeatInfo{public GameObject Chair;public Slot FoodSlot;}public class RestaurantTableInfo{public GameObject Table;public bool Island,Occupied;public List<RestaurantSeatInfo> Seats=new List<RestaurantSeatInfo>();}
  public static class RestaurantNative{public static bool IsSeated(RestaurantDiner d){return d.Sim.Posture.Container==d.Chair;}public static void FinishWait(RestaurantParty p,Sim sim){}public static List<RestaurantTableInfo> FindTables(object lot){var result=new List<RestaurantTableInfo>();foreach(var table in W.Tables){var t=new RestaurantTableInfo{Table=table.Table,Island=table.Island};foreach(var seat in table.Seats){bool used=W.Occupant(seat.Chair)!=null||table.Table.GetContainedObject(seat.FoodSlot)!=null;t.Occupied|=used;if(!used)t.Seats.Add(seat);}if(t.Seats.Count>0)result.Add(t);}return result;}}
 }

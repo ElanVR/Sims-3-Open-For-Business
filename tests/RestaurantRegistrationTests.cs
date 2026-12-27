@@ -1,7 +1,8 @@
 using System;using System.Collections.Generic;using Sims3.Gameplay.Core;using Sims3.Gameplay.Actors;using Sims3.UI;
 namespace Sims3.UI{public class ObjectPicker{public class RowInfo{public object Item;public RowInfo(object item){Item=item;}}}public static class TwoButtonDialog{public static bool Answer=true;public static Action During;public static int Calls;public static string Text;public static bool Show(string a,string b,string c){Calls++;Text=a;if(During!=null)During();return Answer;}}}
 namespace Sims3.Gameplay.Core{public class Lot{public bool IsCommunityLot;public string Name="Lot";public string Address="";}}
-namespace Sims3.Gameplay.Actors{public class Sim{public bool HasBeenDestroyed;public Lot LotHome,LotCurrent;public Description SimDescription=new Description();}public class Description{public string FullName="Owner";public bool YoungAdultOrAbove=true;}}
+namespace Sims3.Gameplay.Actors{using Sims3.Gameplay.CAS;public class Sim{public bool HasBeenDestroyed;public Lot LotHome,LotCurrent;public SimDescription SimDescription=new SimDescription();}}
+namespace Sims3.Gameplay.CAS{public class SimDescription{public string FullName="Owner";public bool YoungAdultOrAbove=true,TeenOrAbove=true,IsHuman=true;}}
 namespace Elanvr.OpenForBusiness{
  public enum BusinessKind{Retail,Restaurant,Salon,TicketVenue}
  public class BusinessData{public ulong LotId,OwnerSimId;public bool Open,PublicCommunity;public BusinessKind Kind;public string Name;public int Staff=3,Funds=1000;public void Record(double t,string s,int n){}}
@@ -38,6 +39,9 @@ namespace Elanvr.OpenForBusiness{
    actor=Reset();actor.LotCurrent=new Lot();BusinessUI.PhoneAction(actor,0);Check(Market.Created==0,"Cannot register on a lot the household does not own");
    actor=Reset();actor.LotCurrent=new Lot();Market.Owned.Add(actor.LotCurrent);BusinessUI.PhoneAction(actor,0);Check(Market.Created==1&&Market.Opened==1,"Registers on another lot the household owns (0.38.19)");
    actor=Reset();Lot other=new Lot();Market.Owned.Add(other);BusinessUI.PhoneAction(actor,0,other);Check(Market.Created==0,"A device on another lot cannot register it while the Sim is elsewhere");
+   actor=Reset();Lot community=new Lot();Market.Owned.Add(community);Check(BusinessUI.CanCreate(actor,community)&&BusinessUI.CanCreate(actor,actor.LotHome),"adult owns anywhere");
+   actor.SimDescription.YoungAdultOrAbove=false;Check(BusinessUI.CanCreate(actor,actor.LotHome)&&!BusinessUI.CanCreate(actor,community),"teen only at home");BusinessUI.PhoneAction(actor,0);Check(Market.Created==1,"teen opens the home business");
+   actor.SimDescription.TeenOrAbove=false;Check(!BusinessUI.CanCreate(actor,actor.LotHome),"children cannot");actor.SimDescription.TeenOrAbove=true;actor.SimDescription.IsHuman=false;Check(!BusinessUI.CanCreate(actor,actor.LotHome),"pets cannot");
    actor=Reset();actor.LotHome=null;BusinessUI.PhoneAction(actor,0);Check(Market.Created==0,"Cannot register absent home");
    actor=Reset();Bootstrap.Ready=false;BusinessUI.PhoneAction(actor,0);Check(Market.Created==0,"World teardown cannot register");
    Console.WriteLine("Restaurant registration: "+Checks+" checks PASS (production methods, UI doubles)");

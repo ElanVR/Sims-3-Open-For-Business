@@ -137,6 +137,7 @@ namespace Elanvr.OpenForBusiness
   protected override bool Run()
   {
    MassageSession s=Session;bool result=false;MassageLemonadeScene scene=null;ulong postAtStart=Target==null?0:Target.AssignedMasseuseId;
+   StaffData staff=IsLead?null:Staff();StaffJob jobAtStart=staff==null?StaffJob.Sales:staff.Job;bool freeAtStart=staff!=null&&staff.Unassigned;
    try{
     try{if(s!=null&&s.Current){if(IsLead)s.Started=true;result=RunPair(s,ref scene);}}
     catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Massage "+(IsLead?"massagee":"masseuse"),ex);Actor.AddExitReason(ExitReason.SynchronizationFailed);}
@@ -151,11 +152,14 @@ namespace Elanvr.OpenForBusiness
      // CT - Give Massage (mod): the owner's family or an employee who gave it becomes the table's masseuse again.
      // 0.38.38: unless the owner changed the post during the massage (assigned someone else or cleared it): the
      // finishing masseuse took the table back from the newly assigned Sim (bench massage_business, teen hire).
-     ulong id=Actor.SimDescription.SimDescriptionId;
-     if(!MassageService.IsNpc(Target,Actor)&&Target.AssignedMasseuseId!=id&&Target.AssignedMasseuseId==postAtStart&&MassageService.MayWork(Actor,Target)&&MassageService.Attendant(Target)==null){BusinessUI.ReleasePosts(Registry.At(Target.LotCurrent),id,Target);Target.AssignedMasseuseId=id;Bootstrap.Trace("MASSAGE_ASSIGN; table="+Target.ObjectId+"; employee="+id+"; after=give");}
+     // 0.40.10: nor when the owner gave the masseuse another job meanwhile (bench 20261226 post_swap: the new cashier went back to the table).
+     ulong id=Actor.SimDescription.SimDescriptionId;StaffData after=Staff();bool moved=after!=null&&staff!=null&&(after.Job!=jobAtStart||after.Unassigned!=freeAtStart);
+     if(moved)Bootstrap.Trace("MASSAGE_POST_CHANGED; table="+Target.ObjectId+"; employee="+id+"; job="+jobAtStart+">"+after.Job);
+     if(!moved&&!MassageService.IsNpc(Target,Actor)&&Target.AssignedMasseuseId!=id&&Target.AssignedMasseuseId==postAtStart&&MassageService.MayWork(Actor,Target)&&MassageService.Attendant(Target)==null){BusinessUI.ReleasePosts(Registry.At(Target.LotCurrent),id,Target);Target.AssignedMasseuseId=id;Bootstrap.Trace("MASSAGE_ASSIGN; table="+Target.ObjectId+"; employee="+id+"; after=give");}
      if(MassageService.IsNpc(Target,Actor)||Target.AssignedMasseuseId==id)MassageService.Attend(Target,Actor);}}
    }
   }
+  private StaffData Staff(){BusinessData b=Target==null||Target.HasBeenDestroyed||Target.LotCurrent==null?null:Registry.At(Target.LotCurrent);return b==null||Actor==null||Actor.SimDescription==null?null:b.Employee(Actor.SimDescription.SimDescriptionId);}
   private bool PairFail(string stage){Bootstrap.Trace("MASSAGE_PAIR_FAIL; role="+(IsLead?"massagee":"masseuse")+"; stage="+stage+"; sim="+(Actor==null?0:Actor.SimDescription.SimDescriptionId)+"; table="+(Target==null?"none":Target.ObjectId.ToString()));return false;}
   private bool RunPair(MassageSession s,ref MassageLemonadeScene scene)
   {
@@ -165,8 +169,9 @@ namespace Elanvr.OpenForBusiness
    // An NPC customer queues the purchase as an autonomous action; once it runs, an autonomous
    // whim or a social reaction must not cut the paid massage (bench 20261206_230529: stopped in
    // the start animation). The masseuse's follower is already CriticalNPCBehavior. A visit that
-   // ends meanwhile sends the customer home after the massage.
-   if(IsLead&&!Actor.IsSelectable&&GetPriority().Level<InteractionPriorityLevel.High)SetPriority(new InteractionPriority(InteractionPriorityLevel.High));
+   // ends meanwhile sends the customer home after the massage. The same holds for a massage the
+   // player asked for (bench 20261226: a social reaction cut it while getting on the table).
+   if(IsLead&&GetPriority().Level<InteractionPriorityLevel.High)SetPriority(new InteractionPriority(InteractionPriorityLevel.High));
    if(IsLead){
     // The masseuse stops an autonomous action first and the follower is queued once she is free
     // (seen in game: browsing the phone, then the cancel dropped a follower queued behind it).
@@ -216,7 +221,7 @@ namespace Elanvr.OpenForBusiness
     return s.Current&&generation==Bootstrap.Generation&&!Actor.HasExitReason(ExitReason.Default)&&!masseuse.HasExitReason(ExitReason.Default);};
    bool ok=false;int loops=0;
    try{
-    if(!scene.Phase("GetOn",false,valid))return false;
+    if(!scene.Phase("GetOn",false,valid)){Bootstrap.Trace("MASSAGE_GETON_STOPPED; table="+Target.ObjectId+"; massagee="+Exits(Actor)+"; masseuse="+Exits(masseuse));if(!Actor.HasBeenDestroyed&&Actor.CurrentOutfitCategory==OutfitCategories.Swimwear)Actor.SwitchToOutfitWithoutSpin(OutfitCategories.Everyday);return false;}
     scene.BindSim("y",masseuse);string prefix=MassageService.Prefix(s.Kind,Actor,s.Teach);
     if(scene.Phase(prefix+"Start",true,valid)){
      int last=0;

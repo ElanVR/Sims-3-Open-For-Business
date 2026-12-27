@@ -74,7 +74,7 @@ namespace Elanvr.OpenForBusiness
             if(sim.CurrentInteraction is WorkbenchServoFault)return true;
             foreach(InteractionInstance pending in sim.InteractionQueue.InteractionList)
                 if(pending is WorkbenchServoFault)return true;
-            // Controller Main runs once per minute, not once per hour.
+            // 0.40.10: the caller asks for a new draw once per hour, at minute 0 (TS2 7F79182B:1019); a pending one resumes any minute.
             if(!state.MalfunctionPending){
                 if(sim.MoodManager==null||sim.MoodManager.MoodValue>=0)return false;
                 int draw=RandomUtil.GetInt(0,WorkbenchServoRules.MalfunctionDrawSize-1);

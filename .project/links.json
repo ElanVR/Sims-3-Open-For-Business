@@ -8197,6 +8197,10 @@
    "src/BusinessSuccession.cs"
   ],
   [
+   "modules/core/business/BusinessTransfer.cs",
+   "src/BusinessTransfer.cs"
+  ],
+  [
    "modules/core/business/BusinessUseRules.cs",
    "src/BusinessUseRules.cs"
   ],
@@ -9307,6 +9311,10 @@
   [
    "modules/restaurant/objects/host_stand/scripts/RestaurantHostDuty.cs",
    "src/RestaurantHostDuty.cs"
+  ],
+  [
+   "modules/restaurant/objects/host_stand/scripts/RestaurantHostIdle.cs",
+   "src/RestaurantHostIdle.cs"
   ],
   [
    "modules/restaurant/objects/host_stand/scripts/RestaurantHostStand.cs",
@@ -11339,6 +11347,10 @@
    "src/WorkbenchServoRunOverlay.cs"
   ],
   [
+   "modules/services/crafting/WorkbenchServoTuneUp.cs",
+   "src/WorkbenchServoTuneUp.cs"
+  ],
+  [
    "modules/services/crafting/WorkbenchServoWater.cs",
    "src/WorkbenchServoWater.cs"
   ],
@@ -11357,6 +11369,10 @@
   [
    "modules/services/crafting/WorkbenchUseCatalog.cs",
    "src/WorkbenchUseCatalog.cs"
+  ],
+  [
+   "modules/services/crafting/WorkbenchWholesale.cs",
+   "src/WorkbenchWholesale.cs"
   ],
   [
    "modules/services/logic/Crafting.cs",
@@ -11427,6 +11443,18 @@
    "src/SalonChair.cs"
   ],
   [
+   "modules/services/venue_posts/VenueInteractions.cs",
+   "src/VenueInteractions.cs"
+  ],
+  [
+   "modules/services/venue_posts/VenuePosts.cs",
+   "src/VenuePosts.cs"
+  ],
+  [
+   "modules/services/venue_posts/VenueRules.cs",
+   "src/VenueRules.cs"
+  ],
+  [
    "modules/shared/badges/BadgeServiceRules.cs",
    "src/BadgeServiceRules.cs"
   ],
@@ -11435,12 +11463,20 @@
    "src/TalentBadges.cs"
   ],
   [
+   "modules/shared/customers/BusinessMemories.cs",
+   "src/BusinessMemories.cs"
+  ],
+  [
    "modules/shared/customers/CustomerAttention.cs",
    "src/CustomerAttention.cs"
   ],
   [
    "modules/shared/customers/CustomerBehaviour.cs",
    "src/CustomerBehaviour.cs"
+  ],
+  [
+   "modules/shared/customers/CustomerComplaint.cs",
+   "src/CustomerComplaint.cs"
   ],
   [
    "modules/shared/customers/CustomerConversation.cs",
@@ -11545,6 +11581,10 @@
   [
    "modules/shared/employees/EmployeeEmployment.cs",
    "src/EmployeeEmployment.cs"
+  ],
+  [
+   "modules/shared/employees/EmployeeFeelings.cs",
+   "src/EmployeeFeelings.cs"
   ],
   [
    "modules/shared/employees/EmployeeHire.cs",

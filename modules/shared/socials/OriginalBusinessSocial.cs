@@ -25,6 +25,8 @@ namespace Elanvr.OpenForBusiness
   // distance of every converted pair; a subclass may need a shorter one
   // when the original contact is out of reach of a TS3 child arm.
   protected virtual float OriginalSeparation{get{return 1f;}}
+  // A scene with a hand prop binds its third actor and events here, before the first state.
+  protected virtual bool OriginalProps(StateMachineClient driver){return true;}
   // The pair never met (native route/synchronization failed); the scene did not start.
   protected bool OriginalRouteFailed;
   protected bool OriginalScene(string label){return OriginalScene(delegate{return label;},null);}
@@ -60,7 +62,7 @@ namespace Elanvr.OpenForBusiness
    if(!BusinessAnimationHandoff.Idle(Actor,generation)||!BusinessAnimationHandoff.Idle(Target,generation)||!OriginalLive(generation)||Target.CurrentInteraction!=OriginalReceiver)return false;
    OriginalDriver=StateMachineClient.Acquire(Actor,graph);if(OriginalDriver==null)return false;
    OriginalDriver.UseActorBridgeOrigins=false;
-   OriginalDriver.SetActor("x",Actor);OriginalDriver.SetActor("y",Target);OriginalDriver.EnterState("x","Enter");OriginalDriver.EnterState("y","Enter");
+   OriginalDriver.SetActor("x",Actor);OriginalDriver.SetActor("y",Target);if(!OriginalProps(OriginalDriver))return false;OriginalDriver.EnterState("x","Enter");OriginalDriver.EnterState("y","Enter");
    Bootstrap.Trace("ORIGINAL_BUSINESS_SCENE; action="+GetType().Name+"; graph="+graph+"; actor="+Actor.SimDescription.SimDescriptionId+"; target="+Target.SimDescription.SimDescriptionId);
    OriginalDriver.RequestState(true,"x","Start");OriginalDriver.FlushEventQueue();
    if(label.IndexOf("And",StringComparison.Ordinal)>=0){if(!OriginalLive(generation)||Target.CurrentInteraction!=OriginalReceiver)return false;OriginalDriver.RequestState(true,"x","LoopFollow");OriginalDriver.FlushEventQueue();}

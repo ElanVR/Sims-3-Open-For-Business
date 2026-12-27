@@ -46,7 +46,7 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   public override System.Collections.Generic.List<Sims3.Gameplay.Autonomy.InteractionObjectPair> GetAllInteractionsForActor(IActor actor)
   {
    var results=new System.Collections.Generic.List<Sims3.Gameplay.Autonomy.InteractionObjectPair>(base.GetAllInteractionsForActor(actor));
-   WorkbenchProductMenu.Append(actor as Sim,this,results);return results;
+   WorkbenchProductMenu.Append(actor as Sim,this,results);WorkbenchWholesale.Append(actor as Sim,this,results);return results;
   }
   public override bool IsLiveDraggingEnabled(){return !InProgress&&User==null&&base.IsLiveDraggingEnabled();}
   public override bool HandToolAllowUserPickup(){return !InProgress&&User==null&&base.HandToolAllowUserPickup();}
@@ -70,7 +70,7 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
  [Persistable]public sealed class CraftMixed:WorkbenchArtifact{public override int RecipeId{get{return 10;}}}
  [Persistable]public sealed class CraftRoses:WorkbenchArtifact{public override int RecipeId{get{return 11;}}}
  [Persistable]public sealed class CraftSnapdragon:WorkbenchArtifact{public override int RecipeId{get{return 12;}}}
- [Persistable]public sealed class CraftToyRobot:WorkbenchArtifact{public override int RecipeId{get{return 13;}}}
+ [Persistable]public sealed class CraftToyRobot:WorkbenchArtifact{public int Wear;public double BreakProtectionUntil;public override int RecipeId{get{return 13;}}}
  [Persistable]public abstract class WorkbenchRobotDock:WorkbenchArtifact
  {
   public bool FoodTripAway;public Vector3 FoodReturnPosition,FoodReturnForward;

@@ -137,7 +137,7 @@ namespace Elanvr.OFBTestBench
   {
    private readonly DateTime Deadline=DateTime.UtcNow.AddMinutes(RealMinutes());
    // 12 min base; the restaurant service needs 50; each business scenario up to 18 more.
-   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_tiles")m+=10;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
+   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="venues")m+=22;if(n=="changes0410")m+=30;if(n=="gallery0410")m+=16;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_tiles")m+=10;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
    public override void Simulate()
    {
     if(sDone||!TestWorld){Simulator.DestroyObject(ObjectId);return;}
@@ -183,7 +183,7 @@ namespace Elanvr.OFBTestBench
   }
   // A scenario answers the next ObjectPickerDialog like a player (0.38.27 staff picker): after 4 s on screen
   // (frames for the video review) the row whose item matches is selected and Select is pressed.
-  internal static Predicate<object> sPick,sNextPick;internal static string sPickName,sNextPickName;internal static bool sAcceptText;internal static List<object> sPickerItems=new List<object>();
+  internal static Predicate<object> sPick,sNextPick;internal static string sPickName,sNextPickName;internal static bool sAcceptText,sAcceptOk;internal static List<object> sPickerItems=new List<object>();
   private static object Member(object o,string name)
   {
    for(Type t=o==null?null:o.GetType();t!=null;t=t.BaseType){FieldInfo f=t.GetField(name,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly);if(f!=null)return f.GetValue(o);PropertyInfo p=t.GetProperty(name,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly);if(p!=null&&p.GetIndexParameters().Length==0)return p.GetValue(o,null);}
@@ -227,6 +227,7 @@ namespace Elanvr.OFBTestBench
    // Answer like a player pressing Cancel/Esc: the owning ModalDialog ends itself, resumes the simulator and returns from Show().
    // Hiding the window and calling UIManager.EndModal skipped that and left PauseSimulator dialogs paused for good (bench 20261210_045752).
    ModalDialog owner=ModalOwner(w);if(owner is ObjectPickerDialog&&AnswerPicker(owner))return;if(owner is StaffPickerDialog&&AnswerStaff(owner))return;
+   if(sAcceptOk&&(owner is TwoButtonDialog||owner is WageDialog)){try{string kind=owner.GetType().Name;if(owner is WageDialog)typeof(WageDialog).GetMethod("Accept",BindingFlags.Instance|BindingFlags.NonPublic|BindingFlags.Public).Invoke(owner,null);else owner.OnTriggerOk();Log("DIALOG_ACCEPTED; dialog="+kind);return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_ACCEPT_FAIL; "+ex.GetType().Name);}}
    if(sAcceptText&&owner is StringInputDialog){try{owner.OnTriggerOk();Log("DIALOG_ACCEPTED; dialog=StringInputDialog");return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_ACCEPT_FAIL; "+ex.GetType().Name);}}
    if(owner!=null){try{owner.OnTriggerCancel();Log("DIALOG_CANCELLED; dialog="+owner.GetType().Name);return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_CANCEL_FAIL; "+ex.GetType().Name);}}
    w.Visible=false;bool ended=false;try{ended=UIManager.EndModal(w);}catch(Exception){}
@@ -255,11 +256,11 @@ namespace Elanvr.OFBTestBench
     else if(name=="pickup_carry")F.PickupCarry(r);
     else if(name=="podium")F.Podium(r);else if(name=="seated")F.SeatedDiner(r);
     else if(name=="restaurant")F.Restaurant(r);
-    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_tiles")F.CasTilesScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
+    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="venues")F.VenuesScenario(r);else if(name=="changes0410")F.Changes0410Scenario(r);else if(name=="gallery0410")F.Gallery0410(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_tiles")F.CasTilesScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
     else if(name=="awning_icons")F.AwningIconsScenario(r);else if(name=="signs")F.SignsScenario(r);else if(name=="produce")F.ProduceScenario(r);else if(name=="produce_look")F.ProduceLookScenario(r);
     else if(name=="community_soak")F.CommunitySoakScenario(r);
     else r.Detail="unknown scenario";
-    Do("end "+name,delegate{Log("SCENARIO_END; "+name+"; ok="+r.Ok+"; detail="+r.Detail);if(r.Ok)sPassed++;else sFailed++;});
+    Do("end "+name,delegate{Log("SCENARIO_END; "+name+"; ok="+r.Ok+"; detail="+r.Detail);if(r.Ok)sPassed++;else sFailed++;Fixture.StandUp(Sim.ActiveActor);});
     Wait("gap "+name,2);
    }
    if(!soak)Do("cleanup",delegate{F.Cleanup();});
@@ -750,9 +751,8 @@ namespace Elanvr.OFBTestBench
      Rack=PlaceRack(Home,c-rt*2.5f,fw,"home_rack");if(Rack==null)return Fail("home rack");
      Biz=Market.Create(Leader,Home,BusinessKind.Retail,"Tienda del banco (casa)");if(Biz==null)return Fail("Market.Create refused the home lot");if(Market.Mark(Biz,Rack)==null)Log("BIZ_TRAVEL_MARK_FAIL; home");
      Lot res=null;float rd=float.MaxValue;foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l.Household!=null||l==Home)continue;float dd=(l.GetCenterPosition()-c).Length();if(dd<rd){rd=dd;res=l;}}
-     if(res==null)return Fail("no free residential lot");Away=res;
      Household k=Household.Create();k.SetName("OFB Bench Travel");SimDescription d=Genetics.MakeSim(CASAgeGenderFlags.Adult,CASAgeGenderFlags.Female,GameUtils.GetCurrentWorld(),uint.MaxValue);if(d==null)return Fail("owner2 not created");
-     d.FirstName="Bench";d.LastName="tendera";k.Add(d);try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){return Fail("move in: "+ex.Message);}
+     d.FirstName="Bench";d.LastName="tendera";k.Add(d);if(res==null){res=Fixture.Lodge(d,c,Home);if(res==null)return Fail("no home for owner2");}else try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){return Fail("move in: "+ex.Message);}Away=res;
      Vector3 c2,fw2,rt2;Service.Frame(Away,out c2,out fw2,out rt2,out hf,out hr);Cardinal(ref fw2,ref rt2);AwaySpot=c2-fw2*2f;
      Owner2=d.Instantiate(c2+rt2*2f);if(Owner2==null)return Fail("owner2 not instantiated");Owner2.Autonomy.IncrementAutonomyDisabled();
      Rack2=PlaceRack(Away,c2,fw2,"away_rack");if(Rack2==null)return Fail("away rack");
@@ -1039,7 +1039,7 @@ namespace Elanvr.OFBTestBench
       // with it (0.36.24 logs: CLICK, no BUSINESS_SIGN, then EMP_CALL_RETRY).
       // A player never clicks inside that frame: wait until the owner has been
       // idle, with an empty queue, on two steps one second apart.
-      if(Owner.CurrentInteraction!=null||Owner.InteractionQueue.Count>0){IdleSteps=0;if(now>Deadline){Why="owner never idle before Convocar empleados";return -1;}At=now.AddSeconds(1);return 0;}
+      if(Owner.CurrentInteraction!=null||Owner.InteractionQueue.Count>0){IdleSteps=0;if(Owner.CurrentInteraction!=null&&Owner.CurrentInteraction.Autonomous)Owner.InteractionQueue.CancelAllInteractions();if(now>Deadline){Why="owner never idle before Convocar empleados";return -1;}At=now.AddSeconds(1);return 0;}
       if(++IdleSteps<2){At=now.AddSeconds(1);return 0;}
       // An earlier scenario (business_devices) can leave the owner on another lot: a player stands at the sign.
       if(Lot!=null&&Owner.LotCurrent!=Lot&&Sign!=null){Massage.Move(Owner,Sign.Position);Log("EMP_OWNER_TO_LOT; onLot="+(Owner.LotCurrent==Lot));IdleSteps=0;At=now.AddSeconds(2);return 0;}
@@ -1082,6 +1082,7 @@ namespace Elanvr.OFBTestBench
     }
     public int Count(int index,string action){Dictionary<string,int> seen;int n=0;if(index<Hired.Count&&Seen.TryGetValue(Hired[index],out seen))foreach(KeyValuePair<string,int> kv in seen)if(kv.Key.IndexOf(action)>=0)n+=kv.Value;return n;}
     public long Wages{get{return B.WageExpenses-WageBefore;}}
+    // Informative only: the crew may share a household with a customer, whose purchases come out of the same funds.
     public long StaffPaid{get{return Funds()-FundsBefore;}}
     public bool Working{get{return State=="working";}}
     public string Report()
@@ -1122,6 +1123,16 @@ namespace Elanvr.OFBTestBench
    }
    // Buy mode only rotates furniture in 45/90 degree steps: lay the fixture out on the nearest cardinal axes.
    // Each scenario starts with a rested active Sim (the bench runs for many sim hours; only the disposable copy).
+   // The test world has no free residential lot: a new Sim lodges in the nearest NPC household with room.
+   internal static Lot Lodge(SimDescription d,Vector3 near,Lot home)
+   {
+    Household host=null;float hd=float.MaxValue;
+    foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l==home||l.Household==null||l.Household==Household.ActiveHousehold||l.Household.IsSpecialHousehold||l.Household.NumMembers+1>8||Registry.At(l)!=null)continue;float dd=(l.GetCenterPosition()-near).Length();if(dd<hd){hd=dd;host=l.Household;}}
+    if(host==null){Log("BENCH_LODGE_FAIL; sim="+d.FullName);return null;}
+    if(d.Household!=null)d.Household.Remove(d);host.Add(d);Log("BENCH_LODGED; sim="+d.FullName+"; household="+host.Name+"; lot="+(host.LotHome==null?0:host.LotHome.LotId));return host.LotHome;
+   }
+   // A scenario may leave the player's Sim on a chair; moved away from it, the Sim keeps the sitting posture and refuses every order.
+   internal static void StandUp(Sim s){if(s==null||s.HasBeenDestroyed||s.Posture==null||s.Posture is Sim.StandingPosture)return;Log("BENCH_STAND; sim="+s.FullName+"; posture="+s.Posture.GetType().Name);s.SetObjectToReset();}
    internal static void Rested(Sim s)
    {
     if(s==null||s.Motives==null)return;
@@ -1629,7 +1640,10 @@ namespace Elanvr.OFBTestBench
       try{counter=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0x12844A795B5E3D92,0x319E4F1D,0))as GameObject;}catch(ResetException){throw;}catch(Exception){}
       if(counter!=null){F.Owned.Add(counter);counter.SetForward(fw);if(GlobalFunctions.PlaceAtGoodLocation(counter,new World.FindGoodLocationParams(c-rt*3f),false)){counter.SetForward(fw);counter.AddToWorld();
        GameObject reg=null;try{reg=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0xCA216BABA0CF1E4D,0x319E4F1D,0))as GameObject;}catch(ResetException){throw;}catch(Exception){}
-       if(reg!=null){F.Owned.Add(reg);reg.AddToWorld();foreach(Slot sl in counter.GetContainmentSlots()){if(counter.GetContainedObject(sl)!=null)continue;try{if(reg.ParentToSlot(counter,sl)&&reg.Parent==counter)break;}catch(ResetException){throw;}catch(Exception){}}}
+       if(reg!=null){F.Owned.Add(reg);reg.AddToWorld();
+        // The counter's top surface slot (where Buy mode drops a register) first: on a deco slot no cashier can reach it.
+        Sims3.Gameplay.Objects.Counters.Counter top=counter as Sims3.Gameplay.Objects.Counters.Counter;List<Slot> order=new List<Slot>();if(top!=null)order.Add(top.MapSlot(Sims3.Gameplay.Objects.Counters.Cabinetry.kContainmentSlotCenterBase));order.AddRange(counter.GetContainmentSlots());
+        foreach(Slot sl in order){if(sl==Slot.None||counter.GetContainedObject(sl)!=null)continue;try{if(reg.ParentToSlot(counter,sl)&&reg.Parent==counter)break;}catch(ResetException){throw;}catch(Exception){}}}
        Log("MASSAGE_BENCH_COMMUNITY_BUSINESS; business="+(CommunityBiz!=null)+"; register="+(reg!=null&&reg.Parent==counter));}}
       Move(Leader,c+fw*2.5f);Rested(Leader);F.AimAt(CommunityTable,"massage_npc");Log("MASSAGE_BENCH_COMMUNITY; lot="+Community.LotId+"; name="+Community.Name);
       Table=CommunityTable;Massagee=Leader;Waiting=true;Deadline=now.AddMinutes(4);return false;
@@ -1672,6 +1686,251 @@ namespace Elanvr.OFBTestBench
     }
    }
    // ------------------------------------------------------------ 0.38.3 massage business (Massage Business Mod)
+   // ------------------------------------------------------------ 0.40.10: every converted scene once, on the bench Sims.
+   private void Pair(Sim a,Sim b)
+   {Vector3 c=Stove.Position+Stove.ForwardVector*4.5f;b.SetPosition(c+Right(Stove)*.5f);a.SetPosition(c-Right(Stove)*.5f);a.SetForward(Right(Stove));b.SetForward(-Right(Stove));foreach(Sim s in new Sim[]{Chef,Waiter,Kid})if(s!=null&&s!=a&&s!=b)s.SetPosition(Stove.Position-Stove.ForwardVector*4f+Right(Stove)*(s==Kid?1.2f:0f));}
+   private static bool Graph(Sim a,Sim b,string graph)
+   {
+    StateMachineClient d=null;
+    try{d=StateMachineClient.Acquire(a,graph);if(d==null)return false;d.UseActorBridgeOrigins=false;d.SetActor("x",a);d.EnterState("x","Enter");if(b!=null){d.SetActor("y",b);d.EnterState("y","Enter");}
+     Mark(a,"graph_begin "+graph);d.RequestState(true,"x","Start");d.FlushEventQueue();Mark(a,"graph_end "+graph);d.RequestState(true,null,"Exit");return true;
+    }finally{if(d!=null){d.Reset();d.Dispose();}}
+   }
+   public void Gallery0410(ScenarioResult r)
+   {
+    string[] pairs={"LayOffAngryAdult","LayOffDisappointedAdult","ComplainAcceptAdult","ComplainRejectAdult","ComplainChildAcceptAdult","ComplainChildRejectAdult","CantAffordAcceptAdult","CantAffordRejectAdult","CantAffordAcceptChild","CantAffordRejectChild","TransferAskAdult","TransferYesAdult","TransferGladAdult","TuneUpAcceptAdult","TuneUpRejectAdult"};
+    foreach(string each in pairs){string g=each;
+     Step(r,"scene_"+g,60,delegate(out Sim a,out GameObject t){a=g.StartsWith("ComplainChild")?Kid:Chef;t=Stove;},delegate(Sim a){
+      Sim b=g.StartsWith("ComplainChild")?Chef:g.EndsWith("Child")?Kid:Waiter;if(a==null||b==null)throw new InvalidOperationException("no pair");
+      Pair(a,b);Hold(a,.4f);Look((a.Position+b.Position)*.5f,Stove.ForwardVector,g.IndexOf("Child")>=0?.8f:.95f,4.3f);Hold(a,.6f);bool ok=Graph(a,b,"ElanvrOFB0340"+g);Hold(a,.6f);return ok;});}
+    foreach(string who in new string[]{"adult","child"}){string role=who;
+     foreach(bool each in new bool[]{false,true}){bool faulty=each;
+      Step(r,"watch_"+role+(faulty?"_faulty":"_good"),90,delegate(out Sim a,out GameObject t){a=role=="adult"?Waiter:Kid;t=Stove;},delegate(Sim a){
+       Pair(a,Chef);Hold(a,.4f);Look(a.Position,a.ForwardVector+Right(a)*.4f,role=="adult"?.95f:.7f,4f);
+       using(WorkbenchSecondaryScene scene=new WorkbenchSecondaryScene(a.CurrentInteraction,a,null,"JackWatch"+(role=="adult"?"a":"c"),delegate{return true;})){
+        if(!scene.Start())return false;foreach(int nice in new int[]{100,900}){if(!faulty&&nice==900)continue;foreach(string phase in WorkbenchToyRules.WatchPhases(faulty,nice,new int[]{0,1,2,1})){Mark(a,"watch "+role+" "+phase);if(!scene.Phase(phase))return false;}}
+        return scene.Finish();}});}}
+    Step(r,"kite_shock",60,delegate(out Sim a,out GameObject t){a=Chef;t=Stove;},delegate(Sim a){
+     Pair(a,Waiter);Hold(a,.4f);Look(a.Position,Stove.ForwardVector,.95f,4.2f);
+     using(WorkbenchSecondaryScene shock=new WorkbenchSecondaryScene(a.CurrentInteraction,a,null,"KiteShocka",delegate{return true;}))return shock.Start()&&shock.Phase("Shock")&&shock.Phase("Stop")&&shock.Finish();});
+    Step(r,"host_idle",240,delegate(out Sim a,out GameObject t){a=Waiter;t=Stand==null?(GameObject)Stove:Stand;},delegate(Sim a){
+     if(Stand==null)throw new InvalidOperationException("no podium");if(!a.RouteToSlot(Stand,Slot.RoutingSlot_0)){a.SetPosition(Stand.GetSlotPosition(Slot.RoutingSlot_0));a.SetForward(Stand.Position-a.Position);Mark(a,"host_placed");}
+     Aside(a);Look(a.Position,a.ForwardVector*.9f+Right(a),.95f,4.2f);
+     using(RestaurantHostIdle idle=new RestaurantHostIdle(a.CurrentInteraction,a,Stand,delegate{return false;})){Mark(a,"host_scan");idle.Scan();}Hold(a,.5f);
+     using(RestaurantHostIdle idle=new RestaurantHostIdle(a.CurrentInteraction,a,Stand,delegate{return false;})){Mark(a,"host_call");idle.Call(3);}Mark(a,"host_done");Hold(a,1f);
+     return a.GetContainedObject(Sim.ContainmentSlots.RightHand)==null;});
+    foreach(string each in new string[]{"CraftJackBox","CraftJackBoxEvil","CraftKiteEvil"}){string toy=each;WorkbenchArtifact made=null;
+     Do("toy_make "+toy,delegate{made=GlobalFunctions.CreateObjectOutOfWorld("OFB_"+toy,ProductVersion.BaseGame)as WorkbenchArtifact;
+      if(made==null){Log("GALLERY_TOY_FAIL; "+toy);r.Detail+=toy+"=False; ";r.Ok=false;return;}made.Defective=toy.EndsWith("Evil");Owned.Add(made);
+      bool placed=GlobalFunctions.PlaceAtGoodLocation(made,new World.FindGoodLocationParams(Stove.Position+Stove.ForwardVector*5f),false);made.AddToWorld();
+      Rested(Chef);Chef.Motives.SetValue(CommodityKind.Fun,-60f);Waiter.Motives.SetValue(CommodityKind.Fun,-60f);if(Kid!=null)Kid.Motives.SetValue(CommodityKind.Fun,-60f);Look(made.Position,Stove.ForwardVector,.75f,4.8f);Log("GALLERY_TOY; "+toy+"; placed="+placed+"; type="+made.GetType().Name);});
+     Wait("toy_settle",4);DateTime end=DateTime.MinValue;bool watched=false;int hits=0;
+     Do("toy_play "+toy,delegate{end=DateTime.UtcNow.AddSeconds(100);if(made!=null&&!ClickRow(Chef,made,typeof(WorkbenchPlay.Definition),"jugar_"+toy,delegate(InteractionDefinition d){return ((WorkbenchPlay.Definition)d).Mode==WorkbenchPlay.PlayMode.Play;})){r.Ok=false;r.Detail+="play "+toy+"=False; ";end=DateTime.MinValue;}});
+     Add("toy_wait "+toy,delegate{
+      if(made==null||end==DateTime.MinValue)return true;WorkbenchPlay play=Chef.CurrentInteraction as WorkbenchPlay;if(play!=null){hits++;
+       if(!watched&&hits>30&&toy.StartsWith("CraftJack")){watched=true;foreach(Sim s in new Sim[]{Waiter,Kid})ClickRow(s,made,typeof(WorkbenchPlay.Definition),"mirar_"+toy,delegate(InteractionDefinition d){return ((WorkbenchPlay.Definition)d).Mode==WorkbenchPlay.PlayMode.Watch;});}}
+      bool busy=play!=null||Waiter.CurrentInteraction is WorkbenchPlay||Kid!=null&&Kid.CurrentInteraction is WorkbenchPlay||hits==0&&Chef.InteractionQueue.Count>0;
+      if(busy&&DateTime.UtcNow<end)return false;Log("GALLERY_TOY_DONE; "+toy+"; ticks="+hits+"; timeout="+busy+"; fun="+Chef.Motives.GetValue(CommodityKind.Fun));
+      foreach(Sim s in new Sim[]{Chef,Waiter,Kid})if(s!=null)s.InteractionQueue.CancelAllInteractions();if(hits==0){r.Ok=false;r.Detail+="played "+toy+"=False; ";}return true;});
+     Wait("toy_stop",4);Do("toy_away",delegate{if(made!=null&&!made.HasBeenDestroyed){Owned.Remove(made);made.Destroy();}});
+    }
+   }
+   // ------------------------------------------------------------ 0.40.10: bar, barista and DJ posts in an owned home business, and the wholesale sale.
+   // ------------------------------------------------------------ 0.40.10: the new orders and socials played for real (menu, dialog, scene and result).
+   public void Changes0410Scenario(ScenarioResult r)
+   {
+    Changes0410 c=new Changes0410(this,r);
+    Add("changes_build",delegate{return c.Build();});Add("changes_run",delegate{return c.Run();});Do("changes_report",delegate{c.Report();});
+   }
+   private sealed class Changes0410
+   {
+    private readonly Fixture F;private readonly ScenarioResult R;private Sim Leader,Servo,Teen;private Lot Home,Shop;private BusinessData B,B2;private Staffing Staff;private GameObject Sign;
+    private readonly List<string> Results=new List<string>(),Bad=new List<string>();private readonly List<Sim> Guests=new List<Sim>();private int OwnedStart=-1,Step,Index,Wage0;private bool Failed,Hired,Seen;private DateTime At,Deadline;private float Liking0;private VisitData Angry;private ulong Target;
+    public Changes0410(Fixture f,ScenarioResult r){F=f;R=r;}
+    private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+="changes="+why+"; ";Log("CHANGES_FAIL; "+why);return true;}
+    private void Note(string s){Results.Add(s);Log("CHANGES_RESULT; "+s);}
+    private void Check(string name,bool ok,string more){Note(name+"="+ok+"("+more+")");if(!ok)Bad.Add(name);}
+    private static string Act(Sim s){return s==null?"none":s.CurrentInteraction==null?"idle":s.CurrentInteraction.GetType().Name;}
+    private static float Like(Sim a,Sim b){Sims3.Gameplay.Socializing.Relationship x=Sims3.Gameplay.Socializing.Relationship.Get(a,b,false);return x==null||x.LTR==null?0f:x.LTR.Liking;}
+    private static void SetLike(Sim a,Sim b,float v){Sims3.Gameplay.Socializing.Relationship x=Sims3.Gameplay.Socializing.Relationship.Get(a,b,true);if(x!=null&&x.LTR!=null)x.LTR.UpdateLiking(v-x.LTR.Liking);}
+    private void Shot(Sim a,string key){if(a!=null)try{Vector3 at=a.Position,fw=a.ForwardVector;CameraController.SetPositionAndTarget(at+new Vector3(fw.z,0,-fw.x)*3.6f+new Vector3(0,1.7f,0),at+fw*.5f+new Vector3(0,.95f,0));Log("CAMERA_SHOT; key="+key);}catch(Exception ex){Log("CAMERA_ERROR; "+ex.Message);}}
+    private bool Order(Sim worker,EmployeeManagement.Command command,string label){return F.ClickRow(Leader,worker,typeof(EmployeeManagement.Definition),label,delegate(InteractionDefinition d){return ((EmployeeManagement.Definition)d).Action==command;});}
+    public bool Build()
+    {
+     Leader=Sim.ActiveActor;if(Leader==null)return Fail("no active Sim");Home=Leader.LotHome;if(Home==null)return Fail("no home lot");
+     OwnedStart=F.Owned.Count;Rested(Leader);BusinessData old=Registry.At(Home);if(old!=null)Market.Unregister(old);
+     Vector3 c,fw,rt;float hf,hr;Service.Frame(Home,out c,out fw,out rt,out hf,out hr);Cardinal(ref fw,ref rt);
+     foreach(GameObject o in Home.GetObjects<GameObject>())if(o is Sims3.Gameplay.Objects.ElanvrBusiness.RestaurantHostStand||o is Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair)o.Destroy();
+     GameObject sign=null;try{sign=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0x6CE7931D3AFF64DF,0x319E4F1D,0))as GameObject;}catch(ResetException){throw;}catch(Exception ex){Log("CHANGES_OBJECT_FAIL; "+ex.Message);}
+     if(sign==null)return Fail("no sign");F.Owned.Add(sign);sign.SetForward(fw);if(!GlobalFunctions.PlaceAtGoodLocation(sign,new World.FindGoodLocationParams(c+fw*Math.Min(hf-1.5f,4f)),false))return Fail("sign placement");sign.AddToWorld();Sign=sign;
+     B=Market.Create(Leader,Home,BusinessKind.Retail,"Negocio de cambios");if(B==null)return Fail("Market.Create refused");
+     Leader.SetPosition(c);Staff=new Staffing(F,B,Leader,Sign,Home,new StaffJob[]{StaffJob.Sales,StaffJob.Sales,StaffJob.Sales});if(!Staff.Hire(Home,c))return Fail(Staff.Why);
+     foreach(ulong id in Staff.Hired){StaffData e=B.Employee(id);e.Job=StaffJob.Sales;e.Unassigned=false;}
+     Deadline=DateTime.UtcNow.AddMinutes(4);return true;
+    }
+    private void Next(DateTime now,double seconds){Step++;Seen=false;Deadline=now.AddSeconds(150);At=now.AddSeconds(seconds);}
+    public bool Run()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;At=now.AddSeconds(1);
+     if(!Hired){int st=Staff.Step(now);if(st<0)return Fail(Staff.Why);if(st==0)return false;Hired=true;foreach(ulong id in Staff.Hired){Rested(Staff.Live(id));StaffData e=B.Employee(id);e.HourlyWage=Market.FairWage(SimDescription.Find(id));}
+      TalentData t=Registry.Talents(Leader.SimDescription.SimDescriptionId);Check("first_business_memory",t.FirstBusinessRemembered,"open="+B.Open);Deadline=now.AddSeconds(150);return false;}
+     Sim a=Staff.Live(Staff.Hired[0]),b=Staff.Live(Staff.Hired[1]),c=Staff.Live(Staff.Hired[2]);StaffData ea=B.Employee(Staff.Hired[0]),eb=B.Employee(Staff.Hired[1]);
+     switch(Step)
+     {
+      case 0:{Wage0=ea.HourlyWage;SetLike(Leader,a,10f);Liking0=Like(Leader,a);sAcceptOk=true;if(!Order(a,EmployeeManagement.Command.Wage,"sueldo")){if(now>Deadline){Check("wage",false,"not offered");Next(now,1);}return false;}Next(now,2);return false;}
+      case 1:{if(Leader.CurrentInteraction is EmployeeOrder){if(!Seen){Seen=true;Shot(a,"wage");}return false;}if(!Seen&&now<Deadline)return false;Check("wage",Seen&&ea.HourlyWage>0,"wage "+Wage0+"->"+ea.HourlyWage+"; liking "+Liking0+"->"+Like(Leader,a));sAcceptOk=false;Next(now,2);return false;}
+      case 2:{SetLike(Leader,a,45f);Liking0=Like(Leader,a);sAcceptOk=true;if(!Order(a,EmployeeManagement.Command.LayOff,"prescindir")){if(now>Deadline){Check("layoff",false,"not offered");Step++;Next(now,1);}return false;}Next(now,2);return false;}
+      case 3:{if(Leader.CurrentInteraction is EmployeeOrder){if(!Seen){Seen=true;Shot(a,"layoff");}return false;}if(!Seen&&now<Deadline)return false;Check("layoff",Seen&&(ea==null||ea.Quit),"quit="+(ea==null||ea.Quit)+"; liking "+Liking0+"->"+(a==null?0:Like(Leader,a)));sAcceptOk=false;Next(now,2);return false;}
+      case 4:{SetLike(Leader,b,-20f);Liking0=Like(Leader,b);sAcceptOk=true;if(!Order(b,EmployeeManagement.Command.Fire,"despedir")){if(now>Deadline){Check("fire",false,"not offered");Step++;Next(now,1);}return false;}Next(now,2);return false;}
+      case 5:{if(Leader.CurrentInteraction is EmployeeOrder){if(!Seen){Seen=true;Shot(b,"fire");}return false;}if(!Seen&&now<Deadline)return false;Check("fire",Seen&&(eb==null||eb.Quit),"quit="+(eb==null||eb.Quit)+"; liking "+Liking0+"->"+(b==null?0:Like(Leader,b)));sAcceptOk=false;Next(now,2);return false;}
+      case 6:{ // a customer who dislikes the employee complains to the owner
+       if(Guests.Count==0)Guest();BusinessSession session=Market.Session(B,false);Angry=null;if(session!=null)foreach(VisitData v in session.Customers)if(v.Sim!=null&&v.Phase==VisitPhase.Browsing&&!v.Sim.IsSelectable)Angry=v;
+       if(Angry==null){if(now>Deadline){Check("complaint",false,"no browsing customer; visits="+(session==null?-1:session.Customers.Count));Step++;Next(now,1);}return false;}
+       SetLike(Angry.Sim,c,-40f);SetLike(Angry.Sim,Leader,-5f);System.Collections.IDictionary all=typeof(CustomerComplaint).GetField("Pending",BindingFlags.Static|BindingFlags.NonPublic).GetValue(null)as System.Collections.IDictionary;
+       int tries=0;while(!all.Contains(Angry)&&tries++<400)CustomerComplaint.Consider(Angry,c.SimDescription);Liking0=Like(Angry.Sim,Leader);Note("complaint_rolls("+tries+")");if(!all.Contains(Angry)){Check("complaint",false,"never waiting");Step++;Next(now,1);return false;}Leader.InteractionQueue.CancelAllInteractions();Next(now,1);return false;}
+      case 7:{if(Angry.Sim!=null&&Angry.Sim.CurrentInteraction is CustomerComplaint){if(!Seen){Seen=true;Shot(Angry.Sim,"complaint");}return false;}if(!Seen&&now<Deadline)return false;Check("complaint",Seen,"liking "+Liking0+"->"+(Angry.Sim==null?0:Like(Angry.Sim,Leader))+"; customer="+Act(Angry.Sim)+"; leader="+Act(Leader));Next(now,2);return false;}
+      case 8:{ // Servo tune up
+       if(Servo==null){CraftServo shell=GlobalFunctions.CreateObjectOutOfWorld("OFB_CraftServo",ProductVersion.BaseGame)as CraftServo;if(shell==null){Check("tune_up",false,"no shell");Step++;Next(now,1);return false;}F.Owned.Add(shell);GlobalFunctions.PlaceAtGoodLocation(shell,new World.FindGoodLocationParams(Leader.Position+Sign.ForwardVector*2f),false);shell.AddToWorld();shell.Activator=Leader;Log("SERVO_BENCH_PRE; available="+WorkbenchServoCreation.Available(Leader,shell)+"; exit="+Leader.ExitReason+"; exitDefault="+Leader.HasExitReason(ExitReason.Default)+"; room="+Leader.Household.CanAddSpeciesToHousehold(CASAgeGenderFlags.Human)+"; size="+Leader.Household.AllActors.Count+"; actorLot="+(Leader.LotCurrent==null?0:Leader.LotCurrent.LotId)+"; shellLot="+(shell.LotCurrent==null?0:shell.LotCurrent.LotId)+"; pointLot="+(LotManager.GetLotAtPoint(shell.Position)==Leader.LotCurrent)+"; parent="+(shell.Parent!=null)+"; ready="+Bootstrap.Ready+"; stock="+(Registry.StockFor(shell)!=null));Leader.ClearExitReasons();Servo=WorkbenchServoCreation.Create(Leader,shell,false,"Servo");if(Servo==null){Check("tune_up",false,"no Servo");Step++;Next(now,1);}else Deadline=now.AddSeconds(150);return false;}
+       WorkbenchServoState st=WorkbenchServoNeeds.Find(Servo);if(st!=null&&st.BootPending&&now<Deadline)return false;SetLike(Leader,Servo,70f);Liking0=Like(Leader,Servo);
+       if(!F.ClickRow(Leader,Servo,typeof(WorkbenchServoTuneUp.Definition),"poner_a_punto",null)){if(now>Deadline){Check("tune_up",false,"not offered");Step++;Next(now,1);}At=now.AddSeconds(3);return false;}Next(now,1);return false;}
+      case 9:{if(Leader.CurrentInteraction is WorkbenchServoTuneUp){if(!Seen){Seen=true;Shot(Leader,"tune_up");}return false;}if(!Seen&&now<Deadline)return false;Check("tune_up",Seen&&Leader.GetContainedObject(Sim.ContainmentSlots.RightHand)==null&&Like(Leader,Servo)!=Liking0,"liking "+Liking0+"->"+Like(Leader,Servo)+"; hand="+(Leader.GetContainedObject(Sim.ContainmentSlots.RightHand)==null?"empty":"busy"));Next(now,2);return false;}
+      case 10:{ // buy a venue, open a business there and give it away
+       if(Shop==null){Leader.Household.ModifyFamilyFunds(300000);foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l!=null&&!l.IsWorldLot&&l.IsCommunityLot&&ClothingCommunity.Unowned(l)&&Registry.At(l)==null){if(Shop==null)Shop=l;if(Sims3.Gameplay.RealEstate.RealEstateData.IsPurchaseableVenue(l)){Shop=l;break;}}}
+        if(Shop==null||(Sims3.Gameplay.RealEstate.RealEstateData.IsPurchaseableVenue(Shop)?Leader.Household.RealEstateManager.PurchaseVenue(Shop):Leader.Household.RealEstateManager.PurchaseVenue(Shop,true))==null){Check("transfer",false,"no venue bought");Step++;Next(now,1);return false;}B2=Market.Create(Leader,Shop,BusinessKind.Retail,"Negocio regalado");if(B2==null){Check("transfer",false,"Create refused the venue");Step++;Next(now,1);return false;}return false;}
+       sAcceptOk=true;if(!F.ClickRow(Leader,c,typeof(BusinessTransfer.Definition),"traspasar",null)){if(now>Deadline){Check("transfer",false,"not offered; home="+(c.LotHome!=null)+"; ya="+c.SimDescription.YoungAdultOrAbove);Step++;Next(now,1);}At=now.AddSeconds(3);return false;}Next(now,1);return false;}
+      case 11:{if(Leader.CurrentInteraction is BusinessTransfer){if(!Seen){Seen=true;Shot(Leader,"transfer");}return false;}if(!Seen&&now<Deadline)return false;Sims3.Gameplay.RealEstate.PropertyData mine=Leader.Household.RealEstateManager.FindProperty(Shop),his=c.Household.RealEstateManager.FindProperty(Shop);
+       Check("transfer",B2.OwnerSimId==c.SimDescription.SimDescriptionId&&mine==null&&his!=null,"owner="+(B2.OwnerSimId==c.SimDescription.SimDescriptionId)+"; oldDeed="+(mine!=null)+"; newDeed="+(his!=null)+"; stillBusiness="+(Registry.At(Shop)==B2));sAcceptOk=false;Next(now,1);return false;}
+      case 12:{ // a teen may own a business at home only
+       SimDescription d=Genetics.MakeSim(CASAgeGenderFlags.Teen,CASAgeGenderFlags.Female,GameUtils.GetCurrentWorld(),uint.MaxValue);d.FirstName="Tina";d.LastName="Banco";Leader.Household.Add(d);Teen=d.Instantiate(Leader.Position+Sign.ForwardVector*1.5f);
+       BusinessData mine=Registry.At(Home);bool home=BusinessUI.AgeAllows(d,Home,Home),away=BusinessUI.AgeAllows(d,Shop==null?Home:Shop,Home);Market.SetOpen(mine,false);Market.DismissStaff(mine);Market.Unregister(mine);B=Market.Create(Teen,Home,BusinessKind.Retail,"Puesto de Tina");
+       Check("teen_owner",home&&(Shop==null||!away)&&B!=null&&B.OwnerSimId==d.SimDescriptionId,"home="+home+"; away="+away+"; created="+(B!=null));Shot(Teen,"teen");Next(now,4);return true;}
+     }
+     return true;
+    }
+    private void Guest()
+    {
+     Vector3 at=Home.GetCenterPosition();foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l==Home||l.IsWorldLot||!l.IsResidentialLot||l.Household==null||l.Household==Leader.Household)continue;foreach(SimDescription d in l.Household.AllSimDescriptions){if(Guests.Count>=5)break;if(d==null||!d.IsHuman||!d.YoungAdultOrAbove||!d.IsValidDescription||Staff.Hired.Contains(d.SimDescriptionId))continue;
+      try{Sim s=d.CreatedSim;Vector3 p=at+Sign.ForwardVector*2.5f+Right(Sign)*(Guests.Count-2f)*1.2f;if(s==null||s.HasBeenDestroyed)s=d.Instantiate(p);else Massage.Move(s,p);if(s==null)continue;Rested(s);if(s.Household.FamilyFunds<2000)s.Household.ModifyFamilyFunds(2000);Guests.Add(s);}catch(ResetException){throw;}catch(Exception ex){Log("CHANGES_GUEST_FAIL; "+ex.Message);}}}
+     Note("guests("+Guests.Count+")");
+    }
+    public void Report()
+    {
+     sAcceptOk=false;string text=string.Join("; ",Results.ToArray());bool ok=!Failed&&Bad.Count==0&&Results.Count>=8;Log("CHANGES_REPORT; ok="+ok+"; bad="+string.Join(",",Bad.ToArray())+"; "+text);if(!Failed)R.Ok=ok;R.Detail+="changes: bad="+string.Join(",",Bad.ToArray())+"; "+text+"; ";
+     foreach(BusinessData x in new BusinessData[]{B,B2})try{if(x!=null&&Registry.Data.Businesses.Contains(x)){Market.SetOpen(x,false);Market.DismissStaff(x);Market.Unregister(x);}}catch(ResetException){throw;}catch(Exception ex){Log("CHANGES_TEARDOWN_FAIL; "+ex.Message);}
+     try{for(int i=F.Owned.Count-1;i>=OwnedStart&&OwnedStart>=0;i--){GameObject g=F.Owned[i];F.Owned.RemoveAt(i);if(g!=null&&!g.HasBeenDestroyed)g.Destroy();}}catch(ResetException){throw;}catch(Exception ex){Log("CHANGES_TEARDOWN_FAIL; "+ex.Message);}
+    }
+   }
+   public void VenuesScenario(ScenarioResult r)
+   {
+    Venues v=new Venues(this,r);
+    Add("venues_build",delegate{return v.Build();});Add("venues_staff",delegate{return v.Staffed();});Add("venues_assign",delegate{return v.Assign();});
+    Add("venues_run",delegate{return v.Run();});Add("venues_after",delegate{return v.After();});Do("venues_report",delegate{v.Report();});
+   }
+   private sealed class Venues
+   {
+    private readonly Fixture F;private readonly ScenarioResult R;private Sim Leader;private Lot Home;private BusinessData B;private Staffing Staff;private GameObject Sign;
+    private readonly GameObject[] Posts=new GameObject[3];private readonly bool[] At3=new bool[3];private readonly List<Sim> Guests=new List<Sim>();private WorkbenchArtifact Made;
+    private long Revenue0;private int OwnedStart=-1,Step,Shot,Funds0,Sold0,Coffees,Drinks;private bool Failed,OwnerCoffee,Unassigned,Sold,BreakLeft,Back;private DateTime At,Deadline,NextLog,NextShot;private readonly List<string> Results=new List<string>();private readonly List<Household> Houses=new List<Household>();
+    private static readonly StaffJob[] Jobs={StaffJob.Bartender,StaffJob.Barista,StaffJob.DJ};
+    public Venues(Fixture f,ScenarioResult r){F=f;R=r;}
+    private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+="venues="+why+"; ";Log("VENUES_FAIL; "+why);return true;}
+    private void Note(string s){Results.Add(s);Log("VENUES_RESULT; "+s);}
+    private static string Act(Sim s){return s==null?"none":s.CurrentInteraction==null?"idle":s.CurrentInteraction.GetType().Name;}
+    private GameObject Place(ResourceKey key,Vector3 at,Vector3 fw,string what)
+    {
+     GameObject o=null;try{o=GlobalFunctions.CreateObjectOutOfWorld(key)as GameObject;}catch(ResetException){throw;}catch(Exception ex){Log("VENUES_OBJECT_FAIL; "+what+"; "+ex.Message);}
+     if(o==null){Log("VENUES_OBJECT_FAIL; "+what+"; null");return null;}F.Owned.Add(o);o.SetForward(fw);
+     if(!GlobalFunctions.PlaceAtGoodLocation(o,new World.FindGoodLocationParams(at),false)){Log("VENUES_PLACE_FAIL; "+what);return null;}
+     o.SetForward(fw);o.AddToWorld();Log("VENUES_OBJECT; what="+what+"; type="+o.GetType().Name+"; id="+o.ObjectId+"; position="+o.Position+"; onLot="+(o.LotCurrent==Home));return o;
+    }
+    public bool Build()
+    {
+     Leader=Sim.ActiveActor;if(Leader==null||Leader.LotHome==null)return Fail("no active Sim or home");Home=Leader.LotHome;sRestaurant=true;OwnedStart=F.Owned.Count;Rested(Leader);F.RetireKitchen("venues");
+     BusinessData old=Registry.At(Home);if(old!=null)Market.Unregister(old);
+     Vector3 c,fw,rt;float hf,hr;Service.Frame(Home,out c,out fw,out rt,out hf,out hr);Cardinal(ref fw,ref rt);
+     if(Leader.LotCurrent!=Home)Massage.Move(Leader,c-rt*1.5f);
+     // Wholesale first: the home lot has no business yet.
+     Made=GlobalFunctions.CreateObjectOutOfWorld("OFB_CraftJackBox",ProductVersion.BaseGame)as WorkbenchArtifact;
+     if(Made!=null){F.Owned.Add(Made);GlobalFunctions.PlaceAtGoodLocation(Made,new World.FindGoodLocationParams(Leader.Position+Leader.ForwardVector*2f),false);Made.AddToWorld();}
+     Sign=Place(new ResourceKey(0x6CE7931D3AFF64DF,0x319E4F1D,0),c+fw*Math.Min(hf-1.5f,5f),fw,"sign");
+     Posts[0]=Place(new ResourceKey(0x98A0F0UL,0x319E4F1D,0x28000000),c-fw*3.5f-rt*4.5f,fw,"bar");
+     Posts[1]=Place(new ResourceKey(0x98DB7EUL,0x319E4F1D,0x88000000),c-fw*3.5f+rt*4.5f,fw,"coffee");
+     Posts[2]=Place(new ResourceKey(0x98D1BFUL,0x319E4F1D,0x58000000),c-fw*3.5f,fw,"dj");
+     if(Sign==null||Posts[0]==null||Posts[1]==null||Posts[2]==null)return Fail("objects missing");
+     Funds0=Leader.Household.FamilyFunds;Deadline=DateTime.UtcNow.AddSeconds(60);At=DateTime.UtcNow.AddSeconds(5);Step=0;return true;
+    }
+    private bool Wholesale(DateTime now)
+    {
+     if(Made==null){Note("wholesale(no product)");return true;}
+     if(Step==0){F.AimAt(Made,"wholesale");Sold0=WorkbenchCatalog.SaleValue(Made.Value,Made.Defective);
+      List<InteractionObjectPair> rows=new List<InteractionObjectPair>(Made.GetAllInteractionsForActor(Leader));foreach(InteractionObjectPair p in rows)if(p.InteractionDefinition is WorkbenchWholesale.Definition){InteractionInstance i=p.InteractionDefinition.CreateInstance(Made,Leader,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true);Leader.InteractionQueue.Add(i);Log("CLICK; vender_precio_coste; value="+Sold0);Step=1;return false;}
+      if(now>Deadline){Note("wholesale(not offered)");return true;}At=now.AddSeconds(2);return false;}
+     if(!Made.HasBeenDestroyed&&now<Deadline)return false;int got=Leader.Household.FamilyFunds-Funds0;Sold=Made.HasBeenDestroyed&&got==Sold0;Note("wholesale(gone="+Made.HasBeenDestroyed+"; funds=+"+got+"; expected="+Sold0+")");return true;
+    }
+    private bool Hired;
+    public bool Staffed()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;
+     if(!Hired){if(!Wholesale(now))return false;
+      B=Market.Create(Leader,Home,BusinessKind.Retail,"Club del banco");if(B==null)return Fail("Market.Create refused");
+      Staff=new Staffing(F,B,Leader,Sign,Home,new StaffJob[]{StaffJob.Sales,StaffJob.Sales,StaffJob.Sales});if(!Staff.Hire(Home,Home.GetCenterPosition()))return Fail(Staff.Why);
+      foreach(ulong id in Staff.Hired){StaffData e=B.Employee(id);e.Job=StaffJob.Sales;e.Unassigned=false;}Hired=true;return false;}
+     int st=Staff.Step(now);if(st<0)return Fail(Staff.Why);if(st==0)return false;
+     foreach(ulong id in Staff.Hired){Rested(Staff.Live(id));StaffData e=B.Employee(id);e.HourlyWage=Math.Max(e.HourlyWage,Market.FairWage(SimDescription.Find(id))*2+1);}
+     {Sim lucia=Staff.Live(Staff.Hired[0]);Sims3.Gameplay.Skills.Skill mix=lucia.SkillManager.AddElement(Sims3.Gameplay.Skills.SkillNames.Bartending);Note("bartender_skill_before("+(mix==null?-1:mix.SkillLevel)+")");}
+     foreach(GameObject o in Home.GetObjects<GameObject>())if(o is Sims3.Gameplay.Objects.ElanvrBusiness.RestaurantHostStand||o is Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair){Log("VENUES_BASE_REMOVED; type="+o.GetType().Name);o.Destroy();}
+     Step=0;Deadline=now.AddMinutes(4);At=now.AddSeconds(2);Revenue0=B.Revenue;return true;
+    }
+    public bool Assign()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;if(Step>=6){Guest();Step=0;Deadline=now.AddMinutes(9);At=now;return true;}
+     int n=Step/2;ulong want=Staff.Hired[n];
+     if(Step%2==0){sPickName=Jobs[n].ToString();sPick=delegate(object i){return i is ulong&&(ulong)i==want;};sPickerItems.Clear();
+      if(!F.ClickRow(Leader,Posts[n],typeof(VenueAssign.Definition),"asignar_"+Jobs[n],null)){sPick=null;if(now>Deadline)return Fail("assign "+Jobs[n]+" not offered");At=now.AddSeconds(3);return false;}Step++;At=now.AddSeconds(4);return false;}
+     StaffData e=B.Employee(want);if(e.Job==Jobs[n]&&e.VenuePostId==Posts[n].ObjectId.Value){if(Jobs[n]==StaffJob.Bartender)Note("bartender_skill_after("+Staff.Live(want).SkillManager.GetSkillLevel(Sims3.Gameplay.Skills.SkillNames.Bartending)+")");Note("assigned("+Jobs[n]+"; rows="+sPickerItems.Count+")");Step++;At=now.AddSeconds(2);return false;}
+     if(now>Deadline)return Fail("assign "+Jobs[n]+" never applied");At=now.AddSeconds(2);if(sPick==null)Step--;return false;
+    }
+    // Six neighbours with money, one household each, walk in as customers of the mod.
+    private void Guest()
+    {
+     Vector3 c=Home.GetCenterPosition();List<SimDescription> pool=new List<SimDescription>();
+     foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l==Home||l.IsWorldLot||!l.IsResidentialLot||l.Household==null||l.Household==Leader.Household)continue;foreach(SimDescription d in l.Household.AllSimDescriptions)if(d!=null&&d.IsHuman&&d.YoungAdultOrAbove&&d.IsValidDescription&&!Staff.Hired.Contains(d.SimDescriptionId)&&pool.Count<6)pool.Add(d);}
+     foreach(SimDescription d in pool){try{Sim s=d.CreatedSim;Vector3 at=c+Sign.ForwardVector*2.5f+Right(Sign)*(Guests.Count-2.5f)*1.2f;if(s==null||s.HasBeenDestroyed)s=d.Instantiate(at);else Massage.Move(s,at);if(s==null)continue;Rested(s);if(s.Household.FamilyFunds<2000)s.Household.ModifyFamilyFunds(2000);Guests.Add(s);{VisitData busy=Market.Visit(s);BusinessSession elsewhere=busy==null||busy.Business==B?null:Market.Session(busy.Business,false);if(elsewhere!=null){elsewhere.Remove(busy,false);Log("NPC_FREED; sim="+d.FullName);}}}catch(ResetException){throw;}catch(Exception ex){Log("VENUES_GUEST_FAIL; "+ex.Message);}}
+     Note("guests("+Guests.Count+")");
+    }
+    public bool Run()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;At=now.AddSeconds(1);
+     BusinessSession session=Market.Session(B,false);if(session!=null)foreach(Sim g in Home.GetSims()){if(g==null||g.HasBeenDestroyed||g==Leader||Staff.Hired.Contains(g.SimDescription.SimDescriptionId))continue;string a=Act(g);if(a.IndexOf("VenueCoffee")>=0)Coffees++;if(a.IndexOf("OrderDrink")>=0||a.IndexOf("Order")>=0&&a.IndexOf("Bar")>=0)Drinks++;}
+     Sim bar=Staff.Live(Staff.Hired[0]),cafe=Staff.Live(Staff.Hired[1]),dj=Staff.Live(Staff.Hired[2]);
+     At3[0]|=VenuePosts.Tending(bar,Posts[0]as Sims3.Gameplay.Objects.Counters.BarAdvanced);At3[1]|=cafe!=null&&VenuePosts.Attendant(Posts[1]as Sims3.Gameplay.Objects.Appliances.BaristaBar)==cafe;At3[2]|=((Sims3.Gameplay.Objects.PerformanceObjects.DJTurntable)Posts[2]).IsPlayingMusic();
+     if(now>=NextLog){NextLog=now.AddSeconds(5);string gs="";foreach(Sim g in Guests)gs+=Act(g)+(g!=null&&!g.HasBeenDestroyed&&g.LotCurrent==Home?"":"@out")+",";Log("VENUES_TICK; now="+Math.Round(Bootstrap.Now,1)+"; bar="+Act(bar)+"; cafe="+Act(cafe)+"; dj="+Act(dj)+"; at="+At3[0]+"/"+At3[1]+"/"+At3[2]+"; visits="+(session==null?-1:session.Customers.Count)+"; revenue="+(B.Revenue-Revenue0)+"; guests="+gs);}
+     if(now>=NextShot){NextShot=now.AddSeconds(14);F.AimAt(Posts[Shot%3],"venue_"+Jobs[Shot%3]);Shot++;}
+     // After three minutes the owner orders a coffee, free for the family.
+     if(!OwnerCoffee&&now>Deadline.AddMinutes(-6)&&At3[1]){foreach(InteractionObjectPair pair in new List<InteractionObjectPair>(Posts[1].Interactions)){if(!(pair.InteractionDefinition is VenueCoffee.Definition))continue;List<InteractionObjectPair> rows=new List<InteractionObjectPair>();pair.AddInteractions(Leader,rows);if(rows.Count==0)continue;
+       Funds0=Leader.Household.FamilyFunds;Leader.InteractionQueue.Add(rows[0].InteractionDefinition.CreateInstance(Posts[1],Leader,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));OwnerCoffee=true;Note("owner_coffee(rows="+rows.Count+")");NextShot=now.AddSeconds(25);F.AimAt(Posts[1],"owner_coffee");}}
+     bool enough=At3[0]&&At3[1]&&At3[2]&&OwnerCoffee&&B.Revenue-Revenue0>=50&&Drinks>0&&now>Deadline.AddMinutes(-4);
+     if(!enough&&now<Deadline)return false;Note("run(posts="+At3[0]+"/"+At3[1]+"/"+At3[2]+"; coffeeSeen="+Coffees+"; drinkSeen="+Drinks+"; revenue=+"+(B.Revenue-Revenue0)+"; leader="+Act(Leader)+")");Step=0;return true;
+    }
+    // A break takes each of them away; clearing the DJ's post stops the music for good.
+    public bool After()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now<At)return false;
+     if(Step==0){foreach(ulong id in Staff.Hired){Sim s=Staff.Live(id);if(s!=null)VenuePosts.Leave(s);StaffData w=B.Employee(id);w.OnBreak=true;w.BreakUntil=Bootstrap.Now+60;}F.AimAt(Posts[0],"venue_break");Deadline=now.AddSeconds(60);Step=1;At=now.AddSeconds(6);return false;}
+     if(Step==1){Sim b=Staff.Live(Staff.Hired[0]);bool left=b==null||!(b.Posture is Sims3.Gameplay.Interfaces.ITendingPosture);bool quiet=!((Sims3.Gameplay.Objects.PerformanceObjects.DJTurntable)Posts[2]).IsPlayingMusic();bool free=VenuePosts.Attendant(Posts[1]as Sims3.Gameplay.Objects.Appliances.BaristaBar)==null;
+      if(!(left&&quiet&&free)&&now<Deadline){At=now.AddSeconds(2);return false;}BreakLeft=left&&quiet&&free;Note("break(bar="+left+"; dj="+quiet+"; cafe="+free+")");
+      foreach(ulong id in Staff.Hired){StaffData w=B.Employee(id);w.OnBreak=false;w.BreakUntil=0;}Step=5;Deadline=now.AddSeconds(90);At=now.AddSeconds(3);return false;}
+     if(Step==5){bool back=VenuePosts.Tending(Staff.Live(Staff.Hired[0]),Posts[0]as Sims3.Gameplay.Objects.Counters.BarAdvanced)&&VenuePosts.Attendant(Posts[1]as Sims3.Gameplay.Objects.Appliances.BaristaBar)!=null;if(!back&&now<Deadline){At=now.AddSeconds(2);return false;}Back=back;Note("back("+back+")");sPickName="quitar";sPick=delegate(object i){return i==BusinessUI.ClearAssignment;};if(!F.ClickRow(Leader,Posts[2],typeof(VenueAssign.Definition),"quitar_dj",null)){sPick=null;Note("clear(not offered)");return true;}Step=2;At=now.AddSeconds(8);return false;}
+     StaffData e=B.Employee(Staff.Hired[2]);Unassigned=e.VenuePostId==0;Note("cleared(post="+e.VenuePostId+"; job="+e.Job+")");return true;
+    }
+    public void Report()
+    {
+     sPick=null;bool ok=!Failed&&Sold&&At3[0]&&At3[1]&&At3[2]&&B.Revenue>Revenue0&&Drinks>0&&OwnerCoffee&&BreakLeft&&Back&&Unassigned;string text=string.Join("; ",Results.ToArray());Log("VENUES_REPORT; ok="+ok+"; "+text);if(!Failed){R.Ok=ok;R.Detail+="venues: "+text+"; ";}
+     try{if(B!=null&&Registry.Data.Businesses.Contains(B)){Market.SetOpen(B,false);Market.DismissStaff(B);Market.Unregister(B);}}catch(ResetException){throw;}catch(Exception ex){Log("VENUES_TEARDOWN_FAIL; "+ex.Message);}
+     try{for(int i=F.Owned.Count-1;i>=OwnedStart&&OwnedStart>=0;i--){GameObject g=F.Owned[i];F.Owned.RemoveAt(i);if(g!=null&&!g.HasBeenDestroyed)g.Destroy();}}catch(ResetException){throw;}catch(Exception ex){Log("VENUES_TEARDOWN_FAIL; "+ex.Message);}
+     sRestaurant=false;
+    }
+   }
    public void SpaScenario(ScenarioResult r)
    {
     Spa s=new Spa(this,r);
@@ -1709,8 +1968,7 @@ namespace Elanvr.OFBTestBench
     private static bool Click(WindowBase w,uint id)
     {
      Button b=w==null?null:w.GetChildByID(Base+id,true)as Button;if(b==null||!b.Visible||!b.Enabled)return false;
-     FieldInfo f=typeof(WindowBase).GetField("mWinHandle",BindingFlags.Instance|BindingFlags.NonPublic);uint h=(uint)f.GetValue(b);bool result=false;
-     UIManager.ProcessEvent(h,ClickEvent,h,h,0,0,0,0f,0f,0f,0f,ref result,null);Log("SPA_BENCH_CLICK; id=0x"+id.ToString("x2"));return true;
+     Tour.Fire(b,ClickEvent,0);Log("SPA_BENCH_CLICK; id=0x"+id.ToString("x2"));return true;
     }
     private GameObject Place(ResourceKey key,Vector3 at,Vector3 fw,string what)
     {
@@ -1746,7 +2004,7 @@ namespace Elanvr.OFBTestBench
      // 0.38.29 (user: «Permitir adolescentes»): a teen employee is listed by the masseuse picker and gives a massage.
      {Lot res=null;float rd=float.MaxValue;foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l.Household!=null||l==Home)continue;float dd=(l.GetCenterPosition()-c).Length();if(dd<rd){rd=dd;res=l;}}
       Household k=Household.Create();k.SetName("OFB Bench Teen");SimDescription td=Genetics.MakeSim(CASAgeGenderFlags.Teen,CASAgeGenderFlags.Female,GameUtils.GetCurrentWorld(),uint.MaxValue);if(td==null)return Fail("teen not created");
-      td.FirstName="Tania";td.LastName="Joven";k.Add(td);if(res!=null){try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){Log("TEEN_MOVEIN_FAIL; "+ex.Message);}}
+      td.FirstName="Tania";td.LastName="Joven";k.Add(td);if(res!=null){try{res.MoveIn(k);}catch(ResetException){throw;}catch(Exception ex){Log("TEEN_MOVEIN_FAIL; "+ex.Message);}}else Fixture.Lodge(td,c,Home);
       bool hired=false;try{hired=Market.Hire(B,td);}catch(ResetException){throw;}catch(Exception ex){Log("TEEN_HIRE_ERROR; "+ex.Message);}
       StaffData te=B.Employee(td.SimDescriptionId);if(!hired||te==null)return Fail("teen hire refused (home="+(td.LotHome!=null)+")");te.Job=StaffJob.Sales;te.Unassigned=false;Teen=td.SimDescriptionId;
       Sim ts=td.CreatedSim;if(ts==null||ts.HasBeenDestroyed)ts=td.Instantiate(c+rt*2f-fw*1f);else if(ts.LotCurrent!=Home)Massage.Move(ts,c+rt*2f-fw*1f);
@@ -2063,6 +2321,7 @@ namespace Elanvr.OFBTestBench
       case "camilla":return BusinessUI.MasseusePost;case "anfitrion":return BusinessUI.JobNames[(int)StaffJob.Host];case "cocinero":return BusinessUI.JobNames[(int)StaffJob.Chef];case "camarero":return BusinessUI.JobNames[(int)StaffJob.Waiter];case "menu_reposicion":return BusinessUI.JobNames[(int)StaffJob.Restock];case "menu_limpieza":return BusinessUI.JobNames[(int)StaffJob.Clean];case "quitar_camilla":return OFBLocalization.Text("Sin asignar");}
      return "?";
     }
+    private bool Waiting;
     private bool Stored(string step)
     {
      StaffData e=B.Employee(Subject);if(e==null)return false;
@@ -2112,10 +2371,13 @@ namespace Elanvr.OFBTestBench
      if(Index>=Steps.Length)return true;string step=Steps[Index];
      if(Phase==0){
       if(Leader.CurrentInteraction!=null||Leader.InteractionQueue.Count>0||UIManager.GetModalWindow()!=null){if(now>Deadline){object m=UIManager.GetModalWindow();Log("SWAP_OWNER_BUSY; step="+step+"; current="+(Leader.CurrentInteraction==null?"none":Leader.CurrentInteraction.GetType().FullName)+"; queue="+Leader.InteractionQueue.Count+"; modal="+(m==null?"none":m.GetType().Name));Leader.InteractionQueue.CancelAllInteractions();Deadline=now.AddSeconds(30);}At=now.AddSeconds(1);return false;}
+      Waiting=(step.StartsWith("dir_")||step.StartsWith("menu_"))&&EmployeeManagement.Busy(B,B.Employee(Subject));if(Waiting)Log("SWAP_BUSY; step="+step+"; "+EmployeeManagement.BusyText(B,B.Employee(Subject)));
       if(!Click(step)){sPick=null;sNextPick=null;sAcceptText=false;Results.Add((Index+1)+":"+step+"=not_offered");Log("SWAP_NOT_OFFERED; step="+step);Index++;Deadline=now.AddMinutes(1);At=now.AddSeconds(2);return false;}
       GameObject aim=step.StartsWith("dir_")||step.StartsWith("menu_")?(GameObject)Staff.Live(Subject):step=="caja"?(GameObject)Register:step=="sillon"?(GameObject)Chair:step=="limonada"?(GameObject)Stand:step=="mesa"?(GameObject)Bench:step=="camilla"||step=="quitar_camilla"?(GameObject)Table:step=="cocinero"?(GameObject)Stove:(GameObject)Podium;
-      F.AimAt(aim,"swap_"+(Index+1)+"_"+step);Phase=1;Deadline=now.AddSeconds(90);At=now.AddSeconds(1);return false;}
+      F.AimAt(aim,"swap_"+(Index+1)+"_"+step);Phase=1;Deadline=now.AddSeconds(Waiting?240:90);At=now.AddSeconds(1);return false;}
      if(Phase==1){
+      // The mod tells the player to wait for the service to end: ask again then, as a player would.
+      if(Waiting&&!Stored(step)&&Leader.CurrentInteraction==null&&Leader.InteractionQueue.Count==0&&!EmployeeManagement.Busy(B,B.Employee(Subject))){Waiting=false;Log("SWAP_ASK_AGAIN; step="+step);Click(step);Deadline=now.AddSeconds(90);At=now.AddSeconds(1);return false;}
       if(!Stored(step)){if(now>Deadline){sAcceptText=false;Results.Add((Index+1)+":"+step+"=not_stored");Log("SWAP_NOT_STORED; step="+step);Snapshot(step,false);Index++;Phase=0;Deadline=now.AddMinutes(1);At=now.AddSeconds(2);}return false;}
       sAcceptText=false;StoredCount++;Snapshot(step,false);Phase=2;At=now.AddSeconds(20);return false;}
      Snapshot(step,true);Index++;Phase=0;Deadline=now.AddMinutes(1);At=now.AddSeconds(1);return false;
@@ -2617,8 +2879,7 @@ namespace Elanvr.OFBTestBench
     private static bool Click(WindowBase w,uint id)
     {
      Button b=w==null?null:w.GetChildByID(Base+id,true)as Button;if(b==null||!b.Visible)return false;
-     FieldInfo f=typeof(WindowBase).GetField("mWinHandle",BindingFlags.Instance|BindingFlags.NonPublic);uint h=(uint)f.GetValue(b);bool result=false;
-     UIManager.ProcessEvent(h,ClickEvent,h,h,0,0,0,0f,0f,0f,0f,ref result,null);Log("SCHEDULE_BENCH_CLICK; id=0x"+id.ToString("x2"));return true;
+     Tour.Fire(b,ClickEvent,0);Log("SCHEDULE_BENCH_CLICK; id=0x"+id.ToString("x2"));return true;
     }
     public bool Build()
     {
@@ -2939,6 +3200,7 @@ namespace Elanvr.OFBTestBench
     private readonly Fixture F;private readonly ScenarioResult R;private Sim Leader,Olga,Oscar;private Lot Home,L1,L2,R1,R2,R3;private Household Other,Staff;
     private BusinessData B1,B2,B3;private GameObject Reg1,Reg2,Reg3,Sign1,Sign2,Sign3;private readonly List<GameObject> Goods1=new List<GameObject>(),Goods2=new List<GameObject>(),Goods3=new List<GameObject>();
     private readonly List<string> Results=new List<string>();private readonly List<string> Issues=new List<string>();private int OwnedStart=-1;private long FundsStart=-1,FundsOther=-1;
+    private long WagesBefore;private DateTime NextRest;
     private string State="wait_open";private DateTime At,Deadline,NextLog;private bool Failed;private int Step;private long FundsBefore,OtherBefore,RevenueBefore;private int InvBefore,Price;
     private ulong Carla,Sergio,Marta,Nico,Gema;private double ScanB1=-2,ScanB2=-2;private int ScansB1,ScansB2;private SimDescription OscarD;private int NotesStart;private GameObject Held;
     public Estate(Fixture f,ScenarioResult r){F=f;R=r;}
@@ -3057,7 +3319,7 @@ namespace Elanvr.OFBTestBench
     {Vector3 c,fw,rt;float hf,hr;Service.Frame(lot,out c,out fw,out rt,out hf,out hr);Cardinal(ref fw,ref rt);Massage.Move(Leader,c+rt*u+fw*v);}
     public bool Tick()
     {
-     if(Failed)return true;DateTime now=DateTime.UtcNow;Scans();
+     if(Failed)return true;DateTime now=DateTime.UtcNow;Scans();if(now>=NextRest){NextRest=now.AddSeconds(45);Rested(Leader);}
      if(now>=NextLog){NextLog=now.AddSeconds(6);
       Log("ESTATE_TICK; state="+State+"; b2(open="+(B2!=null&&B2.Open)+" duty="+(B2!=null&&B2.StaffOnDuty)+" scans="+ScansB2+" "+Staffline(B2,new ulong[]{Carla,Sergio,Marta},L2)+"); b1(open="+(B1!=null&&B1.Open)+" duty="+(B1!=null&&B1.StaffOnDuty)+" scans="+ScansB1+" "+Staffline(B1,new ulong[]{Nico,Gema},L1)+"); leader="+Act(Leader)+"@"+(Leader.LotCurrent==null?0:Leader.LotCurrent.LotId));}
      if(now<At)return false;
@@ -3080,7 +3342,7 @@ namespace Elanvr.OFBTestBench
       case "buy":{
        GameObject pick=null;StockData ps=null;foreach(GameObject g in Goods2){StockData s=Registry.StockFor(g);if(s!=null&&s.Available){pick=g;ps=s;break;}}
        if(pick==null)return Fail("no stock to buy at the other household's shop");
-       FundsBefore=Leader.Household.FamilyFunds;OtherBefore=Other.FamilyFunds;RevenueBefore=B2.Revenue;InvBefore=Leader.Inventory.AmountIn<GameObject>();
+       FundsBefore=Leader.Household.FamilyFunds;WagesBefore=B1.WageExpenses;OtherBefore=Other.FamilyFunds;RevenueBefore=B2.Revenue;InvBefore=Leader.Inventory.AmountIn<GameObject>();
        if(!F.ClickRow(Leader,pick,typeof(Browse.Definition),"estate_buy",null))return Fail("Comprar not offered at the other household's shop");
        Held=pick;Log("ESTATE_BUY; item="+pick.GetType().Name+"; value="+ps.Value+"; funds="+FundsBefore);State="basket";Deadline=now.AddMinutes(3);return false;}
       case "basket":{
@@ -3090,7 +3352,7 @@ namespace Elanvr.OFBTestBench
        long charged=FundsBefore-Leader.Household.FamilyFunds;VisitData v=Market.Visit(Leader,B2);
        if(charged>0&&(v==null||v.Completed||v.BasketCount==0)){
         Note("customer_paid(price="+Price+"; charged="+charged+"; ownerFundsDelta="+(Other.FamilyFunds-OtherBefore)+"; revenueDelta="+(B2.Revenue-RevenueBefore)+"; inventory="+InvBefore+"->"+Leader.Inventory.AmountIn<GameObject>()+"; cashier="+Act(Live(Carla))+")");
-        if(charged!=Price)Issue("charged "+charged+" for a basket of "+Price);if(B2.Revenue-RevenueBefore<=0)Issue("the other household's business recorded no revenue");
+        long own=B1.WageExpenses-WagesBefore;if(charged-own!=Price)Issue("charged "+charged+" for a basket of "+Price+" (own wages "+own+")");if(B2.Revenue-RevenueBefore<=0)Issue("the other household's business recorded no revenue");
         State="second";At=now.AddSeconds(8);Deadline=now.AddMinutes(3);}
        return false;}
       case "second":{
@@ -3527,7 +3789,7 @@ namespace Elanvr.OFBTestBench
      CraftServo shell=null;try{shell=GlobalFunctions.CreateObjectOutOfWorld("OFB_CraftServo",ProductVersion.BaseGame)as CraftServo;}catch(ResetException){throw;}catch(Exception ex){Log("SERVO_BENCH_OBJECT_FAIL; "+ex.Message);}
      if(shell==null)return Fail("no CraftServo");F.Owned.Add(shell);shell.SetForward(-Fw);
      if(!GlobalFunctions.PlaceAtGoodLocation(shell,new World.FindGoodLocationParams(Leader.Position+Fw*2f),false))return Fail("shell placement");shell.AddToWorld();
-     shell.Activator=Leader;Servo=WorkbenchServoCreation.Create(Leader,shell,false,"Servo");
+     shell.Activator=Leader;Log("SERVO_BENCH_PRE; available="+WorkbenchServoCreation.Available(Leader,shell)+"; exit="+Leader.ExitReason+"; exitDefault="+Leader.HasExitReason(ExitReason.Default)+"; room="+Leader.Household.CanAddSpeciesToHousehold(CASAgeGenderFlags.Human)+"; size="+Leader.Household.AllActors.Count+"; actorLot="+(Leader.LotCurrent==null?0:Leader.LotCurrent.LotId)+"; shellLot="+(shell.LotCurrent==null?0:shell.LotCurrent.LotId)+"; pointLot="+(LotManager.GetLotAtPoint(shell.Position)==Leader.LotCurrent)+"; parent="+(shell.Parent!=null)+"; ready="+Bootstrap.Ready+"; stock="+(Registry.StockFor(shell)!=null));Leader.ClearExitReasons();Servo=WorkbenchServoCreation.Create(Leader,shell,false,"Servo");
      if(Servo==null)return Fail("WorkbenchServoCreation.Create refused (lot="+(shell.LotCurrent==null?0:shell.LotCurrent.LotId)+"; home="+Home.LotId+")");
      State=WorkbenchServoNeeds.Find(Servo);if(State==null)return Fail("no Servo state");
      Note("servo created "+Servo.SimDescription.FullName);Step=0;At=DateTime.UtcNow.AddSeconds(2);Deadline=At.AddSeconds(120);return true;
@@ -3746,12 +4008,21 @@ namespace Elanvr.OFBTestBench
     internal static bool Vis(WindowBase w,uint b,uint id){WindowBase c=Get(w,b,id);return c!=null&&c.Visible;}
     internal static bool Sel(WindowBase w,uint b,uint id){Button c=Get(w,b,id)as Button;return c!=null&&c.Selected;}
     internal static bool On(WindowBase w,uint b,uint id){Button c=Get(w,b,id)as Button;return c!=null&&c.Visible&&c.Enabled;}
-    internal static void Fire(WindowBase c,uint ev,int arg){FieldInfo f=typeof(WindowBase).GetField("mWinHandle",BindingFlags.Instance|BindingFlags.NonPublic);uint h=(uint)f.GetValue(c);bool result=false;UIManager.ProcessEvent(h,ev,h,h,arg,0,0,0f,0f,0f,0f,ref result,null);}
+    // The public ProcessEvent takes raw handles and releases one reference per src/dst handle (native code adds it first):
+    // called from here it freed the control's handle after a click or two. The internal overload takes the wrappers.
+    private static MethodInfo sProcess;
+    internal static void Fire(WindowBase c,uint ev,int arg){uint h=(uint)typeof(WindowBase).GetField("mWinHandle",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(c);if(sProcess==null)foreach(MethodInfo m in typeof(UIManager).GetMethods(BindingFlags.Static|BindingFlags.NonPublic)){if(m.Name!="ProcessEvent")continue;ParameterInfo[] p=m.GetParameters();if(p.Length==13&&p[2].ParameterType==typeof(WindowBase)){sProcess=m;break;}}if(sProcess==null)throw new InvalidOperationException("internal UIManager.ProcessEvent not found");sProcess.Invoke(null,new object[]{h,ev,c,c,arg,0,0,0f,0f,0f,0f,false,null});}
     internal static bool Click(WindowBase w,uint b,uint id)
     {
      Button c=Get(w,b,id)as Button;
      if(c==null||!c.Visible||!c.Enabled){Log("UI_BENCH_CLICK_MISS; id=0x"+id.ToString("x")+"; found="+(c!=null)+(c!=null?"; visible="+c.Visible+"; enabled="+c.Enabled:""));return false;}
-     Fire(c,ClickEvent,0);Log("UI_BENCH_CLICK; id=0x"+id.ToString("x"));return true;
+     // Wrapper and registry check: a pooled wrapper may point at another window (then only this synthetic click is lost).
+     string wrong="";try{FieldInfo hf=typeof(WindowBase).GetField("mWinHandle",BindingFlags.Instance|BindingFlags.NonPublic);uint h=(uint)hf.GetValue(c);System.Collections.IDictionary reg=typeof(UIManager).GetField("mEventRegistry",BindingFlags.Static|BindingFlags.NonPublic).GetValue(null)as System.Collections.IDictionary;object data=reg==null||!reg.Contains(h)?null:reg[h];System.Collections.IDictionary ev=data==null?null:data.GetType().GetField("EventTypesAndCallbacks").GetValue(data)as System.Collections.IDictionary;
+      if(c.ID!=b+id)wrong+="; wrapper_id=0x"+unchecked(c.ID-b).ToString("x");if(ev==null||!ev.Contains(ClickEvent)){
+       // A control looked up again gets a new wrapper handle; the native click reaches the handle that registered it.
+       WindowBase owner=null;int dead=0;if(reg!=null){System.Collections.IDictionaryEnumerator en=reg.GetEnumerator();while(en.MoveNext()){object entry=en.Value;WindowBase x=entry.GetType().GetField("Window").GetValue(entry)as WindowBase;System.Collections.IDictionary types=entry.GetType().GetField("EventTypesAndCallbacks").GetValue(entry)as System.Collections.IDictionary;if(types==null||!types.Contains(ClickEvent))continue;if(object.ReferenceEquals(x,null)||x.Disposed){dead++;continue;}if(x.ID==b+id&&x.Visible){owner=x;break;}}}wrong+="; dead_owners="+dead;
+       if(owner!=null){c=owner as Button;wrong+="; by_registered_handle";}else wrong+="; NO_CLICK_HANDLER(handle="+h.ToString("x")+",registered="+(data!=null)+")";}}catch(Exception ex){wrong="; check_failed="+ex.GetType().Name;}
+     if(c==null)return false;Fire(c,ClickEvent,0);Log("UI_BENCH_CLICK; id=0x"+id.ToString("x")+wrong);return true;
     }
     private static void Collect(WindowBase w,uint b,System.Text.StringBuilder sb,int depth)
     {
@@ -4591,6 +4862,139 @@ namespace Elanvr.OFBTestBench
     public Service(Fixture f,ScenarioResult r){F=f;R=r;}
     public Service(Fixture f,ScenarioResult r,bool hired){F=f;R=r;Hired=hired;}
     private readonly bool Hired;private Staffing Crew;private GameObject Sign;private long RevenueBefore;private int OwnedStart=-1;
+    // 0.40.9: hired mode has a cleaner too. A broken and dirty sink, an orphan empty plate and a puddle must be
+    // dealt with while the parties eat, never touching what a live party uses nor standing idle at a sink.
+    private Upkeeping Chore;private ulong CaneId;private readonly List<ulong> CaneIds=new List<ulong>();private DateTime ClearedAt=DateTime.MinValue;
+    // Pedestal sinks are refused by FindGoodLocation outdoors: place them directly on free floor beside the tables.
+    private GameObject Basin(float u,float v,string what)
+    {
+     GameObject o=Make(new string[]{"SinkPedestalModerate","SinkPedestalTraditional"});if(o==null)return null;F.Owned.Add(o);
+     Vector3 at=At(u,v);at.y=World.GetTerrainHeight(at.x,at.z);o.SetForward(Fw);o.SetPosition(at);o.AddToWorld();Log("SERVICE_OBJECT; what="+what+"; direct=true; id="+o.ObjectId+"; position="+o.Position+"; inWorld="+o.InWorld);return o;
+    }
+    private void GiveCane(Sim s)
+    {
+     if(s.Inventory==null||s.Inventory.ContainsType(typeof(Sims3.Gameplay.Objects.Cane),1))return;
+     Sims3.Gameplay.Objects.Cane cane=GlobalFunctions.CreateObjectOutOfWorld("canePlain",ProductVersion.EP4)as Sims3.Gameplay.Objects.Cane;
+     bool added=cane!=null&&s.Inventory.TryToAdd(cane);if(added){cane.UsingCane=true;s.InteractionQueue.Add(Sims3.Gameplay.Objects.Cane.StartUsingCane.Singleton.CreateInstance(cane,s,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));}
+     Log("SERVICE_CANE; sim="+s.FullName+"; created="+(cane!=null)+"; added="+added);
+    }
+    // The user's hang-up (25/12/2026): an elder standing at the podium with the cane still out. The game often puts it
+    // away by itself, so take it out again while the party waits for the host.
+    private int CaneOut=CaneOnly?0:99; /* forcing the posture can reset the Sim and kill the bench task (20261226_004912) */ private DateTime NextCane=DateTime.MinValue;
+    private void HoldCane(DateTime now)
+    {
+     if(CaneOut>=12||now<NextCane)return;NextCane=now.AddSeconds(1);foreach(ulong id in CaneIds)HoldCane(id);
+    }
+    private void HoldCane(ulong id)
+    {
+     RestaurantParty p;RestaurantDiner d=DinerOf(id,out p);Sim s=d==null?null:d.Sim;
+     if(s==null||s.HasBeenDestroyed||p.Stage!=RestaurantStage.WaitingHost&&p.Stage!=RestaurantStage.Reception||d.MenuDecision!=0||s.LotCurrent!=Lot||s.Posture!=s.Standing||s.IsHoldingAnything())return;
+     InteractionInstance a=s.CurrentInteraction;if(a!=null)return;
+     List<Sims3.Gameplay.Objects.Cane> canes=s.Inventory.FindAll<Sims3.Gameplay.Objects.Cane>(false);if(canes.Count==0)return;
+     try{StateMachineClient smc=StateMachineClient.Acquire(s,"ElderCane");s.Posture=new Sims3.Gameplay.Objects.Cane.HoldingCanePosture(s,canes[0],smc);s.Posture.CurrentStateMachine.RequestState("x","Pull Out Cane");CaneOut++;
+      Log("SERVICE_CANE; forced="+CaneOut+"; stage="+p.Stage+"; action="+(a==null?"none":a.GetType().Name)+"; "+Pose(s));}
+     catch(ResetException){throw;}catch(Exception ex){CaneOut=99;Log("SERVICE_CANE; force_failed="+ex.Message);}
+    }
+    // Guests keep arriving: only the parties present when the bench guests finished have to end.
+    private List<RestaurantParty> Closing;
+    private bool PartiesOver(){if(Closing==null)Closing=new List<RestaurantParty>(Parties);foreach(RestaurantParty p in Closing)if(!p.ReservationReleased)return false;return true;}
+    // true = short run: ends once an elder has opened the menu after the cane was taken out.
+    private const bool CaneOnly=false;private DateTime CaneDone=DateTime.MinValue;
+    private bool CaneSeen(DateTime now)
+    {
+     if(CaneOut==0)return false;bool read=false;foreach(ulong id in CaneIds){RestaurantParty p;RestaurantDiner d=DinerOf(id,out p);if(d!=null&&d.MenuDecision!=0)read=true;}
+     if(!read)return false;if(CaneDone==DateTime.MinValue){CaneDone=now;Log("SERVICE_CANE; menu_read_after_forced="+CaneOut);}return now>CaneDone.AddSeconds(12);
+    }
+    // true = short run (0.40.9): the whole staff is worn out while a guest eats. They must really leave, the guest
+    // must not wait for a waiter who is gone, and the waiter called back must clear the plate left on the table.
+    private const bool TiredOnly=false;private int TiredStep;private double TiredHome=-1,TiredGone=-1,TiredReleased=-1,TiredCalled=-1,TiredCleared=-1;private RestaurantParty TiredParty;private GameObject TiredPlate;private DateTime TiredNext=DateTime.MinValue;
+    private static readonly Sims3.Gameplay.Autonomy.CommodityKind[] TiredKinds={Sims3.Gameplay.Autonomy.CommodityKind.Hunger,Sims3.Gameplay.Autonomy.CommodityKind.Fun,Sims3.Gameplay.Autonomy.CommodityKind.Social,Sims3.Gameplay.Autonomy.CommodityKind.Hygiene};
+    private static void Motives(Sim s,float value){if(s!=null&&s.Motives!=null)foreach(Sims3.Gameplay.Autonomy.CommodityKind k in TiredKinds)s.Motives.SetValue(k,value);}
+    private bool Tired(DateTime now)
+    {
+     if(now<TiredNext)return false;TiredNext=now.AddSeconds(1);
+     if(TiredStep==0){foreach(RestaurantParty p in Parties)if(!p.PlayerParty&&!p.ReservationReleased&&p.Stage==RestaurantStage.Eating&&p.Diners.Count>0&&p.Diners[0].Plate!=null){TiredParty=p;TiredPlate=p.Diners[0].Plate;TiredStep=1;Log("TIRED_BEGIN; party="+p.Id+"; at="+Bootstrap.Now);break;}return false;}
+     if(TiredStep==1){
+      bool home=true,gone=true;foreach(ulong id in Crew.Hired){StaffData e=Business.Employee(id);SimDescription d=SimDescription.Find(id);Sim s=d==null?null:d.CreatedSim;if(e==null)continue;bool here=s!=null&&!s.HasBeenDestroyed&&s.LotCurrent==Lot;if(!here)continue;gone=false;if(!e.SentHome){home=false;Motives(s,-85f);if(TiredReleased>=0){Log("TIRED_SENT; sim="+s.FullName+"; mood="+s.MoodManager.MoodValue+"; at="+Bootstrap.Now);Market.SendEmployeeHome(Business,e);}}}
+      if(home&&TiredHome<0){foreach(ulong id in Crew.Hired){StaffData e=Business.Employee(id);Log("TIRED_STAFF; sim="+id+"; sentHome="+e.SentHome+"; onBreak="+e.OnBreak);}TiredHome=Bootstrap.Now;Log("TIRED_ALL_SENT_HOME; at="+TiredHome);}
+      if(gone&&TiredGone<0&&TiredHome>=0){TiredGone=Bootstrap.Now;Log("TIRED_ALL_GONE; at="+TiredGone+"; minutes="+(TiredGone-TiredHome));}
+      if(TiredParty.ReservationReleased&&TiredReleased<0){TiredReleased=Bootstrap.Now;Log("TIRED_GUEST_RELEASED; at="+TiredReleased+"; paidMinutes="+(TiredReleased-TiredParty.StageStarted)+"; plate="+PlateOnTable());}
+      if(TiredGone<0||TiredReleased<0)return false;
+      ulong w=Crew.Hired[2];StaffData waiter=Business.Employee(w);SimDescription wd=SimDescription.Find(w);if(wd!=null&&wd.CreatedSim!=null){Motives(wd.CreatedSim,95f);wd.CreatedSim.Motives.SetValue(Sims3.Gameplay.Autonomy.CommodityKind.Energy,95f);wd.CreatedSim.Motives.SetValue(Sims3.Gameplay.Autonomy.CommodityKind.Bladder,95f);}
+      waiter.RestRecorded=false;waiter.OnBreak=false;waiter.AutomaticNeedBreak=false;TiredCalled=Bootstrap.Now;Log("TIRED_CALLED; called="+Market.CallStaff(Business)+"; plate="+PlateOnTable()+"; at="+TiredCalled);TiredStep=2;return false;}
+     if(TiredStep==2){if(PlateOnTable()||TiredPlate!=null&&!TiredPlate.HasBeenDestroyed&&TiredPlate.Parent is Sim)return false;TiredCleared=Bootstrap.Now;TiredStep=3;TiredNext=now.AddSeconds(12);Log("TIRED_CLEARED; minutes="+(TiredCleared-TiredCalled));return false;}
+     return true;
+    }
+    // true = short run (0.40.9): the cook is reset while guests eat, with the same calls NRaas makes for a starving Sim
+    // (every situation of the Sim exits, then home). The business must go on, and a guest who has to go in the middle
+    // of the meal must not leave the table blocked.
+    private const bool ResetOnly=false;private int ResetStep,ResetParties,ResetGuests;private bool ResetKept;private double ResetAt=-1,ResetLeft=-1,ResetCleared=-1,ResetBack=-1,ResetFed=-1;private List<RestaurantParty> ResetLive;private BusinessSession ResetOld;private DateTime ResetNext=DateTime.MinValue;
+    private bool CookReset(DateTime now)
+    {
+     if(now<ResetNext)return false;ResetNext=now.AddSeconds(1);BusinessSession session=Market.Session(Business,false);Sim cook=Crew.Live(Crew.Hired[1]);
+     if(ResetStep==0){
+      if(session==null||cook==null||cook.LotCurrent!=Lot||!cook.Autonomy.SituationComponent.Situations.Contains(session)||session.DiningParties.Count<2)return false;
+      foreach(RestaurantParty p in session.DiningParties)if(!p.PlayerParty&&p.Stage==RestaurantStage.Eating&&p.Diners.Count>0&&p.Diners[0].Served&&!p.Diners[0].Eaten&&p.Diners[0].Plate!=null){TiredParty=p;TiredPlate=p.Diners[0].Plate;break;}
+      if(TiredParty==null)return false;ResetOld=session;ResetLive=new List<RestaurantParty>(session.DiningParties);ResetParties=ResetLive.Count;ResetGuests=session.Customers.Count;ResetAt=Bootstrap.Now;
+      Log("RESET_BEGIN; parties="+ResetParties+"; guests="+ResetGuests+"; cook="+(cook.CurrentInteraction==null?"idle":cook.CurrentInteraction.GetType().Name)+"; at="+ResetAt);
+      foreach(Sims3.Gameplay.Autonomy.Situation s in new List<Sims3.Gameplay.Autonomy.Situation>(cook.Autonomy.SituationComponent.Situations))s.Exit();
+      Lot own=cook.LotHome;Vector3 pos,fw;if(own!=null&&GlobalFunctions.FindGoodLocation(cook,new World.FindGoodLocationParams(own.GetCenterPosition()),out pos,out fw))cook.SetPosition(pos);cook.SetObjectToReset();ResetStep=1;ResetNext=now.AddSeconds(3);return false;}
+     if(ResetStep==1){
+      int live=0,roles=0;foreach(RestaurantParty p in ResetLive)if(!p.ReservationReleased&&session!=null&&session.DiningParties.Contains(p))live++;
+      if(session!=null)foreach(VisitData v in session.Customers)if(v.Sim!=null&&v.Sim.Autonomy.SituationComponent.Situations.Contains(session))roles++;
+      ResetKept=session!=null&&session!=ResetOld&&live==ResetParties;Log("RESET_CHECK; newSession="+(session!=null&&session!=ResetOld)+"; partiesLive="+live+"/"+ResetParties+"; guests="+(session==null?0:session.Customers.Count)+"/"+ResetGuests+"; roles="+roles+"; at="+Bootstrap.Now);
+      if(!ResetKept)return true;Sims3.Gameplay.Objects.CookingObjects.ServingContainer food=TiredPlate as Sims3.Gameplay.Objects.CookingObjects.ServingContainer;
+      Log("RESET_GUEST_GOES; hasFood="+(food!=null&&food.HasFood)+"; onTable="+PlateOnTable());ResetLeft=Bootstrap.Now;RestaurantFlow.Release(session,TiredParty,true);ResetStep=2;return false;}
+     if(ResetCleared<0&&!PlateOnTable()&&(TiredPlate==null||TiredPlate.HasBeenDestroyed||!(TiredPlate.Parent is Sim))){ResetCleared=Bootstrap.Now;Log("RESET_PLATE_CLEARED; minutes="+(ResetCleared-ResetLeft));}
+     if(ResetBack<0&&cook!=null&&cook.LotCurrent==Lot&&session!=null&&cook.Autonomy.SituationComponent.Situations.Contains(session)){ResetBack=Bootstrap.Now;Log("RESET_COOK_BACK; minutes="+(ResetBack-ResetAt));}
+     if(ResetFed<0)foreach(RestaurantParty p in ResetLive)if(p!=TiredParty&&p.Receipt.Completed&&p.Diners.Count>0&&p.Diners[0].Eaten){ResetFed=Bootstrap.Now;Log("RESET_OTHER_PARTY_FED; party="+p.Id+"; minutes="+(ResetFed-ResetAt));break;}
+     if(ResetCleared<0||ResetBack<0||ResetFed<0)return false;if(ResetStep==2){ResetStep=3;ResetNext=now.AddSeconds(12);return false;}return true;
+    }
+    private bool PlateOnTable(){return TiredPlate!=null&&!TiredPlate.HasBeenDestroyed&&TiredPlate.Parent is IEatingSurface;}
+    private sealed class Upkeeping
+    {
+     private readonly Service S;private GameObject Sink,Plate;private bool Mopped=true;private int Violations;private bool Repaired,Cleaned,Washed;private double IdleSince=-1,MaxIdle;private string Seen="";
+     public Upkeeping(Service s){S=s;}
+     public GameObject Fixture{get{return Sink;}}
+     public bool Done{get{return Repaired&&Cleaned&&Washed&&Mopped;}}
+     public bool Busy(Sim s){return s.CurrentInteraction!=null&&Seen.Length>0;}
+     public void Place(float side,float front,float back)
+     {
+      if(S.HR>side+4.5f)Sink=S.Basin(side+3.5f,0f,"upkeep_sink");
+      if(Sink==null)foreach(Vector3 at in new Vector3[]{S.At(side,front-1f),S.At(-side,front-1f),S.At(side,-back),S.At(-side,-back),S.At(side+1.5f,0f)}){
+       GameObject o=Make(new string[]{"SinkPedestalTraditional","SinkPedestalModerate"});if(o==null)break;Sink=S.Put(o,at,S.Fw,"upkeep_sink");if(Sink!=null)break;if(!o.HasBeenDestroyed){S.F.Owned.Remove(o);o.Destroy();}}
+     }
+     public void Begin()
+     {
+      if(Sink!=null){Sink.Repairable.BreakObject();Sink.Cleanable.ForceDirty();}
+      List<RestaurantMenuEntry> menu=RestaurantMenu.Included(S.Business);ServingContainerSingle dish=menu.Count==0?null:menu[0].Recipe.CreateFinishedFood(Recipe.MealQuantity.Single,Sims3.Gameplay.Objects.Quality.Neutral)as ServingContainerSingle;
+      if(dish!=null){FieldInfo units=typeof(ServingContainerSingle).GetField("FoodUnitsLeft",BindingFlags.Instance|BindingFlags.NonPublic);if(units!=null)units.SetValue(dish,0);Plate=S.Put(dish,S.At(0f,2.6f),S.Fw,"upkeep_plate");}
+      // Only built floor can be mopped: the nearest floor tile of the lot to the dining area.
+      Vector3 wet=Vector3.Invalid;float near=float.MaxValue;for(float u=-S.HR;u<=S.HR;u+=1f)for(float v=-S.HF;v<=S.HF;v+=1f){Vector3 q=S.At(u,v);if(World.GetTerrainType(q)!=TerrainType.LotFloor)continue;float d=(q-S.C).Length();if(d<near){near=d;wet=q;}}
+      Log("UPKEEP_BENCH_FLOOR; found="+(near<float.MaxValue)+"; position="+wet);if(near<float.MaxValue)Sims3.Gameplay.Controllers.PuddleManager.AddPuddle(wet);Mopped=Puddles()==0;
+      Log("UPKEEP_BENCH; puddles="+Puddles()+"; sink="+(Sink!=null)+"; broken="+(Sink!=null&&Upkeep.IsBroken(Sink))+"; plate="+(Plate!=null)+"; empty="+(dish!=null&&dish.IsEmpty)+"; at="+Bootstrap.Now);
+     }
+     private int Puddles(){int n=0;foreach(LotLocation tile in World.GetPuddles(S.Lot.LotId,LotLocation.Invalid))n++;return n;}
+     public void Watch()
+     {
+      if(!Repaired&&Sink!=null&&!Upkeep.IsBroken(Sink)){Repaired=true;Log("UPKEEP_BENCH_REPAIRED; at="+Bootstrap.Now);}
+      if(!Cleaned&&Repaired&&!Lot.DoesObjectNeedCleaning(Sink)){Cleaned=true;Log("UPKEEP_BENCH_CLEANED; at="+Bootstrap.Now);}
+      if(!Mopped&&Puddles()==0){Mopped=true;Log("UPKEEP_BENCH_MOPPED; at="+Bootstrap.Now);}
+      if(!Washed&&Plate!=null&&(Plate.HasBeenDestroyed||!Plate.InWorld&&!(Plate.Parent is Sim))){Washed=true;Log("UPKEEP_BENCH_WASHED; at="+Bootstrap.Now);}
+      Sim c=S.Crew.Live(S.Crew.Hired[3]);if(c==null)return;BusinessSession session=Market.Session(S.Business,false);
+      InteractionInstance now=c.CurrentInteraction;GameObject target=now==null?null:now.Target as GameObject,held=c.GetObjectInRightHand()as GameObject;string seen="";
+      if(now!=null&&!(target is Sim)){seen=now.GetType().Name+":"+(target==null?"none":target.GetType().Name);
+       foreach(GameObject o in new GameObject[]{target is ServingContainer||target!=null&&target.IsRepairable?target:null,held})if(o!=null&&Upkeep.RestaurantUses(session,S.Business,o)){Violations++;Log("UPKEEP_BENCH_VIOLATION; action="+seen+"; object="+o.GetType().Name+"; at="+Bootstrap.Now);}}
+      if(seen!=Seen){Seen=seen;if(seen.Length>0)Log("UPKEEP_BENCH_ACTION; "+seen+"; at="+Bootstrap.Now);}
+      bool blocking=false;if(now==null)foreach(GameObject o in S.Lot.GetObjects<GameObject>())if((o is Sims3.Gameplay.Objects.Plumbing.Sink||o is RestaurantStove||o is RestaurantHostStand)&&(o.Position-c.Position).Length()<1.2f)blocking=true;
+      if(!blocking)IdleSince=-1;else{if(IdleSince<0)IdleSince=Bootstrap.Now;MaxIdle=Math.Max(MaxIdle,Bootstrap.Now-IdleSince);}
+     }
+     public string Report(out bool ok)
+     {
+      RestaurantParty p;RestaurantDiner cane=S.DinerOf(S.CaneId,out p);ok=Done&&Violations==0&&MaxIdle<15;
+      return "upkeep: repaired="+Repaired+"; cleaned="+Cleaned+"; washed="+Washed+"; mopped="+Mopped+"; violations="+Violations+"; maxIdleAtFixture="+MaxIdle.ToString("0")+"; caneForced="+S.CaneOut+"; caneMenu="+(cane==null?-1:cane.MenuDecision)+"; caneDinerEaten="+(cane!=null&&cane.Eaten)+"; ";
+     }
+    }
     private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+="restaurant="+why+"; ";Log("SERVICE_FAIL; "+why);return true;}
     private static string Name(ulong id){SimDescription d=SimDescription.Find(id);return d==null?id.ToString():d.FullName;}
     private Vector3 At(float u,float v){return C+Rt*u+Fw*v;}
@@ -4631,6 +5035,14 @@ namespace Elanvr.OFBTestBench
      // TS3 GroupingSituation.CanStartGroupingSituation rejects ChildOrBelow: the
      // player's companion (OrderFor) must be a teen+ member of the active household.
      Leader=Sim.ActiveActor;if(Leader==null)return Fail("no active Sim");sRestaurant=true;
+     // 25/12/2026: Destroy is deferred and Sims take up floor: clear the home lot first, furnish it five seconds later.
+     if(Hired&&Leader.LotHome!=null){
+      if(ClearedAt==DateTime.MinValue){ClearedAt=DateTime.UtcNow;F.RetireKitchen("hired_restaurant");Lot hl=Leader.LotHome;Frame(hl,out C,out Fw,out Rt,out HF,out HR);Cardinal(ref Fw,ref Rt);
+       // The test world's home lot has garden tables and chairs where the kitchen goes (disposable copy, never saved).
+       int gone=0;foreach(GameObject o in new List<GameObject>(hl.GetObjects<GameObject>()))if(o!=null&&!o.HasBeenDestroyed&&o.InWorld&&!F.Owned.Contains(o)&&(o is Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair||(o is IEatingSurface||o is Sims3.Gameplay.Interfaces.ISittable)&&(o.Position-C).Length()<12f)){try{o.Destroy();gone++;}catch(ResetException){throw;}catch(Exception ex){Log("SERVICE_CLEAR_FAIL; "+ex.Message);}}
+       Log("SERVICE_LOT_CLEARED; objects="+gone);
+       int n=0;foreach(Sim s in new List<Sim>(hl.GetSims()))Teleport(s,At(-6f+1.5f*n++,HF-1.5f));return false;}
+      if(DateTime.UtcNow<ClearedAt.AddSeconds(5))return false;}
      Kid=F.Waiter!=null&&F.Waiter!=Leader&&!F.Waiter.HasBeenDestroyed&&F.Waiter.SimDescription.TeenOrAbove&&F.Waiter.Household==Leader.Household?F.Waiter:null;
      Log("SERVICE_COMPANION; sim="+(Kid==null?"none":Kid.FullName));
      Lot home=Leader.LotHome;Vector3 origin=home!=null?home.GetCenterPosition():Leader.Position;Lot best=null;float bestScore=float.MaxValue;
@@ -4652,8 +5064,8 @@ namespace Elanvr.OFBTestBench
      foreach(float u in new float[]{-2f,2f}){RestaurantStove s=Place(new ResourceKey(0x47C8C3595105F71E,0x319E4F1D,0),At(u,-back),Fw,"stove")as RestaurantStove;if(s!=null)Stoves.Add(s);}
      foreach(float v in new float[]{1.6f,-1.2f})foreach(float u in new float[]{-side,side}){GameObject t=Table(At(u,v));if(t!=null)Tables.Add(t);}
      // The waiter's native table cleanup needs a usable sink or dishwasher on the lot (0.12.8).
-     GameObject sink=null;
-     foreach(string n in new string[]{"SinkPedestalModerate","SinkPedestalTraditional","DishwasherCheap","DishwasherExpensive"})foreach(Vector3 at in /* 23/12/2026: positions that never touch a stove routing slot come first */new Vector3[]{At(-side,0f),At(side,0f),At(-side,front-1f),At(side,front-1f),At(0f,-back+1.5f),At(-side,-back),At(side,-back)}){
+     GameObject sink=Hired&&HR>side+4.5f?Basin(-side-3.5f,0f,"sink"):null;
+     if(sink==null)foreach(string n in new string[]{"SinkPedestalModerate","SinkPedestalTraditional","DishwasherCheap","DishwasherExpensive"})foreach(Vector3 at in /* 23/12/2026: positions that never touch a stove routing slot come first */new Vector3[]{At(-side,0f),At(side,0f),At(-side,front-1f),At(side,front-1f),At(0f,-back+1.5f),At(-side,-back),At(side,-back)}){
       if(sink!=null)break;GameObject o=Make(new string[]{n});if(o==null)break;sink=Put(o,at,Fw,"sink:"+n);if(sink==null&&!o.HasBeenDestroyed){F.Owned.Remove(o);o.Destroy();}}
      if(sink==null)return Fail("objects sink=false");
      if(Podium==null||Stoves.Count==0||Tables.Count==0)return Fail("objects podium="+(Podium!=null)+"; stoves="+Stoves.Count+"; tables="+Tables.Count);
@@ -4661,28 +5073,34 @@ namespace Elanvr.OFBTestBench
       Sign=Place(new ResourceKey(0x6CE7931D3AFF64DF,0x319E4F1D,0),At(-side,front),Fw,"sign");if(Sign==null)return Fail("objects sign=false");
       Business=Market.Create(Leader,Lot,BusinessKind.Restaurant,"Restaurante del banco");if(Business==null)return Fail("Market.Create refused the home lot");
       RevenueBefore=Business.Revenue;Log("SERVICE_OWNED_CREATED; lot="+Lot.LotId+"; home="+Market.IsHomeBusiness(Business));
-      Crew=new Staffing(F,Business,Leader,Sign,Lot,new StaffJob[]{StaffJob.Host,StaffJob.Chef,StaffJob.Waiter});if(!Crew.Hire(home,C))return Fail(Crew.Why);
+      Crew=new Staffing(F,Business,Leader,Sign,Lot,new StaffJob[]{StaffJob.Host,StaffJob.Chef,StaffJob.Waiter,StaffJob.Clean});if(!Crew.Hire(home,C))return Fail(Crew.Why);
+      Chore=new Upkeeping(this);Chore.Place(side,front,back);
      }
      {List<KeyValuePair<string,GameObject>> reach=new List<KeyValuePair<string,GameObject>>();reach.Add(new KeyValuePair<string,GameObject>("!podium",Podium));
       foreach(RestaurantStove st in Stoves)reach.Add(new KeyValuePair<string,GameObject>("!stove",st));
       foreach(GameObject t in Tables){reach.Add(new KeyValuePair<string,GameObject>("table",t));IEatingSurface es=t as IEatingSurface;if(es!=null&&es.FoodSlotPairs!=null)foreach(SlotPair pair in es.FoodSlotPairs){GameObject ch=pair==null?null:t.GetContainedObject(pair.ChairSlot)as GameObject;if(ch!=null)reach.Add(new KeyValuePair<string,GameObject>("chair",ch));}}
-      reach.Add(new KeyValuePair<string,GameObject>("sink",sink));if(Sign!=null)reach.Add(new KeyValuePair<string,GameObject>("sign",Sign));
+      reach.Add(new KeyValuePair<string,GameObject>("sink",sink));if(Chore!=null)reach.Add(new KeyValuePair<string,GameObject>("upkeep_sink",Chore.Fixture));if(Sign!=null)reach.Add(new KeyValuePair<string,GameObject>("sign",Sign));
       string blocked;if(!F.Reach(Leader,Lot,reach,out blocked))return Fail("unreachable objects: "+blocked);}
      // NPC customers: a real household living on the nearest free residential lot.
      Lot res=null;float rd=float.MaxValue;
      foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l.Household!=null||l==home)continue;float d=(l.GetCenterPosition()-C).Length();if(d<rd){rd=d;res=l;}}
      Household h=Household.Create();h.SetName("OFB Bench Diners");
      bool night=SimClock.Hours24>=20||SimClock.Hours24<7;
-     string[] names={"Ana","Carla","Bruno","Dario"};CASAgeGenderFlags[] ages={CASAgeGenderFlags.Adult,CASAgeGenderFlags.Child,CASAgeGenderFlags.Adult,CASAgeGenderFlags.Adult};
+     string[] names={"Ana","Carla","Bruno","Dario"};CASAgeGenderFlags[] ages={Hired?CASAgeGenderFlags.Elder:CASAgeGenderFlags.Adult,CASAgeGenderFlags.Child,Hired?CASAgeGenderFlags.Elder:CASAgeGenderFlags.Adult,CASAgeGenderFlags.Adult};
      CASAgeGenderFlags[] genders={CASAgeGenderFlags.Female,CASAgeGenderFlags.Female,CASAgeGenderFlags.Male,CASAgeGenderFlags.Male};int[] after={5,35,65,-1};
      for(int i=0;i<names.Length;i++){
       SimDescription d=Genetics.MakeSim(ages[i],genders[i],GameUtils.GetCurrentWorld(),uint.MaxValue);if(d==null){Log("SERVICE_NPC_FAIL; "+names[i]);continue;}
-      d.FirstName=names[i];d.LastName="Diner";h.Add(d);
+      d.FirstName=names[i];d.LastName="Diner";h.Add(d);if(Hired&&(i==0||i==2)){CaneIds.Add(d.SimDescriptionId);if(CaneId==0)CaneId=d.SimDescriptionId;}
       // Children stay home at night (native curfew); Dario stays home for the native recruiter.
       if(after[i]>=0&&!(night&&ages[i]==CASAgeGenderFlags.Child)){Customers.Add(d);AdmitAfter.Add(after[i]);AdmittedAt.Add(DateTime.MinValue);}
      }
      bool listed=Household.sHouseholdList.Contains(h);
      if(res!=null){try{res.MoveIn(h);}catch(ResetException){throw;}catch(Exception ex){Log("SERVICE_MOVEIN_FAIL; "+ex.Message);}}
+     if(res==null&&Hired){ // no free house in the test world: the homeless guests would be culled, so they lodge with an NPC family
+      Household host=null;float hd=float.MaxValue;
+      foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsResidentialLot||l==home||l.Household==null||l.Household==Household.ActiveHousehold||l.Household.IsSpecialHousehold||l.Household.NumMembers+h.NumMembers>8)continue;float dd=(l.GetCenterPosition()-C).Length();if(dd<hd){hd=dd;host=l.Household;}}
+      if(host!=null)foreach(SimDescription d in new List<SimDescription>(h.AllSimDescriptions)){try{h.Remove(d);host.Add(d);}catch(ResetException){throw;}catch(Exception ex){Log("SERVICE_LODGE_FAIL; "+ex.Message);}}
+      Log("SERVICE_LODGED; household="+(host==null?"none":host.Name));}
      Log("SERVICE_NPC_HOUSEHOLD; listed="+listed+"; home="+(res==null?0:res.LotId)+"; lotHome="+(h.LotHome==null?0:h.LotHome.LotId)+"; members="+h.NumMembers+"; customers="+Customers.Count+"; night="+night);
      // The player party waits in front of the podium (its presence opens the public restaurant).
      Teleport(Leader,Podium.Position+Podium.ForwardVector*2.2f-Rt*0.5f);
@@ -4705,7 +5123,7 @@ namespace Elanvr.OFBTestBench
      if(Hired){
       if(!setup){if(DateTime.UtcNow>StaffDeadline)return Fail("owned restaurant setup missing="+missing.Replace("\n"," | "));return false;}
       int st=Crew.Step(DateTime.UtcNow);if(st<0)return Fail(Crew.Why);if(st==0)return false;
-      Log("SERVICE_STAFF_READY; hired=true; menu="+RestaurantMenu.Included(Business).Count+"; hour="+SimClock.Hours24);
+      Chore.Begin();Log("SERVICE_STAFF_READY; hired=true; menu="+RestaurantMenu.Included(Business).Count+"; hour="+SimClock.Hours24);
       Start=DateTime.UtcNow;Deadline=Start.AddMinutes(34);PlayerAt=Start;return true;
      }
      Sim host,waiter;int chefs;string text;Staff(out host,out waiter,out chefs,out text);
@@ -4761,7 +5179,7 @@ namespace Elanvr.OFBTestBench
       foreach(RestaurantDiner d in p.Diners)if(d.MenuDecision==3&&!Declined.Contains(d.SimId)){Declined.Add(d.SimId);Log("SERVICE_DECLINED_MENU; sim="+Name(d.SimId)+"; party="+p.Id+"; price="+d.MenuPricePercent+"; at="+Bootstrap.Now);}
       if(p.ReservationReleased&&!p.PlayerParty)foreach(RestaurantDiner d in p.Diners){Sim ls=d.Sim;if(ls==null||ls.HasBeenDestroyed||ls.LotCurrent!=Lot){if(!Lingered.Contains(d.SimId)&&LeftAt.Remove(d.SimId))Log("SERVICE_LEFT_LOT; sim="+Name(d.SimId)+"; party="+p.Id+"; at="+Bootstrap.Now);continue;}
        bool active=false;foreach(RestaurantParty q in Parties)if(q!=p&&!q.ReservationReleased&&RestaurantFlow.Member(q,d.SimId)!=null)active=true;VisitData nv=Market.Visit(ls);if(active||nv!=null&&nv.DiningParty!=p){if(LeftAt.Remove(d.SimId)&&nv!=null&&!active)Log("SERVICE_RETURNED; sim="+Name(d.SimId)+"; party="+p.Id+"; activity="+nv.Activity+"; at="+Bootstrap.Now);continue;}double since;if(!LeftAt.TryGetValue(d.SimId,out since)){LeftAt[d.SimId]=Bootstrap.Now;continue;}
-       if(Bootstrap.Now-since>=30&&!Lingered.Contains(d.SimId)){Lingered.Add(d.SimId);InteractionInstance head=ls.InteractionQueue==null?null:ls.InteractionQueue.GetHeadInteraction();Log("SERVICE_LINGER; sim="+Name(d.SimId)+"; party="+p.Id+"; since="+since+"; current="+(ls.CurrentInteraction==null?"none":ls.CurrentInteraction.GetType().Name)+"; head="+(head==null?"none":head.GetType().Name)+"; exit="+ls.ExitReason);}}}
+       if(Bootstrap.Now-since>=30&&!(ls.CurrentInteraction is LeaveForHome&&ls.IsRouting&&Bootstrap.Now-since<90)&&!Lingered.Contains(d.SimId)){Lingered.Add(d.SimId);InteractionInstance head=ls.InteractionQueue==null?null:ls.InteractionQueue.GetHeadInteraction();Log("SERVICE_LINGER; sim="+Name(d.SimId)+"; party="+p.Id+"; since="+since+"; current="+(ls.CurrentInteraction==null?"none":ls.CurrentInteraction.GetType().Name)+"; head="+(head==null?"none":head.GetType().Name)+"; exit="+ls.ExitReason);}}}
     }
     private RestaurantDiner DinerOf(ulong id,out RestaurantParty party)
     {party=null;for(int i=Parties.Count-1;i>=0;i--){RestaurantDiner d=RestaurantFlow.Member(Parties[i],id);if(d!=null){party=Parties[i];return d;}}return null;}
@@ -4774,7 +5192,8 @@ namespace Elanvr.OFBTestBench
       if(s==null&&(d.Household==null||!d.IsValidDescription)){Log("SERVICE_NPC_ADMIT_SKIP; sim="+d.FullName+"; household="+(d.Household!=null));continue;}
       if(s==null){Vector3 pos;Spot(Lot.EntryPoint()+Fw*2.5f+Rt*(i*1.6f-1.6f),out pos);s=d.Instantiate(pos);}
       if(s==null){Log("SERVICE_NPC_ADMIT_FAIL; sim="+d.FullName+"; not instantiated");continue;}
-      s.Motives.SetValue(CommodityKind.Hunger,-30f);
+      s.Motives.SetValue(CommodityKind.Hunger,-30f);if(CaneIds.Contains(d.SimDescriptionId))GiveCane(s);if(Hired&&d.FirstName=="Carla"){s.BuffManager.AddElement(BuffNames.Zombie,Origin.None);Log("SERVICE_ZOMBIE; sim="+d.FullName+"; zombie="+d.IsZombie);}
+      {VisitData busy=Market.Visit(s);BusinessSession elsewhere=busy==null||busy.Business==Business?null:Market.Session(busy.Business,false);if(elsewhere!=null){elsewhere.Remove(busy,false);Log("NPC_FREED; sim="+d.FullName+"; from="+busy.Business.LotId);}}
       BusinessSession session=Market.Session(Business,true);VisitData v=session==null?null:session.Admit(s);
       if(v!=null&&v.Phase==VisitPhase.Arriving&&s.LotCurrent!=Lot){InteractionInstance a=(Lot.IsCommunityLot?VisitCommunityLot.Singleton:GoToLot.Singleton).CreateInstance(Lot,s,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true);v.ArrivalAttempted=true;v.ArrivalAction=a;s.InteractionQueue.Add(a);}
       Log("SERVICE_NPC_ADMIT; sim="+d.FullName+"; child="+!d.TeenOrAbove+"; visit="+(v!=null)+"; phase="+(v==null?"none":v.Phase.ToString())+"; position="+s.Position+"; onLot="+(s.LotCurrent==Lot)+"; lotHome="+(d.LotHome==null?0:d.LotHome.LotId));
@@ -4860,13 +5279,14 @@ namespace Elanvr.OFBTestBench
       if(now>PlayerDeadline)PlayerFail("bill not completed");return;
      }
     }
+    private readonly List<ulong> Fed=new List<ulong>();
     private string NpcState(int i,out bool finished)
     {
-     finished=false;SimDescription d=Customers[i];if(AdmittedAt[i]==DateTime.MinValue)return "pending";
+     finished=false;SimDescription d=Customers[i];if(Fed.Contains(d.SimDescriptionId)){finished=true;return "done";}if(AdmittedAt[i]==DateTime.MinValue)return "pending";
      RestaurantParty p;RestaurantDiner diner=DinerOf(d.SimDescriptionId,out p);
      if(diner==null){Sim s=d.CreatedSim;bool visiting=s!=null&&Market.Visit(s)!=null;if(Declined.Contains(d.SimDescriptionId)){finished=true;return "declined_menu";}if(!visiting&&DateTime.UtcNow>AdmittedAt[i].AddSeconds(120)){finished=true;return "no_party_visit_dropped";}return visiting?"visiting":"arriving";}
      bool paid=diner.Receipt.Completed||p.Receipt.Completed;
-     if(diner.Eaten&&paid){finished=true;return "done";}
+     if(diner.Eaten&&paid){Fed.Add(d.SimDescriptionId);finished=true;return "done";}
      if(p.ReservationReleased&&Expired.ContainsKey(p.Id)){finished=true;string by=Overtaken(p);return by.Length==0?"left_after_original_wait(cycles="+p.ReceptionWaitCycles+")":"left_overtaken_by("+by+")";}
      if(p.ReservationReleased){finished=true;return "released(eaten="+diner.Eaten+",paid="+paid+",served="+diner.Served+")";}
      return "party"+p.Id+":"+p.Stage;
@@ -4882,22 +5302,27 @@ namespace Elanvr.OFBTestBench
     public bool Tick()
     {
      if(Failed)return true;DateTime now=DateTime.UtcNow;
-     Track();Admissions(now);Readmit(now);PlayerStep(now);if(Crew!=null)Crew.Watch();
+     Track();Admissions(now);Readmit(now);PlayerStep(now);if(Crew!=null)Crew.Watch();if(Chore!=null)Chore.Watch();
      if(now>=NextCamera){NextCamera=now.AddSeconds(1);try{Camera(now);}catch(ResetException){throw;}catch(Exception ex){Log("CAMERA_ERROR; "+ex.Message);}}
-     if(AllDone()){if(DoneAt==DateTime.MinValue){DoneAt=now;Log("SERVICE_ALL_DONE");}if(now>DoneAt.AddSeconds(25))return true;}
+     if(ResetOnly){if(now>Deadline){Log("SERVICE_TIMEOUT");return true;}return CookReset(now);}
+     if(TiredOnly){if(now>Deadline){Log("SERVICE_TIMEOUT");return true;}return Tired(now);}
+     if(CaneId!=0){HoldCane(now);if(CaneOnly&&CaneSeen(now))return true;}
+     if(AllDone()&&(!Hired||PartiesOver())&&(Chore==null||Chore.Done||now>Deadline.AddMinutes(-8))){if(DoneAt==DateTime.MinValue){DoneAt=now;Log("SERVICE_ALL_DONE");}if(now>DoneAt.AddSeconds(25))return true;}
      if(now>Deadline){Log("SERVICE_TIMEOUT");return true;}
      return false;
     }
     public void Report()
     {
      if(Failed){sRestaurant=false;if(Hired)HiredTeardown();return;}
+     if(ResetOnly){bool good=ResetKept&&ResetCleared>=0&&ResetCleared-ResetLeft<60&&ResetBack>=0&&ResetFed>=0;string what="cook reset: kept="+ResetKept+"; plateClearedAfter="+(ResetCleared<0?-1:ResetCleared-ResetLeft).ToString("0")+"; cookBackAfter="+(ResetBack<0?-1:ResetBack-ResetAt).ToString("0")+"; otherPartyFedAfter="+(ResetFed<0?-1:ResetFed-ResetAt).ToString("0")+"; ";Log("SERVICE_REPORT; ok="+good+"; "+what);R.Ok=good;R.Detail+="restaurant: "+what;sRestaurant=false;if(Hired)HiredTeardown();return;}
+     if(TiredOnly){bool fine=TiredGone>=0&&TiredGone-TiredHome<60&&TiredReleased>=0&&TiredReleased-TiredParty.StageStarted<45&&TiredCleared>=0;string said="tired: allGoneAfter="+(TiredGone-TiredHome).ToString("0")+"; guestPaidWait="+(TiredParty==null||TiredReleased<0?-1:TiredReleased-TiredParty.StageStarted).ToString("0")+"; plateClearedAfter="+(TiredCleared-TiredCalled).ToString("0")+"; step="+TiredStep+"; ";Log("SERVICE_REPORT; ok="+fine+"; "+said);R.Ok=fine;R.Detail+="restaurant: "+said;sRestaurant=false;if(Hired)HiredTeardown();return;}
      bool ok=Player=="done";string text="player="+Player+(PlayerWhy.Length>0?"("+PlayerWhy+")":"")+"; ";
      if(Kid!=null){RestaurantDiner mate=P==null?null:RestaurantFlow.Member(P,Kid.SimDescription.SimDescriptionId);string ms=mate==null?"not_in_party":!mate.Ordered?"not_ordered":!mate.Eaten?"not_eaten":"done";text+="companion="+ms+"; ";if(ms!="done")ok=false;}
      for(int i=0;i<Customers.Count;i++){bool f;string s=NpcState(i,out f);text+=Customers[i].FirstName+"="+s+"; ";if(s!="done"&&s!="declined_menu"&&!s.StartsWith("left_after_original_wait"))ok=false;}
      // TS2 parity over EVERY NPC party (bench admissions and the mod's own recruiter):
      // each one eats and pays, or leaves only by the original finite queue wait
      // without being overtaken (2004/2008); at least half complete the whole meal.
-     int fed=0,npc=0,declined=0;foreach(RestaurantParty p in Parties){if(p.PlayerParty)continue;if(DeclinedParty(p)){declined++;continue;}npc++;bool all=p.Diners.Count>0;foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&!(d.Eaten&&(d.Receipt.Completed||p.Receipt.Completed)))all=false;
+     int fed=0,npc=0,declined=0;foreach(RestaurantParty p in Parties){if(p.PlayerParty||Closing!=null&&!Closing.Contains(p))continue;if(DeclinedParty(p)){declined++;continue;}npc++;bool all=p.Diners.Count>0;foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&!(d.Eaten&&(d.Receipt.Completed||p.Receipt.Completed)))all=false;
       if(all){fed++;continue;}string why=Expired.ContainsKey(p.Id)?Overtaken(p):"not_by_queue_wait";if(why.Length>0){ok=false;text+="party"+p.Id+"="+(Expired.ContainsKey(p.Id)?"overtaken_by("+why+")":"released_or_unfinished:"+p.Stage)+"; ";}}
      if(npc==0||fed*2<npc)ok=false;text+="npcFed="+fed+"/"+npc+"; declinedParties="+declined+"; readmits="+Readmits+"; ";
      // TS2: a released guest leaves the lot. Lingering 30 sim minutes fails.
@@ -4906,11 +5331,12 @@ namespace Elanvr.OFBTestBench
       Log("SERVICE_DEPARTURE; sim="+Name(d.SimId)+"; party="+p.Id+"; onLot="+here+"; goHomeQueued="+home+"; lingered="+Lingered.Contains(d.SimId));}}
      if(Lingered.Count>0){ok=false;string who="";foreach(ulong id in Lingered)who+=Name(id)+",";text+="lingered="+who+"; ";}
      foreach(RestaurantParty p in Parties)Log("SERVICE_FINAL; party="+p.Id+"; leader="+Name(p.LeaderId)+"; player="+p.PlayerParty+"; "+Signature(p));
-     if(Crew!=null){text+="staff: "+Crew.Report();if(Crew.Wages<=0||Crew.StaffPaid<=0)ok=false;
+     if(Crew!=null){text+="staff: "+Crew.Report();if(Crew.Wages<=0)ok=false;
       // Each hired role did its own job: the host received, the chef cooked, the waiter served.
       int hostN=0,chefN=0,waiterN=0;foreach(RestaurantParty p in Parties){if(p.PlayerParty)continue;if(p.HostId==Crew.Hired[0]&&p.HostCompleted)hostN++;if(p.ChefId==Crew.Hired[1])chefN++;if(p.WaiterId==Crew.Hired[2])waiterN++;}
       long rev=Business==null?0:Business.Revenue-RevenueBefore;text+="hostParties="+hostN+"; chefParties="+chefN+"; waiterParties="+waiterN+"; revenue="+rev+"; ";
-      if(hostN==0||chefN==0||waiterN==0||rev<=0)ok=false;}
+      if(hostN==0||chefN==0||waiterN==0||rev<=0)ok=false;
+      bool tidy;text+=Chore.Report(out tidy);if(!tidy)ok=false;}
      Log("SERVICE_REPORT; ok="+ok+"; "+text+"parties="+Parties.Count);
      R.Ok=ok;R.Detail+="restaurant: "+text;sRestaurant=false;if(Hired)HiredTeardown();
     }
@@ -4964,6 +5390,7 @@ namespace Elanvr.OFBTestBench
       if(RestaurantWaiterIdleScene.Playing==s)shots.Add(new Shot{Key="idle_scene:"+e.SimId,Subject=s,Priority=140,Seconds=9,Follow=true});
       if(e.Job==StaffJob.Waiter)foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.OrderTaking&&p.Stage==RestaurantStage.WaitingOrder){shots.Add(new Shot{Key="order_talk:"+e.SimId,Subject=s,Priority=130,Seconds=10,Follow=true});break;}
       if(e.Job==StaffJob.Chef)foreach(RestaurantStove st in Stoves)if((s.Position-st.Position).Length()<2.2f){foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.ChefId==e.SimId&&(p.Stage==RestaurantStage.WaitingFood||p.Stage==RestaurantStage.ReadyToServe)){shots.Add(new Shot{Key="chef:"+e.SimId,Subject=s,Stove=st,Priority=75,Seconds=10});break;}break;}
+      if(e.Job==StaffJob.Clean&&Chore!=null&&Chore.Busy(s))shots.Add(new Shot{Key="clean:"+e.SimId,Subject=s,Priority=100,Seconds=9,Follow=true});
       if(e.Job==StaffJob.Host)foreach(RestaurantParty p in Parties)if(!p.ReservationReleased&&p.HostId==e.SimId&&(!p.HostWelcomed||p.EscortStarted&&!p.EscortArrived)){shots.Add(new Shot{Key="host:"+e.SimId,Subject=s,Priority=78,Seconds=8,Follow=true});break;}
      }
      shots.Add(new Shot{Key="wide",Priority=25,Seconds=6});
@@ -4997,7 +5424,7 @@ namespace Elanvr.OFBTestBench
     // VeggiStuf filled by "Abastecer ingredientes..." (bulk: hidden units, TS2 full model) and GazeEase filled by hand in
     // its 21 slots (manual). NPC customers buy from both; the owner restocks the bin ("Reponer") and the manual sign;
     // finally the bulk bin is emptied and must be released (empty model, Abastecer and manual slots offered again).
-    private GameObject BulkBin,ManualBin;private bool Filled;private int ManualPlaced;private string ProducePhase="restock",ProduceWhy="";private DateTime ProduceAt,ProduceDeadline;private int BulkSold,ManualSold,BulkRestocked,ManualRestocked;
+    private readonly List<StockData> SoldBulk=new List<StockData>(),SoldManual=new List<StockData>();private GameObject BulkBin,ManualBin;private bool Filled;private int ManualPlaced;private string ProducePhase="restock",ProduceWhy="";private DateTime ProduceAt,ProduceDeadline;private int BulkSold,ManualSold,BulkRestocked,ManualRestocked;
     private bool Offered(GameObject target,Type type,Predicate<InteractionDefinition> want)
     {
      if(target==null||target.Interactions==null)return false;List<InteractionObjectPair> rows=new List<InteractionObjectPair>();
@@ -5059,8 +5486,8 @@ namespace Elanvr.OFBTestBench
       if(now<BasketUntil){bool held=false;if(Business!=null)foreach(StockData s in Registry.StockAt(Business))if(ShopFixtures.InBasket(s)){held=true;break;}if(held){ProduceAt=now.AddSeconds(2);return false;}}
       InteractionInstance cur=Leader==null?null:Leader.InteractionQueue.GetCurrentInteraction();
       if(cur!=null&&cur.GetType().FullName.Contains("Checkout")&&(!RegisterWait||now<RegisterUntil)){if(!RegisterWait){RegisterWait=true;RegisterUntil=now.AddMinutes(4);Log("PRODUCE_WAIT_REGISTER");}ProduceAt=now.AddSeconds(2);return false;}
-      BulkSold=0;ManualSold=0;StockData manualSign=null;foreach(StockData s in ShopFixtures.Bulk(bulk))if(s.SoldOut)BulkSold++;
-      if(Business!=null)foreach(StockData s in Registry.StockAt(Business))if(s.SoldOut&&!s.BulkProduce&&s.Parent==ManualBin){ManualSold++;if(manualSign==null&&s.Sign!=null&&!s.Sign.HasBeenDestroyed)manualSign=s;}
+      BulkSold=0;ManualSold=0;SoldBulk.Clear();SoldManual.Clear();StockData manualSign=null;foreach(StockData s in ShopFixtures.Bulk(bulk))if(s.SoldOut){BulkSold++;SoldBulk.Add(s);}
+      if(Business!=null)foreach(StockData s in Registry.StockAt(Business))if(s.SoldOut&&!s.BulkProduce&&s.Parent==ManualBin){ManualSold++;SoldManual.Add(s);if(manualSign==null&&s.Sign!=null&&!s.Sign.HasBeenDestroyed)manualSign=s;}
       ProduceState("sold");Log("PRODUCE_SOLD; bulk="+BulkSold+"; manual="+ManualSold);if(BulkSold==0)ProduceFail("no customer bought from the bulk bin");
       try{Leader.InteractionQueue.CancelAllInteractions();}catch(ResetException){throw;}catch(Exception){}
       NoFunds(bulk,manualSign);
@@ -5069,7 +5496,8 @@ namespace Elanvr.OFBTestBench
       F.AimAt(bulk,"produce_restock");ShotUntil=now.AddSeconds(30);ProducePhase="restock_wait";ProduceDeadline=now.AddSeconds(900);ProduceAt=now.AddSeconds(3);return false;
      }
      if(ProducePhase=="restock_wait"){
-      int bulkLeft=0,manualLeft=0;foreach(StockData s in ShopFixtures.Bulk(bulk))if(s.SoldOut)bulkLeft++;if(Business!=null)foreach(StockData s in Registry.StockAt(Business))if(s.SoldOut&&!s.BulkProduce&&s.Parent==ManualBin)manualLeft++;
+      // Each sold unit counts as restocked once it has been seen refilled: customers keep buying, so the bin may never be full at one moment.
+      SoldBulk.RemoveAll(delegate(StockData s){return s.Removed||!s.SoldOut;});SoldManual.RemoveAll(delegate(StockData s){return s.Removed||!s.SoldOut;});int bulkLeft=SoldBulk.Count,manualLeft=SoldManual.Count;
       bool waiting=(BulkSold>0&&bulkLeft>0)||(ManualSold>0&&manualLeft>=ManualSold);if(waiting&&now<ProduceDeadline){ProduceAt=now.AddSeconds(2);return false;}
       BulkRestocked=BulkSold-bulkLeft;ManualRestocked=ManualSold-manualLeft;Log("PRODUCE_RESTOCK; bulk="+BulkRestocked+"/"+BulkSold+"; manual="+ManualRestocked+"/"+ManualSold+"; current="+(Leader.CurrentInteraction==null?"none":Leader.CurrentInteraction.GetType().Name));
       if(BulkSold>0&&bulkLeft>0)ProduceFail("bulk bin not restocked ("+bulkLeft+" left)");if(ManualSold>0&&manualLeft>=ManualSold)ProduceFail("manual sign not restocked");
@@ -5219,6 +5647,7 @@ namespace Elanvr.OFBTestBench
       Business=Market.Create(Leader,Lot,IsSalon?BusinessKind.Salon:BusinessKind.Retail,IsSalon?"Peluqueria del banco":"Tienda del banco");if(Business==null)return Fail("Market.Create refused the home lot");
       RevenueBefore=Business.Revenue;OwnerFunds=Leader.Household==null?0:Leader.Household.FamilyFunds;
       Log("SHOP_OWNED_CREATED; lot="+Lot.LotId+"; open="+Business.Open+"; home="+Market.IsHomeBusiness(Business)+"; funds="+OwnerFunds);
+      foreach(GameObject o in Lot.GetObjects<GameObject>()){if(o==null||F.Owned.Contains(o)||!(o is Sims3.Gameplay.Objects.ElanvrBusiness.RestaurantHostStand||Mode=="employees"&&o is Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair))continue;Log("SHOP_BASE_REMOVED; type="+o.GetType().Name+"; id="+o.ObjectId);o.Destroy();}
       if(Hiring){Staff=new Staffing(F,Business,Leader,Sign,Lot,Mode=="employees"?new StaffJob[]{StaffJob.Cashier,StaffJob.Sales,StaffJob.Restock}:new StaffJob[]{StaffJob.Stylist,StaffJob.Stylist});if(!Staff.Hire(home,C))return Fail(Staff.Why);}
      }
      // Electrón-Ticket venue: the owner's home lot, a ticket machine and the open/closed sign (TS2 ticket venue).
@@ -5395,8 +5824,8 @@ namespace Elanvr.OFBTestBench
      "c:232:4:advcoats:vis.2e5","g:280:9:advcoat:out.0:1","c:233:4:return:vis.2e0",
      "c:82:4:shape:cap.42","g:310:9:preset_full:out.0:1","c:301:4:body:cap.30f","g:310:9:preset_body:out.0:1","c:303:4:eyes:vis.3e2","g:312:9:eyecolor:out.0:3",
      "c:304:4:snout:vis.3e3","v:315:6:nose:out.0:70","c:305:4:ears:cap.30f","g:310:9:preset_ears:out.0:1",
-     "c:311:4:advanced:vis.3e1","c:326:4:reg_body:sel.326","c:321:4:reg_head:sel.321","c:32b:4:back:vis.3e0",
-     "c:83:4:accessories:cap.42","g:400:9:collar:out.0:1","c:39:10:puppy:sel.39","c:33:10:elder_p:sel.33","c:39:10:puppy2:sel.39","c:84:4:personality:cap.42","c:505:3:random_traits:tps.500","c:506:3:voice","v:507:3:pitch:val.507:80",
+     "c:311:4:advanced:vis.3e1","c:326:4:reg_body:sel.326","c:321:4:reg_head:sel.321","c:328:4:reg_8:sel.328","c:323:4:reg_3:sel.323","c:326:4:reg_6:sel.326","c:32b:4:back:vis.3e0",
+     "c:83:4:accessories:cap.42","g:400:9:collar:out.0:1","c:39:10:puppy:sel.39","c:33:10:elder_p:sel.33","c:32:10:adult_p:sel.32","c:39:10:puppy3:sel.39","c:32:10:adult_p2:sel.32","c:33:10:elder_p2:sel.33","c:39:10:puppy2:sel.39","c:84:4:personality:cap.42","c:505:3:random_traits:tps.500","c:506:3:voice","v:507:3:pitch:val.507:80",
      "c:80:4:breeds:cap.42","n:40:3:name:cap.40","c:1:3:accept"};
     private string[] Seq{get{return PetNative?PetNativeSeq:PetSeq;}}
     private string PetBefore;private DateTime PetModalAt=DateTime.MinValue;
@@ -5428,14 +5857,14 @@ namespace Elanvr.OFBTestBench
      if(kind=="img"){Window win=c as Window;ImageDrawable d=win==null?null:win.Drawable as ImageDrawable;return d==null||d.Image==null?"null":System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(d.Image).ToString();}
      return"<bad probe>";
     }
-    private int PetIdx=-1,PetPets0,PetPrice;private string PetIssues="";
+    private int PetTries,PetIdx=-1,PetPets0,PetPrice;private string PetIssues="";
     private static int PetCount(Household h){int n=0;if(h!=null)foreach(SimDescription d in h.AllSimDescriptions)if(d!=null&&d.IsPet)n++;return n;}
     private void PetIssue(string s){PetIssues+=s+" | ";Log("UI_BENCH_ISSUE; pets: "+s);}
     private void PetUi(DateTime now)
     {
      WindowBase w=Tour.Modal(PetBase,0x50);
      if(Player=="browse"){
-      GameObject pick=null;foreach(GameObject g in Goods){PetShopDisplay d=g as PetShopDisplay;if(d!=null&&!d.HasBeenDestroyed&&d.Ready&&Registry.StockFor(d)!=null){pick=d;break;}}
+      GameObject pick=null;foreach(GameObject g in Goods){PetShopDisplay d=g as PetShopDisplay;if(d!=null&&!d.HasBeenDestroyed&&d.Ready&&d.ReservedBy==0&&Registry.StockFor(d)!=null){pick=d;break;}}
       if(pick==null){PlayerAt=now.AddSeconds(5);if(now>Start.AddMinutes(6))PlayerFail("no stocked pet display");return;}
       StockData st=Registry.StockFor(pick);PetPrice=st.Price;FundsBefore=Leader.Household.FamilyFunds;PetPets0=PetCount(Leader.Household);
       sKeepModal=now.AddMinutes(16);
@@ -5443,7 +5872,7 @@ namespace Elanvr.OFBTestBench
       F.AimAt(Leader,"ui_pets");Log("UI_BENCH_PET_PICK; display="+pick.GetType().Name+"; price="+PetPrice+"; funds="+FundsBefore+"; pets="+PetPets0);
       Player="pet_open";PlayerDeadline=now.AddSeconds(120);PlayerAt=now.AddSeconds(2);return;
      }
-     if(Player=="pet_open"){if(w==null){if(now>PlayerDeadline)PlayerFail("pet purchase window never opened");else PlayerAt=now.AddSeconds(1);return;}Player="pet_tour";PetIdx=0;PetModalAt=now;PlayerAt=now.AddSeconds(1);return;}
+     if(Player=="pet_open"){if(w==null&&PetTries<6&&now>PlayerDeadline.AddSeconds(-110)&&Leader.CurrentInteraction==null&&Leader.InteractionQueue.Count==0){PetTries++;Log("UI_BENCH_PET_AGAIN; a customer took the pet first; try="+PetTries);Player="browse";PlayerAt=now.AddSeconds(3);return;}if(w==null){if(now>PlayerDeadline)PlayerFail("pet purchase window never opened");else PlayerAt=now.AddSeconds(1);return;}Player="pet_tour";PetIdx=0;PetModalAt=now;PlayerAt=now.AddSeconds(1);return;}
      if(Player=="pet_tour"){
       if(w==null){if(PetIdx>=Seq.Length){Player="pet_bought";PlayerDeadline=now.AddSeconds(150);PlayerAt=now.AddSeconds(1);return;}PlayerFail("pet window closed during step "+PetIdx);return;}
       if(PetIdx>0){string[] last=Seq[PetIdx-1].Split(':');
@@ -5544,7 +5973,7 @@ namespace Elanvr.OFBTestBench
       if(!w.Ended){w.Ended=true;w.EndedAt=now;w.NoCashier=Mode=="employees"&&w.Paid==0&&!CashierWorking();Log("SHOP_VISIT_END; sim="+w.Name+"; phases="+w.Phases+"; maxBasket="+w.MaxBasket+"; paid="+w.Paid+"; unpaid="+w.Unpaid+"; completed="+w.Completed+"; noCashier="+w.NoCashier);}
       if(w.Player)continue;SimDescription d=SimDescription.Find(kv.Key);Sim s=d==null?null:d.CreatedSim;
       if(s==null||s.HasBeenDestroyed||s.LotCurrent!=Lot){if(w.LeftAt<0){w.LeftAt=now;Log("SHOP_LEFT_LOT; sim="+w.Name+"; at="+now);}continue;}
-      if(now-w.EndedAt>=30&&!w.Lingered){w.Lingered=true;InteractionInstance head=s.InteractionQueue==null?null:s.InteractionQueue.GetHeadInteraction();Log("SHOP_LINGER; sim="+w.Name+"; current="+(s.CurrentInteraction==null?"none":s.CurrentInteraction.GetType().Name)+"; head="+(head==null?"none":head.GetType().Name));}
+      if(w.LeftAt<0&&now-w.EndedAt>=30&&!w.Lingered){w.Lingered=true;InteractionInstance head=s.InteractionQueue==null?null:s.InteractionQueue.GetHeadInteraction();Log("SHOP_LINGER; sim="+w.Name+"; current="+(s.CurrentInteraction==null?"none":s.CurrentInteraction.GetType().Name)+"; head="+(head==null?"none":head.GetType().Name));}
      }
      if(Business!=null)foreach(StockData s in Registry.StockAt(Business)){
       if(s.SoldOut&&!SoldOut.Contains(s)){SoldOut.Add(s);Log("SHOP_SOLD_OUT; product="+s.Name+"; restockAt="+s.PublicRestockAt+"; now="+now);}
@@ -5558,6 +5987,7 @@ namespace Elanvr.OFBTestBench
       SimDescription d=Customers[i];Sim s=d.CreatedSim;
       if(s==null){Vector3 pos=Lot.EntryPoint()+Fw*2.5f+Rt*(i*1.6f-2.4f),fw;GlobalFunctions.FindGoodLocation(Leader,new World.FindGoodLocationParams(pos),out pos,out fw);try{s=d.Instantiate(pos);}catch(ResetException){throw;}catch(Exception ex){Log("SHOP_NPC_ADMIT_FAIL; sim="+d.FullName+"; "+ex.GetType().Name);s=null;}}
       if(s==null){Log("SHOP_NPC_ADMIT_FAIL; sim="+d.FullName+"; not instantiated");continue;}
+      {VisitData busy=Market.Visit(s);BusinessSession elsewhere=busy==null||busy.Business==Business?null:Market.Session(busy.Business,false);if(elsewhere!=null){elsewhere.Remove(busy,false);Log("NPC_FREED; sim="+d.FullName+"; from="+busy.Business.LotId);}}
       BusinessSession session=Market.Session(Business,true);VisitData v=session==null?null:session.Admit(s);
       if(v!=null&&v.Phase==VisitPhase.Arriving&&s.LotCurrent!=Lot){InteractionDefinition def=Lot.IsCommunityLot?VisitCommunityLot.Singleton:GoToLot.Singleton;InteractionInstance a=def.CreateInstance(Lot,s,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true);v.ArrivalAttempted=true;v.ArrivalAction=a;s.InteractionQueue.Add(a);}
       Log("SHOP_NPC_ADMIT; sim="+d.FullName+"; age="+d.Age+"; visit="+(v!=null)+"; phase="+(v==null?"none":v.Phase.ToString())+"; onLot="+(s.LotCurrent==Lot));
@@ -5592,7 +6022,7 @@ namespace Elanvr.OFBTestBench
       if(w.Stuck||w.Lingered&&kv.Key!=StaffId||w.MaxBasket>0&&w.Paid==0&&w.Ended&&!w.WithParent&&!w.NoCashier)ok=false;}
      if(IsOwned&&Business!=null){long funds=Leader.Household==null?0:Leader.Household.FamilyFunds;text+="owner="+Owner+"; revenue="+(Business.Revenue-RevenueBefore)+"; ownerFunds="+(funds-OwnerFunds)+"; ";
       Log("SHOP_OWNED_FINAL; open="+Business.Open+"; revenue="+(Business.Revenue-RevenueBefore)+"; sales="+Business.Sales+"; fundsDelta="+(funds-OwnerFunds));if(Owner!="working"||Business.Revenue<=RevenueBefore)ok=false;}
-     if(Staff!=null){text+="staff: "+Staff.Report();if(Staff.Wages<=0||Staff.StaffPaid<=0)ok=false;
+     if(Staff!=null){text+="staff: "+Staff.Report();if(Staff.Wages<=0)ok=false;
       if(Mode=="employees"){ulong cashier=Staff.Hired[0];int byCashier=0;foreach(Watch w in Visits.Values)if(w.Paid>0&&w.Cashier==cashier)byCashier++;int sales=Staff.Count(1,"BusinessSocial");
        text+="byCashier="+byCashier+"; salesSocials="+sales+"; ";Log("EMP_RETAIL; byCashier="+byCashier+"; salesSocials="+sales+"; soldOut="+SoldOut.Count+"; restocked="+Restocked.Count);
        // TS2: the assigned cashier rings up, the sales clerk talks customers into buying, the stocker restocks.

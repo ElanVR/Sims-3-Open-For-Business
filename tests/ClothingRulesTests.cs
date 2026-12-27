@@ -54,9 +54,9 @@ class ClothingRulesTests
         Check(!ClothingRules.ChangesOutfitWhileTrying(false,true),"Servo does not acquire a human outfit");
         Check(ClothingRules.ChangesOutfitWhileTrying(false,false),"manual try-on previews selected outfit");
         foreach(ClothingCategory category in Enum.GetValues(typeof(ClothingCategory)))Check(ClothingRules.CanTryCategory(category,false,false),"ordinary adult category "+category);
-        Check(!ClothingRules.CanTryCategory(ClothingCategory.Underwear,true,false),"original child TEST omits underwear");
-        foreach(ClothingCategory category in new[]{ClothingCategory.Sleep,ClothingCategory.Swim,ClothingCategory.Underwear})Check(ClothingRules.CanTryCategory(category,false,true),"pregnancy keeps original allowed category "+category);
-        foreach(ClothingCategory category in new[]{ClothingCategory.Everyday,ClothingCategory.Formal,ClothingCategory.Athletic})Check(!ClothingRules.CanTryCategory(category,false,true),"showing pregnancy excludes category "+category);
+        Check(!ClothingRules.CanTryCategory(ClothingCategory.Athletic,true,false)&&ClothingRules.CanTryCategory(ClothingCategory.Underwear,true,false),"original child TEST omits gym clothes, not undies");
+        foreach(ClothingCategory category in new[]{ClothingCategory.Sleep,ClothingCategory.Swim,ClothingCategory.Athletic})Check(ClothingRules.CanTryCategory(category,false,true),"pregnancy keeps original allowed category "+category);
+        foreach(ClothingCategory category in new[]{ClothingCategory.Everyday,ClothingCategory.Formal,ClothingCategory.Underwear})Check(!ClothingRules.CanTryCategory(category,false,true),"showing pregnancy excludes category "+category);
         Console.WriteLine(checks+" clothing rule assertions passed (original numeric fixture and purchase/refill boundaries; no game simulation)");
     }
 }

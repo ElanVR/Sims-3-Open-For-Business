@@ -51,7 +51,7 @@ namespace Elanvr.OpenForBusiness
             string line="BADGE_GAIN; sim="+sim.FullName+"; id="+t.SimId+"; kind="+kind+"; before="+before+"; points="+after+"; level="+level+"; source="+(discrete?"completed transaction":"active practice");
             if(OFBDebug.Enabled){History.Add(line);while(History.Count>80)History.RemoveAt(0);Bootstrap.Trace(line);}
             if(level>oldLevel){Bootstrap.Notify(sim,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Insignia de {0}: {1}.",BadgeRules.Names[(int)kind],BadgeRules.Levels[level]),false);}
-            BadgeSkillsPanel.Dirty();
+            BusinessMemories.Badge(sim,kind,before,after);BadgeSkillsPanel.Dirty();
         }
         public static void Cosmetology(Sim sim,int serviceBadge)
         {

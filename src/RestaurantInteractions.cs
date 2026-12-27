@@ -53,7 +53,7 @@ namespace Elanvr.OpenForBusiness
    protected override bool Test(Sim a,GameObject t,bool auto,ref GreyedOutTooltipCallback tooltip){using(BusinessTravel.Assume(a,t,auto))return TestHere(a,t,auto,ref tooltip);}private bool TestHere(Sim a,GameObject t,bool auto,ref GreyedOutTooltipCallback tooltip)
    {
     BusinessData b=t==null?null:Registry.At(t.LotCurrent);if(auto||!Bootstrap.Ready||a==null||t==null||BusinessTravel.LotOf(a)!=t.LotCurrent)return false;
-    if(Action==Command.Register)return t is RestaurantHostStand&&a.SimDescription.YoungAdultOrAbove&&Market.OwnsLot(a,t.LotCurrent)&&b==null;
+    if(Action==Command.Register)return t is RestaurantHostStand&&BusinessUI.AgeAllows(a.SimDescription,t.LotCurrent,a.LotHome)&&Market.OwnsLot(a,t.LotCurrent)&&b==null;
     if(b==null)return false;
     RestaurantParty party=RestaurantFlow.Find(a);
     if(RecipeGuid!=0){if(!CanVisitOrder(a,t,party))return false;RestaurantDiner member=RestaurantFlow.Member(party,DinerId);if(member==null||member.Ordered||!RestaurantNative.IsSeated(member))return false;return RecipeGuid==1000||RestaurantMenu.Find(RecipeGuid)!=null&&party.Business.RestaurantMenuGuids.Contains(RecipeGuid)&&RestaurantMenu.CanChoose(party,RestaurantMenu.Find(RecipeGuid));}

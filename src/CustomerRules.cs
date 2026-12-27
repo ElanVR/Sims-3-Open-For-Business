@@ -123,5 +123,34 @@ namespace Elanvr.OpenForBusiness
             int target=rank<0?0:BusinessRules.CustomerCaps[Math.Min(10,rank)];
             return Math.Max(0,target+(review>0?2:review<0?-2:0));
         }
+        // 0.40.10, TS2 7F028F29:105C nodes 25-32: the hour caps the target, and an open business never looks for fewer than two.
+        public const int MinimumPopulation=2;
+        public static int Population(int rank,int review,int hourly)
+        {return Math.Max(MinimumPopulation,Math.Min(TargetPopulation(rank,review),hourly));}
+        // TS2 7F028F29:1056 and BCON 1012 {5,5,1,2}. A negative rank shortens the wait, only one star away from the next rank.
+        public const int MinimumArrivalDelay=3;
+        public static int ArrivalDelay(int rank,bool nextStarRanksUp,int review,int roll)
+        {
+            int delay=10+Math.Max(0,Math.Min(9,roll))-(review>0?5:review<0?-5:0);
+            if(rank>0)delay-=rank;else if(rank<0&&nextStarRanksUp)delay+=2*rank;
+            return Math.Max(MinimumArrivalDelay,delay);
+        }
+        // TS2 7F028F29:105C nodes 6-11: one to three Sims, never more than are missing.
+        public static int PartySize(int missing,int roll){return missing<=0?0:1+Math.Max(0,roll)%Math.Min(3,missing);}
+        public delegate int Pick(int count);
+        // TS2 7F028F29:100E: every companion has a 75% chance of coming from the family of the Sim chosen before
+        // (relatives skip the loyalty check); otherwise it is another visitor who wants to come back.
+        public static List<int> Party(IList<ulong> households,IList<bool> returning,int size,Pick pick)
+        {
+            List<int> party=new List<int>();
+            while(party.Count<size){
+                List<int> options=new List<int>();
+                if(party.Count>0&&pick(100)<75)for(int n=0;n<households.Count;n++)if(!party.Contains(n)&&households[n]==households[party[party.Count-1]])options.Add(n);
+                if(options.Count==0)for(int n=0;n<households.Count;n++)if(!party.Contains(n)&&returning[n])options.Add(n);
+                if(options.Count==0)break;
+                party.Add(options[pick(options.Count)]);
+            }
+            return party;
+        }
     }
 }

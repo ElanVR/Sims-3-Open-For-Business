@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using Sims3.Gameplay;
 using Sims3.Gameplay.Abstracts;
 using Sims3.Gameplay.Actors;
+using Sims3.Gameplay.ActorSystems;
 using Sims3.Gameplay.Autonomy;
 using Sims3.Gameplay.CAS;
 using Sims3.Gameplay.Core;
@@ -199,7 +200,6 @@ namespace Elanvr.OpenForBusiness
    else if(visit!=null){if(visit.Completed||MixedBusiness.UnpaidItems(visit)>0)return false;visit.Completed=true;visit.PaidService=true;visit.Phase=VisitPhase.Served;visit.Business.Customer(visit.SimId).Change(loyalty);}
    cycle.Settled=true;
    try{SalonTips.Complete(visit,cycle.Stylist,cycle.Price);}catch(Exception ex){Bootstrap.Error("Salon tip",ex);}
-   try{Relationship relation=Relationship.Get(cycle.Customer,cycle.Stylist,true);if(relation!=null)relation.LTR.UpdateLiking(failed?-2:2);}catch(Exception ex){Bootstrap.Error("Salon relationship",ex);}
    return true;
   }
  }
@@ -289,7 +289,10 @@ namespace Elanvr.OpenForBusiness
     TalentBadges.Cosmetology(c.Stylist,c.Badge);
     c.Record(failed?"Bad result":"Good result");
     if(!c.Motion.Phase(failed?"Bad":"Good"))return false;
-    if(!SalonService.Settle(c,failed))return false;appearance.Commit();return true;
+    if(!SalonService.Settle(c,failed))return false;appearance.Commit();
+    // 0.40.10 (user, TS2 difference 18): the native moodlet stands for the TS2 bad hair of a failed makeover.
+    if(failed&&c.Customer.BuffManager!=null)c.Customer.BuffManager.AddElement(BuffNames.Embarrassed,Origin.None);
+    return true;
    }
   }
   public override void Cleanup(){if(IsLead&&Cycle!=null)Cycle.Release();base.Cleanup();}

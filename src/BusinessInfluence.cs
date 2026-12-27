@@ -101,7 +101,7 @@ namespace Elanvr.OpenForBusiness
  }
  public static class BusinessPerkBinding
  {
-  public static void Bind(Sim sim){BusinessPerkRuntime.RestoreBuff(sim);Remove(sim,BusinessPerkSelf.Singleton);Remove(sim,BusinessInfluence.Singleton);sim.AddInteraction(BusinessPerkSelf.Singleton);sim.AddInteraction(BusinessInfluence.Singleton);Remove(sim,BusinessPerkLesson.Singleton);sim.AddInteraction(BusinessPerkLesson.Singleton);}
+  public static void Bind(Sim sim){BusinessPerkRuntime.RestoreBuff(sim);Remove(sim,BusinessPerkSelf.Singleton);Remove(sim,BusinessInfluence.Singleton);sim.AddInteraction(BusinessPerkSelf.Singleton);sim.AddInteraction(BusinessInfluence.Singleton);Remove(sim,BusinessPerkLesson.Singleton);sim.AddInteraction(BusinessPerkLesson.Singleton);Remove(sim,BusinessTransfer.Singleton);sim.AddInteraction(BusinessTransfer.Singleton);}
   private static void Remove(GameObject obj,InteractionDefinition d){if(obj.Interactions==null)return;int count=0;foreach(InteractionObjectPair p in obj.Interactions)if(p.InteractionDefinition.GetType()==d.GetType())count++;for(int n=0;n<count;n++)obj.RemoveInteractionByType(d);}
   public static void BindPhone(Sims3.Gameplay.Objects.Electronics.Phone phone){Remove(phone,BusinessPerkPhone.Singleton);phone.AddInteraction(BusinessPerkPhone.Singleton);if(phone.ItemComp!=null&&phone.ItemComp.InteractionsInventory!=null)phone.ItemComp.InteractionsInventory.RemoveAll(delegate(InteractionObjectPair p){return p.InteractionDefinition is BusinessPerkPhone.Definition;});phone.AddInventoryInteraction(BusinessPerkPhone.Singleton);}
  }

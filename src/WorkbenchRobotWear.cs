@@ -30,6 +30,17 @@ namespace Elanvr.OpenForBusiness
    if(now>=dock.BreakProtectionUntil){dock.BreakProtection=0;dock.BreakProtectionUntil=0;}
    return dock.BreakProtection;
   }
+  // 0.40.10 (user, TS2 difference 32): before every turn of play the toy robot wears and may break, 7F15FF26:1002. Repairing
+  // it gives the same protected day as the other robots.
+  public static void Protect(CraftToyRobot toy){toy.Wear=0;toy.BreakProtectionUntil=Bootstrap.Now+1440;}
+  public static bool AfterPlay(CraftToyRobot toy)
+  {
+   if(toy.Defective)return false;double left=toy.BreakProtectionUntil-Bootstrap.Now;
+   bool safe=left>0&&left<=1440,dorm=toy.LotCurrent!=null&&toy.LotCurrent.CommercialLotSubType==CommercialLotSubType.kEP9_Dormitory;
+   int wear=WorkbenchRobotRules.AfterPlay(toy.Wear);bool broken=WorkbenchRobotRules.Breaks(toy.RecipeId,ref wear,safe?1:0,RandomUtil.GetInt(1,199),dorm,false,false);
+   toy.Wear=wear;if(broken)toy.Defective=true;
+   Bootstrap.Trace("TOY_ROBOT_WEAR; toy="+toy.ObjectId+"; wear="+wear+"; protected="+safe+"; broken="+broken);return broken;
+  }
   public static bool AfterWork(WorkbenchRobotDock dock)
   {
    if(!Bootstrap.Ready||ModRemoval.InProgress||!WorkbenchRobotWorker.Available(dock)||dock.Broken)return false;

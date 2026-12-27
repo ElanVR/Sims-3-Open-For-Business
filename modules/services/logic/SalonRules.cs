@@ -35,6 +35,7 @@ namespace Elanvr.OpenForBusiness
         // Original 101A: loyalty >=500 and draw >=50. No independent outcome test.
         public static bool TipEligible(int loyalty,int draw){return loyalty>=500&&Roll(draw)>=50;}
         // Social-NPC-Tip 7F46B637:1004/1007:10 + RandomNumber(bound40).
+        public const float TipLiking=3f;
         public static int TipAmount(int draw){return 10+Math.Max(0,Math.Min(39,draw));}
     }
 }

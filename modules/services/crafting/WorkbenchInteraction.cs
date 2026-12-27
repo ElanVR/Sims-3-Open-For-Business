@@ -24,7 +24,7 @@ namespace Elanvr.OpenForBusiness
    {
     if(Bound&&Action==Command.Assign)return BusinessUI.WorkbenchAssign(t.Kind);
     WorkbenchRecipeData r=WorkbenchCatalog.Find(RecipeId);if(!Bound||r==null)return OFBLocalization.Text("Fabricar para el negocio");
-    if(Action==Command.Store)return WorkbenchCatalog.Text(WorkbenchCatalog.StoreLabel);if(Action==Command.Scrap)return WorkbenchCatalog.Text(r.Scrap);if(Action==Command.Resume)return WorkbenchCatalog.Text(r.Resume);if(Action==Command.Sell)return WorkbenchCatalog.Text(WorkbenchCatalog.SellLabel,t.Output==null?r.Value:t.Output.Value);return WorkbenchCatalog.Text(Action==Command.Assign?r.Assign:Action==Command.Many?r.Many:r.One,r.Cost);
+    if(Action==Command.Store)return WorkbenchCatalog.Text(WorkbenchCatalog.StoreLabel);if(Action==Command.Scrap)return WorkbenchCatalog.Text(r.Scrap);if(Action==Command.Resume)return WorkbenchCatalog.Text(r.Resume);if(Action==Command.Sell)return WorkbenchCatalog.Text(WorkbenchCatalog.SellLabel,t.Output==null?r.Value:WorkbenchCatalog.SaleValue(t.Output.Value,t.Output.Defective));return WorkbenchCatalog.Text(Action==Command.Assign?r.Assign:Action==Command.Many?r.Many:r.One,r.Cost);
    }
    protected override void AddInteractions(InteractionObjectPair pair,Sim actor,OFBWorkbench station,List<InteractionObjectPair> results)
    {
@@ -79,7 +79,7 @@ namespace Elanvr.OpenForBusiness
     Target.Worker=Actor;StandardEntry();entered=true;
     if(d.Action==Command.Scrap){WorkbenchArtifact obsolete=Target.Output;Target.Order=null;Target.Output=null;if(obsolete!=null&&!obsolete.HasBeenDestroyed)obsolete.Destroy();completed=true;return true;}
     if(d.Action==Command.Store)return completed=WorkbenchService.StoreOutput(Actor,Target);
-    if(d.Action==Command.Sell){WorkbenchOrder order=Target.Order;Household payer=order==null?null:Household.Find(order.PayerHouseholdId);if(payer==null||!order.Finished||!WorkbenchService.OutputPresent(Target))return false;WorkbenchArtifact product=Target.Output;int value=product.Value;product.Destroy();payer.ModifyFamilyFunds(value);Target.Output=null;Target.Order=null;completed=true;return true;}
+    if(d.Action==Command.Sell){WorkbenchOrder order=Target.Order;Household payer=order==null?null:Household.Find(order.PayerHouseholdId);if(payer==null||!order.Finished||!WorkbenchService.OutputPresent(Target))return false;WorkbenchArtifact product=Target.Output;int value=WorkbenchCatalog.SaleValue(product.Value,product.Defective);product.Destroy();payer.ModifyFamilyFunds(value);Target.Output=null;Target.Order=null;completed=true;return true;}
     bool many=d.Action==Command.Many;WorkbenchOrder choice;
     if(Target.Order!=null)choice=Copy(Target.Order);
     else if(Target.AssignedEmployeeId==Actor.SimDescription.SimDescriptionId&&many)choice=new WorkbenchOrder{RecipeId=recipe.Id,Preset=Target.AssignedPreset,Name=Target.AssignedName,Description=Target.AssignedDescription};

@@ -17,13 +17,13 @@ using Sims3.UI;
 
 [assembly:Tunable]
 [assembly:PersistableStatic]
-[assembly:System.Reflection.AssemblyVersion("0.40.8.0")]
+[assembly:System.Reflection.AssemblyVersion("0.40.10.0")]
 namespace Elanvr.OpenForBusiness
 {
     public static class Bootstrap
     {
         // TS3 Mono: Assembly.GetName() throws in the startup lambda; keep in step with AssemblyVersion.
-        public const string VersionText="0.40.8";
+        public const string VersionText="0.40.10";
         [Tunable] private static bool kInstantiator=false;
         public static int Generation;
         public static bool Ready;
@@ -166,7 +166,7 @@ namespace Elanvr.OpenForBusiness
             BusinessData b=Registry.At(obj.LotCurrent);
             RemoveDefinitions(obj,BusinessSign.Open);
             OpenClosedSign sign=obj as OpenClosedSign;if(sign!=null){obj.AddInteraction(BusinessSign.Open);obj.AddInteraction(BusinessSign.Call);obj.AddInteraction(BusinessSign.Dismiss);sign.RefreshState(false);}
-            RestaurantInteractions.Bind(obj);if(obj is SalonChair)SalonService.Bind((SalonChair)obj);StockControl.Bind(obj);if(b==null){BusinessUseRules.Bind(obj);return;}
+            RestaurantInteractions.Bind(obj);if(obj is SalonChair)SalonService.Bind((SalonChair)obj);VenuePosts.Bind(obj);StockControl.Bind(obj);if(b==null){BusinessUseRules.Bind(obj);return;}
             if(obj is PetShopDisplay)RemoveDefinitions(obj,Browse.Singleton);
             else if(Registry.StockFor(obj)!=null) {RemoveDefinitions(obj,Browse.Singleton);if(!(obj is RestockSign))obj.AddInteraction(Browse.Singleton);}
             ClothingRetail.Bind(obj);

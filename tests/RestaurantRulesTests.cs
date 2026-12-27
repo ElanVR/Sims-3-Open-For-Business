@@ -5,8 +5,14 @@ class RestaurantRulesTests
 {
     static int count;
     static void Check(bool value,string message) { count++;if(!value)throw new Exception(message); }
-    static void Main()
-    {
+static void HostRules0410(){
+  int[,] odds={{40,20,1},{40,20,4},{30,20,3},{20,20,2},{10,20,1}};
+  for(int row=0;row<5;row++){int phone=0,scan=0;for(int roll=0;roll<100;roll++){int kind=RestaurantRules.HostIdle(row>0,row-1,roll);if(kind==2)phone++;if(kind==1)scan++;}Check(phone==odds[row,0]&&scan==odds[row,1]&&RestaurantRules.HostCallLimit(row>0,row-1)==odds[row,2],"host idle row "+row);}
+  Check(RestaurantRules.HostExchanges(0)==1&&RestaurantRules.HostExchanges(4)==4,"a call has one exchange at least");
+  Check(RestaurantRules.HostSaleChance(0)==2&&RestaurantRules.HostSaleChance(1)==10&&RestaurantRules.HostSaleChance(2)==20&&RestaurantRules.HostSaleChance(3)==30,"host sale chances");
+ }
+ static void Main()
+    {HostRules0410();
         int[] originalFailure={20,15,13,11,9,7,5,4,3,2,1};
         int[] originalDrop={85,88,90,93,95,98,100,100,100,100,100};
         for(int skill=0;skill<=10;skill++) {
@@ -62,6 +68,9 @@ class RestaurantRulesTests
         Check(RestaurantRules.WaitLoyaltyDelta(3,90,3,out n)==0 && n==3,"original shared counter is not reset on order");
         Check(RestaurantRules.WaitLoyaltyDelta(3,150,3,out n)==-20 && n==4,"food wait advances same token counter");
         Check(RestaurantRules.WaitLoyaltyDelta(4,900,4,out n)==0 && n==4,"eating produces no new wait loss");
+        Check(RestaurantRules.WaitLoyaltyDelta(1,89,0,out n)==0 && RestaurantRules.WaitLoyaltyDelta(1,90,0,out n)==-20 && n==1,"seat wait threshold inclusive");
+        Check(RestaurantRules.WaitLoyaltyDelta(1,130,1,out n)==-40 && n==3,"seat wait each twenty minutes");
+        Check(RestaurantRules.FastSeatLoyaltyDelta(10)==30 && RestaurantRules.FastSeatLoyaltyDelta(11)==0,"fast seat inclusive10");
         Check(RestaurantRules.FastServiceLoyaltyDelta(10)==50 && RestaurantRules.FastServiceLoyaltyDelta(11)==0,"fast service inclusive10");
         Check(RestaurantRules.BadValueLoyaltyDelta(200,20,10)==-20,"bad value original entry/current gate");
         Check(RestaurantRules.BadValueLoyaltyDelta(200,10,10)==0 && RestaurantRules.BadValueLoyaltyDelta(199,20,10)==0,"bad value exact gates");

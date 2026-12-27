@@ -19,7 +19,7 @@ namespace Elanvr.OpenForBusiness
     public static class BusinessUI
     {
         public const string HeaderName="Elanvr/OpenForBusiness:Name",HeaderState="Elanvr/OpenForBusiness:State";
-        internal static string[] JobNames { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ventas"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Caja"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Reposición"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Limpieza"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fabricación"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cocina"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Estilismo"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Gerente"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Camarero"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Recepción"),LemonadePost,MasseusePost}; } }
+        internal static string[] JobNames { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ventas"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Caja"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Reposición"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Limpieza"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fabricación"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cocina"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Estilismo"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Gerente"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Camarero"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Recepción"),LemonadePost,MasseusePost,VenuePosts.Label(StaffJob.Bartender),VenuePosts.Label(StaffJob.Barista),VenuePosts.Label(StaffJob.DJ)}; } }
         private static string[] BadgeNames { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ventas"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Caja"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Reposición"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cosmetología"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Flores"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Juguetes"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Robótica")}; } }
         private static string[] PerkNames { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Dinero"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Conexiones"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Percepción"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Motivación"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Proveedores")}; } }
         private static string[] PerkEffects { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cinco ayudas económicas únicas"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Reputación, contactos y análisis de presupuesto"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ánimo, interés, comprador potencial y persuasión"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ánimo individual, discurso y recuperación del equipo"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Descuento de proveedores al reponer objetos del catálogo")}; } }
@@ -43,13 +43,14 @@ namespace Elanvr.OpenForBusiness
                     held=true;
                     if(e.Job==StaffJob.Craft)foreach(Sims3.Gameplay.Objects.ElanvrBusiness.OFBWorkbench w in lot.GetObjects<Sims3.Gameplay.Objects.ElanvrBusiness.OFBWorkbench>())if(w.AssignedEmployeeId==e.SimId)return WorkbenchPost(w.Kind);
                     foreach(Sims3.Gameplay.Objects.ElanvrBusiness.MassageTable t in lot.GetObjects<Sims3.Gameplay.Objects.ElanvrBusiness.MassageTable>())if(t.AssignedMasseuseId==e.SimId)return MasseusePost;
+                    if(VenuePosts.Post(b,e)!=null)return JobNames[(int)e.Job];
                 }
             }catch(ResetException){throw;}catch(Exception){}
             if(held&&PostJob(e.Job))return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Sin asignar");
             return StaffTask(e);
         }
         // 0.38.31: tasks that belong to one object (the stand, the table); given and removed there.
-        public static bool PostJob(StaffJob job){return job==StaffJob.Lemonade||job==StaffJob.Masseuse;}
+        public static bool PostJob(StaffJob job){return job==StaffJob.Lemonade||job==StaffJob.Masseuse||VenueRules.Is(job);}
         // "Quitar asignación" on the stand or the table: the employee keeps no task of that object.
         public static void PostCleared(BusinessData b,ulong id,StaffJob job)
         {StaffData e=b==null||id==0?null:b.Employee(id);if(e!=null&&e.Job==job){e.Unassigned=true;e.Job=StaffJob.Sales;Bootstrap.Trace("STAFF_POST_CLEARED; employee="+id+"; job="+job);}}
@@ -82,6 +83,7 @@ namespace Elanvr.OpenForBusiness
             if(b==null||id==0)return;StaffData e=b.Employee(id);string released="";
             GameObject keepObject=keep as GameObject;
             if(e!=null&&e.PreferredRegisterId!=0&&(keepObject==null||keepObject.ObjectId.Value!=e.PreferredRegisterId)){e.PreferredRegisterId=0;released+="register,";}
+            if(e!=null&&e.VenuePostId!=0&&(keepObject==null||keepObject.ObjectId.Value!=e.VenuePostId)){e.VenuePostId=0;released+="venue,";VenuePosts.Leave(VenuePosts.SimOf(id));}
             Lot lot=Registry.Lot(b);
             if(lot!=null){
                 foreach(Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand s in lot.GetObjects<Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand>())if(s!=keep&&s.AssignedOperatorId==id){s.AssignedOperatorId=0;released+="stand,";}
@@ -94,9 +96,10 @@ namespace Elanvr.OpenForBusiness
             if(e!=null&&keepObject!=null&&e.Unassigned){e.Unassigned=false;released+="unassigned,";}
             // 0.38.31: a stand/table task never outlives its post. Leaving it (another object, a job, "Sin asignar")
             // drops it to the neutral task; the caller then sets the new one (Dirección > Asignar, a register...).
-            if(e!=null&&PostJob(e.Job)&&!(keep is Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand&&e.Job==StaffJob.Lemonade)&&!(keep is Sims3.Gameplay.Objects.ElanvrBusiness.MassageTable&&e.Job==StaffJob.Masseuse)){released+="job:"+e.Job+">Sales,";e.Job=StaffJob.Sales;}
+            if(e!=null&&PostJob(e.Job)&&!(keep is Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand&&e.Job==StaffJob.Lemonade)&&!(keep is Sims3.Gameplay.Objects.ElanvrBusiness.MassageTable&&e.Job==StaffJob.Masseuse)&&!VenuePosts.Holds(keep,e.Job)){released+="job:"+e.Job+">Sales,";e.Job=StaffJob.Sales;}
             // 0.38.31: the stand and the table are tasks of their own (no more "Ventas" underneath).
             if(e!=null&&(keep is Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand||keep is Sims3.Gameplay.Objects.ElanvrBusiness.MassageTable)){StaffJob job=keep is Sims3.Gameplay.Objects.ElanvrBusiness.LemonadeStand?StaffJob.Lemonade:StaffJob.Masseuse;if(e.Job!=job||e.Unassigned)released+="job:"+(e.Unassigned?"none":e.Job.ToString())+">"+job+",";e.Job=job;e.Unassigned=false;}
+            StaffJob venue;if(e!=null&&VenuePosts.Job(keep,out venue)){if(e.Job!=venue||e.Unassigned)released+="job:"+(e.Unassigned?"none":e.Job.ToString())+">"+venue+",";e.Job=venue;e.Unassigned=false;}
             if(released.Length>0)Bootstrap.Trace("STAFF_POST_RELEASE; employee="+id+"; keep="+(keep==null?"job":keep.GetType().Name)+"; released="+released);
         }
         public static string WorkbenchPost(WorkbenchKind k){return k==WorkbenchKind.Robotics?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fabricante de robots"):k==WorkbenchKind.Flowers?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Florista"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fabricante de juguetes");}
@@ -154,8 +157,10 @@ namespace Elanvr.OpenForBusiness
                 else Execute(actor,business,chosen,0);
             }
         }
+        // 0.40.10 (user, TS2 difference 19): as with the TS2 telephone, a teenager may own and run a business at home; other lots need an adult.
+        public static bool AgeAllows(SimDescription sim,Lot lot,Lot home){return sim!=null&&(sim.YoungAdultOrAbove||sim.TeenOrAbove&&sim.IsHuman&&lot!=null&&lot==home);}
         public static bool CanCreate(Sim actor,Lot lot)
-        {BusinessData prior=Registry.At(lot);return Bootstrap.Ready&&actor!=null&&!actor.HasBeenDestroyed&&actor.SimDescription!=null&&actor.SimDescription.YoungAdultOrAbove&&lot!=null&&Market.OwnsLot(actor,lot)&&(prior==null||prior.PublicCommunity);}
+        {BusinessData prior=Registry.At(lot);return Bootstrap.Ready&&actor!=null&&!actor.HasBeenDestroyed&&actor.SimDescription!=null&&lot!=null&&AgeAllows(actor.SimDescription,lot,actor.LotHome)&&Market.OwnsLot(actor,lot)&&(prior==null||prior.PublicCommunity);}
         // 0.38.24: a lot without a name (bench 20261210_035302 showed "abrir un negocio en ?") falls back to its street address;
         // 0.38.26: with neither, callers say "este solar" (user, 10/12/2026) instead of the native lot type ("No se permiten visitantes").
         public static string LotName(Lot lot){if(lot==null)return string.Empty;string n=lot.Name;if(string.IsNullOrEmpty(n))n=lot.Address;return n??string.Empty;}
@@ -260,7 +265,7 @@ namespace Elanvr.OpenForBusiness
                     else if(command=="Degradar a empleado")BusinessManagers.Demote(b,e);
                     else BusinessManagers.SetMindStore(b,e,command=="Encargarse del negocio");
                 }
-                else if(command=="Despedir"&&TwoButtonDialog.Show(global::Elanvr.OpenForBusiness.OFBLocalization.Text("¿Despedir a este empleado y liquidar su salario pendiente?"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Despedir"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cancelar"))){if(Valid(actor,b)){Market.SendEmployeeHome(b,e);e.Quit=true;}}
+                else if(command=="Despedir"&&TwoButtonDialog.Show(global::Elanvr.OpenForBusiness.OFBLocalization.Text("¿Despedir a este empleado y liquidar su salario pendiente?"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Despedir"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cancelar"))){if(Valid(actor,b)){SimDescription fired=SimDescription.Find(e.SimId);Market.SendEmployeeHome(b,e);e.Quit=true;EmployeeFeelings.Order(b,actor.SimDescription,fired,"Fire",EmployeeFeelings.TakesItWell(actor.SimDescription,fired,true));}}
             }
         }
         public static void Stock(Sim actor,StockData stock)
@@ -321,7 +326,7 @@ namespace Elanvr.OpenForBusiness
                 string action=Pick(description.FullName,actions)as string;if(action!=null&&generation==Bootstrap.Generation&&Valid(actor,b))Execute(actor,b,action,employee.SimId);
             }
         }
-        private static void Owner(Sim actor,BusinessData b){List<ObjectPicker.RowInfo> rows=new List<ObjectPicker.RowInfo>();foreach(SimDescription d in actor.Household.SimDescriptions)if(d.YoungAdultOrAbove&&!d.IsDead)rows.Add(Person(d,d,d.SimDescriptionId==b.OwnerSimId?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Responsable actual"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Las ventajas personales no se duplican")));SimDescription chosen=Pick(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Responsable del negocio"),rows)as SimDescription;if(chosen!=null&&Valid(actor,b)&&chosen.Household==actor.Household&&!chosen.IsDead){Market.SetOpen(b,false);Market.DismissStaff(b);b.OwnerSimId=chosen.SimDescriptionId;b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Cambio de responsable: {0}",chosen.FullName),0);}}
+        private static void Owner(Sim actor,BusinessData b){List<ObjectPicker.RowInfo> rows=new List<ObjectPicker.RowInfo>();foreach(SimDescription d in actor.Household.SimDescriptions)if(AgeAllows(d,Registry.Lot(b),actor.LotHome)&&!d.IsDead)rows.Add(Person(d,d,d.SimDescriptionId==b.OwnerSimId?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Responsable actual"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Las ventajas personales no se duplican")));SimDescription chosen=Pick(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Responsable del negocio"),rows)as SimDescription;if(chosen!=null&&Valid(actor,b)&&chosen.Household==actor.Household&&!chosen.IsDead){Market.SetOpen(b,false);Market.DismissStaff(b);b.OwnerSimId=chosen.SimDescriptionId;b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Cambio de responsable: {0}",chosen.FullName),0);}}
         private static void Ledger(BusinessData b){List<ObjectPicker.RowInfo> rows=new List<ObjectPicker.RowInfo>();for(int n=b.Ledger.Count-1;n>=0;n--){LedgerEntry entry=b.Ledger[n];rows.Add(Row(entry,entry.DisplayDescription,(entry.Amount>=0?"+":"")+"§"+entry.Amount));}Pick(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cuentas · Beneficio §{0} · Stock §{1} · Salarios §{2}",b.Profit,b.StockExpenses,b.WageExpenses),rows);}
         private static void BuyPerk(Sim actor,BusinessData b,PerkTrack track){TalentData talents=Registry.Talents(b.OwnerSimId);int level=talents.Perks[(int)track];if(level>=5||talents.PerkPoints<=0){SimpleMessageDialog.Show(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ventaja del negocio"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Esta rama está completa o no tienes puntos disponibles."));return;}if(!TwoButtonDialog.Show(global::Elanvr.OpenForBusiness.OFBLocalization.Text("{0}\n{1}\nConsume un punto de ventaja.",BusinessRules.PerkNames[(int)track][level],BusinessRules.PerkDescriptions[(int)track][level]),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Adquirir"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cancelar")))return;if(!Valid(actor,b))return;BusinessPerkRuntime.Acquired(SimDescription.Find(b.OwnerSimId));if(!talents.Spend(track))return;Bootstrap.Trace("PERK_ACQUIRED; owner="+b.OwnerSimId+"; lot="+b.LotId+"; track="+track+"; level="+talents.Perks[(int)track]+"; points="+talents.PerkPoints);if(track==PerkTrack.Cash){int cash=BusinessRules.CashRewards[level];Registry.Household(b).ModifyFamilyFunds(cash);}}
         private static void Menu(Sim actor,BusinessData b){RestaurantMenuDialog.Show(actor,b);}

@@ -2,7 +2,7 @@
 // persisted version-zero branch. New batch code has a separate real-method suite.
 using System;
 namespace Elanvr.OpenForBusiness{
- public static class RestaurantSeating{public static void Hold(RestaurantParty p){}public static void Release(RestaurantParty p){}public static bool Refresh(BusinessSession s,RestaurantParty p){return true;}public static void Stop(){}}
+ public static class RestaurantSeating{public static void SeatResult(RestaurantDiner d,bool seated){}public static bool Avoided(RestaurantParty p,Sims3.Gameplay.Abstracts.GameObject chair){return false;}public static void Hold(RestaurantParty p){}public static void Release(RestaurantParty p){}public static bool Refresh(BusinessSession s,RestaurantParty p){return true;}public static void Stop(){}}
  public static class RestaurantCourses{public static int Due(RestaurantDiner d)
   {if(d==null||d.Removed||d.Receipt.Completed)return 0;return (int)Math.Min(Int32.MaxValue,(long)d.CarriedBill+(d.Served&&!d.Complimentary?d.Price:0));}
 public static bool Tick(BusinessSession s,RestaurantParty p){return false;}}

@@ -65,8 +65,8 @@ namespace Elanvr.OpenForBusiness
   }
   public static void Bind(Sim target)
   {
-   if(target.Interactions!=null)foreach(InteractionObjectPair pair in new List<InteractionObjectPair>(target.Interactions))if(pair.InteractionDefinition is Definition||pair.InteractionDefinition is WorkbenchServoWake.Definition||pair.InteractionDefinition is WorkbenchServoFault.Definition||pair.InteractionDefinition is WorkbenchServoChoreSwitch.Definition)target.RemoveInteractionByType(pair.InteractionDefinition);
-   if(!WorkbenchServoNeeds.IsServo(target))return;target.AddInteraction(new Definition(Command.PowerDown));target.AddInteraction(new Definition(Command.Recharge));target.AddInteraction(new WorkbenchServoWake.Definition());target.AddInteraction(new Definition(Command.RemoteOff));target.AddInteraction(new Definition(Command.RemoteOn));target.AddInteraction(new WorkbenchServoFault.Definition(true));target.AddInteraction(new WorkbenchServoChoreSwitch.Definition());
+   if(target.Interactions!=null)foreach(InteractionObjectPair pair in new List<InteractionObjectPair>(target.Interactions))if(pair.InteractionDefinition is Definition||pair.InteractionDefinition is WorkbenchServoWake.Definition||pair.InteractionDefinition is WorkbenchServoFault.Definition||pair.InteractionDefinition is WorkbenchServoChoreSwitch.Definition||pair.InteractionDefinition is WorkbenchServoTuneUp.Definition)target.RemoveInteractionByType(pair.InteractionDefinition);
+   if(!WorkbenchServoNeeds.IsServo(target))return;target.AddInteraction(new Definition(Command.PowerDown));target.AddInteraction(new Definition(Command.Recharge));target.AddInteraction(new WorkbenchServoWake.Definition());target.AddInteraction(new Definition(Command.RemoteOff));target.AddInteraction(new Definition(Command.RemoteOn));target.AddInteraction(new WorkbenchServoFault.Definition(true));target.AddInteraction(new WorkbenchServoChoreSwitch.Definition());target.AddInteraction(new WorkbenchServoTuneUp.Definition());
   }
   public static bool Queue(Sim sim,Command command)
   {

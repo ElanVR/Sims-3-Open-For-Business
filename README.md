@@ -2,7 +2,7 @@
 
 A port of *The Sims 2: Open for Business* to The Sims 3. Your Sims can own and run shops, clothing stores, restaurants, salons, ticketed venues and factories, at home or on community lots. It uses the original TS2 objects, animations and rules, adapted to the TS3 open world and interface.
 
-Current version: **0.40.8**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
+Current version: **0.40.10**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
 
 > [!WARNING]
 > **This mod is in beta.** Expect bugs and unfinished details, and expect some systems to change between versions.
@@ -40,7 +40,7 @@ The mod's texts are available in the 23 languages of The Sims 3. This guide uses
 
 ## Creating a business
 
-The owner must be a young adult or older, and their household must own the lot.
+The owner must be a young adult or older, and their household must own the lot. At home, a teen can own a business too.
 
 ### 1. Register the lot
 
@@ -89,6 +89,7 @@ A lot has one business, but that business can combine any of these services. Cus
 | **Ticketed venue** | An hourly admission fee | Nobody |
 | **Massages** | Soft'n'Tender Massage Table | Massage therapist |
 | **Lemonade** | "Squeezin' It" Lemonade Stand | Lemonade seller |
+| **Bar, coffee bar and DJ** | A bar, coffee bar or DJ booth from The Sims 3 | Bartender, barista, DJ |
 
 ### Shops
 
@@ -139,6 +140,8 @@ You can still use the sign. If you close by hand during a shift, the business st
 - **Wages** are hourly. Paying below the fair wage makes employees unhappy, and they can quit.
 - **One employee, one post.** Assigning someone to a new object frees them from the previous one.
 - **There is no limit** on the number of employees.
+- **Cleaning** covers dirty dishes, puddles and dirty objects, and also repairs what breaks.
+- **To let someone go,** choose **Lay Off Employee** to part on good terms. Firing them costs you their loyalty as a customer.
 - **Uniforms** can be created and assigned from the employee's options.
 - **Talent badges** (bronze, silver, gold) improve with practice: Sales, Cash Register, Restocking, Cosmetology, Flower Arranging, Toy Making and Robotery.
 
@@ -160,7 +163,7 @@ A factory is a business where Sims craft products at workstations. You can sell 
 1. Place a workstation on the lot. On a registered business, the business household pays for the materials. Anywhere else, the crafter's household does.
 2. Click it and choose **Make One…** or **Make Many…**. You can choose the design, name and description of each product.
 3. To put an employee on it, use **Assign Toy Maker**, **Assign Florist** or **Assign Robotics Maker**, then choose the product. They make that product over and over while the business is open.
-4. Finished products go to the business owner's inventory. If you make just one, it stays on the workstation, where you can store it or sell it for its base value.
+4. Finished products go to the business owner's inventory. If you make just one, it stays on the workstation, where you can store it or sell it for its base value (half if it is defective).
 5. To sell them in the shop, put them on display and choose **Put Up for Sale**. Crafted items are restocked with matching items you have already made, so keep some in reserve.
 
 An interrupted product keeps its progress and materials, and can be resumed.

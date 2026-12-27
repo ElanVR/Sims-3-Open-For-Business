@@ -73,7 +73,8 @@ namespace Elanvr.OpenForBusiness
             if(!OwnsLot(actor,lot)||Registry.At(lot)!=null)return null;
             BusinessData b=new BusinessData();b.World=(int)GameUtils.GetCurrentWorld();b.LotId=lot.LotId;
             b.OwnerHouseholdId=actor.Household.HouseholdId;b.OwnerSimId=actor.SimDescription.SimDescriptionId;b.Kind=kind;b.MixedServicesVersion=1;b.AdmissionEnabled=kind==BusinessKind.Venue;b.Name=name;b.LastTick=Bootstrap.Now;
-            Registry.Data.Businesses.Add(b);BindLot(b);OpenClosedSign.RefreshLot(lot,true);Bootstrap.Notify(actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Has registrado {0}. Los servicios se reconocen por la mercancía, el podio y las estaciones del solar. Asigna los puestos y abre al público.",name),false);return b;
+            bool another=false;foreach(BusinessData old in Registry.Data.Businesses)if(old.OwnerSimId==b.OwnerSimId&&!old.PublicCommunity)another=true;
+            Registry.Data.Businesses.Add(b);BusinessMemories.Opened(b,another);BindLot(b);OpenClosedSign.RefreshLot(lot,true);Bootstrap.Notify(actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Has registrado {0}. Los servicios se reconocen por la mercancía, el podio y las estaciones del solar. Asigna los puestos y abre al público.",name),false);return b;
         }
         public static void BindLot(BusinessData b)
         {Lot lot=Registry.Lot(b);if(lot==null)return;Bootstrap.Bind(lot);foreach(GameObject obj in lot.GetObjects<GameObject>())Bootstrap.Bind(obj);}
@@ -139,12 +140,12 @@ namespace Elanvr.OpenForBusiness
                 if(Registry.Household(b)==null||Registry.Lot(b)==null)return false;
                 MixedBusinessRules.Migrate(b);
                 // Each service checks its own equipment; one incomplete service cannot close the others.
-                b.EnsureCashHistory(Bootstrap.Now,Registry.Lot(b).IsResidentialLot);b.Open=true;b.ReviewIssuedThisSession=false;b.LastTick=Bootstrap.Now;b.SessionStarted=Bootstrap.Now;Session(b,true);b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Apertura"),0);
+                b.EnsureCashHistory(Bootstrap.Now,Registry.Lot(b).IsResidentialLot);b.Open=true;b.LastTick=Bootstrap.Now;b.SessionStarted=Bootstrap.Now;Session(b,true);b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Apertura"),0);
             } else { b.Open=false;SalonService.Close(b);BusinessSession s=Session(b,false);if(s!=null)s.CloseToCustomers();b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Cierre al pÃºblico"),0); }
             OpenClosedSign.RefreshLot(Registry.Lot(b),false);return true;
         }
         public static void SendEmployeeHome(BusinessData b,StaffData e)
-        {if(b==null||e==null)return;SimDescription d=SimDescription.Find(e.SimId);Sim sim=d==null?null:d.CreatedSim;EmployeeManagement.RestoreUniform(sim,e);if(!e.SentHome&&e.ShiftWorkedMinutes>0){e.LastSentHomeMinutes=Bootstrap.Now;e.RestDurationMinutes=SignRules.RestMinutes(sim==null||sim.MoodManager==null?0:sim.MoodManager.MoodValue,e.HourlyWage,FairWage(d));e.RestRecorded=true;}SettleWage(b,e);e.SentHome=true;e.OnBreak=false;e.AutomaticNeedBreak=false;e.ShiftWorkedMinutes=0;BusinessSession session=Session(b,false);if(session!=null)session.ReleaseEmployee(e.SimId);if(sim!=null&&!sim.IsSelectable&&sim.LotHome!=null)sim.InteractionQueue.Add(GoHome.Singleton.CreateInstance(sim.LotHome,sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));}
+        {if(b==null||e==null)return;SimDescription d=SimDescription.Find(e.SimId);Sim sim=d==null?null:d.CreatedSim;EmployeeManagement.RestoreUniform(sim,e);if(!e.SentHome&&e.ShiftWorkedMinutes>0){e.LastSentHomeMinutes=Bootstrap.Now;e.RestDurationMinutes=SignRules.RestMinutes(sim==null||sim.MoodManager==null?0:sim.MoodManager.MoodValue,e.HourlyWage,FairWage(d));e.RestRecorded=true;}SettleWage(b,e);e.SentHome=true;e.OnBreak=false;e.AutomaticNeedBreak=false;e.ShiftWorkedMinutes=0;BusinessSession session=Session(b,false);if(session!=null)session.ReleaseEmployee(e.SimId);EmployeeDeparture.Send(sim,e.SimId);}
         public static void DismissStaff(BusinessData b)
         {foreach(StaffData e in b.Employees)if(!e.Quit)SendEmployeeHome(b,e);b.StaffOnDuty=false;if(!b.Open){BusinessSession session=Session(b,false);if(session!=null)session.Exit();}}
         public static int CallStaff(BusinessData b)
@@ -154,8 +155,9 @@ namespace Elanvr.OpenForBusiness
                 SimDescription d=SimDescription.Find(e.SimId);if(d==null||d.IsDead||d.Household==null)continue;
                 EmployeeEmployment.Ensure(b,e);double rest=SignRules.RemainingRest(e,Bootstrap.Now);Sim sim=d.CreatedSim;
                 string reason=rest>0?global::Elanvr.OpenForBusiness.OFBLocalization.Text("necesita descansar {0} min mÃ¡s",Math.Ceiling(rest)):d.AssignedRole!=null||(sim!=null&&sim.Occupation!=null&&sim.Occupation.IsAtWork)?global::Elanvr.OpenForBusiness.OFBLocalization.Text("estÃ¡ cumpliendo otro trabajo"):null;
+                if(reason==null&&EmployeeFeelings.StaysHome(b,e,d)){e.SentHome=true;reason=global::Elanvr.OpenForBusiness.OFBLocalization.Text("hoy no quiere venir; súbele el sueldo o mejora vuestra relación");}
                 if(reason!=null){unavailable+=(unavailable.Length==0?"":"\n")+d.FullName+": "+reason+".";continue;}
-                e.SentHome=false;e.OnBreak=false;e.AutomaticNeedBreak=false;e.RestRecorded=false;e.ShiftWorkedMinutes=0;called++;
+                e.SentHome=false;e.OnBreak=false;e.AutomaticNeedBreak=false;e.RestRecorded=false;e.ShiftWorkedMinutes=0;e.Arriving=ArrivalNeeds.Comes(sim,b);called++;
             }
             if(called>0){b.StaffOnDuty=true;BusinessSession s=Session(b,true);if(s!=null)s.WakeStaff();b.Record(Bootstrap.Now,new global::Elanvr.OpenForBusiness.LedgerText("Convocar empleados: {0}",called),0);}
             if(unavailable.Length>0)Bootstrap.Notify(Registry.Owner(b),unavailable,true);return called;
@@ -178,7 +180,7 @@ namespace Elanvr.OpenForBusiness
                 if(lot==null){if(b.Open)SetOpen(b,false);DismissStaff(b);continue;}
                 if(!OwnsBusinessProperty(b)){BusinessSuccession.End(b,"property_lost");continue;}
                 if(!BusinessSuccession.Check(b,owner))continue;BusinessSuccession.ReleaseFamilyStaff(b);
-                EmployeeEmployment.Maintain(b);BusinessManagers.Migrate(b);EmployeeZombies.Lift(b);
+                EmployeeEmployment.Maintain(b);EmployeeDeparture.Tick(b,lot,now);CustomerSendHome.Tick(b,lot,now);BusinessManagers.Migrate(b);EmployeeZombies.Lift(b);
                 Sim actor=Registry.Owner(b);bool present=BusinessManagers.OwnerPresent(b);
                 bool manager=BusinessManagers.HasAssignedManager(b);
                 if(b.AutomaticHours) {
@@ -567,7 +569,7 @@ if(unit.Object is PetSaleToken){PetSaleToken token=(PetSaleToken)unit.Object;if(
             if(b==null||!Registry.Data.Businesses.Contains(b)||!BusinessPresentation.CanHire(EmployeeCount(b),0)||!EmployeeRecruitment.Eligible(b,description))return false;
             foreach(BusinessData other in Registry.Data.Businesses)if(other.Employee(description.SimDescriptionId)!=null)return false;
             EmployeeRecruitment.PrepareBadges(description);
-            StaffData staff=new StaffData();staff.SimId=description.SimDescriptionId;staff.HourlyWage=FairWage(description);staff.SentHome=!b.StaffOnDuty;
+            StaffData staff=new StaffData();staff.SimId=description.SimDescriptionId;staff.HourlyWage=FairWage(description);staff.SentHome=!b.StaffOnDuty;staff.Arriving=ArrivalNeeds.Comes(description.CreatedSim,b);
             // Reserve first: career callbacks cannot hire this Sim twice or take
             // this business's roster place before the native quit completes.
             b.Employees.Add(staff);bool hired=false;

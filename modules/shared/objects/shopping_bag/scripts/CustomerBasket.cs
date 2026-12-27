@@ -148,7 +148,10 @@ namespace Elanvr.OpenForBusiness
      visit.BasketItems.Clear();visit.Basket.Clear();visit.ShoppingBag=null;
     }else CustomerBasket.Abandon(visit);
     Bootstrap.Trace("BAG_ABANDON; customer="+visit.SimId+"; patience="+CustomerBehaviour.Brain(visit).QueuePatience+"; failures="+visit.CheckoutFailures);
-    CustomerReview.EndActivity(visit);session.Remove(visit,!Actor.IsSelectable);done=true;return true;
+    CustomerReview.EndActivity(visit);
+    // 0.40.10 (TS2 register 7FDE81DC:2007): with the bag already down, one in ten complains to the owner about the cashier.
+    if(CustomerComplaint.AfterQueue(session,visit)){done=true;return true;}
+    session.Remove(visit,!Actor.IsSelectable);done=true;return true;
    }finally{EndCommodityUpdates(done);StandardExit();}
   }
  }

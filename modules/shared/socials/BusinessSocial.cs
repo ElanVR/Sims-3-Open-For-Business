@@ -105,6 +105,7 @@ namespace Elanvr.OpenForBusiness
             while(previous.Contains(Target.CurrentInteraction)||Target.InteractionQueue!=null&&previous.Exists(delegate(InteractionInstance action){return new List<InteractionInstance>(Target.InteractionQueue.InteractionList).Contains(action);})){if(!Bootstrap.Ready||generation!=Bootstrap.Generation||Bootstrap.Now>=until||Actor.HasExitReason(ExitReason.Default))return false;Simulator.Sleep(0u);}
             Bootstrap.Trace("BUSINESS_SOCIAL_PREPARED; action="+(d==null?"none":d.Action.ToString())+"; actor="+Actor.SimDescription.SimDescriptionId+"; target="+Target.SimDescription.SimDescriptionId+"; released="+previous.Count);return Bootstrap.Ready&&generation==Bootstrap.Generation;
         }
+        public static string CantAffordScene(bool accepted){return "CantAfford"+(accepted?"Accept":"Reject");}
         public static string SceneName(Mode mode,bool accepted)
         {string name=mode==Mode.Manipulate?"Manipulate":mode==Mode.Help?"SalesHelp":mode==Mode.Show?"SalesShow":mode==Mode.HardSell?"SalesHard":mode==Mode.Discount?"SalesDiscount":mode==Mode.Dazzle?"SalesDazzle":"SalesBasic";return name+(accepted?"Accept":"Reject")+(accepted&&mode==Mode.Show?"AndShowPoint":"");}
         public static bool Push(Sim actor,Sim target,Mode action){return actor!=null&&target!=null&&actor.InteractionQueue.Add(new Definition(action).CreateInstance(target,actor,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));}
@@ -118,24 +119,29 @@ namespace Elanvr.OpenForBusiness
                 bool perkAccepted=BusinessPerkRuntime.AcceptsSocial(Actor,Target,def.Action);
                 if(def.Action==Mode.Show){VisitData shopping=Market.Visit(Target);if(shopping==null)return false;suggested=CustomerOffer.Select(Actor,shopping);if(suggested==null||!Bootstrap.Ready||generation!=Bootstrap.Generation||!suggested.Available)return false;}
                 if(!PrepareCustomer())return false;
-                bool sceneAccepted=perkAccepted;
+                bool sceneAccepted=perkAccepted,cannotPay=false;StockData offered=null;
                 bool result=def.Action==Mode.Teach?base.Run():OriginalScene(delegate{
                     if(def.Action==Mode.Network)return sceneAccepted?"NetworkAcceptAndHandshake":"NetworkReject";
                     if(def.Action==Mode.Encourage)return "Cheer"+(sceneAccepted?"Accept":"Reject");
                     if(def.Action==Mode.Speech)return "Speech"+(sceneAccepted?"Accept":"Reject");
                     VisitData current=Market.Visit(Target);if(current==null||current.Completed)return null;
                     if(def.Action==Mode.Help){suggested=CustomerOffer.Desired(current,mRetailWanted);if(suggested==null){sceneAccepted=false;return "AskedHelpdontHave";}}
+                    offered=def.Action==Mode.Show||def.Action==Mode.Help?suggested:current.Stock;
+                    cannotPay=def.Action!=Mode.Manipulate&&mTicketVisit==null&&CustomerAttention.CannotPay(current,offered);
+                    if(cannotPay){sceneAccepted=CustomerCantAffordRules.Accepted(Registry.Talents(Actor.SimDescription.SimDescriptionId).Badge(BadgeKind.Sales));return CantAffordScene(sceneAccepted);}
                     sceneAccepted=CustomerAttention.Decide(Actor,Target,current,def.Action);
                     return SceneName(def.Action,sceneAccepted);
                 },null);if(!result||!Bootstrap.Ready){Bootstrap.Trace("BusinessSocial incomplete: "+def.Action+"; actor="+Actor.ObjectId+"; target="+Target.ObjectId+"; nativeResult="+mResultCode+"; actorExit="+Actor.ExitReason+"; targetExit="+Target.ExitReason);if(Bootstrap.Ready)Bootstrap.Notify(Actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("No se pudo atender al cliente. Comprueba que ambos Sims puedan acercarse y que el cliente siga considerando la oferta."),true);return result;}
                 if(def.Action==Mode.Network||def.Action==Mode.Encourage||def.Action==Mode.Speech){if(!BusinessPerkRuntime.CanSocial(Actor,Target,def.Action)||(def.Action!=Mode.Network&&!BusinessPerkRuntime.CanPayMotives(Actor,def.Action==Mode.Encourage?OriginalPerkRules.PerkUpCosts:OriginalPerkRules.SpeechCosts)))return false;BusinessPerkRuntime.Social(Actor,Target,def.Action,perkAccepted);return true;}
                 BusinessData b=Registry.At(Actor.LotCurrent);if(b==null)return false;
                 VisitData v=Market.Visit(Target,b);TalentData talents=Registry.Talents(Actor.SimDescription.SimDescriptionId);
-                if(def.Action==Mode.Teach){TalentData student=Registry.Talents(Target.SimDescription.SimDescriptionId);List<ObjectPicker.RowInfo> rows=new List<ObjectPicker.RowInfo>();foreach(BadgeKind badge in Enum.GetValues(typeof(BadgeKind)))if(talents.Badge(badge)>student.Badge(badge))rows.Add(BusinessUI.Row(badge,global::Elanvr.OpenForBusiness.BadgeRules.Names[(int)badge],global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enseñanza práctica · +20 minutos de experiencia")));object chosen=BusinessUI.Pick(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enseñar una insignia"),rows);if(chosen is BadgeKind&&Bootstrap.Ready&&Registry.Owns(Actor,b)&&b.Employee(Target.SimDescription.SimDescriptionId)!=null)BusinessRules.TeachBadge(talents,student,(BadgeKind)chosen,10);return true;}
+                if(def.Action==Mode.Teach){TalentData student=Registry.Talents(Target.SimDescription.SimDescriptionId);List<ObjectPicker.RowInfo> rows=new List<ObjectPicker.RowInfo>();foreach(BadgeKind badge in Enum.GetValues(typeof(BadgeKind)))if(talents.Badge(badge)>student.Badge(badge))rows.Add(BusinessUI.Row(badge,global::Elanvr.OpenForBusiness.BadgeRules.Names[(int)badge],global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enseñanza práctica · +20 minutos de experiencia")));object chosen=BusinessUI.Pick(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enseñar una insignia"),rows);if(chosen is BadgeKind&&Bootstrap.Ready&&Registry.Owns(Actor,b)&&b.Employee(Target.SimDescription.SimDescriptionId)!=null){float learned=student.Experience[(int)(BadgeKind)chosen];if(BusinessRules.TeachBadge(talents,student,(BadgeKind)chosen,10))BusinessMemories.Badge(Target,(BadgeKind)chosen,learned,student.Experience[(int)(BadgeKind)chosen]);}return true;}
                 if(!b.Open||v==null||v.Business!=b||v.Completed)return true;
                 if(mRetailVisit!=null&&(v!=mRetailVisit||v.Receipt!=mRetailReceipt))return false;
+                if(cannotPay){CustomerAttention.ApplyCantAfford(Actor,Target,v,offered,sceneAccepted);return true;}
                 if(def.Action==Mode.Help){suggested=CustomerOffer.Desired(v,mRetailWanted);if(suggested==null){CustomerBrain lost=CustomerBehaviour.Brain(v);lost.NeedsHelp=false;lost.HelpStarted=0;lost.NewProduct(0,0);v.Stock=null;v.NextAction=Bootstrap.Now+2;CustomerReview.Change(v,CustomerSalesRules.Loyalty(SalesTechnique.Help,false));return true;}}
                 bool accepted=mTicketVisit!=null?TicketBrowsing.ApplySales(Actor,Target,v,def.Action,this,sceneAccepted):CustomerAttention.Apply(Actor,Target,v,def.Action,suggested,this,sceneAccepted);
+                if(!accepted&&def.Action!=Mode.Manipulate)CustomerComplaint.Consider(v,Actor.SimDescription);
                 Bootstrap.Notify(Actor,accepted?global::Elanvr.OpenForBusiness.OFBLocalization.Text("{0} ha aceptado tu atención sobre el producto.",Target.FullName):global::Elanvr.OpenForBusiness.OFBLocalization.Text("{0} no ha aceptado la propuesta de venta.",Target.FullName),false);
                 if(!Actor.HasExitReason(ExitReason.Canceled|ExitReason.InterruptionRequested)&&RestaurantCustomers.Considering(v)==null&&v.Stock!=null&&((accepted&&(def.Action==Mode.Show||def.Action==Mode.Help))||RetailConsideration.HasDecision(v,this)))RetailConsideration.Continue(v,v.Stock,this,0);
                 return true;

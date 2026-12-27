@@ -11,6 +11,8 @@ public const ulong NamePrompt=0x2928A6097CD070DEUL;
 public const ulong DescriptionPrompt=0x67A85BC81EB348BBUL;
 public const ulong AssignPath=0x4F2320B648664B86UL;
 public const ulong StoreLabel=0xEB4D5E1E13F37120UL;
+// 0.40.10 (user, TS2 difference 34): a defective product sells for half, 7F067AA0:2020.
+public static int SaleValue(int value,bool defective){return defective?value/2:value;}
 public const ulong SellLabel=0x9445849AEF554D86UL;
 public static readonly WorkbenchRecipeData[] Recipes=new WorkbenchRecipeData[]{
 new WorkbenchRecipeData(1,"CraftBrick",WorkbenchKind.Toys,0,32,new int[]{100,75,50,25},new int[]{0,0,0,0},new int[]{15,10,7,3},null,35,0xF9AB61551C47696CUL,0x04D77155235195F8UL,0x5E8EAEAAA294F3EDUL,new ulong[]{0x7ABB23B1C7CDBF14UL,0xDB9DEB6FC7A7EBF1UL,0x64F05981C13EB599UL,0xECD5879A4129654EUL,0x5FFD77EDFE52E916UL,0x162549B095DB60EEUL,0x07C65EB76538493CUL},new int[]{4},new int[][]{new int[]{0},new int[]{1},new int[]{2},new int[]{3}}),

@@ -19,7 +19,7 @@ namespace Elanvr.OpenForBusiness
    {
     if(!b.Open){Market.SetOpen(b,true);Bootstrap.Trace("COMMUNITY_HOURS; lot="+b.LotId+"; open=True");}
     b.Open=true;
-    if(!b.StaffOnDuty){foreach(StaffData e in b.Employees)if(!e.Quit){e.SentHome=false;e.OnBreak=false;e.AutomaticNeedBreak=false;e.ShiftWorkedMinutes=0;}b.StaffOnDuty=true;BusinessSession s=Market.Session(b,true);if(s!=null)s.WakeStaff();}
+    if(!b.StaffOnDuty){foreach(StaffData e in b.Employees)if(!e.Quit){Sims3.Gameplay.CAS.SimDescription d=Sims3.Gameplay.CAS.SimDescription.Find(e.SimId);e.Arriving=d!=null&&ArrivalNeeds.Comes(d.CreatedSim,lot);e.SentHome=false;e.OnBreak=false;e.AutomaticNeedBreak=false;e.ShiftWorkedMinutes=0;}b.StaffOnDuty=true;BusinessSession s=Market.Session(b,true);if(s!=null)s.WakeStaff();}
     return true;
    }
    if(b.Open){Market.SetOpen(b,false);Bootstrap.Trace("COMMUNITY_HOURS; lot="+b.LotId+"; open=False");}

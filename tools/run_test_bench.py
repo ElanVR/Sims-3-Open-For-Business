@@ -141,9 +141,15 @@ def main():
     for p in GAME.glob(pat):
      try:
       st=p.stat()
-      if st.st_mtime<start-2 or st.st_size>32*1024*1024:continue
+      if st.st_mtime<start-2:continue
       key=(p.name,st.st_mtime_ns,st.st_size)
       if seen.get(p.name)==key:continue
+      # 26/12/2026: a long batch passes 32 MB; then only the tail is read for the result (the full log is moved at the end).
+      if st.st_size>32*1024*1024:
+       with p.open('rb')as h:h.seek(-262144,2);raw=h.read()
+       seen[p.name]=key;m=re.search(r'RESULT; ([A-Z]+); ([^<&]*)',raw.decode('utf8','replace'))
+       if m and result is None:result=m.group(1);receipt['detail']=m.group(2);result_at=time.time();print('RESULT',result,m.group(2),flush=True)
+       continue
       raw=p.read_bytes();seen[p.name]=key
       if b'OFB_Bench' not in raw and b'BENCH' not in raw and b'OpenForBusiness' not in raw:continue
       (logs/p.name).write_bytes(raw);text=raw.decode('utf8','replace')

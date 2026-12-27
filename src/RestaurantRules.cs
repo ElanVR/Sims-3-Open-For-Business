@@ -36,9 +36,19 @@ namespace Elanvr.OpenForBusiness
         public const int DefaultPricePercent=100, BadValuePercent=200,
             AutonomousHungerMaximum=75, OrderWaitThreshold=45, FoodWaitThreshold=90,
             WaitPenaltyInterval=20, FastServiceMaximum=10, FastServiceReward=50,
+            SeatWaitThreshold=90, SeatWaitPenalty=-20, FastSeatReward=30, NoTablePenalty=-50, NoTableLockMinutes=90,
             OrderWaitPenalty=-30, FoodWaitPenalty=-20, BurntFoodPenalty=-50,
             GoodFoodReward=30, BadValuePenalty=-20, DineAndDashMinutes=45,
-            DineAndDashCaughtPenalty=200, MaximumAutoGroupSize=3;
+            DineAndDashCaughtPenalty=200, MaximumAutoGroupSize=4, GroupLiking=5, MenuRejectLeavePercent=65, HostIdleMinutes=4;
+  // 0.40.10 (user, TS2 difference 44): 7F1F9E13 BCON 1006 and 1007, 7F57A034 BCON 1004. An unowned restaurant comes first, then the Sales badge.
+  static readonly int[] HostPhone={40,40,30,20,10},HostScan={60,60,50,40,30},HostCalls={1,4,3,2,1},HostSale={2,10,20,30};
+  static int HostRow(bool owned,int badge){return owned?1+Math.Max(0,Math.Min(3,badge)):0;}
+  // 0 stands still for a while, 1 looks around, 2 answers the telephone.
+  public static int HostIdle(bool owned,int badge,int roll){int row=HostRow(owned,badge);return roll<HostPhone[row]?2:roll<HostScan[row]?1:0;}
+  // roll: from 0 to the limit, both included; a call has one exchange at least.
+  public static int HostCallLimit(bool owned,int badge){return HostCalls[HostRow(owned,badge)];}
+  public static int HostExchanges(int roll){return Math.Max(1,roll);}
+  public static int HostSaleChance(int badge){return HostSale[Math.Max(0,Math.Min(3,badge))];}
         public const int GoodFoodRequiredSkill=5, TipRequiredLoyalty=250, TipComfortRollMaximum=40;
         // Show To Table handshake with a child: the TS3 child arm is fully
         // stretched at 1 m (palms 16 cm apart); at 0.85 m the c2a contact
@@ -211,6 +221,7 @@ namespace Elanvr.OpenForBusiness
             int threshold,penalty;
             if(ts2State==WaitingOrderState){threshold=OrderWaitThreshold;penalty=OrderWaitPenalty;}
             else if(ts2State==WaitingFoodState){threshold=FoodWaitThreshold;penalty=FoodWaitPenalty;}
+            else if(ts2State==SeatingState){threshold=SeatWaitThreshold;penalty=SeatWaitPenalty;}
             else return 0;
             if(elapsed<threshold)return 0;
             int required=1+(elapsed-threshold)/WaitPenaltyInterval;
@@ -219,6 +230,8 @@ namespace Elanvr.OpenForBusiness
         }
         public static int FastServiceLoyaltyDelta(int elapsed)
         { return elapsed>=0 && elapsed<=FastServiceMaximum?FastServiceReward:0; }
+        public static int FastSeatLoyaltyDelta(int elapsed)
+        { return elapsed>=0 && elapsed<=FastServiceMaximum?FastSeatReward:0; }
         public static int BadValueLoyaltyDelta(int pricePercent,int currentLoyalty,int entryLoyalty)
         { return pricePercent>=BadValuePercent && currentLoyalty>entryLoyalty?BadValuePenalty:0; }
         public static int GoodFoodLoyaltyDelta(int requiredSkill)

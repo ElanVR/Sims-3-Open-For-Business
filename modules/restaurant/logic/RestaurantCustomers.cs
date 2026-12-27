@@ -4,6 +4,7 @@ using Sims3.Gameplay.Actors;
 using Sims3.Gameplay.ActorSystems;
 using Sims3.Gameplay.Core;
 using Sims3.Gameplay.Autonomy;
+using Sims3.Gameplay.CAS;
 using Sims3.Gameplay.Interactions;
 using Sims3.Gameplay.Socializing;
 using Sims3.Gameplay.Utilities;
@@ -70,8 +71,23 @@ namespace Elanvr.OpenForBusiness
    if(!accept){d.FoodGuid=0;d.RecipeKey=null;d.Price=0;}
    FinishDecision(p,d,accept);return accept;
   }
+  static double lastNoTable=-60;
+  // The host's news: the customer reacts, and the player is told, at most once an hour for the other customers.
+  public static void NoTable(RestaurantParty p,RestaurantDiner d)
+  {
+   Sim sim=d.Sim;if(sim==null||sim.HasBeenDestroyed)return;
+   if(sim.IsSelectable||!p.Business.PublicCommunity&&(Bootstrap.Now<lastNoTable||Bootstrap.Now-lastNoTable>=60)){if(!sim.IsSelectable)lastNoTable=Bootstrap.Now;Bootstrap.Notify(sim,OFBLocalization.Text("No hay mesas disponibles para este grupo."),false);}
+   SimDescription desc=SimDescription.Find(p.HostId);Sim host=desc==null?null:desc.CreatedSim;
+   if(host!=null)try{sim.PlayReaction(ReactionTypes.WhyMe,host,ReactionSpeed.NowOrLater);}catch(Exception ex){Bootstrap.Error("No table reaction",ex);}
+  }
   public static void Reject(BusinessSession s,RestaurantParty p,RestaurantDiner d)
-  {if(d==null||d.MenuDecision!=3||d.Removed||SalesPending(d.Sim)||d.Sim!=null&&d.Sim.CurrentInteraction is RestaurantNativeAction)return;VisitData v=Visit(p,d);if(v!=null){CustomerReview.EndActivity(v);CustomerIndicators.Hide(v);s.Remove(v,v.Sim!=null&&!v.Sim.IsSelectable);}}
+  {if(d==null||d.MenuDecision!=3||d.Removed||SalesPending(d.Sim)||d.Sim!=null&&d.Sim.CurrentInteraction is RestaurantNativeAction)return;VisitData v=Visit(p,d);if(v==null)return;CustomerReview.EndActivity(v);CustomerIndicators.Hide(v);
+   // 0.40.10 (user, TS2 difference 45): in an owned business 65 in 100 leave; the others stay and ask again later, 7FDFFE55:2067.
+   p.Business.Customer(v.SimId).DiningLockUntil=Bootstrap.Now+RestaurantRules.NoTableLockMinutes;
+   if(!p.Business.PublicCommunity&&v.Sim!=null&&!v.Sim.IsSelectable&&RandomUtil.GetInt(0,99)>=RestaurantRules.MenuRejectLeavePercent&&!CustomerBehaviour.WantsToLeave(v)){
+    RestaurantFlow.RemoveMember(s,v);RestaurantDiagnostics.Event(p,"MENU_REJECTED_STAYS",d);if(MixedBusiness.KeepBrowsing(s,v))return;
+   }
+   s.Remove(v,v.Sim!=null&&!v.Sim.IsSelectable);}
   public static bool SalesPending(Sim sim)
   {if(sim==null||sim.InteractionQueue==null)return false;foreach(InteractionInstance i in sim.InteractionQueue.InteractionList)if(i is BusinessSocialReceiver||i is BusinessSocial)return true;return false;}
   public static bool WaitForHelp(BusinessSession s,RestaurantParty p,RestaurantDiner d)
@@ -90,7 +106,7 @@ namespace Elanvr.OpenForBusiness
   {
    if(p==null||a==null||b==null)return false;VisitData av=Market.Visit(a),bv=Market.Visit(b);
    Sim seller=av!=null&&av.DiningParty==p&&Considering(av)!=null?b:bv!=null&&bv.DiningParty==p&&Considering(bv)!=null?a:null;
-   if(seller==null)return false;StaffData staff=p.Business.Employee(seller.SimDescription.SimDescriptionId);return Registry.Owns(seller,p.Business)||staff!=null&&!staff.OnBreak&&!staff.SentHome&&!staff.Unassigned&&staff.Job==StaffJob.Sales;
+   if(seller==null)return false;StaffData staff=p.Business.Employee(seller.SimDescription.SimDescriptionId);return Registry.Owns(seller,p.Business)||staff!=null&&!staff.OnBreak&&!staff.SentHome&&!staff.Unassigned&&(staff.Job==StaffJob.Sales||staff.Job==StaffJob.Host&&p.HostId==staff.SimId);
   }
   public static void YieldToSales(Sim sim)
   {
@@ -117,7 +133,7 @@ namespace Elanvr.OpenForBusiness
    ulong product=p.Podium.GetResourceKey().InstanceId;int occurrence=b.RecordSale(seller.SimDescription.SimDescriptionId,product,(int)technique);int points=CustomerSalesRules.BuyBar(technique,accepted);
    if(talent.Perks[(int)PerkTrack.Perception]>=4)points+=points*30/100;
    b.Interest=CustomerRules.ClampSocialInterest(b.Interest+CustomerRules.SocialInterest(points,OfferPrice(p,b),occurrence));CustomerReview.Change(v,CustomerSalesRules.Loyalty(technique,accepted));
-   if(r!=null)r.LTR.UpdateLiking(CustomerSalesRules.Relationship(technique,accepted));
+   CustomerAttention.Relate(seller,customer,r,technique,accepted);
    if(accepted&&technique==SalesTechnique.Discount){b.BargainPrice=CustomerSalesRules.DiscountedPrice(OfferPrice(p,b),100);b.InterestPrice=b.BargainPrice;}
    if(accepted&&technique==SalesTechnique.Dazzle)b.ForceGoodDeal=4;
    if(technique==SalesTechnique.Dazzle)seller.Motives.SetValue(CommodityKind.Energy,Math.Max(-100,seller.Motives.GetValue(CommodityKind.Energy)-15));

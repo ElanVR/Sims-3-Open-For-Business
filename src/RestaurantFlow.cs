@@ -67,13 +67,24 @@ namespace Elanvr.OpenForBusiness
   {
    Sim sim=visit.Sim;if(sim==null)return null;List<Sim> group=new List<Sim>();IEnumerable<Sim> pack=sim.GetPack();
    if(pack!=null)foreach(Sim companion in pack)if(companion!=sim&&group.Count<RestaurantRules.MaximumAutoGroupSize-1)group.Add(companion);
+   // 0.40.10 (user, TS2 difference 43): up to three other customers join when they get along at least a little, 7FDFFE55:205D and 2094.
+   foreach(VisitData other in session.Customers)if(group.Count<RestaurantRules.MaximumAutoGroupSize-1&&JoinsTable(session,sim,other)&&!group.Contains(other.Sim))group.Add(other.Sim);
    return Join(session,sim,group,false);
+  }
+  private static bool JoinsTable(BusinessSession session,Sim leader,VisitData visit)
+  {
+   Sim sim=visit.Sim;
+   if(sim==null||sim==leader||sim.HasBeenDestroyed||sim.IsSelectable||sim.IsSleeping||sim.LotCurrent!=session.Lot||visit.DiningParty!=null||visit.Stock!=null||visit.NativeAction!=null||visit.Phase==VisitPhase.Leaving||(visit.CompletedActivities&CustomerActivity.Dining)!=0||Bootstrap.Now<session.Business.Customer(visit.SimId).DiningLockUntil||!MixedBusiness.CanStartService(visit)||CustomerBehaviour.WantsToLeave(visit))return false;
+   Relationship relation=Relationship.Get(leader,sim,false);return relation!=null&&relation.LTR.Liking>=RestaurantRules.GroupLiking;
   }
   public static bool HasTask(RestaurantParty p,RestaurantDiner d,RestaurantTask task)
   {foreach(RestaurantAction action in Actions)if(action.Party==p&&action.Diner==d&&action.Task==task)return true;return false;}
   public static bool HasRunningTask(RestaurantParty p,RestaurantTask task){foreach(RestaurantAction a in Actions)if(a.Party==p&&a.Task==task&&a.Running)return true;return false;}
   public static bool HasActiveAction(RestaurantParty p)
   {foreach(RestaurantAction action in Actions)if(action.Party==p)return true;return false;}
+  // The escorting host only waits until everyone sits; it does not prevent moving the group to other seats.
+  public static bool OnlyHostActive(RestaurantParty p)
+  {foreach(RestaurantAction action in Actions)if(action.Party==p&&action.Task!=RestaurantTask.Host)return false;return true;}
   public static bool OwnsAction(RestaurantParty p,InteractionInstance instance){foreach(RestaurantAction action in Actions)if(action.Party==p&&action.Instance==instance&&action.Generation==Bootstrap.Generation)return true;return false;}
   public static void SetRunning(RestaurantParty party,InteractionInstance owner,bool running)
   {foreach(RestaurantAction action in Actions)if(action.Party==party&&action.Instance==owner&&action.Generation==Bootstrap.Generation){action.Running=running;return;}}
@@ -98,6 +109,7 @@ namespace Elanvr.OpenForBusiness
    RestaurantAction owned=null;foreach(RestaurantAction action in Actions)if(action.Party==party&&action.Diner==diner&&action.Task==task&&action.Instance==origin){owned=action;break;}
    if(owned==null)return;Actions.Remove(owned);if(owned.Generation!=Bootstrap.Generation||!IsLive(party))return;
    RestaurantDiagnostics.Event(party,(success?"DONE ":"FAIL ")+task,diner);
+   if(task==RestaurantTask.Seat)RestaurantSeating.SeatResult(diner,success);
    if(RestaurantService.Complete(party,task,success))return;
    // Removal must wait until this wrapper has left the native queue. Calling
    // session.Remove here would cancel our still-running head during Cleanup.
@@ -110,7 +122,7 @@ namespace Elanvr.OpenForBusiness
    else if(task==RestaurantTask.FollowHost)diner.Followed=true;
    else if(task==RestaurantTask.ReturnToPodium){party.HostReturned=true;party.HostReserved=false;}
    else if(task==RestaurantTask.Seat)diner.Seated=RestaurantNative.IsSeated(diner);
-   else if(task==RestaurantTask.TakeOrder){party.WaiterId=origin.InstanceActor.SimDescription.SimDescriptionId;foreach(RestaurantDiner member in party.Diners)if(!member.Removed&&!member.SkipCurrentCourse&&member.FoodGuid!=0)member.Ordered=true;Stage(party,RestaurantStage.WaitingFood,RestaurantRules.WaitingFoodState);}
+   else if(task==RestaurantTask.TakeOrder){party.WaiterId=origin.InstanceActor.SimDescription.SimDescriptionId;OrderTaken(party);Stage(party,RestaurantStage.WaitingFood,RestaurantRules.WaitingFoodState);}
    else if(task==RestaurantTask.Cook){if(diner.Plate==null||diner.Plate.HasBeenDestroyed)throw new InvalidOperationException("La cocina terminó sin conservar el plato original.");}
    else if(task==RestaurantTask.Serve){
     if(diner.DropRequested){DropGroup(party,diner);return;}
@@ -125,6 +137,13 @@ namespace Elanvr.OpenForBusiness
    else if(task==RestaurantTask.Bill){RestaurantAccounting.Manual(party,origin.InstanceActor);if(party.Receipt.Completed&&party.AllEaten)Stage(party,RestaurantStage.Paid,RestaurantRules.FinalState);}
    else if(task==RestaurantTask.Clean)diner.Plate=null;
   }
+  // 0.40.10 (user, TS2 difference 40): 7FDFFE55:207C rewards the quick order and restarts the clock for the food.
+  private static void OrderTaken(RestaurantParty p)
+  {
+   int elapsed=(int)Math.Max(0,Bootstrap.Now-p.WaitStarted);
+   foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&!d.SkipCurrentCourse&&d.FoodGuid!=0){if(!d.Ordered)RestaurantCustomers.Change(p,d,RestaurantRules.FastServiceLoyaltyDelta(elapsed));d.Ordered=true;}
+   p.WaitStarted=Bootstrap.Now;
+  }
   private static void Stage(RestaurantParty p,RestaurantStage stage,int original)
   {if(p.Stage==stage)return;p.Stage=stage;p.OriginalDiningState=original;p.StageStarted=Bootstrap.Now;p.NextAction=Bootstrap.Now;RestaurantDiagnostics.Event(p,"STAGE "+stage,null);}
   private static bool SeatReserved(BusinessSession session,GameObject chair)
@@ -135,8 +154,11 @@ namespace Elanvr.OpenForBusiness
   private static bool ReserveCore(BusinessSession session,RestaurantParty p,bool reception)
   {
    List<RestaurantTableInfo> tables=RestaurantNative.FindTables(session.Lot);List<RestaurantTableCandidate> candidates=new List<RestaurantTableCandidate>();List<RestaurantTableInfo> usable=new List<RestaurantTableInfo>();List<RestaurantTableInfo> islands=new List<RestaurantTableInfo>();
-   foreach(RestaurantTableInfo table in tables){
-    if(p.VisitorFlow&&table.Island!=p.VisitorBarSeating)continue;
+   foreach(RestaurantTableInfo found in tables){
+    if(p.VisitorFlow&&found.Island!=p.VisitorBarSeating)continue;
+    // 0.40.9: chairs this group could not reach are left out; the rest of their table still counts.
+    RestaurantTableInfo table=new RestaurantTableInfo{Table=found.Table,Island=found.Island,Occupied=found.Occupied};foreach(RestaurantSeatInfo seat in found.Seats)if(!RestaurantSeating.Avoided(p,seat.Chair))table.Seats.Add(seat);
+    if(table.Seats.Count==0)continue;
     if(table.Island){RestaurantTableInfo free=new RestaurantTableInfo{Table=table.Table,Island=true};foreach(RestaurantSeatInfo seat in table.Seats)if(!SeatReserved(session,seat.Chair))free.Seats.Add(seat);if(free.Seats.Count>0)islands.Add(free);continue;}
     bool reserved=table.Occupied;foreach(RestaurantParty other in session.DiningParties)if(other!=p&&!other.ReservationReleased)foreach(RestaurantDiner d in other.Diners)if(!d.Removed&&d.Table==table.Table)reserved=true;
     if(reserved)continue;usable.Add(table);candidates.Add(new RestaurantTableCandidate(table.Table.ObjectId.Value,table.Seats.Count,true));
@@ -193,7 +215,7 @@ namespace Elanvr.OpenForBusiness
     if(party.RecoveryInvalid){RestaurantAccounting.Automatic(party);if(party.Receipt.Completed)Release(session,party,false);continue;}
     if(party.DashStarted>=0){TickDash(session,party);continue;}
     if(!AutomaticMayContinue(party)){EndAutomatic(party,"AUTO_CLOSED");continue;}
-    bool missing=false;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&(d.Sim==null||d.Sim.HasBeenDestroyed||d.Sim.LotCurrent!=session.Lot))missing=true;
+    bool missing=false;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&(d.Sim==null||d.Sim.HasBeenDestroyed||d.Sim.LotCurrent!=session.Lot&&!VisitLifecycle.Crossing(session.Lot,d.Sim)))missing=true;
     if(missing){RestaurantAccounting.Automatic(party);Release(session,party,false);continue;}
     if(party.ReceptionFlow&&party.HostCompleted&&!party.HostReturned&&!HasTask(party,null,RestaurantTask.ReturnToPodium)&&Bootstrap.Now>=party.NextAction){SimDescription host=SimDescription.Find(party.HostId);if(host!=null&&host.CreatedSim!=null&&!EmployeeRouting.Pending(host.CreatedSim)&&AssignedTo(party.Business,party.HostId,StaffJob.Host))RestaurantNative.QueueReception(host.CreatedSim,party.Podium,party,null,RestaurantTask.ReturnToPodium);}
     Loyalty(party);if(!RestaurantSeating.Refresh(session,party))continue;if(Bootstrap.Now<party.NextAction)continue;
@@ -204,7 +226,7 @@ namespace Elanvr.OpenForBusiness
     if(party.Stage==RestaurantStage.Seating){
      if(!party.HostCompleted){if(!HasTask(party,null,RestaurantTask.Host)){Sim host=Worker(session,StaffJob.Host);if(host!=null){RestaurantHostDuty.Release(host);RestaurantNative.QueueHost(host,party);}}}
      foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&!d.Seated&&!HasTask(party,d,RestaurantTask.Seat)&&Bootstrap.Now>=d.NextAction)RestaurantNative.QueueSeat(party,d);
-     if(party.AllSeated&&party.HostCompleted){bool ordered=party.AllOrdered;Stage(party,ordered?RestaurantStage.WaitingFood:RestaurantStage.WaitingOrder,ordered?RestaurantRules.WaitingFoodState:RestaurantRules.WaitingOrderState);if(!ordered)party.WaitStarted=Bootstrap.Now;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&!d.Served)RestaurantNative.QueueWait(party,d);}continue;
+     if(party.AllSeated&&party.HostCompleted){RestaurantReception.SeatWait(party,true);bool ordered=party.AllOrdered;Stage(party,ordered?RestaurantStage.WaitingFood:RestaurantStage.WaitingOrder,ordered?RestaurantRules.WaitingFoodState:RestaurantRules.WaitingOrderState);if(!ordered)party.WaitStarted=Bootstrap.Now;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&!d.Served)RestaurantNative.QueueWait(party,d);}continue;
     }
     if(party.Stage==RestaurantStage.WaitingOrder){
      bool seated=true;foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&!RestaurantNative.IsSeated(d)){d.Seated=false;seated=false;if(!party.VisitorFlow&&!HasTask(party,d,RestaurantTask.Seat)&&Bootstrap.Now>=d.NextAction)RestaurantNative.QueueSeat(party,d);}if(!seated)continue;
@@ -235,10 +257,29 @@ namespace Elanvr.OpenForBusiness
      if(party.AllEaten){Stage(party,RestaurantStage.WaitingBill,RestaurantRules.FinalState);if(!party.PlayerParty)RestaurantAccounting.Automatic(party);if(party.Receipt.Completed)Stage(party,RestaurantStage.Paid,RestaurantRules.FinalState);}continue;
     }
     if(party.Stage==RestaurantStage.WaitingBill&&(!party.PlayerParty||party.Bill==0&&!party.VisitorFlow)){RestaurantAccounting.Automatic(party);if(party.Receipt.Completed)Stage(party,RestaurantStage.Paid,RestaurantRules.FinalState);}
-    if(party.Stage==RestaurantStage.Paid){bool pending=RestaurantPeers.Tips(session,party);foreach(RestaurantDiner d in party.Diners)if(d.Plate!=null&&!d.Plate.HasBeenDestroyed){pending=true;if(!HasTask(party,d,RestaurantTask.Clean)&&Bootstrap.Now>=d.NextAction){Sim cleaner=Worker(session,StaffJob.Waiter);if(cleaner!=null)RestaurantNative.QueueClean(cleaner,party,d);}}if(!pending)Release(session,party,true);}
+    if(party.Stage==RestaurantStage.Paid){bool pending=RestaurantPeers.Tips(session,party);foreach(RestaurantDiner d in party.Diners)if(d.Plate!=null&&!d.Plate.HasBeenDestroyed){pending=true;if(!HasTask(party,d,RestaurantTask.Clean)&&Bootstrap.Now>=d.NextAction){Sim cleaner=Worker(session,StaffJob.Waiter);if(cleaner!=null)RestaurantNative.QueueClean(cleaner,party,d);}}if(!pending||PaidWaitOver(session,party))Release(session,party,true);}
    }
    RestaurantHostDuty.Maintain(session);RestaurantChefDuty.Maintain(session);RestaurantWaiterDuty.Maintain(session);
   }
+  // 0.40.9: a table that has eaten and paid waited for a waiter to take its plates; with the staff gone
+  // home, or no washer to reach, the guests sat there for hours. The plate stays on the table for the
+  // next free waiter or cleaner (Upkeep).
+  private const double PaidWaitMinutes=30,PaidWaitLimit=120;
+  private static bool PaidWaitOver(BusinessSession session,RestaurantParty party)
+  {
+   double waited=Bootstrap.Now-party.StageStarted;if(waited<PaidWaitMinutes)return false;
+   foreach(RestaurantDiner d in party.Diners)if(HasTask(party,d,RestaurantTask.Clean))return false;
+   if(waited<PaidWaitLimit&&WaiterPresent(session))return false;
+   RestaurantDiagnostics.Event(party,"PAID_WAIT_OVER",null);return true;
+  }
+  private static bool WaiterPresent(BusinessSession session)
+  {
+   foreach(StaffData staff in session.Business.Employees)if(PresentWaiter(session,staff.SimId))return true;
+   foreach(RestaurantOwnerDuty duty in session.DiningDuties)if(PresentWaiter(session,duty.SimId))return true;
+   return false;
+  }
+  private static bool PresentWaiter(BusinessSession session,ulong id)
+  {if(!AssignedTo(session.Business,id,StaffJob.Waiter))return false;SimDescription desc=SimDescription.Find(id);return desc!=null&&desc.CreatedSim!=null&&desc.CreatedSim.LotCurrent==session.Lot;}
   private static int ServicePriority(RestaurantParty party){foreach(RestaurantDiner d in party.Diners)if(!d.Removed&&!d.Served&&d.Plate!=null)return 0;if(party.Stage==RestaurantStage.WaitingOrder)return 1;return party.Stage==RestaurantStage.Paid?3:2;}
   private static void DropGroup(RestaurantParty p,RestaurantDiner victim)
   {
@@ -251,6 +292,7 @@ namespace Elanvr.OpenForBusiness
   private static bool Queued(Sim sim,InteractionInstance action){if(sim.CurrentInteraction==action)return true;if(sim.InteractionQueue!=null)foreach(InteractionInstance queued in sim.InteractionQueue.InteractionList)if(queued==action)return true;return false;}
   private static void Loyalty(RestaurantParty p)
   {
+   RestaurantReception.SeatWait(p,false);
    if(p.OriginalDiningState!=RestaurantRules.WaitingOrderState&&p.OriginalDiningState!=RestaurantRules.WaitingFoodState)return;
    int elapsed=(int)Math.Max(0,Bootstrap.Now-p.WaitStarted);foreach(RestaurantDiner d in p.Diners)if(!d.Removed){int units;int delta=RestaurantRules.WaitLoyaltyDelta(p.OriginalDiningState,elapsed,d.WaitPenaltyUnits,out units);d.WaitPenaltyUnits=units;if(delta!=0)RestaurantCustomers.Change(p,d,delta);}
   }
@@ -371,8 +413,8 @@ namespace Elanvr.OpenForBusiness
   {
    if(party.ReservationReleased)return;bool finished=party.Stage==RestaurantStage.Paid&&party.Receipt.Completed;party.ReservationReleased=true;party.Stage=RestaurantStage.Leaving;RestaurantPeers.Cancel(party);RestaurantDiningSocials.Cancel(party);RestaurantSeating.Release(party);
    foreach(RestaurantAction action in new List<RestaurantAction>(Actions))if(action.Party==party){Actions.Remove(action);Sim actor=action.Instance.InstanceActor;if(actor!=null&&actor.InteractionQueue!=null)actor.InteractionQueue.CancelInteraction(action.Instance,false);}
-   foreach(RestaurantDiner diner in party.Diners){RestaurantNative.FinishWait(party,diner.Sim);VisitData visit=session.Find(diner.SimId);if(visit!=null&&visit.DiningParty==party){visit.DiningParty=null;if(finished&&MixedBusiness.FinishDining(session,visit,party.PlayerParty))continue;session.Remove(visit,sendHome&&!party.PlayerParty);}}
-   foreach(RestaurantDiner diner in party.Diners)if(!diner.Served&&diner.Plate!=null&&!diner.Plate.HasBeenDestroyed){if(diner.Plate.Parent!=null)diner.Plate.UnParent();diner.Plate.Destroy();diner.Plate=null;}
+   foreach(RestaurantDiner diner in party.Diners){RestaurantNative.FinishWait(party,diner.Sim);VisitData visit=session.Find(diner.SimId);if(visit!=null&&visit.DiningParty==party){visit.DiningParty=null;if(finished&&MixedBusiness.FinishDining(session,visit,party.PlayerParty))continue;if(party.TurnedAway&&!party.PlayerParty&&MixedBusiness.KeepBrowsing(session,visit))continue;session.Remove(visit,sendHome&&!party.PlayerParty);}}
+   foreach(RestaurantDiner diner in party.Diners)if(!diner.Served&&diner.Plate!=null&&!diner.Plate.HasBeenDestroyed){if(diner.Plate.Parent!=null)diner.Plate.UnParent();diner.Plate.Destroy();diner.Plate=null;}else if(diner.Served&&!party.PlayerParty&&!party.VisitorFlow)Upkeep.Abandon(diner.Plate);
    session.DiningParties.Remove(party);RestaurantDiagnostics.Event(party,"RELEASE",null);
    RestaurantService.DiscardTray(party);
   }

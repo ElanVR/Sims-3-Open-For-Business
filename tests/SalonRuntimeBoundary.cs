@@ -32,7 +32,7 @@ namespace Sims3.Gameplay.Abstracts{
 }
 namespace Sims3.Gameplay.Actors{
  public class Occupation{public bool IsAtWork;}
- public class Sim:GameObject{public static Sim ActiveActor;
+ public class Sim:GameObject{public static Sim ActiveActor;public Sims3.Gameplay.ActorSystems.BuffManager BuffManager=new Sims3.Gameplay.ActorSystems.BuffManager();
   public SimDescription SimDescription;public Household Household;public bool IsSelectable,IsSleeping,RouteResult=true;public Occupation Occupation;public Queue InteractionQueue=new Queue();public Sims3.SimIFace.ExitReason Reasons;public InteractionInstance CurrentInteraction{get{return InteractionQueue.Running;}}public int FamilyFunds{get{return Household==null?0:Household.FamilyFunds;}}public bool RouteToSlot(GameObject target,uint slot){Routes.Add(slot);return RouteResult;}public bool RouteToObjectRadialRange(GameObject target,float minimum,float maximum){return RouteResult;}public List<uint> Routes=new List<uint>();public void LoopIdle(){}public void AddExitReason(Sims3.SimIFace.ExitReason r){Reasons|=r;}public bool HasExitReason(Sims3.SimIFace.ExitReason r){return(Reasons&r)!=0;}
  }
  public class Queue{
@@ -55,13 +55,14 @@ namespace Sims3.Gameplay.Interactions{
   public static Action<InteractionInstance> OnTimedLoop;public static int TimedLoops;public bool DoTimedLoop(float minutes,Sims3.SimIFace.ExitReason reason){TimedLoops++;Elanvr.OpenForBusiness.Bootstrap.Now+=minutes;if(OnTimedLoop!=null)OnTimedLoop(this);return InstanceActor==null||!InstanceActor.HasExitReason(reason);}public virtual void Cleanup(){}public bool SafeToSync(){return true;}public bool StartSync(bool master,bool ignore,object cb,float n,bool social){return LinkedInteractionInstance!=null&&!LinkedInteractionInstance.Cancelled;}
   public void FinishLinkedInteraction(bool master){}public void WaitForSyncComplete(){}public void CopyExitReasonToLinkedInteraction(){}public void StandardEntry(bool use){}public void StandardExit(bool a,bool b){}public void BeginCommodityUpdates(){}public void EndCommodityUpdates(bool b){}
  }
- public class Interaction<A,T>:InteractionInstance where A:Sim where T:GameObject{public A Actor;public T Target;protected virtual bool Run(){return false;}public bool Execute(){Actor.InteractionQueue.Running=this;try{return Run();}finally{Actor.InteractionQueue.Running=null;Actor.InteractionQueue.InteractionList.Remove(this);Cleanup();}}}
+ public class Interaction<A,T>:InteractionInstance where A:Sim where T:GameObject{public bool Autonomous;public A Actor;public T Target;protected virtual bool Run(){return false;}public bool Execute(){Actor.InteractionQueue.Running=this;try{return Run();}finally{Actor.InteractionQueue.Running=null;Actor.InteractionQueue.InteractionList.Remove(this);Cleanup();}}}
  public class ImmediateInteraction<A,T>:Interaction<A,T>where A:Sim where T:GameObject{}
 }
+namespace Sims3.Gameplay.ActorSystems{public enum BuffNames{Embarrassed}public enum Origin{None}public class BuffManager{public bool AddElement(BuffNames n,Origin o){return true;}}}
 namespace Sims3.Gameplay.Socializing{
  public interface IPreventSocialization{bool SocializationAllowed(Sim a,Sim b);string GreyedOutTooltipText(Sim a,Sim b);}
  public class Relationship{public static bool Fail;public static Relationship Last;public LTR LTR=new LTR();public static Relationship Get(Sim a,Sim b,bool create){if(Fail)throw new Exception("injected relationship failure");return Last=new Relationship();}}
- public class LTR{public int Changes;public void UpdateLiking(float v){Changes++;}}
+ public class LTR{public static float Total;public int Changes;public void UpdateLiking(float v){Changes++;Total+=v;}}
 }
 namespace Elanvr.OpenForBusiness{
  public enum BadgeKind{Cosmetology}public enum StaffJob{Stylist,Manager,Cashier}public enum BusinessKind{Retail,Restaurant,Salon,Venue}public enum VisitPhase{Browsing,WaitingForCheckout,Served}
@@ -75,10 +76,11 @@ namespace Elanvr.OpenForBusiness{
  public static class ModRemoval{public static bool InProgress;}
  public static class Registry{public static BusinessData Current;public static Dictionary<ulong,TalentData> Badges=new Dictionary<ulong,TalentData>();public static TalentData Talents(ulong id){if(!Badges.ContainsKey(id))Badges[id]=new TalentData();return Badges[id];}public static Lot Lot(BusinessData b){return b.Lot;}public static BusinessData At(Lot l){return Current!=null&&Current.Lot==l?Current:null;}public static bool Owns(Sim s,BusinessData b){return b!=null&&s.Household==b.Owner;}public static Sim Owner(BusinessData b){return b.OwnerActor;}public static Household Household(BusinessData b){return b.Owner;}}
  public static partial class Market{public static BusinessSession Live;public static bool Property=true;public static BusinessSession Session(BusinessData b,bool create){return Live;}public static VisitData Visit(Sim s,BusinessData b){return Live==null?null:Live.Find(s.SimDescription.SimDescriptionId);}public static bool OwnsBusinessProperty(BusinessData b){return Property;}}
- public static class MixedBusiness{public static int UnpaidItems(VisitData v){return v.Unpaid;}public static bool CanStartService(VisitData v){return v==null||v.DiningParty==null&&!v.Pending&&v.Phase!=VisitPhase.WaitingForCheckout&&!v.Completed&&v.Unpaid==0;}}
+ public static class MixedBusiness{public static bool Busy(Sim a,BusinessData b,bool basket,ref Sims3.UI.GreyedOutTooltipCallback tip){return false;}public static int UnpaidItems(VisitData v){return v.Unpaid;}public static bool CanStartService(VisitData v){return v==null||v.DiningParty==null&&!v.Pending&&v.Phase!=VisitPhase.WaitingForCheckout&&!v.Completed&&v.Unpaid==0;}}
  public static class CustomerIndicators{public static void Hide(VisitData v){}}
  public static class RestaurantFlow{public static ulong ReservedId;public static bool ReservedWorker(ulong id){return id==ReservedId;}}
- public static class BusinessUI{public static Sims3.UI.ObjectPicker.RowInfo Person(object a,SimDescription b,string c){return new Sims3.UI.ObjectPicker.RowInfo();}public static Sims3.UI.ObjectPicker.RowInfo Row(object a,string b,string c){return new Sims3.UI.ObjectPicker.RowInfo();}public static object Pick(string title,List<Sims3.UI.ObjectPicker.RowInfo> rows){return null;}}
+ public static class BusinessTravel{sealed class None:IDisposable{public void Dispose(){}}public static IDisposable Assume(Sim a,GameObject t,bool auto){return new None();}public static bool Defer(Sim a,GameObject t,Sims3.Gameplay.Interactions.InteractionDefinition d,bool auto){return false;}}
+ public static class BusinessUI{public delegate bool Eligible(SimDescription s);public delegate bool Current(ulong id);public static readonly object ClearAssignment=new object();public static object AssignStaff(Sim a,string t,BusinessData b,Eligible e,Current c,string x,string y,bool z){return null;}public static void ReleasePosts(BusinessData b,ulong id,GameObject o){}public static Sims3.UI.ObjectPicker.RowInfo Person(object a,SimDescription b,string c){return new Sims3.UI.ObjectPicker.RowInfo();}public static Sims3.UI.ObjectPicker.RowInfo Row(object a,string b,string c){return new Sims3.UI.ObjectPicker.RowInfo();}public static object Pick(string title,List<Sims3.UI.ObjectPicker.RowInfo> rows){return null;}}
  public static class Slots{public static uint Hash(string name){return name=="RoutingSlot_0"?100u:name=="RoutingSlot_2"?102u:101u;}}
  public static class TalentBadges{public static int Awards;public static void Cosmetology(Sim s,int b){Awards++;}}
  internal sealed class SalonAnimation:IDisposable{public static List<string> Phases=new List<string>();public static string FailPhase;public bool Ready=true;internal SalonAnimation(Sim a,Sim b,Sims3.Gameplay.Objects.ElanvrBusiness.SalonChair c){}internal void Initialize(InteractionInstance i){}internal bool Phase(string s){Phases.Add(s);return s!=FailPhase;}internal void Stop(){}public void Dispose(){Ready=false;}}

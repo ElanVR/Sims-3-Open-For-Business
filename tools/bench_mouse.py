@@ -75,6 +75,7 @@ def shot(path, x, y):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--minutes', type=float, default=45)
     ap.add_argument('--shots', default=None, help='folder for a screenshot ~1 s after each click (click point marked)')
+    ap.add_argument('--reports', type=int, default=1, help='stop after this many UI_BENCH_REPORT lines (one per scenario)')
     a = ap.parse_args()
     if a.shots: Path(a.shots).mkdir(parents=True, exist_ok=True)
     start = time.time(); done = set(); seen = {}; had_window = False; gone = None
@@ -102,7 +103,7 @@ def main():
                 done.add(seq); sx, sy = click(h, int(m.group(2)), int(m.group(3)))
                 print('bench_mouse: seq=%d what=%s client=(%s,%s) screen=(%d,%d)' % (seq, m.group(4), m.group(2), m.group(3), sx, sy), flush=True)
                 if a.shots: shot(Path(a.shots) / ('%03d_%s.jpg' % (seq, m.group(4).strip())), sx, sy)
-            if 'UI_BENCH_REPORT' in text: print('bench_mouse: report seen', flush=True); return
+            if text.count('UI_BENCH_REPORT') >= a.reports: print('bench_mouse: report seen', flush=True); return
         time.sleep(0.5)
 
 if __name__ == '__main__': main()

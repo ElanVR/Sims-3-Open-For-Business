@@ -44,6 +44,7 @@ namespace Elanvr.OpenForBusiness
   }
   private void Show(Sim sim,float value){if(sim.ProgressMeter!=null)return;ProgressMeter.ShowProgressMeterBase(sim,value,ProgressMeter.GlowType.None,"Sims3.Gameplay.Core.ElanvrBusinessLessonMeter");Sims3.Gameplay.Core.ElanvrBusinessLessonMeter meter=sim.ProgressMeter as Sims3.Gameplay.Core.ElanvrBusinessLessonMeter;if(meter!=null)meter.Owner=this;}
   private void Hide(Sim sim){Sims3.Gameplay.Core.ElanvrBusinessLessonMeter meter=sim==null?null:sim.ProgressMeter as Sims3.Gameplay.Core.ElanvrBusinessLessonMeter;if(meter!=null&&meter.Owner==this)ProgressMeter.HideProgressMeter(sim,false);}
+  private bool mFollowing;
   protected override bool Run()
   {
    try{
@@ -51,12 +52,15 @@ namespace Elanvr.OpenForBusiness
     TalentData teacher=Registry.Talents(Actor.SimDescription.SimDescriptionId),learner=Registry.Talents(Target.SimDescription.SimDescriptionId);PerkTrack track=definition.Track;
     if(!PerkStudyRules.CanLearn(teacher,learner,track))return false;int generation=Bootstrap.Generation,level=learner.Perks[(int)track];bool accepted=Accepts(Actor,Target);
     if(!OriginalScene(accepted?"Knowledge":"OrderReject")||!Bootstrap.Ready||generation!=Bootstrap.Generation||!Eligible(Actor,Target)||!PerkStudyRules.CanLearn(teacher,learner,track)||learner.Perks[(int)track]!=level)return false;
+    // TS2 repeats the lesson inside one talk, so the relationship changes once per talk, not per exchange.
+    if(!accepted||!mFollowing)EmployeeFeelings.Bond(Actor,Target,OriginalPerkRules.TalkRelationship(false,accepted),OriginalPerkRules.LessonSocial(accepted));
     if(!accepted){Bootstrap.Trace("PERK_LESSON_REJECTED; teacher="+teacher.SimId+"; learner="+learner.SimId);Bootstrap.Notify(Actor,OFBLocalization.Text("{0} ha rechazado la sugerencia.",Target.FullName),false);return false;}
     if(Actor.HasExitReason(ExitReason.Canceled|ExitReason.UserCanceled|ExitReason.CanceledByScript|ExitReason.InterruptionRequested)||Target.HasExitReason(ExitReason.Canceled|ExitReason.UserCanceled|ExitReason.CanceledByScript|ExitReason.InterruptionRequested))return false;
     bool gained=PerkStudyRules.Complete(teacher,learner,track,level);PerkStudyData progress=PerkStudyRules.Find(learner,teacher.SimId,track,false);
     Bootstrap.Trace("PERK_LESSON; teacher="+teacher.SimId+"; learner="+learner.SimId+"; track="+track+"; level="+learner.Perks[(int)track]+"; exchanges="+(progress==null?0:progress.CompletedExchanges)+"; gained="+gained);
     if(gained){BusinessPerkRuntime.Acquired(Target.SimDescription);return true;}
-    return Actor.InteractionQueue.PushAsContinuation(new Definition(track).CreateInstance(Target,Actor,GetPriority(),false,true),true);
+    InteractionInstance next=new Definition(track).CreateInstance(Target,Actor,GetPriority(),false,true);BusinessPerkLesson following=next as BusinessPerkLesson;if(following!=null)following.mFollowing=true;
+    return Actor.InteractionQueue.PushAsContinuation(next,true);
    }catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("BusinessPerkLesson",ex);return false;}
    finally{if(mEnd!=AlarmHandle.kInvalidHandle){AlarmManager.Global.RemoveAlarm(mEnd);mEnd=AlarmHandle.kInvalidHandle;}Hide(Actor);Hide(Target);}
   }

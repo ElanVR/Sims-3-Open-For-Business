@@ -127,7 +127,7 @@ namespace Elanvr.OpenForBusiness
         public static void TickQueue(BusinessSession session,VisitData v,double now)
         {
             CustomerBrain brain=Brain(v);Sim sim=v.Sim;if(sim==null)return;
-            if(brain.Abandoning){if(!CustomerBasket.RequestAbandon(v)){CustomerBasket.Abandon(v);session.Remove(v,!sim.IsSelectable);}return;}
+            if(brain.Abandoning){if(CustomerComplaint.Waiting(v))return;if(!CustomerBasket.RequestAbandon(v)){CustomerBasket.Abandon(v);session.Remove(v,!sim.IsSelectable);}return;}
             // Protect the same two motives as register BHAV 2026, only for NPCs.
             if(!sim.IsSelectable){foreach(CommodityKind kind in new CommodityKind[]{CommodityKind.Energy,CommodityKind.Hunger})if(sim.Motives.GetValue(kind)<-85)sim.Motives.SetValue(kind,-85);}
             if(v.Pending){session.TryCheckout(v);return;}

@@ -287,6 +287,13 @@ namespace Elanvr.OpenForBusiness
  // as the masseuse (TS2 job 0x11); here, the table's assigned masseuse or one at the table.
  internal static class ManagerMassage
  {
+  // 0.40.10: giving a massage right now (or about to): orders wait for it, as for a salon or checkout service.
+  public static bool Serving(ulong id)
+  {
+   SimDescription d=SimDescription.Find(id);Sim sim=d==null?null:d.CreatedSim;if(sim==null||sim.HasBeenDestroyed||sim.LotCurrent==null)return false;
+   foreach(MassageTable t in sim.LotCurrent.GetObjects<MassageTable>()){MassageSession s=t==null||t.HasBeenDestroyed?null:t.Session;if(s!=null&&s.Current&&!s.Done&&s.Masseuse==sim&&(s.Started||Bootstrap.Now-s.Created<60))return true;}
+   return false;
+  }
   public static bool Working(Sim sim)
   {
    if(sim==null||sim.HasBeenDestroyed||sim.LotCurrent==null)return false;

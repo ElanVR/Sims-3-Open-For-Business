@@ -54,10 +54,18 @@ namespace Elanvr.OpenForBusiness
   // TS2: a customer who has paid leaves the register. A paid NPC who lingered on the checkout
   // spot (an autonomous social, a family member) blocked the next customer, whose checkout then
   // failed with RouteFailed. The NPC steps off the spot with TS3's own route-away (0.36.23).
+  // 0.40.10: the player's own Sim also steps off, unless the player already queued something else.
+  private static bool HasOrders(Sim buyer)
+  {
+#if GAME
+   if(buyer.InteractionQueue!=null)foreach(InteractionInstance i in buyer.InteractionQueue.InteractionList)if(i!=null&&i!=buyer.CurrentInteraction)return true;
+#endif
+   return false;
+  }
   private static void StepAway(Sim buyer)
   {
 #if GAME
-   try{if(buyer==null||buyer.HasBeenDestroyed||buyer.IsSelectable)return;buyer.RouteAway(1.5f,3f,false,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true,true,RouteDistancePreference.PreferNearestToRouteOrigin);}
+   try{if(buyer==null||buyer.HasBeenDestroyed||buyer.IsSelectable&&HasOrders(buyer))return;buyer.RouteAway(1.5f,3f,false,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true,true,RouteDistancePreference.PreferNearestToRouteOrigin);}
    catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Checkout.StepAway",ex);}
 #endif
   }

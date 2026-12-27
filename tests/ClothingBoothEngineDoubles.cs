@@ -109,8 +109,8 @@ namespace Sims3.Gameplay.Objects.Miscellaneous
 namespace Sims3.Gameplay.Socializing
 {
  public class Genealogy{public List<Genealogy> Relatives=new List<Genealogy>();public bool IsSufficientlyRelatedToRuleOutRomance(Genealogy o){return Relatives.Contains(o)||o.Relatives.Contains(this);}}
- public class LTR{public float Liking=100;}public class STC{public bool InNegativeContext;}
- public class Relationship{public LTR LTR=new LTR();public STC STC=new STC();public int CurrentLTR;public static Relationship Get(Sim a,Sim b,bool c){Engine.RelationshipQueries.Add(a);Relationship r=new Relationship();if(!Engine.Accept)r.LTR.Liking=-100;return r;}}
+ public class LTR{public static float Changed;public float Liking=100;public void UpdateLiking(float v){Changed+=v;Liking+=v;}}public class STC{public bool InNegativeContext;}
+ public class Relationship{public LTR LTR=new LTR();public STC STC=new STC();public int CurrentLTR;public static Relationship Get(Sim a,Sim b,bool c){if(!c)Engine.RelationshipQueries.Add(a);Relationship r=new Relationship();if(!Engine.Accept)r.LTR.Liking=-100;return r;}}
  public class LTRData{public bool IsRomantic;public static LTRData Get(int n){return new LTRData();}}
  public class ReactionBroadcasterParams{public float PulseRadius;public bool AffectBroadcasterRoomOnly,ReactToMultiplePulses;}
  public sealed class ReactionBroadcaster:IDisposable{public delegate void Callback(Sim witness,ReactionBroadcaster broadcaster);public ReactionBroadcaster(GameObject obj,ReactionBroadcasterParams p,Callback c){}public void Dispose(){}}

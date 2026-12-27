@@ -5,10 +5,12 @@ namespace Elanvr.OpenForBusiness
  {
   public const int RepairPoints=1000,RepairIntervalTicks=200;
   public static int BaseBreakThreshold(int recipe)
-  {switch(recipe){case 14:return 1;case 15:return 2;case 16:return 5;case 17:return 4;default:throw new ArgumentOutOfRangeException("recipe");}}
+  // 13 is the toy robot, 7F15FF26:1001 (0.40.10).
+  {switch(recipe){case 13:return 3;case 14:return 1;case 15:return 2;case 16:return 5;case 17:return 4;default:throw new ArgumentOutOfRangeException("recipe");}}
   // The original SO[000E] is signed SimAntics data, incremented by fifty
   // after a completed job. Its overflow is handled by the generic check.
   public static int AfterWork(int wear){return unchecked((short)(wear+50));}
+  public static int AfterPlay(int wear){return unchecked((short)(wear+35));}
   public static bool Breaks(int recipe,ref int wear,int protection,int sample,bool dormitory,bool neverBreak,bool forceBreak)
   {
    if(dormitory||neverBreak)return false;

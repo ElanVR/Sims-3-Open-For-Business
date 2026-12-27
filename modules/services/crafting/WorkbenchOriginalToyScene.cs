@@ -39,6 +39,9 @@ namespace Elanvr.OpenForBusiness
                 && !toy.InInventory && !SaleUse.Blocked(toy) && actor.LotCurrent == toy.LotCurrent; }
         }
 
+        // 0.40.10: the clown faces the Sim, at the distance where the original hand meets the crank (tools/build_toy_motion_0410.py).
+        private const float ClownReach = .675f;
+
         internal bool Route()
         {
             if (kind == "Brick" || kind == "Truck" || kind == "Robot" || kind == "Sprinkler")
@@ -46,7 +49,7 @@ namespace Elanvr.OpenForBusiness
                 int slot = kind == "Truck" ? 5 : kind == "Sprinkler" ? 6 : 0;
                 return actor.RouteToSlot(toy, (Slot)ResourceUtils.HashString32("RoutingSlot_" + slot));
             }
-            Vector3 point = toy.Position - toy.ForwardVector * .55f;
+            Vector3 point = toy.Position + toy.ForwardVector * (kind == "Jack" ? ClownReach : -.55f);
             return actor.RouteToPointRadius(point, .08f) && Live && actor.RouteTurnToFace(toy.Position);
         }
 
@@ -83,7 +86,7 @@ namespace Elanvr.OpenForBusiness
                 spool = Prop("WorkbenchKiteSpool");
             }
             if (!Live) return false;
-            driver = StateMachineClient.Acquire(actor, "ElanvrOFB0351Toy" + kind + (actor.SimDescription.Child ? "c" : "a"));
+            driver = StateMachineClient.Acquire(actor, "ElanvrOFB0351Toy" + kind + (actor.SimDescription.Toddler ? "p" : actor.SimDescription.Child ? "c" : "a"));
             if (!Live || driver == null) return false;
             driver.UseActorBridgeOrigins = false; driver.SetActor("x", actor);
             if (kind == "Kite")

@@ -9,7 +9,7 @@ def generate(base,name):
  if name=='RestaurantDiagnosticsTests':
   code='public static class MixedBusiness{public static string DiagnosticDescription(BusinessData b){return b.Kind.ToString();}}'
  if name=='RestaurantFlowTests':
-  code='public enum CustomerActivity{None,Shopping,Dining,Styling}public class StockData{} public static class CustomerIndicators{public static void Hide(VisitData v){}}public static class MixedBusiness{public static bool HasDining(BusinessData b){return true;}public static bool CanStartService(VisitData v){return true;}public static bool FinishDining(BusinessSession s,VisitData v,bool player){return false;}}'
+  code='public enum CustomerActivity{None,Shopping,Dining,Styling}public class StockData{} public static class CustomerIndicators{public static void Hide(VisitData v){}}public static class MixedBusiness{public static bool HasDining(BusinessData b){return true;}public static bool CanStartService(VisitData v){return true;}public static bool FinishDining(BusinessSession s,VisitData v,bool player){return false;}public static bool KeepBrowsing(BusinessSession s,VisitData v){return false;}}'
  if name=='ClothingRuntimeTests':
   code='public static class MixedBusiness{public static bool CanShop(Sims3.Gameplay.Actors.Sim a,BusinessData b){return true;}}'
  if name=='RetailFlowTests':

@@ -2,6 +2,7 @@ using System;
 using Sims3.Gameplay.Actors;
 using Sims3.Gameplay.Core;
 using Sims3.Gameplay.CAS;
+using Sims3.Gameplay.Socializing;
 using Sims3.Gameplay.Utilities;
 namespace Elanvr.OpenForBusiness
 {
@@ -19,7 +20,9 @@ namespace Elanvr.OpenForBusiness
    Household buyer=customer.Household,recipient=stylist.Household;
    if(buyer==null||recipient==null||buyer==recipient)return;
    int amount=SalonRules.TipAmount(RandomUtil.GetInt(0,39));if(buyer.FamilyFunds<amount)return;
-   Transaction.Execute(visit.SalonTipReceipt,new Transfer(visit,stylist,buyer,recipient,amount));
+   if(!Transaction.Execute(visit.SalonTipReceipt,new Transfer(visit,stylist,buyer,recipient,amount)))return;
+   // 0.40.10 (user, TS2 difference 39): the chair never changes the relationship; a tip of 10 to 99 adds 3, 7F46B637:1005.
+   try{Relationship relation=Relationship.Get(customer,stylist,true);if(relation!=null)relation.LTR.UpdateLiking(SalonRules.TipLiking);}catch(Exception ex){Bootstrap.Error("Salon relationship",ex);}
   }
   private sealed class Transfer:ITrade
   {

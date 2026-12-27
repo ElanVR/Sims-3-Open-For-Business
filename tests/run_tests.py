@@ -22,6 +22,7 @@ cases.append(('RestaurantRulesTests',['RestaurantRules']))
 cases.append(('RestaurantInvoiceTests',['RestaurantInvoices','Transaction']))
 cases.append(('RestaurantFlowTests',['RestaurantRules','RestaurantModel','RestaurantFlow','RestaurantAccounting','RestaurantRunLedger','Transaction']))
 cases.append(('SignFlowTests',['BusinessModel','SignRules','OpenClosedSign']))
+cases.append(('EmployeeFeelingsTests',['BusinessModel','OriginalCustomerTuning','CustomerRules','CustomerSalesRules','EmployeeNeedsRules','SignRules','EmployeeFeelings','CustomerComplaint']))
 cases.append(('EmployeeManagementTests',['BusinessModel','EmployeePresentation','EmployeeManagement']))
 cases.append(('PortraitPaginationTests',['BusinessModel','BusinessPresentation']))
 cases.append(('BusinessLotScopeTests',['BusinessModel','BusinessPresentation','Registry','BusinessContext']))
@@ -87,7 +88,7 @@ for name,models in cases:
         generated=OUT/'BusinessLotScopeHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay;using Sims3.Gameplay.Actors;using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.CAS;using Sims3.Gameplay.Core;using Sims3.Gameplay.Objects.Counters;using Sims3.Gameplay.Objects.ElanvrBusiness;using Sims3.SimIFace;using Sims3.UI;namespace Elanvr.OpenForBusiness{'+''.join(parts)+'}',encoding='utf8');sources.append(generated)
     if name=='RestaurantHandoffTests':
         text=(BASE/'src/RestaurantNative.cs').read_text(encoding='utf8');parts=[]
-        for klass,declarations in [('RestaurantNative',['public static bool QueuePass','public static bool ReadyForService','public static bool QueueServe','public static bool QueueClean','public static void FinishWait']),('RestaurantNativeAction',['private bool Pass','private bool Serve','private bool RunNative'])]:
+        for klass,declarations in [('RestaurantNative',['public static bool QueuePass','public static bool ReadyForService','public static bool QueueServe','public static bool QueueClean','internal static void PostponeClean','private static bool CleanPostponed','public static void FinishWait']),('RestaurantNativeAction',['private bool Pass','private bool Serve','private bool RunNative'])]:
             methods=[]
             for declaration in declarations:
                 start=text.index(declaration);body=text.index('{',start);end=body+1;depth=1
@@ -96,6 +97,7 @@ for name,models in cases:
                     if text[end]=='}':depth-=1
                     end+=1
                 methods.append(text[start:end])
+            if klass=='RestaurantNative':methods+=[next(l for l in text.splitlines()if mark in l)for mark in ('const double WasherRetryMinutes','Dictionary<RestaurantDiner,double> WasherRetry=')]
             parts.append(('public static partial class 'if klass=='RestaurantNative'else'public partial class ')+klass+'{'+''.join(methods)+'}')
         generated=OUT/'RestaurantHandoffHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.Actors;using Sims3.Gameplay.Interactions;using Sims3.Gameplay.Interfaces;using Sims3.Gameplay.Objects.FoodObjects;using Sims3.Gameplay.Objects.ElanvrBusiness;using Sims3.SimIFace;namespace Elanvr.OpenForBusiness{'+''.join(parts)+'}',encoding='utf8');sources.append(generated)
     if name=='RestaurantSeatedTests':
@@ -135,20 +137,20 @@ for name,models in cases:
 
     if name=='RestaurantFlowTests':
         text=(BASE/'src/RestaurantReception.cs').read_text(encoding='utf8');start=text.index('  public static bool Tick');end=text.index('  public static bool Arrive',start)
-        generated=OUT/'RestaurantReceptionHost.cs';generated.write_text('using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.Actors;using Sims3.Gameplay.CAS;namespace Elanvr.OpenForBusiness{public static class RestaurantReception{'+text[start:end]+'}}',encoding='utf8');sources.append(generated)
+        generated=OUT/'RestaurantReceptionHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.Actors;using Sims3.Gameplay.CAS;using Sims3.Gameplay.Core;using Sims3.Gameplay.Objects.ElanvrBusiness;namespace Elanvr.OpenForBusiness{public static class RestaurantReception{'+text[start:end]+'}}',encoding='utf8');sources.append(generated)
     if name=='RestaurantTableTests':
         text=(BASE/'src/RestaurantNative.cs').read_text(encoding='utf8');start=text.index('  public static List<RestaurantTableInfo> FindTables');end=text.index('  public static bool IsSeated',start)
         generated=OUT/'RestaurantTableHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay.Abstracts;using Sims3.Gameplay.Core;using Sims3.Gameplay.Interfaces;using Sims3.Gameplay.ObjectComponents;using Sims3.Gameplay.ActorSystems;namespace Elanvr.OpenForBusiness{public static class RestaurantNative{'+text[start:end]+'}}',encoding='utf8');sources.append(generated)
     if name=='RestaurantRegistrationTests':
         text=(BASE/'src/BusinessUI.cs').read_text(encoding='utf8');methods=[]
-        for declaration in ['public static string LotName','public static bool CanCreate','public static bool ConfirmCreation','public static bool StartBusiness','public static void PhoneAction(Sim actor,int command)','public static void PhoneAction(Sim actor,int command,Lot lot)']:
+        for declaration in ['public static string LotName','public static bool AgeAllows','public static bool CanCreate','public static bool ConfirmCreation','public static bool StartBusiness','public static void PhoneAction(Sim actor,int command)','public static void PhoneAction(Sim actor,int command,Lot lot)']:
             start=text.index(declaration);body=text.index('{',start);end=body+1;depth=1
             while depth:
                 if text[end]=='{':depth+=1
                 if text[end]=='}':depth-=1
                 end+=1
             methods.append(text[start:end])
-        generated=OUT/'RestaurantRegistrationHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay.Core;using Sims3.Gameplay.Actors;using Sims3.UI;namespace Elanvr.OpenForBusiness{public static partial class BusinessUI{'+''.join(methods)+'}}',encoding='utf8');sources.append(generated)
+        generated=OUT/'RestaurantRegistrationHost.cs';generated.write_text('using System;using System.Collections.Generic;using Sims3.Gameplay.Core;using Sims3.Gameplay.Actors;using Sims3.Gameplay.CAS;using Sims3.UI;namespace Elanvr.OpenForBusiness{public static partial class BusinessUI{'+''.join(methods)+'}}',encoding='utf8');sources.append(generated)
     if name=='CheckoutRetryTests':
         text=(BASE/'src/Interactions.cs').read_text(encoding='utf8');text=text[text.index('public sealed class Checkout:'):text.index('public sealed class WorkRegister:')]
         start=text.index('protected override bool Run()');body=text.index('{',start);end=body+1;depth=1

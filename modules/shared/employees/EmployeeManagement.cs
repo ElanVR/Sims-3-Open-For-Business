@@ -14,8 +14,8 @@ namespace Elanvr.OpenForBusiness
     // Queue original commands without interrupting a linked service.
     public sealed class EmployeeManagement : ImmediateInteraction<Sim,Sim>
     {
-        public enum Command { Assign, Unassign, Wage, Break, Resume, Home, Promote, Demote, Fire, Uniform, RemoveUniform, MindStore, StopMindStore }
-        private static string[] Names { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Asignar"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cancelar"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cambiar salario"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Tomarse un descanso"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Volver al trabajo"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enviar a casa el resto de la jornada"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ascender a dirección"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Degradar dirección"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("¡A la calle!"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Elegir uniforme"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Llevar ropa informal"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Atención, tienda"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Dejar de encargarse del negocio")}; } }
+        public enum Command { Assign, Unassign, Wage, Break, Resume, Home, Promote, Demote, Fire, Uniform, RemoveUniform, MindStore, StopMindStore, LayOff }
+        private static string[] Names { get { return new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Asignar"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cancelar"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Cambiar salario"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Tomarse un descanso"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Volver al trabajo"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Enviar a casa el resto de la jornada"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Ascender a dirección"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Degradar dirección"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("¡A la calle!"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Elegir uniforme"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Llevar ropa informal"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Atención, tienda"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Dejar de encargarse del negocio"),global::Elanvr.OpenForBusiness.OFBLocalization.Text("Prescindir de empleado")}; } }
         [DoesntRequireTuning]
         public sealed class Definition : ImmediateInteractionDefinition<Sim,Sim,EmployeeManagement>
         {
@@ -66,7 +66,7 @@ namespace Elanvr.OpenForBusiness
                 BusinessSession session=Market.Session(b,false);
                 if(d.Action!=Command.Wage&&Busy(b,employee)){Bootstrap.Notify(Actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Espera a que termine el servicio para cambiar las tareas de este empleado."),false);return true;}
                 if(d.Action==Command.Wage){BusinessData expected=b;StaffData expectedEmployee=employee;int generation=Bootstrap.Generation;int wage=order.Wage;if(wage>=0&&generation==Bootstrap.Generation&&Context(Actor,Target,out b,out employee)&&b==expected&&employee==expectedEmployee){Market.SettleWage(b,employee);employee.HourlyWage=BusinessRules.ClampWage(wage);}return true;}
-                if(d.Action==Command.Fire){BusinessData expected=b;StaffData expectedEmployee=employee;int generation=Bootstrap.Generation;if(generation==Bootstrap.Generation&&Context(Actor,Target,out b,out employee)&&b==expected&&employee==expectedEmployee&&!Busy(b,employee)){Market.SendEmployeeHome(b,employee);employee.Quit=true;}return true;}
+                if(d.Action==Command.Fire||d.Action==Command.LayOff){BusinessData expected=b;StaffData expectedEmployee=employee;int generation=Bootstrap.Generation;if(generation==Bootstrap.Generation&&Context(Actor,Target,out b,out employee)&&b==expected&&employee==expectedEmployee&&!Busy(b,employee)){Market.SendEmployeeHome(b,employee);employee.Quit=true;}return true;}
                 if(d.Action==Command.Home){Market.SendEmployeeHome(b,employee);return true;}
                 if(d.Action==Command.Uniform){if(order.Uniform!=null)EmployeeUniforms.Assign(Target,b,employee,order.Uniform);return true;}
                 if(d.Action==Command.RemoveUniform){RestoreUniform(Target,employee);employee.HasUniform=false;employee.BusinessUniformId=0;return true;}
@@ -81,9 +81,17 @@ namespace Elanvr.OpenForBusiness
             }catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("EmployeeManagement",ex);return false;}
         }
         internal static string BusyText(BusinessData b,StaffData employee)
-        {BusinessSession session=Market.Session(b,false);return "checkoutReserved="+(session!=null&&session.CheckoutReserved(employee.SimId))+"; restaurantReserved="+RestaurantFlow.ReservedWorker(employee.SimId)+"; salonReserved="+SalonService.ReservedWorker(employee.SimId);}
+        {BusinessSession session=Market.Session(b,false);return "checkoutReserved="+(session!=null&&session.CheckoutReserved(employee.SimId))+"; restaurantReserved="+RestaurantFlow.ReservedWorker(employee.SimId)+"; salonReserved="+SalonService.ReservedWorker(employee.SimId)+"; massage="+Massaging(employee);}
         internal static bool Busy(BusinessData b,StaffData employee)
-        {BusinessSession session=Market.Session(b,false);return (session!=null&&session.CheckoutReserved(employee.SimId))||RestaurantFlow.ReservedWorker(employee.SimId)||SalonService.ReservedWorker(employee.SimId);}
+        {BusinessSession session=Market.Session(b,false);return (session!=null&&session.CheckoutReserved(employee.SimId))||RestaurantFlow.ReservedWorker(employee.SimId)||SalonService.ReservedWorker(employee.SimId)||Massaging(employee);}
+        private static bool Massaging(StaffData employee)
+        {
+#if GAME
+            return ManagerMassage.Serving(employee.SimId);
+#else
+            return false;
+#endif
+        }
         private static void ChooseUniform(Sim actor,Sim target,BusinessData b,StaffData employee)
         {
             int generation=Bootstrap.Generation;BusinessUniformData chosen=BusinessUniformDialog.Show(actor,target,b,employee);

@@ -58,13 +58,36 @@ namespace Elanvr.OpenForBusiness
     if(!chair.IsActorUsingMe(sim)){chair.AddToUseList(sim);owned.Added=true;}
    }
   }
+  // 0.40.9: a free chair nobody can walk to (Sims talking beside it) refused the same diner forever.
+  // After SeatRefusalLimit native refusals in a row that chair is avoided for a while and the group
+  // moves to other seats, exactly as in a seat conflict; without other seats it keeps trying.
+  private const int SeatRefusalLimit=3;private const double SeatAvoidMinutes=60;
+  private sealed class SeatRefusal{public GameObject Chair;public int Count;public Dictionary<GameObject,double> Avoid=new Dictionary<GameObject,double>();}
+  private static readonly Dictionary<RestaurantDiner,SeatRefusal> Refusals=new Dictionary<RestaurantDiner,SeatRefusal>();
+  public static void SeatResult(RestaurantDiner d,bool seated)
+  {
+   if(d==null)return;if(seated||d.Chair==null){Refusals.Remove(d);return;}
+   SeatRefusal r;if(!Refusals.TryGetValue(d,out r)){if(Refusals.Count>64)Refusals.Clear();r=new SeatRefusal();Refusals[d]=r;}
+   if(r.Chair!=d.Chair){r.Chair=d.Chair;r.Count=0;}if(++r.Count>=SeatRefusalLimit)r.Avoid[d.Chair]=Bootstrap.Now+SeatAvoidMinutes;
+  }
+  public static bool Avoided(RestaurantParty p,GameObject chair)
+  {double until;SeatRefusal r;foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&Refusals.TryGetValue(d,out r)&&r.Avoid.TryGetValue(chair,out until)&&Bootstrap.Now<until&&until-Bootstrap.Now<=SeatAvoidMinutes)return true;return false;}
+  private static bool RelocateRefused(BusinessSession session,RestaurantParty p)
+  {
+   bool refused=false;SeatRefusal r;
+   foreach(RestaurantDiner d in p.Diners)if(!d.Removed){if(d.Served&&!d.WaterRequested)return false;if(!RestaurantNative.IsSeated(d)&&d.Chair!=null&&Refusals.TryGetValue(d,out r)&&r.Chair==d.Chair&&r.Count>=SeatRefusalLimit)refused=true;}
+   if(!refused||Bootstrap.Now<p.NextSeatRecovery||!RestaurantFlow.OnlyHostActive(p)||RestaurantPeers.HasPending(p))return false;
+   p.NextSeatRecovery=Bootstrap.Now+5;if(!RestaurantFlow.Reserve(session,p))return false;
+   foreach(RestaurantDiner d in p.Diners)if(!d.Removed){RestaurantNative.FinishWait(p,d.Sim);d.Seated=RestaurantNative.IsSeated(d);}
+   RestaurantDiagnostics.Event(p,"SEAT_UNREACHABLE_RELOCATED: order and prepared food retained",null);return true;
+  }
   public static bool Refresh(BusinessSession session,RestaurantParty p)
   {
    Hold(p);if(!p.SeatingReserved||p.ReservationReleased)return true;
    GameObject blocked=null;Sim outsider=null;
    foreach(GameObject chair in Chairs(p)){Sim sim=Occupant(chair);if(sim!=null&&!Member(p,sim)){blocked=chair;outsider=sim;break;}}
    if(blocked==null)foreach(RestaurantDiner d in p.Diners)if(!d.Removed&&!d.Served&&d.Table!=null&&!d.Table.HasBeenDestroyed){GameObject food=d.Table.GetContainedObject(d.FoodSlot)as GameObject;if(food!=null&&food!=d.Plate){blocked=d.Chair;break;}}
-   if(blocked==null){p.SeatBlockedAt=0;return true;}
+   if(blocked==null){p.SeatBlockedAt=0;return !RelocateRefused(session,p);}
    bool served=false,assigned=false;foreach(RestaurantDiner d in p.Diners)if(!d.Removed){if(d.Served&&!d.WaterRequested)served=true;if(d.Chair==blocked)assigned=true;}
    if(served&&!assigned){p.SeatBlockedAt=0;return true;}
    if(p.SeatBlockedAt<=0){p.SeatBlockedAt=Bootstrap.Now;RestaurantDiagnostics.Event(p,"SEAT_CONFLICT chair="+blocked.ObjectId+"; outsider="+(outsider==null?"food_slot":outsider.ObjectId.ToString()),null);}
@@ -80,6 +103,6 @@ namespace Elanvr.OpenForBusiness
    return served;
   }
   public static void Stop()
-  {foreach(BusinessSession session in new List<BusinessSession>(Market.Sessions))foreach(RestaurantParty p in new List<RestaurantParty>(session.DiningParties))Release(p);}
+  {Refusals.Clear();foreach(BusinessSession session in new List<BusinessSession>(Market.Sessions))foreach(RestaurantParty p in new List<RestaurantParty>(session.DiningParties))Release(p);}
  }
 }

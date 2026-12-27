@@ -111,6 +111,7 @@ namespace Elanvr.OpenForBusiness
   public static void Social(Sim actor,Sim target,BusinessSocial.Mode mode,bool accepted)
   {
    if(!CanSocial(actor,target,mode))return;
+   EmployeeFeelings.Bond(actor,target,OriginalPerkRules.TalkRelationship(mode!=BusinessSocial.Mode.Network,accepted),mode==BusinessSocial.Mode.Network?OriginalPerkRules.NetworkSocial(accepted):0);
    if(!accepted){Bootstrap.Trace("PERK_SOCIAL_REJECTED; action="+mode+"; actor="+actor.SimDescription.SimDescriptionId+"; target="+target.SimDescription.SimDescriptionId);Bootstrap.Notify(actor,OFBLocalization.Text("{0} ha rechazado la sugerencia.",target.FullName),false);return;}
    if(mode==BusinessSocial.Mode.Network){int n=Network(actor,target);Bootstrap.Trace("PERK_NETWORK; actor="+actor.SimDescription.SimDescriptionId+"; target="+target.SimDescription.SimDescriptionId+"; added="+n+"; bonus="+OriginalPerkRules.NetworkBonus(Level(actor,PerkTrack.Connections)));Bootstrap.Notify(actor,OFBLocalization.Text("Has ampliado tu red con {0} contactos de {1}.",n,target.FullName),false);return;}
    if(mode==BusinessSocial.Mode.Encourage){RegisterMood();Registry.Talents(target.SimDescription.SimDescriptionId).MoodBoostUntil=Bootstrap.Now+180;target.BuffManager.AddElement((BuffNames)MoodGuid,180f,MoodAxis.Happy,Origin.None);Cost(actor,OriginalPerkRules.PerkUpCosts);}

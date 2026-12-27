@@ -267,7 +267,7 @@ namespace Elanvr.OpenForBusiness
             return 0;
         }
         private static int DirtyCount(BusinessSession s)
-        {int dirty=0;foreach(GameObject obj in s.Lot.GetObjects<GameObject>())if(!obj.HasBeenDestroyed&&Registry.StockFor(obj)==null){CustomerBag bag=obj as CustomerBag;bool abandoned=bag!=null&&bag.Abandoned&&bag.Business==s.Business;bool cleanable=obj.Cleanable!=null&&obj.Cleanable.NeedsToBeCleaned&&(obj.Repairable==null||!obj.Repairable.Broken);if(abandoned||cleanable)dirty++;}return dirty;}
+        {int dirty=0;foreach(GameObject obj in s.Lot.GetObjects<GameObject>())if(!obj.HasBeenDestroyed&&Registry.StockFor(obj)==null){CustomerBag bag=obj as CustomerBag;bool abandoned=bag!=null&&bag.Abandoned&&bag.Business==s.Business;bool broken=obj.Repairable!=null&&obj.Repairable.Broken,cleanable=obj.Cleanable!=null&&obj.Cleanable.NeedsToBeCleaned;if(abandoned||cleanable||broken)dirty++;}return dirty;}
     }
 #if !GAME && !MANAGER_ORDERS_DOUBLE
     // Off-game builds without an order double: no social scene and no lemonade stand.
