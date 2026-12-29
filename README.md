@@ -2,7 +2,7 @@
 
 A port of *The Sims 2: Open for Business* to The Sims 3. Your Sims can own and run shops, clothing stores, restaurants, salons, ticketed venues and factories, at home or on community lots. It uses the original TS2 objects, animations and rules, adapted to the TS3 open world and interface.
 
-Current version: **0.40.10**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
+Current version: **0.40.19**. Get it from the [latest release](https://github.com/ElanVR/Sims-3-Open-For-Business/releases/latest).
 
 > [!WARNING]
 > **This mod is in beta.** Expect bugs and unfinished details, and expect some systems to change between versions.
@@ -58,6 +58,7 @@ The business usually opens as soon as you register it. If you are not ready, clo
 1. In Buy Mode, place the objects for the services you want (see [Types of business](#types-of-business)). The catalog has a filter for the mod's objects.
 2. Place an **open/closed sign** on a wall. It opens and closes the business, calls in employees and sends them home.
 3. If you sell merchandise, click each item and choose **Put Up for Sale**. Prices start at 15% above wholesale cost. You can change the price of one item, or of everything from the cash register.
+   Produce stands, freezers and shop refrigerators have an inventory instead: fill it with **View Contents** or **Stock Ingredients...**, then choose **Put Contents Up for Sale**.
 
 ### 3. Hire and assign employees
 
@@ -94,7 +95,7 @@ A lot has one business, but that business can combine any of these services. Cus
 ### Shops
 
 - Customers browse, decide what they want and pay at the register. Sales socials help them decide.
-- When an item sells, a sign takes its place. Restocking costs the wholesale price, and an employee assigned to **Restocking** can do it.
+- When an item sells, a sign takes its place. Restocking costs the wholesale price, and an employee assigned to **Restocking** can do it. Ingredients are restocked with identical ones you already have first, at no cost. Seeds and other harvestables are never bought, so keep some in reserve.
 - Almost any catalog object can be sold, including cars on the turntable display. Pets and clothes use their own displays and racks.
 
 ### Restaurants

@@ -15,7 +15,11 @@ namespace Elanvr.OpenForBusiness
 {
  public static class CustomerBasket
  {
-  public static int Grade(VisitData visit){long total=0;foreach(BasketItem item in visit.BasketItems)if(item!=null&&!item.Paid&&!item.Returned)total+=item.Price;return CustomerRules.BagGrade(total);}
+  // 0.40.14 (player request): whoever took food from a store fridge or a produce stand keeps the food basket in the hand
+  // until paying; everything bought in that visit goes in it. Grade 3 = the basket, 0-2 = the shopping bags.
+  public const int Basket=3;public const ulong BasketHeld=0x2CECBE01B8AFE400UL,BasketDown=0x75E7A462889CE791UL;
+  public static bool Food(VisitData visit){if(visit.BasketItems!=null)foreach(BasketItem item in visit.BasketItems)if(item!=null&&!item.Paid&&!item.Returned&&FixtureMotion.Food(item))return true;return false;}
+  public static int Grade(VisitData visit){if(Food(visit))return Basket;long total=0;foreach(BasketItem item in visit.BasketItems)if(item!=null&&!item.Paid&&!item.Returned)total+=item.Price;return CustomerRules.BagGrade(total);}
   public static string Factory(bool pile,int grade){return "ElanvrOFBCustomerBag"+(pile?"Pile":"Carry")+(grade==2?"Expensive":grade==1?"Medium":"Cheap");}
   public static void EnsureCarry(VisitData visit)
   {
@@ -180,7 +184,7 @@ namespace Sims3.Gameplay.Objects.ElanvrBusiness
   [Persistable(false)]private bool mModelApplied;
   [Persistable(false)]private int mGrade;
   [Persistable(false)]private bool mPile;
-  public void ApplyGrade(int grade,bool pile){grade=Math.Max(0,Math.Min(2,grade));BagGrade=grade;if(mModelApplied&&mGrade==grade&&mPile==pile)return;SetModel(new ResourceKey((pile?global::Elanvr.OpenForBusiness.CustomerBagModels.Pile:global::Elanvr.OpenForBusiness.CustomerBagModels.Carry)[grade],0x01661233,0x18000001));Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);mGrade=grade;mPile=pile;mModelApplied=true;}
+  public void ApplyGrade(int grade,bool pile){grade=Math.Max(0,Math.Min(global::Elanvr.OpenForBusiness.CustomerBasket.Basket,grade));BagGrade=grade;if(mModelApplied&&mGrade==grade&&mPile==pile)return;SetModel(new ResourceKey(grade==global::Elanvr.OpenForBusiness.CustomerBasket.Basket?(pile?global::Elanvr.OpenForBusiness.CustomerBasket.BasketDown:global::Elanvr.OpenForBusiness.CustomerBasket.BasketHeld):(pile?global::Elanvr.OpenForBusiness.CustomerBagModels.Pile:global::Elanvr.OpenForBusiness.CustomerBagModels.Carry)[grade],0x01661233,0x18000001));Sims3.SimIFace.Objects.EnableDropShadow(ObjectId,false);mGrade=grade;mPile=pile;mModelApplied=true;}
   // Native hanging-bag graph: closed grip with the arm down, not CarryGeneric's palm-up tray pose.
   public string CustomCarryGraphName{get{return "ElanvrOFBCarryShoppingBag";}}
   public string CustomCarryGraphObjectName{get{return "trashpile";}}

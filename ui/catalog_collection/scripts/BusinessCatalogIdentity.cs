@@ -53,7 +53,8 @@ namespace Elanvr.OpenForBusiness
    if(!Bootstrap.Ready||DateTime.UtcNow<Next)return;Next=DateTime.UtcNow.AddMilliseconds(100);
    try
    {
-    if(!BuyController.Active&&!BuildController.Active){Detach();return;}
+    if(!BuyController.Active&&!BuildController.Active){ShopFixtures.Furnishing(null);Detach();return;}
+    ShopFixtures.Furnishing(Sims3.Gameplay.Core.LotManager.sActiveBuildBuyLot);
     InstallProxy();Attach(Controller(typeof(BuyController)));Attach(Controller(typeof(BuildController)));
     foreach(FilterLease f in new List<FilterLease>(Filters))
     {if(f.Controller.Disposed||f.Filter.Disposed){Remove(f);continue;}if(f.Faulted){f.Faulted=false;f.NativeCell.GetType().GetMethod("SetChecked").Invoke(f.NativeCell,new object[]{false});f.Changed();}}

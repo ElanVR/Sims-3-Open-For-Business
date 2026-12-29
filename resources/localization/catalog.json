@@ -10241,6 +10241,28 @@
       ]
     },
     {
+      "id": "5A8C3D752FBBF1D1",
+      "source": "Está lleno: caben {0} artículos.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/retail/logic/displays/ShopFixtures.cs",
+          "line": 241,
+          "boundary": "display-property:TooltipText"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:5A8C3D752FBBF1D1",
+      "private_stbl_key": "CDD604884DC2FDE1",
+      "stbl_keys": [],
+      "format_signature": [
+        [
+          "0",
+          "",
+          null
+        ]
+      ]
+    },
+    {
       "id": "5ACE0A15CAF55542",
       "source": "Toldo comercial · StoryBookWhite · HCorner",
       "aliases": [],
@@ -17391,6 +17413,22 @@
       ]
     },
     {
+      "id": "A0CE3D62921DC439",
+      "source": "Ver contenido",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/retail/logic/displays/ShopStorage.cs",
+          "line": 25,
+          "boundary": "display-return:GetInteractionName"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:A0CE3D62921DC439",
+      "private_stbl_key": "AEACA11983942D36",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
       "id": "A106E1AC3AF772B6",
       "source": "Sin tarea",
       "aliases": [],
@@ -19775,6 +19813,22 @@
       ],
       "private_key": "Elanvr/OpenForBusiness/Localization:B2A83E1CACCCBAA4",
       "private_stbl_key": "2940B3B647ECDCB6",
+      "stbl_keys": [],
+      "format_signature": []
+    },
+    {
+      "id": "B2C8119654B62DB5",
+      "source": "Aquí solo se pueden guardar ingredientes y comida preparada.",
+      "aliases": [],
+      "context": [
+        {
+          "file": "modules/retail/logic/displays/ShopStorage.cs",
+          "line": 142,
+          "boundary": "display-call:Notify[1]"
+        }
+      ],
+      "private_key": "Elanvr/OpenForBusiness/Localization:B2C8119654B62DB5",
+      "private_stbl_key": "8895F1E95BA79D4F",
       "stbl_keys": [],
       "format_signature": []
     },

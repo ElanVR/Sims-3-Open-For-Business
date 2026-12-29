@@ -26,7 +26,12 @@ namespace Elanvr.OpenForBusiness
   private static bool Pending;
   private static List<DisplayFoodHold> Holds{get{if(Registry.Data.DisplayFood==null)Registry.Data.DisplayFood=new List<DisplayFoodHold>();return Registry.Data.DisplayFood;}}
   public static bool InDisplay(PreparedFood food)
-  {IGameObject parent=food==null?null:food.Parent;for(int depth=0;parent!=null&&depth<16;depth++){RefrigeratedDisplay display=parent as RefrigeratedDisplay;if(display!=null)return !display.HasBeenDestroyed&&display.InWorld;parent=parent.Parent;}return false;}
+  {
+#if GAME
+   // 0.40.19: also what is kept in the inventory of a freezer.
+   if(food!=null&&food.ItemComp!=null&&food.ItemComp.InventoryParent!=null){RefrigeratedDisplay store=food.ItemComp.InventoryParent.Owner as RefrigeratedDisplay;return store!=null&&!store.HasBeenDestroyed&&store.InWorld;}
+#endif
+   IGameObject parent=food==null?null:food.Parent;for(int depth=0;parent!=null&&depth<16;depth++){RefrigeratedDisplay display=parent as RefrigeratedDisplay;if(display!=null)return !display.HasBeenDestroyed&&display.InWorld;parent=parent.Parent;}return false;}
   public static void Schedule(){if(Pending||!Bootstrap.Ready)return;Pending=true;BusinessBuildTools.Defer(delegate{Pending=false;Tick();});}
   public static void Sync(PreparedFood food)
   {
@@ -40,7 +45,13 @@ namespace Elanvr.OpenForBusiness
   public static void Tick()
   {
    int world=(int)GameUtils.GetCurrentWorld();foreach(DisplayFoodHold hold in new List<DisplayFoodHold>(Holds))if(hold.World==world){if(hold.Food==null||hold.Food.HasBeenDestroyed)Holds.Remove(hold);else Sync(hold.Food);}
-   foreach(RefrigeratedDisplay display in Sims3.Gameplay.Queries.GetObjects<RefrigeratedDisplay>())if(display.InWorld&&!display.HasBeenDestroyed)foreach(GameObject obj in display.GetContainedObjectList<GameObject>(display.GetContainmentSlots())){PreparedFood food=obj as PreparedFood;if(food!=null)Sync(food);else foreach(PreparedFood child in obj.GetContainedObjectList<PreparedFood>(obj.GetContainmentSlots()))Sync(child);}
+   foreach(RefrigeratedDisplay display in Sims3.Gameplay.Queries.GetObjects<RefrigeratedDisplay>())if(display.InWorld&&!display.HasBeenDestroyed)
+   {
+#if GAME
+    foreach(GameObject kept in ShopStorage.Items(display))Sync(kept as PreparedFood);
+#endif
+    foreach(GameObject obj in display.GetContainedObjectList<GameObject>(display.GetContainmentSlots())){PreparedFood food=obj as PreparedFood;if(food!=null)Sync(food);else foreach(PreparedFood child in obj.GetContainedObjectList<PreparedFood>(obj.GetContainmentSlots()))Sync(child);}
+   }
   }
   public static void ReleaseForRemoval(){int world=(int)GameUtils.GetCurrentWorld();foreach(DisplayFoodHold hold in new List<DisplayFoodHold>(Holds))if(hold.World==world){Resume(hold);Holds.Remove(hold);}}
   public static void Stop(){Pending=false;}

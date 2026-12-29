@@ -73,7 +73,7 @@ namespace Elanvr.OpenForBusiness
             // option for them; with nothing else to browse, a customer with a basket goes to the
             // register as anywhere else (0.36.23).
             bool petBlocked=!MixedBusiness.CanBrowsePets(v);
-            foreach(StockData stock in Registry.StockAt(v.Business))if(stock.Available&&!session.IsReserved(stock,v)&&stock.Display.UseCount==0&&!(stock.Display is PetShopDisplay&&(petBlocked||!PetShop.CanNpcBuy(v,(PetShopDisplay)stock.Display)))&&CustomerProductSelection.Accessible(sim,stock.Display))available.Add(stock);
+            foreach(StockData stock in Registry.StockAt(v.Business))if(stock.Available&&!session.IsReserved(stock,v)&&stock.Display.UseCount==0&&!(stock.Display is PetShopDisplay&&(petBlocked||!PetShop.CanNpcBuy(v,(PetShopDisplay)stock.Display)))&&CustomerProductSelection.Accessible(sim,stock.Shown))available.Add(stock);
             if(available.Count==0){
                 if(choice==ShoppingChoice.AskForHelp){CustomerReview.BeginActivity(v);v.Stock=null;brain.NewProduct(0,0);brain.NeedsHelp=true;brain.HelpStarted=-1;CustomerIndicators.Hide(v);QueueHelp(session,v);return;}
                 if(v.BasketCount>0)session.BeginCheckout(v);else{brain.Shopping=CustomerRules.ShoppingAfterBrowse(brain.Shopping,false);v.NextAction=now+5;}return;
@@ -117,7 +117,7 @@ namespace Elanvr.OpenForBusiness
         public static bool QueueHelp(BusinessSession session,VisitData visit)
         {
             if(visit==null||visit.Sim==null||session==null||!Brain(visit).NeedsHelp||BusinessSession.HasPendingInteraction(visit.Sim))return false;
-            GameObject destination=visit.Stock==null?null:visit.Stock.Display;
+            GameObject destination=visit.Stock==null?null:visit.Stock.Shown;
             if(destination==null||destination.HasBeenDestroyed)destination=Market.Register(visit.Business);
             if(destination==null){Brain(visit).NeedsHelp=false;visit.Stock=null;return false;}
             bool queued=visit.Sim.InteractionQueue.Add(new WaitForHelp.Definition(visit).CreateInstance(destination,visit.Sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));
@@ -137,21 +137,45 @@ namespace Elanvr.OpenForBusiness
             while(brain.QueueStage<stage){brain.QueueStage++;CustomerReview.Change(v,CustomerRules.QueuePenalty(brain.QueueStage));}
             if(brain.QueuePatience<=0){Bootstrap.Trace("BAG_QUEUE_EXPIRED; customer="+v.SimId+"; waited="+(now-v.QueueStarted)+"; patience="+brain.QueuePatience+"; register="+brain.QueueRegister+"; pending="+v.Pending);CustomerReview.Change(v,-150);brain.Abandoning=true;if(!CustomerBasket.RequestAbandon(v)){CustomerBasket.Abandon(v);session.Remove(v,!sim.IsSelectable);}return;}
             if(!BusinessSession.HasPendingInteraction(sim))QueuePosition(session,v);
+            else if(brain.QueueRegister!=0){
+                // 0.40.17: nobody attends this register and another one is attended: go to the end of that line.
+                ulong better=SelectRegister(session,v);
+                if(better!=0&&better!=brain.QueueRegister){Bootstrap.Trace("REGISTER_CHANGED; customer="+v.SimId+"; from="+brain.QueueRegister+"; to="+better);JoinLine(v,better);}
+            }
+        }
+        private static void JoinLine(VisitData v,ulong register)
+        {CustomerBrain brain=Brain(v);brain.QueueRegister=register;brain.RouteFailures=0;v.QueueStarted=Bootstrap.Now;}
+        // The player clicked this register: pay here, even if another one has a shorter line.
+        public static void ChooseRegister(VisitData v,BusinessRegister register)
+        {
+            if(v==null||register==null||v.Pending||!(register.Parent is Sims3.Gameplay.Objects.Counters.Counter))return;
+            CustomerBrain brain=Brain(v);ulong id=register.ObjectId.Value;brain.ChosenRegister=id;if(brain.FailedRegister==id)brain.FailedRegister=0;
+            if(brain.QueueRegister!=id)JoinLine(v,id);
+        }
+        private static double Distance(Sim sim,GameObject target)
+        {Vector3 way=target.Position-sim.Position;return Math.Sqrt(way.x*way.x+way.z*way.z)+(Math.Abs(way.y)>1.5f?20:0);} // another floor means stairs
+        private static int LineLength(BusinessSession session,VisitData v,ulong register)
+        {int length=0;foreach(VisitData other in session.Customers)if(other!=v&&!other.Completed&&other.Phase==VisitPhase.WaitingForCheckout&&Brain(other).QueueRegister==register)length++;return length;}
+        private static ulong SelectRegister(BusinessSession session,VisitData v)
+        {
+            CustomerBrain brain=Brain(v);
+            List<CustomerQueueCandidate> candidates=new List<CustomerQueueCandidate>();
+            foreach(BusinessRegister register in session.Lot.GetObjects<BusinessRegister>()){
+                if(register.HasBeenDestroyed||!(register.Parent is Sims3.Gameplay.Objects.Counters.Counter))continue;
+                int length=LineLength(session,v,register.ObjectId.Value);
+                Sims3.Gameplay.CAS.SimDescription d=Sims3.Gameplay.CAS.SimDescription.Find(register.CashierSimId);
+                bool staffed=register.HasCashier&&d!=null&&d.CreatedSim!=null&&!d.CreatedSim.IsSleeping&&d.CreatedSim.LotCurrent==session.Lot;
+                candidates.Add(new CustomerQueueCandidate{Id=register.ObjectId.Value,Staffed=staffed,Waiting=length,Distance=Distance(v.Sim,register)});
+            }
+            return CustomerQueueRules.Select(candidates,brain.QueueRegister,brain.FailedRegister,brain.RetryRegisterAfter,Bootstrap.Now,brain.ChosenRegister);
         }
         public static void QueuePosition(BusinessSession session,VisitData v)
         {
             CustomerBrain brain=Brain(v);
-            if(brain.RouteFailures>=10){brain.FailedRegister=brain.QueueRegister;brain.RetryRegisterAfter=Bootstrap.Now+10;brain.QueueRegister=0;brain.RouteFailures=0;}
-            List<CustomerQueueCandidate> candidates=new List<CustomerQueueCandidate>();
-            foreach(BusinessRegister register in session.Lot.GetObjects<BusinessRegister>()){
-                if(register.HasBeenDestroyed||!(register.Parent is Sims3.Gameplay.Objects.Counters.Counter))continue;
-                int length=0;foreach(VisitData other in session.Customers)if(other!=v&&!other.Completed&&other.Phase==VisitPhase.WaitingForCheckout&&Brain(other).QueueRegister==register.ObjectId.Value)length++;
-                Sims3.Gameplay.CAS.SimDescription d=Sims3.Gameplay.CAS.SimDescription.Find(register.CashierSimId);
-                bool staffed=register.HasCashier&&d!=null&&d.CreatedSim!=null&&!d.CreatedSim.IsSleeping&&d.CreatedSim.LotCurrent==session.Lot;
-                candidates.Add(new CustomerQueueCandidate{Id=register.ObjectId.Value,Staffed=staffed,Waiting=length});
-            }
-            ulong chosen=CustomerQueueRules.Select(candidates,brain.QueueRegister,brain.FailedRegister,brain.RetryRegisterAfter,Bootstrap.Now);
+            if(brain.RouteFailures>=10){brain.FailedRegister=brain.QueueRegister;brain.RetryRegisterAfter=Bootstrap.Now+10;brain.QueueRegister=0;brain.ChosenRegister=0;brain.RouteFailures=0;}
+            ulong chosen=SelectRegister(session,v);
             BusinessRegister selected=GameObject.GetObject(new ObjectGuid(chosen)) as BusinessRegister;if(selected==null)return;
+            if(brain.QueueRegister!=chosen)Bootstrap.Trace("REGISTER_CHOSEN; customer="+v.SimId+"; register="+chosen+"; line="+LineLength(session,v,chosen)+"; distance="+Distance(v.Sim,selected).ToString("0.0"));
             brain.QueueRegister=chosen;
             v.Sim.InteractionQueue.Add(new WaitForCheckout.Definition(v).CreateInstance(selected,v.Sim,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));
         }
@@ -169,7 +193,7 @@ namespace Elanvr.OpenForBusiness
             // both interaction queues. A late callback cannot repay the old basket.
             if(visit.BasketItems!=null)visit.BasketItems.Clear();if(visit.Basket!=null)visit.Basket.Clear();visit.BrowseSince=Bootstrap.Now;
             visit.Receipt=new Receipt();visit.Stock=null;visit.RegisterId=0;visit.CashierSimId=0;visit.NativeAction=null;visit.Phase=VisitPhase.Browsing;visit.NextAction=Bootstrap.Now+2;
-            CustomerBrain brain=Brain(visit);brain.NewProduct(0,0);brain.NeedsHelp=false;brain.Abandoning=false;brain.QueueRegister=0;brain.QueuePatience=50;brain.QueueStage=0;brain.RouteFailures=0;
+            CustomerBrain brain=Brain(visit);brain.NewProduct(0,0);brain.NeedsHelp=false;brain.Abandoning=false;brain.QueueRegister=0;brain.ChosenRegister=0;brain.QueuePatience=50;brain.QueueStage=0;brain.RouteFailures=0;
             return true;
         }
     }
@@ -193,9 +217,9 @@ namespace Elanvr.OpenForBusiness
         {
             if(wanted==0)return false;BusinessSession session=Market.Session(visit.Business,false);
             foreach(StockData stock in Registry.StockAt(visit.Business)){
-                if(stock==null||!stock.Available||stock.Display==null||stock.Display.HasBeenDestroyed||stock.Display.LotCurrent!=Actor.LotCurrent||stock.Display.UseCount!=0||(session!=null&&session.IsReserved(stock,visit)))continue;
+                if(stock==null||!stock.Available||stock.Display==null||stock.Display.HasBeenDestroyed||stock.Shown.LotCurrent!=Actor.LotCurrent||stock.Display.UseCount!=0||(session!=null&&session.IsReserved(stock,visit)))continue;
                 CustomerProductSelection.Describe(stock);
-                if(stock.CatalogKey!=wanted||(stock.Display.Position-Actor.Position).LengthSqr()>16||!Actor.CanSeeObject(stock.Display))continue;
+                if(stock.CatalogKey!=wanted||(stock.Shown.Position-Actor.Position).LengthSqr()>16||!Actor.CanSeeObject(stock.Shown))continue;
                 StockData previous=visit.Stock;visit.Stock=stock;CustomerBrain brain=CustomerBehaviour.Brain(visit);brain.NewProduct(CustomerBehaviour.OfferedPrice(visit,stock),stock.Value);brain.NeedsHelp=false;
                 if(RetailConsideration.Continue(visit,stock,this,0)){brain.HelpStarted=0;return true;}
                 brain.NeedsHelp=true;visit.Stock=previous;return false;
@@ -257,7 +281,7 @@ namespace Elanvr.OpenForBusiness
             CustomerBasket.EnsureCarry(visit);if(!Bootstrap.Ready||((Definition)InteractionDefinition).Generation!=Bootstrap.Generation||visit.Completed||visit.Pending)return false;int previousPosition=-1;ulong previousCashier=ulong.MaxValue;
             StandardEntry();BeginCommodityUpdates();bool done=false;
             try{
-                while(Bootstrap.Ready&&((Definition)InteractionDefinition).Generation==Bootstrap.Generation&&!visit.Completed&&!visit.Pending&&visit.Phase==VisitPhase.WaitingForCheckout&&!CustomerBehaviour.Brain(visit).Abandoning&&!Target.HasBeenDestroyed&&Actor.LotCurrent==session.Lot){
+                while(Bootstrap.Ready&&((Definition)InteractionDefinition).Generation==Bootstrap.Generation&&!visit.Completed&&!visit.Pending&&visit.Phase==VisitPhase.WaitingForCheckout&&!CustomerBehaviour.Brain(visit).Abandoning&&CustomerBehaviour.Brain(visit).QueueRegister==Target.ObjectId.Value&&!Target.HasBeenDestroyed&&Actor.LotCurrent==session.Lot){
                     int position=0;foreach(VisitData other in session.Customers)if(other!=visit&&!other.Completed&&other.Phase==VisitPhase.WaitingForCheckout&&(other.Pending&&other.RegisterId==Target.ObjectId.Value||CustomerBehaviour.Brain(other).QueueRegister==Target.ObjectId.Value&&RegisterRules.Before(other.QueueStarted,other.SimId,visit.QueueStarted,visit.SimId)))position++; // 0.40.4: a buyer already paying here keeps the checkout spot, even one dispatched before joining the line
                     if(position!=previousPosition||Target.CashierSimId!=previousCashier){
                         Sims3.Gameplay.CAS.SimDescription d=Sims3.Gameplay.CAS.SimDescription.Find(Target.CashierSimId);Sim cashier=d==null?null:d.CreatedSim;

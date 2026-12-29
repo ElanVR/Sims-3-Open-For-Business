@@ -34,7 +34,7 @@ namespace Elanvr.OpenForBusiness
   {
    List<StockData> result=new List<StockData>();if(window==null||window.HasBeenDestroyed||!window.ConnectsToRoom(0))return result;int inside=window.GetAdjoiningRoom(0);if(inside<=0)return result;
    List<WindowProduct> descriptors=new List<WindowProduct>();Dictionary<ulong,StockData> objects=new Dictionary<ulong,StockData>();
-   foreach(StockData stock in Registry.StockAt(business))if(stock.Available){GameObject product=stock.Display;ulong id=product.ObjectId.Value;objects[id]=stock;descriptors.Add(new WindowProduct{Id=id,Room=product.RoomId,SaleFlags=1,Valid=true,Distance=(product.PositionOnFloor-window.PositionOnFloor).Length()});}
+   foreach(StockData stock in Registry.StockAt(business))if(stock.Available){GameObject product=stock.Shown;ulong id=stock.Display.ObjectId.Value;objects[id]=stock;descriptors.Add(new WindowProduct{Id=id,Room=product.RoomId,SaleFlags=1,Valid=true,Distance=(product.PositionOnFloor-window.PositionOnFloor).Length()});}
    foreach(ulong id in CustomerWindowRules.Candidates(inside,descriptors))result.Add(objects[id]);return result;
   }
  }
@@ -55,7 +55,7 @@ namespace Elanvr.OpenForBusiness
    Route route=Actor.CreateRoute();route.PlanToPointRadialRange(center,1.25f+Target.Dimensions.z,2, direction,45,RouteDistancePreference.PreferNearestToRouteDestination,RouteOrientationPreference.TowardsObject,Target.LotCurrent.LotId,new int[]{0});
    if(!route.PlanResult.Succeeded()||!Actor.DoRoute(route))return false;
    StandardEntry();BeginCommodityUpdates();bool done=false;
-   try{Actor.LookAtManager.SetInteractionLookAt(stock.Display,30,LookAtJointFilter.TorsoBones|LookAtJointFilter.HeadBones);Actor.LoopIdle();for(int n=0;n<4;n++){if(!Bootstrap.Ready||d.Generation!=Bootstrap.Generation||!d.Business.Open||!stock.Available||!DoTimedLoop(RandomUtil.GetInt(1,6)+1,ExitReason.Default))return false;}done=true;}
+   try{Actor.LookAtManager.SetInteractionLookAt(stock.Shown,30,LookAtJointFilter.TorsoBones|LookAtJointFilter.HeadBones);Actor.LoopIdle();for(int n=0;n<4;n++){if(!Bootstrap.Ready||d.Generation!=Bootstrap.Generation||!d.Business.Open||!stock.Available||!DoTimedLoop(RandomUtil.GetInt(1,6)+1,ExitReason.Default))return false;}done=true;}
    finally{Actor.LookAtManager.ClearInteractionLookAt();EndCommodityUpdates(done);StandardExit();}
    // Browsing is the original next interaction; looking does not reserve goods,
    // create a customer record, add a bag or charge either household.

@@ -23,6 +23,9 @@ namespace Elanvr.OpenForBusiness
   private readonly Dictionary<string,IGameObject> Bound=new Dictionary<string,IGameObject>();
   private readonly List<GameObject> Props=new List<GameObject>();
   private readonly Dictionary<uint,bool> Handlers=new Dictionary<uint,bool>();
+#if GAME
+  private readonly SceneEffects Effects=new SceneEffects();
+#endif
   private uint WantX,WantY;private bool GotX,GotY;
   internal MassageLemonadeScene(InteractionInstance owner,Sim lead,string graph){Owner=owner;Lead=lead;Graph=graph;}
   internal bool Live{get{return !Disposed&&Driver!=null&&Bootstrap.Ready&&Generation==Bootstrap.Generation&&Lead!=null&&!Lead.HasBeenDestroyed;}}
@@ -51,6 +54,9 @@ namespace Elanvr.OpenForBusiness
    if(Driver==null)throw new InvalidOperationException("Original graph unavailable: "+Graph);
    Driver.UseActorBridgeOrigins=false;Driver.SetActor("x",Lead);
    if(objects!=null)foreach(KeyValuePair<string,IGameObject> pair in objects){Driver.SetActor(pair.Key,pair.Value);Bound[pair.Key]=pair.Value;}
+#if GAME
+   if(Bound.ContainsKey("stand"))Effects.Bind(Driver,"x,stand",delegate(string actor){IGameObject bound;return !Live?null:actor=="x"?(GameObject)Lead:Bound.TryGetValue(actor,out bound)?bound as GameObject:null;});
+#endif
    Driver.EnterState("x","Enter");
    Bootstrap.Trace("ORIGINAL_SCENE_START; graph="+Graph+"; lead="+Lead.ObjectId);
   }
@@ -106,6 +112,9 @@ namespace Elanvr.OpenForBusiness
   public void Dispose()
   {
    if(Disposed)return;Disposed=true;StateMachineClient driver=Driver;Driver=null;
+#if GAME
+   Effects.Dispose();
+#endif
    if(Owner!=null&&Owner.mCurrentStateMachine==driver)Owner.mCurrentStateMachine=null;
    if(Lead!=null&&!Lead.HasBeenDestroyed&&driver!=null&&Lead.BridgeOrigin!=null&&Lead.BridgeOrigin.IsOnStateMachine(driver))Lead.BridgeOrigin=null;
    try{if(driver!=null){try{driver.RemoveAllEventHandlers();driver.Reset();}finally{driver.Dispose();}}}

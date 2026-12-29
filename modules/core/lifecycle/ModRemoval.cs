@@ -90,6 +90,9 @@ namespace Elanvr.OpenForBusiness
                 foreach(CustomerBag bag in Sims3.Gameplay.Queries.GetObjects<CustomerBag>())if(bag.Items!=null)foreach(BasketItem item in bag.Items)if(!Market.RestoreForRemoval(item))throw new InvalidOperationException(global::Elanvr.OpenForBusiness.OFBLocalization.Text("No se pudo recuperar una bolsa abandonada."));
                 if(Registry.Data.PendingReturns!=null)foreach(BasketItem item in new List<BasketItem>(Registry.Data.PendingReturns))if(!Market.RestoreForRemoval(item))throw new InvalidOperationException(global::Elanvr.OpenForBusiness.OFBLocalization.Text("Queda una devolución sin propietario o espacio disponible."));
                 DisplayFood.ReleaseForRemoval();
+#if GAME
+                foreach(ShopDisplay display in Sims3.Gameplay.Queries.GetObjects<ShopDisplay>())if(ClothingCommunity.Unowned(display.LotCurrent))ShopFixtures.DropTown(display);
+#endif
                 foreach(GameObject obj in OwnedObjects())PreserveContents(obj);
                 foreach(BusinessData business in new List<BusinessData>(Registry.Data.Businesses))if(business.World==(int)GameUtils.GetCurrentWorld())Market.Unregister(business);
                 Bootstrap.RuntimeReport("REMOVAL_OCCUPATIONS; released="+EmployeeOccupation.RemoveAll());
@@ -98,6 +101,9 @@ namespace Elanvr.OpenForBusiness
                 foreach(GameObject obj in Sims3.Gameplay.Queries.GetObjects<GameObject>())Strip(obj);
                 foreach(Sim sim in Sims3.Gameplay.Queries.GetObjects<Sim>())ReleasePostures(sim);
                 foreach(GameObject obj in OwnedObjects()){
+#if GAME
+                    ShopDisplay bin=obj as ShopDisplay;if(bin!=null&&ClothingCommunity.Unowned(bin.LotCurrent))ShopFixtures.DropHidden(bin);
+#endif
                     PreserveContents(obj);CustomerBag bag=obj as CustomerBag;if(bag!=null&&bag.Parent is Sim)CustomerBasket.ExitCarry(bag.Parent as Sim,bag);
                     if(obj.Parent!=null)obj.UnParent();Inventory inventory=Inventory.ParentInventory(obj);if(inventory!=null&&!inventory.TryToRemove(obj))throw new InvalidOperationException(global::Elanvr.OpenForBusiness.OFBLocalization.Text("No se pudo retirar un objeto del inventario: {0}",obj.GetType().Name));obj.Destroy();
                 }

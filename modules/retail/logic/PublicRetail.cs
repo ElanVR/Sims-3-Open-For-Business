@@ -27,6 +27,10 @@ namespace Elanvr.OpenForBusiness
   public static void Refresh()
   {
    if(!Bootstrap.Ready||ModRemoval.InProgress)return;Start();
+#if GAME
+   // One bin per pass: a lot full of stands fills up over a few passes instead of in a single hitch.
+   foreach(ShopDisplay display in Sims3.Gameplay.Queries.GetObjects<ShopDisplay>())if(ShopFixtures.SupplyPublic(display))break;
+#endif
    foreach(ShopDisplay display in Sims3.Gameplay.Queries.GetObjects<ShopDisplay>())Discover(display);
    foreach(ShopCounter counter in Sims3.Gameplay.Queries.GetObjects<ShopCounter>())Discover(counter);
    foreach(CarDisplay platform in Sims3.Gameplay.Queries.GetObjects<CarDisplay>())Discover(platform);
@@ -46,7 +50,7 @@ namespace Elanvr.OpenForBusiness
     BusinessData business=ClothingCommunity.EnsureRetail(lot);if(!Eligible(business))continue;
     StockData stock=Registry.StockFor(item);
     if(stock==null){stock=Market.Mark(business,item);if(stock!=null)Bootstrap.Trace("PUBLIC_RETAIL_MARK; lot="+business.LotId+"; object="+item.ObjectId+"; container="+container.ObjectId);}
-    if(stock!=null&&Registry.ForStock(stock)==business)Market.EnsurePublicTemplate(stock);
+    if(stock!=null&&!stock.BulkProduce&&Registry.ForStock(stock)==business)Market.EnsurePublicTemplate(stock);
    }
   }
   public static bool Pending(StockData stock)
@@ -57,15 +61,15 @@ namespace Elanvr.OpenForBusiness
   }
   public static void Purchased(BusinessData business,StockData stock)
   {
-   if(!Eligible(business)||stock==null||stock.Clothing||stock.Pets||stock.Removed||!stock.SoldOut||Registry.ForStock(stock)!=business)return;
-   stock.PublicRestockAt=Bootstrap.Now+60;Retry.Remove(stock);
+   if(!Eligible(business)||stock==null||stock.Clothing||stock.Pets||stock.BulkProduce||stock.Removed||!stock.SoldOut||Registry.ForStock(stock)!=business)return;
+   stock.PublicRestockAt=Bootstrap.Now+(stock.TownStock?1:60);Retry.Remove(stock);
    Bootstrap.Trace("PUBLIC_RETAIL_RESTOCK_SCHEDULED; lot="+business.LotId+"; product="+stock.Name+"; due="+stock.PublicRestockAt);
   }
   public static void Tick(BusinessData business,double now)
   {
    if(!Eligible(business))return;bool reload=Reloads.Remove(business.LotId);
    foreach(StockData stock in Registry.StockAt(business)){
-    if(stock.Removed||stock.Clothing||stock.Pets)continue;
+    if(stock.Removed||stock.Clothing||stock.Pets||stock.BulkProduce)continue;
     if(stock.Available){Market.EnsurePublicTemplate(stock);continue;}
     if(!stock.SoldOut||Pending(stock))continue;
     if(stock.PublicRestockAt<=0)stock.PublicRestockAt=now+60;

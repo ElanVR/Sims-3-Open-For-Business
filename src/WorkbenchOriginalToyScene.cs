@@ -20,6 +20,9 @@ namespace Elanvr.OpenForBusiness
         private StateMachineClient driver;
         private GameObject hand, flyer, spool, tool;
         private bool failed, carried, disposed;
+#if GAME
+        private readonly SceneEffects effects = new SceneEffects();
+#endif
         private string last;
 
         internal WorkbenchOriginalToyScene(Sim actor, WorkbenchArtifact toy, InteractionInstance owner)
@@ -107,6 +110,9 @@ namespace Elanvr.OpenForBusiness
                 uint id = value;
                 driver.AddPersistentSynchronousScriptEventHandler(id, delegate(StateMachineClient sm, IEvent ev) { Event(id); });
             }
+#if GAME
+            effects.Bind(driver, "x,product,flyer", delegate(string who) { return !Live ? null : who == "x" ? actor : who == "product" ? toy : flyer; });
+#endif
             driver.EnterState("x", "Enter");
             if (kind == "Truck")
             {
@@ -143,17 +149,42 @@ namespace Elanvr.OpenForBusiness
             {
                 if (id == 100) { Held(hand, false, false); Held(tool, false, false); }
                 else if (id == 101 || id == 104)
-                { toy.HiddenForPlay = id == 101; toy.SetHiddenFlags(id == 101 ? HiddenFlags.Model : HiddenFlags.Nothing); }
+                { toy.HiddenForPlay = id == 101; toy.SetHiddenFlags(id == 101 ? HiddenFlags.Model : HiddenFlags.Nothing);
+#if GAME
+                  Lights(id == 104 ? "Shown" : "Hidden");
+#endif
+                }
                 else if (id == 102 || id == 103) Held(hand, false, id == 102);
                 else if (id == 105 || id == 106) Held(tool, true, id == 105);
             }
         }
 
+#if GAME
+        // Lights of the original scripts: 7FB2BFA0:1005 truck siren, 7F15FF26:100D/1003 toy robot heart, bulb and eyes.
+        private void Lights(string phase)
+        {
+            if (kind == "Truck")
+            {
+                if (phase == "Start" || phase == "Stop") effects.Keep("firetrucksirenall", toy, "slot_toyfiretruck_lights_fx", phase == "Start");
+            }
+            else if (kind == "Robot" && (phase == "Shown" || phase == "Hidden" || phase == "Bad" || phase == "Stop"))
+            {
+                bool on = phase == "Shown" && !toy.Defective;
+                effects.Keep("toyrobotheart", toy, "slot_robottoy_body_fx", on);
+                effects.Keep("toyrobotbulb", toy, "slot_robottoy_head_fx", on);
+                effects.Keep("toyroboteyes", toy, "slot_robottoy_head_fx", on);
+                effects.Keep("toyrobotevilfx", toy, "slot_robottoy_head_fx", phase == "Bad");
+            }
+        }
+#endif
         internal bool Phase(string phase)
         {
             if (!Live || driver == null || actor.HasExitReason(ExitReason.Default)) return false;
             string state = last == phase ? phase + "2" : phase;
             last = state;
+#if GAME
+            Lights(phase);
+#endif
             driver.RequestState(true, "x", state, DriverRequestFlags.kRequestEmulateEdith, 15);
             if (!Live) return false;
             driver.FlushEventQueue();
@@ -171,6 +202,9 @@ namespace Elanvr.OpenForBusiness
         {
             if (disposed) return;
             disposed = true;
+#if GAME
+            effects.Dispose();
+#endif
             StateMachineClient owned = driver; driver = null;
             try
             {

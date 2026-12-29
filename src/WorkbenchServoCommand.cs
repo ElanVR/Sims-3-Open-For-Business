@@ -14,7 +14,11 @@ namespace Elanvr.OpenForBusiness
  {
   public enum Command{PowerDown,Recharge,Boot,Wait,RemoteOff,RemoteOn,RemoteShutdown}
   private sealed class Pose
-  {public Sim Sim;public StateMachineClient Driver;public InteractionInstance Owner;public int Generation=Bootstrap.Generation;public bool Pending=true,Cancelled,ReturnReady;public string Phase;public long ReturnTick;}
+  {
+#if GAME
+   public readonly SceneEffects Effects=new SceneEffects();
+#endif
+   public Sim Sim;public StateMachineClient Driver;public InteractionInstance Owner;public int Generation=Bootstrap.Generation;public bool Pending=true,Cancelled,ReturnReady;public string Phase;public long ReturnTick;}
   private static readonly Dictionary<Sim,Pose> Poses=new Dictionary<Sim,Pose>();
   private static readonly Dictionary<Sim,object> ReturningPoses=new Dictionary<Sim,object>();
   private static readonly Dictionary<Sim,object> ExternalPoses=new Dictionary<Sim,object>();
@@ -96,11 +100,19 @@ namespace Elanvr.OpenForBusiness
    bool returning=Returning(sim);if(ExternalPoses.ContainsKey(sim)&&!returning)return null;
    Pose pose;if(Poses.TryGetValue(sim,out pose)){if(pose.Pending||pose.Cancelled||pose.Driver==null)return null;pose.Owner=owner;return pose;}
    pose=new Pose{Sim=sim,Owner=owner};Poses.Add(sim,pose);bool keep=false;
-   try{if(!returning&&!BusinessAnimationHandoff.Idle(sim,pose.Generation))return null;pose.Driver=StateMachineClient.Acquire(sim,returning?"ElanvrOFB03534ServoReturn":"ElanvrOFB0350Servo",AnimationPriority.kAPNormalPlus);if(pose.Driver==null||pose.Cancelled||!Context(sim,pose.Generation)||sim.CurrentInteraction!=owner)return null;pose.Driver.UseActorBridgeOrigins=false;pose.Driver.SetActor("x",sim);if(returning)pose.Driver.AddSynchronousOneShotScriptEventHandler(59990,delegate(StateMachineClient sm,IEvent ev){Pose current;if(!pose.Cancelled&&Context(sim,pose.Generation)&&Poses.TryGetValue(sim,out current)&&current==pose){pose.ReturnReady=true;pose.ReturnTick=Simulator.TicksElapsed();}});pose.Driver.EnterState("x","Enter");keep=true;return pose;}
+   try{if(!returning&&!BusinessAnimationHandoff.Idle(sim,pose.Generation))return null;pose.Driver=StateMachineClient.Acquire(sim,returning?"ElanvrOFB03534ServoReturn":"ElanvrOFB0350Servo",AnimationPriority.kAPNormalPlus);if(pose.Driver==null||pose.Cancelled||!Context(sim,pose.Generation)||sim.CurrentInteraction!=owner)return null;pose.Driver.UseActorBridgeOrigins=false;pose.Driver.SetActor("x",sim);
+#if GAME
+   pose.Effects.Bind(pose.Driver,"x",delegate(string actor){return Context(sim,pose.Generation)?sim:null;});
+#endif
+   if(returning)pose.Driver.AddSynchronousOneShotScriptEventHandler(59990,delegate(StateMachineClient sm,IEvent ev){Pose current;if(!pose.Cancelled&&Context(sim,pose.Generation)&&Poses.TryGetValue(sim,out current)&&current==pose){pose.ReturnReady=true;pose.ReturnTick=Simulator.TicksElapsed();}});pose.Driver.EnterState("x","Enter");keep=true;return pose;}
    finally{pose.Pending=false;if(!keep||pose.Cancelled)Release(pose);}
   }
   private static void Release(Pose pose)
-  {Pose current;if(Poses.TryGetValue(pose.Sim,out current)&&current==pose)Poses.Remove(pose.Sim);pose.Cancelled=true;if(pose.Pending)return;StateMachineClient driver=pose.Driver;pose.Driver=null;if(driver!=null){try{if(pose.Sim!=null&&!pose.Sim.HasBeenDestroyed&&pose.Sim.BridgeOrigin!=null&&pose.Sim.BridgeOrigin.IsOnStateMachine(driver))pose.Sim.BridgeOrigin=null;}finally{try{driver.Reset();}finally{driver.Dispose();}}}}
+  {Pose current;if(Poses.TryGetValue(pose.Sim,out current)&&current==pose)Poses.Remove(pose.Sim);pose.Cancelled=true;if(pose.Pending)return;
+#if GAME
+   pose.Effects.Dispose();
+#endif
+   StateMachineClient driver=pose.Driver;pose.Driver=null;if(driver!=null){try{if(pose.Sim!=null&&!pose.Sim.HasBeenDestroyed&&pose.Sim.BridgeOrigin!=null&&pose.Sim.BridgeOrigin.IsOnStateMachine(driver))pose.Sim.BridgeOrigin=null;}finally{try{driver.Reset();}finally{driver.Dispose();}}}}
   public static void Stop(){foreach(Pose pose in new List<Pose>(Poses.Values))Release(pose);ExternalPoses.Clear();ReturningPoses.Clear();}
   private bool Phase(Pose pose,string phase)
   {if(pose==null||pose.Cancelled||pose.Owner!=this||!Context(Actor,pose.Generation)||Actor.CurrentInteraction!=this||Actor.HasExitReason(ExitReason.Default))return false;bool hold=phase=="LoopOff"||phase=="LoopBroken";if(hold&&pose.Phase==phase)return true;Bootstrap.Trace("SERVO_PHASE; sim="+Actor.SimDescription.SimDescriptionId+"; phase="+phase+"; sustained="+hold);pose.Driver.RequestState(!hold,"x",phase,DriverRequestFlags.kRequestEmulateEdith,10);pose.Phase=phase;pose.Driver.FlushEventQueue();

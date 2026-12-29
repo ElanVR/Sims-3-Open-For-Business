@@ -520,6 +520,10 @@
     "new": "modules/restaurant/logic/native_services/Services.cs"
   },
   {
+    "old": "src/ShopStorage.cs",
+    "new": "modules/retail/logic/displays/ShopStorage.cs"
+  },
+  {
     "old": "src/ShopFixtures.cs",
     "new": "modules/retail/logic/displays/ShopFixtures.cs"
   },
@@ -1274,5 +1278,9 @@
   {
     "old": "src/VenueInteractions.cs",
     "new": "modules/services/venue_posts/VenueInteractions.cs"
+  },
+  {
+    "old": "src/SceneEffects.cs",
+    "new": "modules/shared/scenes/SceneEffects.cs"
   }
 ]

@@ -1,10 +1,10 @@
 {
-  "version": "0.40.10",
+  "version": "0.40.19",
   "candidate": true,
-  "package": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.40.10/Elanvr_OpenForBusiness_TS3.package",
-  "sha256": "1325a33843e1fcb9d06fc57d3cc395c0fb05c433c926ae7d89c61138b22ff775",
+  "package": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.40.19/Elanvr_OpenForBusiness_TS3.package",
+  "sha256": "6a1e505318ec033c23cf33fa8c17b3d65f47700ebadf7f532bd94b74acb97fb2",
   "asset_manifest": "D:/TS3_Modding_Releases/Abren_Negocios_TS3_0.36.24/Elanvr_OpenForBusiness_TS3.manifest.json",
-  "assembly_version": "0.40.10.0",
+  "assembly_version": "0.40.19.0",
   "embedded_3d_enabled": true,
   "native_render_status": "user_confirmed_0.26.5_renderer_unchanged",
   "orientation_status": "0.26.7_resources_preserved",
@@ -17,17 +17,17 @@
   "carry_recovery_status": "fresh_native_enter_to_carry_at_both_route_boundaries",
   "rejected_0_26_12_evidence": "D:\\TS3_Modding_Build\\OFB\\clothing_recovery_0_26_13\\native_carry_contract.json",
   "installation": {
-    "version": "0.40.10",
+    "version": "0.40.19",
     "installed_package": "D:\\Sims 3 Saves\\Los Sims 3\\Mods\\Packages\\Elanvr_OpenForBusiness_TS3.package",
-    "installed_sha256": "1325a33843e1fcb9d06fc57d3cc395c0fb05c433c926ae7d89c61138b22ff775",
-    "replaced_version": "0.40.9",
-    "backup": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.40.9\\Elanvr_OpenForBusiness_TS3.package",
-    "backup_sha256": "9efd009e9d66fc0f2738eb1874f77444fc6a5f695445d69de976bc80eef32044",
+    "installed_sha256": "6a1e505318ec033c23cf33fa8c17b3d65f47700ebadf7f532bd94b74acb97fb2",
+    "replaced_version": "0.40.18",
+    "backup": "D:\\TS3_Modding_Releases\\Abren_Negocios_TS3_0.40.18\\Elanvr_OpenForBusiness_TS3.package",
+    "backup_sha256": "9463788e2ab8abc41b42a6a8281d941f3fb38f0f27a2d0c203654e565fc4a8f9",
     "game_was_closed": true,
     "in_game_tested": "this package not launched; lab builds of the same sources were played in a disposable save; user validation pending",
     "saves_changed": false,
     "caches_moved": {},
-    "installed_at": "2026-12-26T21:04:57.986350-06:00"
+    "installed_at": "2026-12-29T12:25:39.048367-06:00"
   },
   "awning_status": "wall_mount_visibility_ctrl_only_candidate",
   "awning_orientation_status": "original_broad_junction_masks_corrected_visual_validation_pending",
@@ -397,5 +397,5 @@
   "conversation_scale_status": "03842_bench_pass",
   "servo_occult_status": "03843_bench_pass",
   "servo_cheats_status": "03844_bench_pass",
-  "elanvr_status": "0410_installed"
+  "elanvr_status": "0419_installed"
 }

@@ -32,6 +32,7 @@ namespace Elanvr.OpenForBusiness
         public double QueuePatience=50, QueueNext, LastQueueAdvance;
         public int QueueStage, RouteFailures;
         public ulong QueueRegister, FailedRegister;
+        public ulong ChosenRegister; // 0.40.17: the register the player clicked
         public double RetryRegisterAfter, HelpSignalAt;
         public List<SalesHistory> Sales=new List<SalesHistory>();
         public List<ulong> Viewed=new List<ulong>();

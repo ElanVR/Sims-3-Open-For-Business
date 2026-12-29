@@ -219,6 +219,7 @@ namespace Elanvr.OpenForBusiness
 
 #if GAME
                 if(s.SmallPet!=null){SmallPetRetail.Recover(s);continue;}
+                if(s.Stored){s.Sign=null;continue;} // ShopFixtures.Tick checks it against the inventory of its display
 #endif
                 if(s.Pets){PetShop.RecoverStock(s);continue;}
                 if(s.Clothing){ClothingRetail.RecoverStock(s);continue;}
@@ -272,9 +273,10 @@ namespace Elanvr.OpenForBusiness
             if(s!=null&&s.Clothing)return ClothingRetail.Restock(s,worker);
             BusinessData b=Registry.ForStock(s);if(b==null||s.Removed||!s.SoldOut||worker==null||(!Registry.Owns(worker,b)&&b.Employee(worker.SimDescription.SimDescriptionId)==null)||!OwnsBusinessProperty(b))return false;
             Household owner=Registry.Household(b);if(owner==null)return false;
-            GameObject obj=replacement;int cost=0;bool matchingFood=false,matchingCraft=false;
+            GameObject obj=replacement;int cost=0;bool matchingFood=false,matchingCraft=false,harvest=false;
 #if GAME
-            if(s.Manufactured&&FoodRestock.Applies(s)){if(obj==null)obj=FoodRestock.Find(s,worker);if(!FoodRestock.Matches(s,worker,obj))return false;matchingFood=true;}
+            harvest=HarvestRestock.Needed(s)&&HarvestRestock.Matches(s,worker,obj);
+            if(s.Manufactured&&FoodRestock.Applies(s)&&!harvest){if(obj==null)obj=FoodRestock.Find(s,worker);if(!FoodRestock.Matches(s,worker,obj))return false;matchingFood=true;}
             if(CraftedRestock.Applies(s)){if(obj==null)obj=CraftedRestock.Find(s,worker);if(!CraftedRestock.Matches(s,worker,obj))return false;matchingCraft=true;}
 #endif
 
@@ -290,6 +292,8 @@ namespace Elanvr.OpenForBusiness
             TalentBadges.Completed(worker,BadgeKind.Restock);
 
 #if GAME
+            // The price follows the quality of the unit now on sale.
+            if(harvest){s.Value=Math.Max(1,obj.Value);s.BoughtWholesale=false;s.WholesalePurchaseCost=0;Bootstrap.Trace("HARVEST_RESTOCK; product="+s.Name+"; value="+s.Value);}
             if(matchingFood)FoodRestock.Capture(s,obj);CraftedRestock.Capture(s,obj);
 #endif
             Bootstrap.Bind(obj);return true;
@@ -329,6 +333,9 @@ namespace Elanvr.OpenForBusiness
         public static bool PlaceStock(StockData s,GameObject obj){return Place(s,obj);}
         private static bool Place(StockData s,GameObject obj)
         {
+#if GAME
+            if(s.Stored)return ShopStorage.Return(s,obj);
+#endif
             GameObject sign=s.Sign;bool hide=sign!=null&&sign!=obj&&!sign.HasBeenDestroyed&&(sign.InWorld||sign.Parent!=null),shown=hide&&sign.InWorld;
             // A hidden sign (bulk produce bin) is out of world but still holds the slot: free it too.
             if(hide){sign.UnParent();if(shown)sign.RemoveFromWorld();}
@@ -351,6 +358,14 @@ namespace Elanvr.OpenForBusiness
 
 #if GAME
             FoodRestock.Capture(stock,obj);CraftedRestock.Capture(stock,obj);WorkbenchRobots.Suspend(obj);
+#endif
+#if GAME
+            if(stock.Stored)
+            {
+                BasketItem stored=new BasketItem{Stock=stock,Object=obj,Price=CustomerBehaviour.OfferedPrice(visit,stock),OwnerHouseholdId=visit.Business.OwnerHouseholdId,Refund=CostToRestock(stock)};
+                if(!ShopStorage.Take(stock))return false;if(obj.InWorld)obj.RemoveFromWorld();DisplayFood.Sync(obj as PreparedFood);Household.GetPersistGroup().AttachObject(obj);stock.Display=null;stock.SoldOut=true;
+                if(visit.BasketItems==null)visit.BasketItems=new List<BasketItem>();visit.BasketItems.Add(stored);if(!visit.Basket.Contains(stock))visit.Basket.Add(stock);visit.Stock=null;ShopFixtures.Schedule();return true;
+            }
 #endif
             stock.Position=obj.Position;stock.Forward=obj.ForwardVector;stock.Parent=obj.Parent as GameObject;
             if(stock.Parent!=null)foreach(Slot slot in stock.Parent.GetContainmentSlots())if(stock.Parent.GetContainedObject(slot)==obj){stock.ParentSlot=slot;break;}
@@ -612,6 +627,15 @@ if(unit.Object is PetSaleToken){PetSaleToken token=(PetSaleToken)unit.Object;if(
             s.Template=null;s.Sign=null;s.Removed=true;if(s.Display!=null)Bootstrap.Bind(s.Display);
         }
         public static void Unregister(BusinessData b)
-        {SetOpen(b,false);DismissStaff(b);foreach(StaffData employee in b.Employees)EmployeeManagement.RestoreUniform(null,employee);foreach(StockData s in Registry.StockAt(b))RemoveStock(s);Registry.Data.Businesses.Remove(b);}
+        {SetOpen(b,false);DismissStaff(b);
+#if GAME
+         Lot town=b.PublicCommunity?Registry.Lot(b):null;if(town!=null)foreach(ShopDisplay display in town.GetObjects<ShopDisplay>())ShopFixtures.DropTown(display);
+#endif
+         foreach(StaffData employee in b.Employees)EmployeeManagement.RestoreUniform(null,employee);foreach(StockData s in Registry.StockAt(b))RemoveStock(s);Registry.Data.Businesses.Remove(b);
+#if GAME
+         // The town's own produce does not pass to whoever buys the lot: its bins are left empty and usable.
+         Lot place=b.PublicCommunity?Registry.Lot(b):null;if(place!=null)foreach(ShopDisplay bin in place.GetObjects<ShopDisplay>())if(ShopFixtures.Produce(bin)){ShopFixtures.DropHidden(bin);ShopFixtures.Refresh(bin);}
+#endif
+        }
     }
 }

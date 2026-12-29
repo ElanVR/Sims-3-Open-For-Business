@@ -11,8 +11,19 @@ namespace Elanvr.OpenForBusiness
 {
  public static class CustomerProductSelection
  {
+#if GAME
+  private static Sim sSim;private static GameObject sProduct;private static double sAt;private static bool sReached;
+#endif
   public static bool Accessible(Sim sim,GameObject product)
   {
+#if GAME
+   // The units of one stand share their place: a single route plan answers for all of them.
+   Sims3.Gameplay.Objects.ElanvrBusiness.ShopDisplay stand=product as Sims3.Gameplay.Objects.ElanvrBusiness.ShopDisplay;if(stand!=null&&sSim==sim&&sProduct==stand&&sAt==Bootstrap.Now)return sReached;
+   bool reached=Plan(sim,product);if(stand!=null){sSim=sim;sProduct=stand;sAt=Bootstrap.Now;sReached=reached;}return reached;
+  }
+  private static bool Plan(Sim sim,GameObject product)
+  {
+#endif
    if(sim==null||product==null||product.HasBeenDestroyed||!product.InWorld||product.LotCurrent!=sim.LotCurrent)return false;
    if(DisplayRouting.Platform(product)!=null)return DisplayRouting.Accessible(sim,product);
    // Original Lua queries accessible rooms; native plans preserve TS3 door and collision checks.

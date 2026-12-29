@@ -88,14 +88,18 @@ def tool2(anims,name,world,t,stem='accessorytoolsscrewdriver'):
   else:P,Q=w['root_rot'];V=V@matrix(Q).T+P # rigid mesh: named after its bone
   out.append((V@matrix(gq).T+gp,np.array(ix.indices),'p'))
  return out
-def tool3(row,scene,world,frame,label='WorkbenchScrewdriver',d=Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/accessories')):
+def bond_for(age,pv):
+ if age!='c':return pv.BOND
+ from s3py.animation.rig import BoneDelta
+ b=BoneDelta();b.read(io.BytesIO(Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/research/child_remote/cuBottomShortsPEnormal.bond').read_bytes()));return b
+def tool3(row,scene,world,frame,label='WorkbenchScrewdriver',d=Path('D:/TS3_Modding_Build/OFB/workbenches_0_35_0/accessories'),age='a'):
  """The shipped prop, mesh and clip, on the CAS hand slot (BOND offset)."""
  import preview_dining_socials_0363 as pv
  from animation_retarget import rotate,multiply
  from s3py.helpers import FNV32
  from clip_verify import read_clip
  if d not in pv.PROPDIRS:pv.PROPDIRS.append(d)
- hp,hq=world['b__R_Hand__'];dl=pv.BOND.deltas[FNV32.hash('b__R_Hand_slot')];P=hp+rotate(hq,np.array(dl.position));Q=multiply(hq,np.array(dl.orientation))
+ hp,hq=world['b__R_Hand__'];dl=bond_for(age,pv).deltas[FNV32.hash('b__R_Hand_slot')];P=hp+rotate(hq,np.array(dl.position));Q=multiply(hq,np.array(dl.orientation))
  return[(np.array(v)@matrix(Q).T+P,f,'p')for v,f in pv.prop_geometry(label,read_clip((Path(scene)/row['file']).read_bytes()),frame)]
 def podium(distance,held):
  """The restaurant podium in front of the host; its handset is a mesh of its own, hidden while it is in the hand."""
@@ -187,6 +191,11 @@ def compute(task):
      if ident in(101,102)and when*1000<=t and recipe['name'].endswith(('Answer','HangUp')):shown=ident==102
     two+=podium(.53,shown);three+=podium(.637,shown)
     if shown:two+=[(v@C.T,f,c)for v,f,c in tool2(anims,'o2a-phoneWall-handset-neutral',sw,t,'accessoryphonewallhandset')];three+=tool3(next(r for r in rows if r['name'].endswith('_handset')),scene,tw,0,'HostHandset',Path(scene)/'prop')
+   if recipe.get('basket'):
+    base=Path(scene)/'assets'
+    if'accessorymarketbasket_cres'not in motion.BY:motion.BY.update({r['name'].lower():Path(r['file'])for r in json.loads((base/'assets.json').read_text(encoding='utf8'))})
+    since=t-recipe['shown']*1000;br=next(r for r in rows if r['name']==recipe['basket'])
+    if since>=0:two+=[(v@C.T,f,c)for v,f,c in tool2(anims,br['source'],sw,since if recipe['late']else t,'accessorymarketbasket')];three+=tool3(br,scene,tw,int(round(t*.03)),'FoodBasket',Path(scene)/'prop',a['target_age'])
    if recipe.get('tool')and role=='x':
     shown=False
     for ident,at in events(Path(scene)/row['file']):

@@ -13,7 +13,7 @@ namespace Elanvr.OpenForBusiness
   {public VisitData Visit;public StockData Stock;public Receipt Receipt;public InteractionInstance Owner,Receiver,Context;public int Generation,Bonus;public bool Ready;public double Last;}
   private static readonly Dictionary<VisitData,State> Active=new Dictionary<VisitData,State>();
   private static bool Live(State s)
-  {return s!=null&&Bootstrap.Ready&&s.Generation==Bootstrap.Generation&&s.Visit.Receipt==s.Receipt&&!s.Visit.Completed&&s.Visit.Business!=null&&s.Visit.Business.Open&&s.Visit.Phase==VisitPhase.Browsing&&s.Visit.Stock==s.Stock&&s.Stock!=null&&s.Stock.Available&&s.Stock.Display!=null&&!s.Stock.Display.HasBeenDestroyed&&s.Visit.Sim!=null&&!s.Visit.Sim.HasBeenDestroyed&&s.Visit.Sim.LotCurrent==s.Stock.Display.LotCurrent;}
+  {return s!=null&&Bootstrap.Ready&&s.Generation==Bootstrap.Generation&&s.Visit.Receipt==s.Receipt&&!s.Visit.Completed&&s.Visit.Business!=null&&s.Visit.Business.Open&&s.Visit.Phase==VisitPhase.Browsing&&s.Visit.Stock==s.Stock&&s.Stock!=null&&s.Stock.Available&&s.Stock.Display!=null&&!s.Stock.Display.HasBeenDestroyed&&s.Visit.Sim!=null&&!s.Visit.Sim.HasBeenDestroyed&&s.Visit.Sim.LotCurrent==s.Stock.Shown.LotCurrent;}
   public static bool Considering(VisitData visit)
   {State s;if(visit==null||!Active.TryGetValue(visit,out s)||!Live(s)||!s.Ready)return false;InteractionInstance current=visit.Sim.CurrentInteraction;return s.Receiver==null?(current==s.Owner||current==s.Context):current==s.Receiver;}
   public static bool Begin(VisitData visit,StockData stock,InteractionInstance owner)
@@ -54,7 +54,7 @@ namespace Elanvr.OpenForBusiness
   {
    if(stock==null||stock.Display==null||sim==null)return null;
    InteractionDefinition definition=stock.Pets?(InteractionDefinition)new PetShopBrowse.Definition(stock):stock.Clothing?(InteractionDefinition)new ClothingBrowse.Definition(stock):new Browse.Definition(stock);
-   return definition.CreateInstance(stock.Display,sim,priority,false,true);
+   return definition.CreateInstance(stock.Shown,sim,priority,false,true);
   }
   public static bool Continue(VisitData visit,StockData stock,InteractionInstance owner,int bonus)
   {

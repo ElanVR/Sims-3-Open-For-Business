@@ -14,6 +14,12 @@ namespace Elanvr.OpenForBusiness
  public static class WorkbenchProducts
  {
   private static readonly List<WorkbenchArtifact> Flowers=new List<WorkbenchArtifact>();
+#if GAME
+  // 7F0A24FD:1001 pollen around a snapdragon for 50 ticks, whenever it changes the mood of the Sims near it.
+  private sealed class Pollen{public readonly SceneEffects Effects=new SceneEffects();public double Until;}
+  private static readonly Dictionary<WorkbenchArtifact,Pollen> Clouds=new Dictionary<WorkbenchArtifact,Pollen>();
+  private static void EndPollen(WorkbenchArtifact flower){Pollen cloud;if(!Clouds.TryGetValue(flower,out cloud))return;Clouds.Remove(flower);cloud.Effects.Dispose();}
+#endif
   private sealed class PoseLease{public StateMachineClient Driver;public bool Pending=true,Ready,Cancelled;public ObjectGuid Task=Simulator.CurrentTask;}
   private static readonly Dictionary<WorkbenchArtifact,PoseLease> Poses=new Dictionary<WorkbenchArtifact,PoseLease>();
   private static AlarmHandle Alarm=AlarmHandle.kInvalidHandle;private static int Generation;
@@ -31,7 +37,11 @@ if(Alarm!=AlarmHandle.kInvalidHandle&&AlarmManager.Global!=null)AlarmManager.Glo
 #if GAME
 WorkbenchServoRescue.Stop();
 #endif
-WorkbenchServoCommand.Stop();WorkbenchServoNeeds.Stop();WorkbenchRobotWorker.Stop();WorkbenchRobots.Stop();Flowers.Clear();}
+WorkbenchServoCommand.Stop();WorkbenchServoNeeds.Stop();WorkbenchRobotWorker.Stop();WorkbenchRobots.Stop();
+#if GAME
+   foreach(WorkbenchArtifact flower in new List<WorkbenchArtifact>(Clouds.Keys))EndPollen(flower);
+#endif
+   Flowers.Clear();}
   public static void Bind(WorkbenchArtifact product)
   {
    if(product==null||product.HasBeenDestroyed)return;
@@ -57,7 +67,11 @@ WorkbenchServoCommand.Stop();WorkbenchServoNeeds.Stop();WorkbenchRobotWorker.Sto
    catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Craft.BenchPose",ex);return false;}
    finally{lease.Pending=false;if(!retained||lease.Cancelled){PoseLease current;if(Poses.TryGetValue(product,out current)&&current==lease)Poses.Remove(product);DisposePose(lease);}}
   }
-  public static void Release(WorkbenchArtifact product){Flowers.Remove(product);ReleasePose(product);}
+  public static void Release(WorkbenchArtifact product){Flowers.Remove(product);
+#if GAME
+   EndPollen(product);
+#endif
+   ReleasePose(product);}
   public static void ReleasePose(WorkbenchArtifact product)
   {WorkbenchRobots.Suspend(product);PoseLease lease;if(!Poses.TryGetValue(product,out lease))return;Poses.Remove(product);lease.Cancelled=true;if(!lease.Pending)DisposePose(lease);}
   private static void DisposePose(PoseLease lease){StateMachineClient driver=lease.Driver;lease.Driver=null;if(driver!=null){try{driver.Reset();}finally{driver.Dispose();}}}
@@ -104,12 +118,18 @@ WorkbenchServoCommand.Stop();WorkbenchServoNeeds.Stop();WorkbenchRobotWorker.Sto
   {
    if(!Bootstrap.Ready||Generation!=Bootstrap.Generation||ModRemoval.InProgress)return;
    WorkbenchServoNeeds.Tick();WorkbenchRobotWorker.Pulse();
+#if GAME
+   foreach(KeyValuePair<WorkbenchArtifact,Pollen> cloud in new Dictionary<WorkbenchArtifact,Pollen>(Clouds))if(cloud.Key.HasBeenDestroyed||!cloud.Key.InWorld||Bootstrap.Now>=cloud.Value.Until)EndPollen(cloud.Key);
+#endif
    foreach(WorkbenchArtifact flower in new List<WorkbenchArtifact>(Flowers)){
     if(flower==null||flower.HasBeenDestroyed){Flowers.Remove(flower);continue;}if(!flower.InWorld||flower.InProgress||flower.Parent is OFBWorkbench||flower.LotCurrent==null||Bootstrap.Now<flower.NextEffectAt)continue;
     // Original 7F0A24FD:1001: 200-tick idle, optional 40+10-tick effect;
     // same floor, three tiles, includes bouquets marked for sale. Energy's
     // good delta is exactly zero; the bad variant can drain it.
     bool emit=RandomUtil.GetInt(0,99)<25;flower.NextEffectAt=Bootstrap.Now+(200+(emit?50:0))/30.0;
+#if GAME
+    if(emit){EndPollen(flower);Pollen cloud=new Pollen();cloud.Until=Bootstrap.Now+50/30.0;Clouds.Add(flower,cloud);cloud.Effects.Keep(flower.Defective?"pollenmetabad":"pollenmeta",flower,"slot_plant_smell_fx",true);}
+#endif
     foreach(Sim sim in flower.LotCurrent.GetSims())if(sim!=null&&!sim.HasBeenDestroyed&&sim.Motives!=null&&sim.Level==flower.Level&&(sim.Position-flower.Position).LengthSqr()<=9){
      CommodityKind[] kinds={CommodityKind.Hunger,CommodityKind.Bladder,CommodityKind.Energy,CommodityKind.Fun,CommodityKind.Social,CommodityKind.Hygiene};int[] good={5,3,0,5,3,3},bad={-15,-30,-15,-30,-15,-30};
      for(int n=0;n<kinds.Length;n++){Motive motive=sim.Motives.GetMotive(kinds[n]);if(motive!=null&&motive.HasDecay)sim.Motives.ChangeValue(kinds[n],flower.Defective?bad[n]:good[n]);}

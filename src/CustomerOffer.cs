@@ -17,7 +17,7 @@ namespace Elanvr.OpenForBusiness
   public static List<StockData> Available(VisitData visit)
   {
    List<StockData> goods=new List<StockData>();BusinessSession session=Market.Session(visit.Business,false);
-   foreach(StockData stock in Registry.StockAt(visit.Business))if(stock.Available&&stock.Display.UseCount==0&&(session==null||!session.IsReserved(stock,visit))&&CustomerProductSelection.Accessible(visit.Sim,stock.Display))goods.Add(stock);return goods;
+   foreach(StockData stock in Registry.StockAt(visit.Business))if(stock.Available&&stock.Display.UseCount==0&&(session==null||!session.IsReserved(stock,visit))&&CustomerProductSelection.Accessible(visit.Sim,stock.Shown))goods.Add(stock);return goods;
   }
   public static StockData Desired(VisitData visit,ulong wanted)
   {if(wanted==0)return null;foreach(StockData stock in Available(visit)){CustomerProductSelection.Describe(stock);if(stock.CatalogKey==wanted)return stock;}return null;}

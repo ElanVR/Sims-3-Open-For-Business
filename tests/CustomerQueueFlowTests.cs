@@ -12,6 +12,7 @@ class CustomerQueueFlowTests{
   v=Setup();World.OnLoop=delegate{v.Shopping.Abandoning=true;};Check(Run(v)&&World.Loops==1,"abandonment releases the current wait for the drop interaction");
   v=Setup();World.OnLoop=delegate{World.Target.HasBeenDestroyed=true;};Check(Run(v)&&World.Loops==1,"deleting till releases wait");
   v=Setup();World.OnLoop=delegate{World.Actor.LotCurrent=new object();};Check(Run(v)&&World.Loops==1,"leaving lot releases wait");
+  v=Setup();World.OnLoop=delegate{v.Shopping.QueueRegister=8;};Check(Run(v)&&World.Loops==1,"moving to another till releases the old line");
   Check(!new WaitForCheckout().SocializationAllowed(World.Actor,new Sim()),"native ordinary social test rejects distraction while queuing");
   v=Setup();World.OnLoop=delegate{if(World.Loops==3)v.Pending=true;};Check(Run(v)&&World.Loops==3&&World.Positions.Count==1,"unchanged queue does not repeat routing or release autonomy between two-minute waits");
   Console.WriteLine(checks+" physical queue assertions passed (production wait interaction; native planner and simulator yields simulated)");

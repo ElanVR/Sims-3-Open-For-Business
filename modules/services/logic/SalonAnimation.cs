@@ -19,6 +19,9 @@ namespace Elanvr.OpenForBusiness
   private readonly SalonChair Chair;
   private readonly int Generation=Bootstrap.Generation;
   private readonly List<SalonProp> Props=new List<SalonProp>();
+#if GAME
+   private readonly SceneEffects Effects=new SceneEffects();
+#endif
   private StateMachineClient Driver;private InteractionInstance Owner;
   // Native StateMachineClient.DefaultTimeout (SimIFace .cctor) is 60 sim minutes.
   // The TS2 stop-bad clip lasts 12.6 s, about 10 sim minutes, so the former
@@ -63,6 +66,11 @@ namespace Elanvr.OpenForBusiness
    Driver.AddPersistentSynchronousScriptEventHandler(400,delegate(StateMachineClient d,IEvent e){Visibility(powder,false);});
    Driver.AddPersistentSynchronousScriptEventHandler(501,delegate(StateMachineClient d,IEvent e){Visibility(mirror,true);});
    Driver.AddPersistentSynchronousScriptEventHandler(500,delegate(StateMachineClient d,IEvent e){Visibility(mirror,false);});
+   // Original particles at the original clip times: hair brushed off the seat, then
+   // the cloud that hides the customer's head until the result is shown.
+#if GAME
+   Effects.Bind(Driver,"x,chair",delegate(string actor){return !Ready?null:actor=="x"?(GameObject)Customer:Chair;});
+#endif
    // State-entered callbacks come from the native driver. IEvent exposes no
    // participant identity here; the counters report literal events, not actors.
    foreach(string phase in new[]{"Enter","Start1","Start2","Loop","Work1","Work2","Work3","Work4","Good","Bad","Exit"}){
@@ -109,7 +117,11 @@ namespace Elanvr.OpenForBusiness
   {if(!Ready)return;RequestedState="Exit";RequestSerial++;Bootstrap.Trace("SALON_EXIT_BEGIN; request=owner-x; serial="+RequestSerial);Driver.RequestState(true,"x","Exit",DriverRequestFlags.kRequestEmulateEdith,PhaseTimeout);Driver.FlushEventQueue();if(!Ready)return;Bootstrap.Trace("SALON_EXIT_SCENE_COMPLETE");Bridge(Customer,"x");Bridge(Stylist,"y");Bootstrap.Trace("SALON_EXIT_STANDING_COMPLETE");}
   public void Dispose()
   {
-   if(Disposed)return;Disposed=true;StateMachineClient driver=Driver;Driver=null;
+   if(Disposed)return;Disposed=true;
+#if GAME
+   Effects.Dispose();
+#endif
+   StateMachineClient driver=Driver;Driver=null;
    if(Owner!=null&&Owner.mCurrentStateMachine==driver)Owner.mCurrentStateMachine=null;Owner=null;
    foreach(Sim actor in new[]{Customer,Stylist})if(actor!=null&&!actor.HasBeenDestroyed&&driver!=null&&actor.BridgeOrigin!=null&&actor.BridgeOrigin.IsOnStateMachine(driver))actor.BridgeOrigin=null;
    try{if(driver!=null){driver.RemoveAllEventHandlers();driver.Reset();}}

@@ -136,7 +136,7 @@ namespace Elanvr.OpenForBusiness
   {
    if(!Bootstrap.Ready){Shutdown();return;}
    BusinessData editing=BusinessBuildTools.Business;
-   if(editing!=null)foreach(StockData stock in Registry.StockAt(editing))if(stock.Available){GameObject display=stock.Display;stock.Position=display.Position;stock.Forward=display.ForwardVector;stock.Parent=display.Parent as GameObject;if(stock.Parent!=null)foreach(Slot slot in stock.Parent.GetContainmentSlots())if(stock.Parent.GetContainedObject(slot)==display){stock.ParentSlot=slot;break;}}
+   if(editing!=null)foreach(StockData stock in Registry.StockAt(editing))if(stock.Available&&stock.Shown==stock.Display){GameObject display=stock.Display;stock.Position=display.Position;stock.Forward=display.ForwardVector;stock.Parent=display.Parent as GameObject;if(stock.Parent!=null)foreach(Slot slot in stock.Parent.GetContainmentSlots())if(stock.Parent.GetContainedObject(slot)==display){stock.ParentSlot=slot;break;}}
 
    foreach(Purchase purchase in Purchases.Values){
     if(!purchase.Placed)continue;Complete(purchase);GameObject obj=GameObject.GetObject(purchase.Id);

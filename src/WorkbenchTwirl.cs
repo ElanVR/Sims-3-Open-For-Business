@@ -52,14 +52,25 @@ namespace Elanvr.OpenForBusiness
     if(!Live||!Actor.RouteToSlot(Target,new[]{Slots.Hash("RoutingSlot_0"),Slots.Hash("RoutingSlot_1")},out Side)||Side<0||Side>1||!Live)return false;
     StandardEntry();Entered=true;if(Actor.SimDescription.Toddler&&!ChildUtils.FixToddlerPosture(Actor,CommodityKind.Standing,Target))return false;if(!BusinessAnimationHandoff.Idle(Actor,Generation)||!Live)return false;
     Pending=true;try{Driver=StateMachineClient.Acquire(Actor,"ElanvrOFB0350Twirl_"+(Actor.SimDescription.Toddler?"p":"c")+Side);}finally{Pending=false;}if(!Live||Driver==null)return false;
-    Driver.UseActorBridgeOrigins=false;Driver.SetActor("x",Actor);Driver.SetActor("product",Target);Driver.EnterState("x","Enter");Started=true;if(!Phase("Start",false))return false;if(!Phase("Mount",false))return false;Mounted=true;Last=Bootstrap.Now;Alarm=AlarmManager.Global.AddAlarmRepeating(.5f,TimeUnit.Minutes,Poll,.5f,TimeUnit.Minutes,"OFB Twirl play",AlarmType.NeverPersisted,null);
+    Driver.UseActorBridgeOrigins=false;Driver.SetActor("x",Actor);Driver.SetActor("product",Target);
+#if GAME
+    Effects=new SceneEffects();Effects.Bind(Driver,"x",delegate(string actor){return Live?Actor:null;});
+#endif
+    Driver.EnterState("x","Enter");Started=true;if(!Phase("Start",false))return false;if(!Phase("Mount",false))return false;Mounted=true;Last=Bootstrap.Now;Alarm=AlarmManager.Global.AddAlarmRepeating(.5f,TimeUnit.Minutes,Poll,.5f,TimeUnit.Minutes,"OFB Twirl play",AlarmType.NeverPersisted,null);
     int cycle=0;while(Live&&!Actor.HasExitReason(ExitReason.Default)&&Actor.Motives.GetValue(CommodityKind.Fun)<100){if(!Phase(WorkbenchToyRules.SpinLoop(Speed,cycle++),false))break;}success=Live&&!Actor.HasExitReason(ExitReason.Default);Finish();return success;
    }catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Toy.Twirl",ex);return false;}
    finally{
     try{if(Live)Finish();}finally{if(Alarm!=AlarmHandle.kInvalidHandle&&AlarmManager.Global!=null)AlarmManager.Global.RemoveAlarm(Alarm);Alarm=AlarmHandle.kInvalidHandle;try{if(Live&&Driver!=null)BusinessAnimationHandoff.Exit(Actor,Driver,Generation);}finally{DisposeDriver();WorkbenchTwirl current;if(Active.TryGetValue(Target,out current)&&current==this)Active.Remove(Target);if(Target!=null&&Target.User==Actor)Target.User=null;if(Entered)StandardExit();}}
    }
   }
-  private void DisposeDriver(){if(Pending)return;StateMachineClient driver=Driver;Driver=null;if(driver==null)return;if(Actor!=null&&!Actor.HasBeenDestroyed&&Actor.BridgeOrigin!=null&&Actor.BridgeOrigin.IsOnStateMachine(driver))Actor.BridgeOrigin=null;try{driver.Reset();}finally{driver.Dispose();}}
+#if GAME
+  [Persistable(false)]private SceneEffects Effects;
+#endif
+  private void DisposeDriver(){if(Pending)return;
+#if GAME
+   if(Effects!=null){Effects.Dispose();Effects=null;}
+#endif
+   StateMachineClient driver=Driver;Driver=null;if(driver==null)return;if(Actor!=null&&!Actor.HasBeenDestroyed&&Actor.BridgeOrigin!=null&&Actor.BridgeOrigin.IsOnStateMachine(driver))Actor.BridgeOrigin=null;try{driver.Reset();}finally{driver.Dispose();}}
   public static void Stop(){foreach(WorkbenchTwirl action in new List<WorkbenchTwirl>(Active.Values)){action.SceneCancelled=true;if(!action.Pending)action.DisposeDriver();}Active.Clear();}
  }
 }

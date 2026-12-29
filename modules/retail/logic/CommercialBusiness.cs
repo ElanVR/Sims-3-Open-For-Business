@@ -22,7 +22,7 @@ namespace Elanvr.OpenForBusiness
   public static float BrowseRadius(GameObject obj){return obj!=null&&obj.Parent is CarDisplay?5.25f:1.5f;}
   public static bool RouteBrowse(Sim sim,GameObject obj){return DisplayRouting.Platform(obj)!=null?DisplayRouting.RouteTo(sim,obj):sim.RouteToObjectRadius(obj,BrowseRadius(obj));}
   public static bool NativeView(GameObject obj){return DisplayRouting.Platform(obj)==null;}
-  public static bool RouteRestock(Sim sim,GameObject obj){return obj is PetShopDisplay?sim.RouteToSlotAndCheckInUse(obj,Slot.RoutingSlot_0):obj!=null&&obj.Parent is CarDisplay?RouteBrowse(sim,obj):sim.RouteToObjectRadius(obj,1f);}
+  public static bool RouteRestock(Sim sim,GameObject obj){return obj is PetShopDisplay?sim.RouteToSlotAndCheckInUse(obj,Slot.RoutingSlot_0):obj!=null&&obj.Parent is CarDisplay?RouteBrowse(sim,obj):sim.RouteToObjectRadius(obj,obj is ShopDisplay?1.5f:1f);}
   public static void RemovedVehicle(StockData stock,GameObject obj){CarDisplay platform=stock.Parent as CarDisplay;CarOwnable car=obj as CarOwnable;if(platform!=null&&car!=null){platform.UnReserveSpot(car);car.ExitParkingSpace();}}
   public static void PlacedVehicle(StockData stock,GameObject obj){CarDisplay platform=stock.Parent as CarDisplay;CarOwnable car=obj as CarOwnable;if(platform!=null&&car!=null)platform.OnHandToolChildSlotted(car,stock.ParentSlot);}
   public static void DeliveredVehicles(List<BasketItem> items,Sim buyer)

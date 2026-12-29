@@ -159,6 +159,9 @@ namespace Elanvr.OpenForBusiness
             try
             {
                 if (!live() || !launch() || !live() || !dock.Powered || dock.Broken != malfunction) return false;
+#if GAME
+                WorkbenchRobots.Siren(dock,!malfunction);
+#endif
                 stage="route-to-target";
                 if (!Approach(dock,target,live,malfunction)) return false;
                 // Finish the travelling pose before the stationary intervention.
@@ -202,6 +205,7 @@ namespace Elanvr.OpenForBusiness
             }
             finally {
 #if GAME
+                WorkbenchRobots.Siren(dock,false);
                 WorkbenchRobotDiagnostics.Event(dock,"SENTRY_END","stage="+stage+"; completed="+completed,sim);
 #endif
                 Reserved.Remove(sim);

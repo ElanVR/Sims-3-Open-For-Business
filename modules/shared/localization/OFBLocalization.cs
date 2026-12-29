@@ -28,19 +28,19 @@ namespace Elanvr.OpenForBusiness
   private static ulong Key(string source)
   {
    if(string.CompareOrdinal(source,"Descuento al por mayor")<0)return Key0(source);
-   if(string.CompareOrdinal(source,"Muy caro")<0)return Key1(source);
+   if(string.CompareOrdinal(source,"Muy bien")<0)return Key1(source);
    if(string.CompareOrdinal(source,"Ser estilista")<0)return Key2(source);
    return Key3(source);
   }
   private static ulong Key0(string source)
   {
    int c;
-   c=string.CompareOrdinal(source,"Camarero");
-   if(c==0)return 0x4ADBA1F4284E9FE1UL;
+   c=string.CompareOrdinal(source,"Calzado");
+   if(c==0)return 0xD40D5C1DEE027984UL;
    if(c<0)
    {
-    c=string.CompareOrdinal(source,"Asignar cajero");
-    if(c==0)return 0x0FA949D57CDF2A62UL;
+    c=string.CompareOrdinal(source,"Asignar barman");
+    if(c==0)return 0x2F2072CEE5DF8440UL;
     if(c<0)
     {
      c=string.CompareOrdinal(source,"Acuario");
@@ -467,12 +467,12 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Ascender a gerente");
-       if(c==0)return 0xF9849A7DA288CB3CUL;
+       c=string.CompareOrdinal(source,"Ascender a direcci\u00f3n");
+       if(c==0)return 0x58F99CBD7AE6F066UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Armario adquirido");
-        if(c==0)return 0x993C730551E56BFFUL;
+        c=string.CompareOrdinal(source,"Aries");
+        if(c==0)return 0xD1BEB5917AD65306UL;
         if(c<0)
         {
          c=string.CompareOrdinal(source,"Apertura");
@@ -494,8 +494,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Aries");
-          if(c==0)return 0xD1BEB5917AD65306UL;
+          c=string.CompareOrdinal(source,"Aqu\u00ed solo se pueden guardar ingredientes y comida preparada.");
+          if(c==0)return 0x8895F1E95BA79D4FUL;
           if(c<0)
           {
            c=string.CompareOrdinal(source,"Apertura autom\u00e1tica");
@@ -510,16 +510,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Arrojar la comida");
-         if(c==0)return 0x838126B5E12DAC02UL;
+         c=string.CompareOrdinal(source,"Arrojar la bebida");
+         if(c==0)return 0x0120BDB050026EF1UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Arrojar la bebida");
-          if(c==0)return 0x0120BDB050026EF1UL;
+          c=string.CompareOrdinal(source,"Arreglos florales");
+          if(c==0)return 0xA71EF10E7745999BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Arreglos florales");
-           if(c==0)return 0xA71EF10E7745999BUL;
+           c=string.CompareOrdinal(source,"Armario adquirido");
+           if(c==0)return 0x993C730551E56BFFUL;
            return 0;
           }
           else
@@ -529,28 +529,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Ascender a direcci\u00f3n");
-          if(c==0)return 0x58F99CBD7AE6F066UL;
+          c=string.CompareOrdinal(source,"Arrojar la comida");
+          if(c==0)return 0x838126B5E12DAC02UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Asignar");
-        if(c==0)return 0x710106047D1083BBUL;
+        c=string.CompareOrdinal(source,"Asignado aqu\u00ed");
+        if(c==0)return 0xB953E282A7AAA161UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Asignaci\u00f3n actual");
-         if(c==0)return 0x24A543B66A8E2E35UL;
+         c=string.CompareOrdinal(source,"Ascenso a gerente: {0}");
+         if(c==0)return 0x82FD4FA00FAD093DUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ascenso a gerente: {0}");
-          if(c==0)return 0x82FD4FA00FAD093DUL;
+          c=string.CompareOrdinal(source,"Ascenso a gerente");
+          if(c==0)return 0xC8081D4EBA5184B9UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ascenso a gerente");
-           if(c==0)return 0xC8081D4EBA5184B9UL;
+           c=string.CompareOrdinal(source,"Ascender a gerente");
+           if(c==0)return 0xF9849A7DA288CB3CUL;
            return 0;
           }
           else
@@ -560,23 +560,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Asignado aqu\u00ed");
-          if(c==0)return 0xB953E282A7AAA161UL;
+          c=string.CompareOrdinal(source,"Asignaci\u00f3n actual");
+          if(c==0)return 0x24A543B66A8E2E35UL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Asignar barista");
-         if(c==0)return 0xF9916CAEF7F2A6C0UL;
+         c=string.CompareOrdinal(source,"Asignar a peluquer\u00eda");
+         if(c==0)return 0x672AD26F80B73A9CUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Asignar a peluquer\u00eda");
-          if(c==0)return 0x672AD26F80B73A9CUL;
+          c=string.CompareOrdinal(source,"Asignar DJ");
+          if(c==0)return 0xE7C6F52B7D25552AUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Asignar DJ");
-           if(c==0)return 0xE7C6F52B7D25552AUL;
+           c=string.CompareOrdinal(source,"Asignar");
+           if(c==0)return 0x710106047D1083BBUL;
            return 0;
           }
           else
@@ -586,8 +586,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Asignar barman");
-          if(c==0)return 0x2F2072CEE5DF8440UL;
+          c=string.CompareOrdinal(source,"Asignar barista");
+          if(c==0)return 0xF9916CAEF7F2A6C0UL;
           return 0;
          }
         }
@@ -597,32 +597,32 @@ namespace Elanvr.OpenForBusiness
     }
     else
     {
-     c=string.CompareOrdinal(source,"A\u00fan est\u00e1 explorando");
-     if(c==0)return 0x6E5CB81C554483EEUL;
+     c=string.CompareOrdinal(source,"A\u00f1adir una nueva capa");
+     if(c==0)return 0x9B215013D7D4CDA9UL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Autorizar o retirar acceso gratuito");
-      if(c==0)return 0x561AEAEB87AD3298UL;
+      c=string.CompareOrdinal(source,"Aumentar precio");
+      if(c==0)return 0xD0E42F22CE68D71DUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Asignar vendedor de limonada");
-       if(c==0)return 0xC129ED6284D4D3A1UL;
+       c=string.CompareOrdinal(source,"Asignar uniforme");
+       if(c==0)return 0xEB7011F194001095UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Asignar fabricante de rob\u00f3tica");
-        if(c==0)return 0xEAD8DCC80FE18FD3UL;
+        c=string.CompareOrdinal(source,"Asignar fabricante de juguetes");
+        if(c==0)return 0xFCA2CBE06C460CDAUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Asignar estilista");
-         if(c==0)return 0x70D6B1F10CE24AA9UL;
+         c=string.CompareOrdinal(source,"Asignar cocinero");
+         if(c==0)return 0xA577F1738AED68E3UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Asignar cocinero");
-          if(c==0)return 0xA577F1738AED68E3UL;
+          c=string.CompareOrdinal(source,"Asignar camarero");
+          if(c==0)return 0x36D930EB3D045A15UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Asignar camarero");
-           if(c==0)return 0x36D930EB3D045A15UL;
+           c=string.CompareOrdinal(source,"Asignar cajero");
+           if(c==0)return 0x0FA949D57CDF2A62UL;
            return 0;
           }
           else
@@ -632,12 +632,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Asignar fabricante de juguetes");
-          if(c==0)return 0xFCA2CBE06C460CDAUL;
+          c=string.CompareOrdinal(source,"Asignar estilista...");
+          if(c==0)return 0x9196D767012E33B2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Asignar estilista...");
-           if(c==0)return 0x9196D767012E33B2UL;
+           c=string.CompareOrdinal(source,"Asignar estilista");
+           if(c==0)return 0x70D6B1F10CE24AA9UL;
            return 0;
           }
           else
@@ -648,16 +648,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Asignar tarea");
-         if(c==0)return 0xD098AA83AF2F32EEUL;
+         c=string.CompareOrdinal(source,"Asignar recepcionista");
+         if(c==0)return 0x184448DE799AD0EAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Asignar recepcionista");
-          if(c==0)return 0x184448DE799AD0EAUL;
+          c=string.CompareOrdinal(source,"Asignar florista");
+          if(c==0)return 0xBF1949835F7EC500UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Asignar florista");
-           if(c==0)return 0xBF1949835F7EC500UL;
+           c=string.CompareOrdinal(source,"Asignar fabricante de rob\u00f3tica");
+           if(c==0)return 0xEAD8DCC80FE18FD3UL;
            return 0;
           }
           else
@@ -667,28 +667,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Asignar uniforme");
-          if(c==0)return 0xEB7011F194001095UL;
+          c=string.CompareOrdinal(source,"Asignar tarea");
+          if(c==0)return 0xD098AA83AF2F32EEUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Atender el podio del restaurante");
-        if(c==0)return 0x6DB0B27F641A3A70UL;
+        c=string.CompareOrdinal(source,"Atender cliente del sal\u00f3n");
+        if(c==0)return 0x0577DC4EB7263659UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Asociaci\u00f3n de proveedores");
-         if(c==0)return 0xE821B1E114602265UL;
+         c=string.CompareOrdinal(source,"Asignar...");
+         if(c==0)return 0x3823392DE4D4B9DAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Asignar...");
-          if(c==0)return 0x3823392DE4D4B9DAUL;
+          c=string.CompareOrdinal(source,"Asignar {0}");
+          if(c==0)return 0x316F600AF34D20F1UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Asignar {0}");
-           if(c==0)return 0x316F600AF34D20F1UL;
+           c=string.CompareOrdinal(source,"Asignar vendedor de limonada");
+           if(c==0)return 0xC129ED6284D4D3A1UL;
            return 0;
           }
           else
@@ -698,12 +698,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Atender cliente del sal\u00f3n");
-          if(c==0)return 0x0577DC4EB7263659UL;
+          c=string.CompareOrdinal(source,"Atenci\u00f3n, tienda");
+          if(c==0)return 0xF143664430AA11A4UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Atenci\u00f3n, tienda");
-           if(c==0)return 0xF143664430AA11A4UL;
+           c=string.CompareOrdinal(source,"Asociaci\u00f3n de proveedores");
+           if(c==0)return 0xE821B1E114602265UL;
            return 0;
           }
           else
@@ -714,16 +714,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Atuendo {0}");
-         if(c==0)return 0x328944C4E19ACE1DUL;
+         c=string.CompareOrdinal(source,"Atletismo");
+         if(c==0)return 0xF614FC5E2626F789UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Atletismo");
-          if(c==0)return 0xF614FC5E2626F789UL;
+          c=string.CompareOrdinal(source,"Atender la cocina del restaurante");
+          if(c==0)return 0xBD3EB90C15C56671UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Atender la cocina del restaurante");
-           if(c==0)return 0xBD3EB90C15C56671UL;
+           c=string.CompareOrdinal(source,"Atender el podio del restaurante");
+           if(c==0)return 0x6DB0B27F641A3A70UL;
            return 0;
           }
           else
@@ -733,8 +733,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Aumentar precio");
-          if(c==0)return 0xD0E42F22CE68D71DUL;
+          c=string.CompareOrdinal(source,"Atuendo {0}");
+          if(c==0)return 0x328944C4E19ACE1DUL;
           return 0;
          }
         }
@@ -742,24 +742,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a72500.");
-       if(c==0)return 0xC406296190C81C44UL;
+       c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a720000.");
+       if(c==0)return 0xC800FDABC4888BB0UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica V");
-        if(c==0)return 0xC8D6102C0BEDDA12UL;
+        c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica IV");
+        if(c==0)return 0x726183324616179FUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica II");
-         if(c==0)return 0x726184324616193CUL;
+         c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica I");
+         if(c==0)return 0xC8D60F2C0BEDD8F5UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica I");
-          if(c==0)return 0xC8D60F2C0BEDD8F5UL;
+          c=string.CompareOrdinal(source,"Ayuda de capas del pelaje");
+          if(c==0)return 0xEBAF5C04B2C6E281UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ayuda de capas del pelaje");
-           if(c==0)return 0xEBAF5C04B2C6E281UL;
+           c=string.CompareOrdinal(source,"Autorizar o retirar acceso gratuito");
+           if(c==0)return 0x561AEAEB87AD3298UL;
            return 0;
           }
           else
@@ -769,12 +769,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica IV");
-          if(c==0)return 0x726183324616179FUL;
+          c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica III");
+          if(c==0)return 0xC7776B1B8467A2E2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica III");
-           if(c==0)return 0xC7776B1B8467A2E2UL;
+           c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica II");
+           if(c==0)return 0x726184324616193CUL;
            return 0;
           }
           else
@@ -785,16 +785,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a710000.");
-         if(c==0)return 0x0246F64146FC798BUL;
+         c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a71000.");
+         if(c==0)return 0x0E7CD0BF1F1137CAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a71000.");
-          if(c==0)return 0x0E7CD0BF1F1137CAUL;
+          c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica del negocio");
+          if(c==0)return 0xBE8A9BF6F1927021UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica del negocio");
-           if(c==0)return 0xBE8A9BF6F1927021UL;
+           c=string.CompareOrdinal(source,"Ayuda econ\u00f3mica V");
+           if(c==0)return 0xC8D6102C0BEDDA12UL;
            return 0;
           }
           else
@@ -804,28 +804,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a720000.");
-          if(c==0)return 0xC800FDABC4888BB0UL;
+          c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a710000.");
+          if(c==0)return 0x0246F64146FC798BUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"A\u00f1adir la prenda seleccionada a la cesta");
-        if(c==0)return 0xD7F493512AC0FE2EUL;
+        c=string.CompareOrdinal(source,"A\u00f1adir capa");
+        if(c==0)return 0x9B215013D7D4CDA9UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"A\u00f1adir a la cesta");
-         if(c==0)return 0x1DDDAA35168A797BUL;
+         c=string.CompareOrdinal(source,"A\u00f1adir");
+         if(c==0)return 0xDDA8759D262FDD28UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"A\u00f1adir");
-          if(c==0)return 0xDDA8759D262FDD28UL;
+          c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a750000.");
+          if(c==0)return 0x799EEEB2F5108BD5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a750000.");
-           if(c==0)return 0x799EEEB2F5108BD5UL;
+           c=string.CompareOrdinal(source,"Ayuda \u00fanica de \u00a72500.");
+           if(c==0)return 0xC406296190C81C44UL;
            return 0;
           }
           else
@@ -835,23 +835,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"A\u00f1adir capa");
-          if(c==0)return 0x9B215013D7D4CDA9UL;
+          c=string.CompareOrdinal(source,"A\u00f1adir a la cesta");
+          if(c==0)return 0x1DDDAA35168A797BUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"A\u00f1adir todas las insignias a este sim");
-         if(c==0)return 0xBCB860A73EB9955BUL;
+         c=string.CompareOrdinal(source,"A\u00f1adir puntos de extras de negocio");
+         if(c==0)return 0x1D6892D79F0410BEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"A\u00f1adir puntos de extras de negocio");
-          if(c==0)return 0x1D6892D79F0410BEUL;
+          c=string.CompareOrdinal(source,"A\u00f1adir mercanc\u00eda del inventario");
+          if(c==0)return 0xBC6EFFA1C0D8CAE6UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"A\u00f1adir mercanc\u00eda del inventario");
-           if(c==0)return 0xBC6EFFA1C0D8CAE6UL;
+           c=string.CompareOrdinal(source,"A\u00f1adir la prenda seleccionada a la cesta");
+           if(c==0)return 0xD7F493512AC0FE2EUL;
            return 0;
           }
           else
@@ -861,8 +861,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"A\u00f1adir una nueva capa");
-          if(c==0)return 0x9B215013D7D4CDA9UL;
+          c=string.CompareOrdinal(source,"A\u00f1adir todas las insignias a este sim");
+          if(c==0)return 0xBCB860A73EB9955BUL;
           return 0;
          }
         }
@@ -871,28 +871,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Borra el otro estilo antes de sustituirlo.");
-      if(c==0)return 0x320AAEDB719A6FABUL;
+      c=string.CompareOrdinal(source,"Borla de maquillaje");
+      if(c==0)return 0xA5A68608E4E73655UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Ba\u00f1ador");
-       if(c==0)return 0x443F1C0FEC120C8CUL;
+       c=string.CompareOrdinal(source,"Bazar floreciente");
+       if(c==0)return 0x75A6D8A2FFFF08D9UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Barato");
-        if(c==0)return 0x24E80A23342D2CA7UL;
+        c=string.CompareOrdinal(source,"Bandeja del restaurante");
+        if(c==0)return 0xF426EABE4A791F63UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Balance de sesi\u00f3n \u00b7 Beneficio acumulado: \u00a7{0}");
-         if(c==0)return 0xF91A2E6A58E515CFUL;
+         c=string.CompareOrdinal(source,"Baked Alaska");
+         if(c==0)return 0x65FED453F0B5CA7AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Baked Alaska");
-          if(c==0)return 0x65FED453F0B5CA7AUL;
+          c=string.CompareOrdinal(source,"Bajar capa");
+          if(c==0)return 0x41DA9A0550E81138UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Bajar capa");
-           if(c==0)return 0x41DA9A0550E81138UL;
+           c=string.CompareOrdinal(source,"A\u00fan est\u00e1 explorando");
+           if(c==0)return 0x6E5CB81C554483EEUL;
            return 0;
           }
           else
@@ -902,12 +902,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Bandeja del restaurante");
-          if(c==0)return 0xF426EABE4A791F63UL;
+          c=string.CompareOrdinal(source,"Bandeja Magisplay");
+          if(c==0)return 0x1CB20C8290B10503UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Bandeja Magisplay");
-           if(c==0)return 0x1CB20C8290B10503UL;
+           c=string.CompareOrdinal(source,"Balance de sesi\u00f3n \u00b7 Beneficio acumulado: \u00a7{0}");
+           if(c==0)return 0xF91A2E6A58E515CFUL;
            return 0;
           }
           else
@@ -918,16 +918,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Barman");
-         if(c==0)return 0x62E82905AB2D52B2UL;
+         c=string.CompareOrdinal(source,"Barista");
+         if(c==0)return 0xE43D81B2E8A50E7EUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Barista");
-          if(c==0)return 0xE43D81B2E8A50E7EUL;
+          c=string.CompareOrdinal(source,"Barba y bigote");
+          if(c==0)return 0xA2FA4A63A174402EUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Barba y bigote");
-           if(c==0)return 0xA2FA4A63A174402EUL;
+           c=string.CompareOrdinal(source,"Barato");
+           if(c==0)return 0x24E80A23342D2CA7UL;
            return 0;
           }
           else
@@ -937,28 +937,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Bazar floreciente");
-          if(c==0)return 0x75A6D8A2FFFF08D9UL;
+          c=string.CompareOrdinal(source,"Barman");
+          if(c==0)return 0x62E82905AB2D52B2UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Bobo");
-        if(c==0)return 0x5CFAEA5185D8FC59UL;
+        c=string.CompareOrdinal(source,"Bien");
+        if(c==0)return 0xD5174DD2037CCD41UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Besar...");
-         if(c==0)return 0x35168D5AFE7CEBF7UL;
+         c=string.CompareOrdinal(source,"Beneficio acumulado: \u00a7{0}");
+         if(c==0)return 0xBB2AEB045E3547A7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Beneficio acumulado: \u00a7{0}");
-          if(c==0)return 0xBB2AEB045E3547A7UL;
+          c=string.CompareOrdinal(source,"Beca Will Wright");
+          if(c==0)return 0x005021DFE1F61ECFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Beca Will Wright");
-           if(c==0)return 0x005021DFE1F61ECFUL;
+           c=string.CompareOrdinal(source,"Ba\u00f1ador");
+           if(c==0)return 0x443F1C0FEC120C8CUL;
            return 0;
           }
           else
@@ -968,12 +968,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Bien");
-          if(c==0)return 0xD5174DD2037CCD41UL;
+          c=string.CompareOrdinal(source,"Besuqueo ardiente");
+          if(c==0)return 0xC65321385461C9FDUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Besuqueo ardiente");
-           if(c==0)return 0xC65321385461C9FDUL;
+           c=string.CompareOrdinal(source,"Besar...");
+           if(c==0)return 0x35168D5AFE7CEBF7UL;
            return 0;
           }
           else
@@ -984,16 +984,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Bolsa de compras");
-         if(c==0)return 0xF499DE05D9E14892UL;
+         c=string.CompareOrdinal(source,"Boleto original entregado por la m\u00e1quina.");
+         if(c==0)return 0x325AC030AF47306AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Boleto original entregado por la m\u00e1quina.");
-          if(c==0)return 0x325AC030AF47306AUL;
+          c=string.CompareOrdinal(source,"Boleto Electr\u00f3n-Ticket");
+          if(c==0)return 0x5EFF29E12D8D1C89UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Boleto Electr\u00f3n-Ticket");
-           if(c==0)return 0x5EFF29E12D8D1C89UL;
+           c=string.CompareOrdinal(source,"Bobo");
+           if(c==0)return 0x5CFAEA5185D8FC59UL;
            return 0;
           }
           else
@@ -1003,8 +1003,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Borla de maquillaje");
-          if(c==0)return 0xA5A68608E4E73655UL;
+          c=string.CompareOrdinal(source,"Bolsa de compras");
+          if(c==0)return 0xF499DE05D9E14892UL;
           return 0;
          }
         }
@@ -1012,24 +1012,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Cabeza");
-       if(c==0)return 0x1E33E22BDD6A597DUL;
+       c=string.CompareOrdinal(source,"CAS normal");
+       if(c==0)return 0x5068F10748AAABBBUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Bronce");
-        if(c==0)return 0x686E97F3BAC31173UL;
+        c=string.CompareOrdinal(source,"Brindar");
+        if(c==0)return 0x5AA9E1D3506BA210UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Borrar toldos \u00b7 arrastra un rect\u00e1ngulo");
-         if(c==0)return 0xC716DE9DA96E97C3UL;
+         c=string.CompareOrdinal(source,"Borrar toldos \u00b7 arrastra o mant\u00e9n Ctrl");
+         if(c==0)return 0xCAF0DF4A4D01E066UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Borrar toldos \u00b7 arrastra o mant\u00e9n Ctrl");
-          if(c==0)return 0xCAF0DF4A4D01E066UL;
+          c=string.CompareOrdinal(source,"Borrar capa seleccionada");
+          if(c==0)return 0x14E3518530EC6E97UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Borrar capa seleccionada");
-           if(c==0)return 0x14E3518530EC6E97UL;
+           c=string.CompareOrdinal(source,"Borra el otro estilo antes de sustituirlo.");
+           if(c==0)return 0x320AAEDB719A6FABUL;
            return 0;
           }
           else
@@ -1039,12 +1039,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Brindar");
-          if(c==0)return 0x5AA9E1D3506BA210UL;
+          c=string.CompareOrdinal(source,"Boutique exclusiva");
+          if(c==0)return 0x35778E2A780644B8UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Boutique exclusiva");
-           if(c==0)return 0x35778E2A780644B8UL;
+           c=string.CompareOrdinal(source,"Borrar toldos \u00b7 arrastra un rect\u00e1ngulo");
+           if(c==0)return 0xC716DE9DA96E97C3UL;
            return 0;
           }
           else
@@ -1055,16 +1055,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Buscar objetivo");
-         if(c==0)return 0xC918CD7C1BBBDB90UL;
+         c=string.CompareOrdinal(source,"Buscar marca");
+         if(c==0)return 0x455692D10552D340UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Buscar marca");
-          if(c==0)return 0x455692D10552D340UL;
+          c=string.CompareOrdinal(source,"Buscar comprador potencial");
+          if(c==0)return 0x00C95C9C732B2632UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Buscar comprador potencial");
-           if(c==0)return 0x00C95C9C732B2632UL;
+           c=string.CompareOrdinal(source,"Bronce");
+           if(c==0)return 0x686E97F3BAC31173UL;
            return 0;
           }
           else
@@ -1074,28 +1074,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"CAS normal");
-          if(c==0)return 0x5068F10748AAABBBUL;
+          c=string.CompareOrdinal(source,"Buscar objetivo");
+          if(c==0)return 0xC918CD7C1BBBDB90UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Caja registradora");
-        if(c==0)return 0x43121C71469B8DC0UL;
+        c=string.CompareOrdinal(source,"Caja acumulada:");
+        if(c==0)return 0x907B88E85FC776B2UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Caja");
-         if(c==0)return 0x43B276DB359809C2UL;
+         c=string.CompareOrdinal(source,"Cachorro");
+         if(c==0)return 0xB059DD08D0844559UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cachorro");
-          if(c==0)return 0xB059DD08D0844559UL;
+          c=string.CompareOrdinal(source,"Cabeza para los n\u00fameros");
+          if(c==0)return 0xE5EA85EDBC08760CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cabeza para los n\u00fameros");
-           if(c==0)return 0xE5EA85EDBC08760CUL;
+           c=string.CompareOrdinal(source,"Cabeza");
+           if(c==0)return 0x1E33E22BDD6A597DUL;
            return 0;
           }
           else
@@ -1105,23 +1105,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Caja acumulada:");
-          if(c==0)return 0x907B88E85FC776B2UL;
+          c=string.CompareOrdinal(source,"Caja");
+          if(c==0)return 0x43B276DB359809C2UL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Cajero de Abren Negocios");
-         if(c==0)return 0xD5E3D62267263F22UL;
+         c=string.CompareOrdinal(source,"Cajero asignado. Atender\u00e1 esta caja durante su turno; conserva sus descansos programados.");
+         if(c==0)return 0xE2428FC79CEF2A83UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cajero asignado. Atender\u00e1 esta caja durante su turno; conserva sus descansos programados.");
-          if(c==0)return 0xE2428FC79CEF2A83UL;
+          c=string.CompareOrdinal(source,"Caja registradora \u00e2\u20ac\u201d Abren Negocios");
+          if(c==0)return 0x4681BDBFB1F19720UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Caja registradora \u00e2\u20ac\u201d Abren Negocios");
-           if(c==0)return 0x4681BDBFB1F19720UL;
+           c=string.CompareOrdinal(source,"Caja registradora");
+           if(c==0)return 0x43121C71469B8DC0UL;
            return 0;
           }
           else
@@ -1131,8 +1131,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Calzado");
-          if(c==0)return 0xD40D5C1DEE027984UL;
+          c=string.CompareOrdinal(source,"Cajero de Abren Negocios");
+          if(c==0)return 0xD5E3D62267263F22UL;
           return 0;
          }
         }
@@ -1151,28 +1151,28 @@ namespace Elanvr.OpenForBusiness
      if(c==0)return 0x700EDA7B2FA9D57AUL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Cambio de imagen gratuito");
-      if(c==0)return 0x6DCA2243208E4167UL;
+      c=string.CompareOrdinal(source,"Cambio de imagen");
+      if(c==0)return 0x33A03F00CDE44848UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Cambiar nombre");
-       if(c==0)return 0x629C7C07506AD3FBUL;
+       c=string.CompareOrdinal(source,"Cambiar mi pedido");
+       if(c==0)return 0x6A029DB0284873BBUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Cambiar cuerpo y cara");
-        if(c==0)return 0xD7FE5D19641CEA9CUL;
+        c=string.CompareOrdinal(source,"Cambiar cuerpo");
+        if(c==0)return 0x13CE4129C7ABB5CDUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Cambiar cejas / ojos");
-         if(c==0)return 0xE6EF3ECF640CE551UL;
+         c=string.CompareOrdinal(source,"Cambiar cara");
+         if(c==0)return 0x1E33E22BDD6A597DUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cambiar cara");
-          if(c==0)return 0x1E33E22BDD6A597DUL;
+          c=string.CompareOrdinal(source,"Cambiar apariencia");
+          if(c==0)return 0x4FCC5D4685A7E0B5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar apariencia");
-           if(c==0)return 0x4FCC5D4685A7E0B5UL;
+           c=string.CompareOrdinal(source,"Camarero");
+           if(c==0)return 0x4ADBA1F4284E9FE1UL;
            return 0;
           }
           else
@@ -1182,12 +1182,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Cambiar cuerpo");
-          if(c==0)return 0x13CE4129C7ABB5CDUL;
+          c=string.CompareOrdinal(source,"Cambiar cola");
+          if(c==0)return 0x401873BDBE8FEFFCUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar cola");
-           if(c==0)return 0x401873BDBE8FEFFCUL;
+           c=string.CompareOrdinal(source,"Cambiar cejas / ojos");
+           if(c==0)return 0xE6EF3ECF640CE551UL;
            return 0;
           }
           else
@@ -1198,16 +1198,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Cambiar hocico");
-         if(c==0)return 0xF2574946E683AB49UL;
+         c=string.CompareOrdinal(source,"Cambiar forma del pelaje");
+         if(c==0)return 0xB12426C1D59F1DE0UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cambiar forma del pelaje");
-          if(c==0)return 0xB12426C1D59F1DE0UL;
+          c=string.CompareOrdinal(source,"Cambiar estilo de vestir");
+          if(c==0)return 0xD502341F57B45ECEUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar estilo de vestir");
-           if(c==0)return 0xD502341F57B45ECEUL;
+           c=string.CompareOrdinal(source,"Cambiar cuerpo y cara");
+           if(c==0)return 0xD7FE5D19641CEA9CUL;
            return 0;
           }
           else
@@ -1217,28 +1217,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Cambiar mi pedido");
-          if(c==0)return 0x6A029DB0284873BBUL;
+          c=string.CompareOrdinal(source,"Cambiar hocico");
+          if(c==0)return 0xF2574946E683AB49UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Cambiar responsable");
-        if(c==0)return 0x3BD0289DE4457EBAUL;
+        c=string.CompareOrdinal(source,"Cambiar raza para vender");
+        if(c==0)return 0x9F3E677EBD614424UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Cambiar precio");
-         if(c==0)return 0xC030B4E69857ECEFUL;
+         c=string.CompareOrdinal(source,"Cambiar pedido para {0}");
+         if(c==0)return 0x90743407DCCB449EUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cambiar pedido para {0}");
-          if(c==0)return 0x90743407DCCB449EUL;
+          c=string.CompareOrdinal(source,"Cambiar orejas");
+          if(c==0)return 0xF5EDE29FA70665F9UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar orejas");
-           if(c==0)return 0xF5EDE29FA70665F9UL;
+           c=string.CompareOrdinal(source,"Cambiar nombre");
+           if(c==0)return 0x629C7C07506AD3FBUL;
            return 0;
           }
           else
@@ -1248,12 +1248,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Cambiar raza para vender");
+          c=string.CompareOrdinal(source,"Cambiar raza en venta");
           if(c==0)return 0x9F3E677EBD614424UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar raza en venta");
-           if(c==0)return 0x9F3E677EBD614424UL;
+           c=string.CompareOrdinal(source,"Cambiar precio");
+           if(c==0)return 0xC030B4E69857ECEFUL;
            return 0;
           }
           else
@@ -1264,16 +1264,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Cambiarse de ropa...");
-         if(c==0)return 0x779F12D44FD7EDC3UL;
+         c=string.CompareOrdinal(source,"Cambiar zona de maquillaje o vello corporal");
+         if(c==0)return 0x78DDD91305C844E4UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cambiar zona de maquillaje o vello corporal");
-          if(c==0)return 0x78DDD91305C844E4UL;
+          c=string.CompareOrdinal(source,"Cambiar salario");
+          if(c==0)return 0xE11A7BA22006B47EUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambiar salario");
-           if(c==0)return 0xE11A7BA22006B47EUL;
+           c=string.CompareOrdinal(source,"Cambiar responsable");
+           if(c==0)return 0x3BD0289DE4457EBAUL;
            return 0;
           }
           else
@@ -1283,8 +1283,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Cambio de imagen");
-          if(c==0)return 0x33A03F00CDE44848UL;
+          c=string.CompareOrdinal(source,"Cambiarse de ropa...");
+          if(c==0)return 0x779F12D44FD7EDC3UL;
           return 0;
          }
         }
@@ -1292,24 +1292,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Caro");
-       if(c==0)return 0x117F8543FF264734UL;
+       c=string.CompareOrdinal(source,"Cari\u00f1oso");
+       if(c==0)return 0x30629C7C4CB8D663UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Capricornio");
-        if(c==0)return 0x03834D01881141C8UL;
+        c=string.CompareOrdinal(source,"Capa {0}");
+        if(c==0)return 0x6878682B709FAFDBUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Cancelar");
-         if(c==0)return 0x1D3EBB24A1BF4198UL;
+         c=string.CompareOrdinal(source,"Cambio de responsable: {0}");
+         if(c==0)return 0x62196B32C288AB0DUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cambio de responsable: {0}");
-          if(c==0)return 0x62196B32C288AB0DUL;
+          c=string.CompareOrdinal(source,"Cambio de imagen \u00b7 \u00a7{0}");
+          if(c==0)return 0x1DB8C1EE46E28712UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cambio de imagen \u00b7 \u00a7{0}");
-           if(c==0)return 0x1DB8C1EE46E28712UL;
+           c=string.CompareOrdinal(source,"Cambio de imagen gratuito");
+           if(c==0)return 0x6DCA2243208E4167UL;
            return 0;
           }
           else
@@ -1319,12 +1319,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Capa {0}");
-          if(c==0)return 0x6878682B709FAFDBUL;
+          c=string.CompareOrdinal(source,"Cancelar suscripci\u00c3\u00b3n de entrada");
+          if(c==0)return 0x4157D6A3F46AA861UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cancelar suscripci\u00c3\u00b3n de entrada");
-           if(c==0)return 0x4157D6A3F46AA861UL;
+           c=string.CompareOrdinal(source,"Cancelar");
+           if(c==0)return 0x1D3EBB24A1BF4198UL;
            return 0;
           }
           else
@@ -1335,16 +1335,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Carisma");
-         if(c==0)return 0xA6CF8642C6CD9B5DUL;
+         c=string.CompareOrdinal(source,"Cargando vista 3D...");
+         if(c==0)return 0x35B55729E2BBE0F0UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Cargando vista 3D...");
-          if(c==0)return 0x35B55729E2BBE0F0UL;
+          c=string.CompareOrdinal(source,"Cara");
+          if(c==0)return 0x1E33E22BDD6A597DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Cara");
-           if(c==0)return 0x1E33E22BDD6A597DUL;
+           c=string.CompareOrdinal(source,"Capricornio");
+           if(c==0)return 0x03834D01881141C8UL;
            return 0;
           }
           else
@@ -1354,8 +1354,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Cari\u00f1oso");
-          if(c==0)return 0x30629C7C4CB8D663UL;
+          c=string.CompareOrdinal(source,"Carisma");
+          if(c==0)return 0xA6CF8642C6CD9B5DUL;
           return 0;
          }
         }
@@ -1366,16 +1366,16 @@ namespace Elanvr.OpenForBusiness
         if(c==0)return 0xD4A7FEF143AC93ABUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Carta del restaurante");
-         if(c==0)return 0xCB4A26A15037F957UL;
+         c=string.CompareOrdinal(source,"Carta de {0}");
+         if(c==0)return 0xEE67BF2A93C9C959UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Carta de {0}");
-          if(c==0)return 0xEE67BF2A93C9C959UL;
+          c=string.CompareOrdinal(source,"Carta actual");
+          if(c==0)return 0x65E153D8F041E95BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Carta actual");
-           if(c==0)return 0x65E153D8F041E95BUL;
+           c=string.CompareOrdinal(source,"Caro");
+           if(c==0)return 0x117F8543FF264734UL;
            return 0;
           }
           else
@@ -1387,7 +1387,16 @@ namespace Elanvr.OpenForBusiness
          {
           c=string.CompareOrdinal(source,"Cejas");
           if(c==0)return 0x8D84B03165968F69UL;
-          return 0;
+          if(c<0)
+          {
+           c=string.CompareOrdinal(source,"Carta del restaurante");
+           if(c==0)return 0xCB4A26A15037F957UL;
+           return 0;
+          }
+          else
+          {
+           return 0;
+          }
          }
         }
         else
@@ -2240,8 +2249,8 @@ namespace Elanvr.OpenForBusiness
   private static ulong Key1(string source)
   {
    int c;
-   c=string.CompareOrdinal(source,"Fish - Rainbow Trout");
-   if(c==0)return 0xBACE6949ED366A76UL;
+   c=string.CompareOrdinal(source,"Fish - Golden Trout");
+   if(c==0)return 0x97EE916481BF6C9AUL;
    if(c<0)
    {
     c=string.CompareOrdinal(source,"Especialista en rob\u00f3tica");
@@ -3076,24 +3085,24 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Expositor original de Abren Negocios. Coloca la mercanc\u00eda en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.");
-      if(c==0)return 0xADE32F03CE46C0F2UL;
+      c=string.CompareOrdinal(source,"Expositor original de Abren Negocios. Coloca la mercanc\u00eda en sus ranuras y ponla a la venta.");
+      if(c==0)return 0x6C87CDBA0FD192B3UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Evaluar \u00e1nimo");
-       if(c==0)return 0xED0FF8AA271DF2E7UL;
+       c=string.CompareOrdinal(source,"Evaluar inter\u00e9s");
+       if(c==0)return 0x8FFAEEEE207F4AFDUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Est\u00e1s en la cola de cobro. Espera a que haya un cajero disponible.");
-        if(c==0)return 0x624440ECFE85607AUL;
+        c=string.CompareOrdinal(source,"Est\u00e1 trabajando en la cocina del restaurante.");
+        if(c==0)return 0xBD47EF0696868CA7UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Est\u00e1 preparando o sirviendo una mesa del restaurante.");
-         if(c==0)return 0x70CF039945E7C46FUL;
+         c=string.CompareOrdinal(source,"Est\u00e1 pagando una compra.");
+         if(c==0)return 0xBCEF1B87165A23BEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Est\u00e1 pagando una compra.");
-          if(c==0)return 0xBCEF1B87165A23BEUL;
+          c=string.CompareOrdinal(source,"Est\u00e1 lleno: caben {0} art\u00edculos.");
+          if(c==0)return 0xCDD604884DC2FDE1UL;
           if(c<0)
           {
            c=string.CompareOrdinal(source,"Est\u00e1 esperando su turno para pagar.");
@@ -3107,12 +3116,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Est\u00e1 trabajando en la cocina del restaurante.");
-          if(c==0)return 0xBD47EF0696868CA7UL;
+          c=string.CompareOrdinal(source,"Est\u00e1 trabajando como estilista.");
+          if(c==0)return 0x7EAF2A49330F3AC5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Est\u00e1 trabajando como estilista.");
-           if(c==0)return 0x7EAF2A49330F3AC5UL;
+           c=string.CompareOrdinal(source,"Est\u00e1 preparando o sirviendo una mesa del restaurante.");
+           if(c==0)return 0x70CF039945E7C46FUL;
            return 0;
           }
           else
@@ -3123,16 +3132,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Evaluar humor");
-         if(c==0)return 0x69648F3D74874C07UL;
+         c=string.CompareOrdinal(source,"Evaluar deseo");
+         if(c==0)return 0x7C3116639B2AF2C5UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Evaluar deseo");
-          if(c==0)return 0x7C3116639B2AF2C5UL;
+          c=string.CompareOrdinal(source,"Evaluaci\u00f3n del cliente");
+          if(c==0)return 0xB25A87244FB25ED3UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Evaluaci\u00f3n del cliente");
-           if(c==0)return 0xB25A87244FB25ED3UL;
+           c=string.CompareOrdinal(source,"Est\u00e1s en la cola de cobro. Espera a que haya un cajero disponible.");
+           if(c==0)return 0x624440ECFE85607AUL;
            return 0;
           }
           else
@@ -3142,28 +3151,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Evaluar inter\u00e9s");
-          if(c==0)return 0x8FFAEEEE207F4AFDUL;
+          c=string.CompareOrdinal(source,"Evaluar humor");
+          if(c==0)return 0x69648F3D74874C07UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Existencias");
-        if(c==0)return 0x9B8FEB4552F6ECACUL;
+        c=string.CompareOrdinal(source,"Examinar y comprar \u00b7 \u00a7{0}");
+        if(c==0)return 0x88EA83D5C932277DUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Examinar mercanc\u00eda");
-         if(c==0)return 0xDA89C175917CC412UL;
+         c=string.CompareOrdinal(source,"Examinar");
+         if(c==0)return 0x5C2BC69FFB00B6F7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Examinar");
-          if(c==0)return 0x5C2BC69FFB00B6F7UL;
+          c=string.CompareOrdinal(source,"Evaluar...");
+          if(c==0)return 0xC78D05EFEF33B7B6UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Evaluar...");
-           if(c==0)return 0xC78D05EFEF33B7B6UL;
+           c=string.CompareOrdinal(source,"Evaluar \u00e1nimo");
+           if(c==0)return 0xED0FF8AA271DF2E7UL;
            return 0;
           }
           else
@@ -3173,12 +3182,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Examinar y comprar \u00b7 \u00a7{0}");
-          if(c==0)return 0x88EA83D5C932277DUL;
+          c=string.CompareOrdinal(source,"Examinar servicio de cambio de imagen");
+          if(c==0)return 0x364941AA46F1AF22UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Examinar servicio de cambio de imagen");
-           if(c==0)return 0x364941AA46F1AF22UL;
+           c=string.CompareOrdinal(source,"Examinar mercanc\u00eda");
+           if(c==0)return 0xDA89C175917CC412UL;
            return 0;
           }
           else
@@ -3189,16 +3198,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Expositor de mascotas \"Perrer\u00edas\"");
-         if(c==0)return 0x529C20A8C2E0C18FUL;
+         c=string.CompareOrdinal(source,"Expositor de mascotas \"Gato loco\"");
+         if(c==0)return 0x7E4F1404E621A38EUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Expositor de mascotas \"Gato loco\"");
-          if(c==0)return 0x7E4F1404E621A38EUL;
+          c=string.CompareOrdinal(source,"Expandir / contraer");
+          if(c==0)return 0xB13C6888F183453EUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Expandir / contraer");
-           if(c==0)return 0xB13C6888F183453EUL;
+           c=string.CompareOrdinal(source,"Existencias");
+           if(c==0)return 0x9B8FEB4552F6ECACUL;
            return 0;
           }
           else
@@ -3208,8 +3217,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Expositor original de Abren Negocios. Coloca la mercanc\u00eda en sus ranuras y ponla a la venta.");
-          if(c==0)return 0x6C87CDBA0FD192B3UL;
+          c=string.CompareOrdinal(source,"Expositor de mascotas \"Perrer\u00edas\"");
+          if(c==0)return 0x529C20A8C2E0C18FUL;
           return 0;
          }
         }
@@ -3217,24 +3226,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Falta el podio de recepci\u00f3n \u2014 Abren Negocios.");
-       if(c==0)return 0xBE87F085C8649C41UL;
+       c=string.CompareOrdinal(source,"Factura de restaurante enviada al hogar");
+       if(c==0)return 0xC1FCDC5566647F66UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Fabricante de juguetes");
-        if(c==0)return 0x9A4AA19045FA6D83UL;
+        c=string.CompareOrdinal(source,"Fabricaci\u00f3n del negocio");
+        if(c==0)return 0x96D5F17E2062C036UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Fabricaci\u00f3n");
-         if(c==0)return 0xED22C83FD26ACF53UL;
+         c=string.CompareOrdinal(source,"Extras de negocio \u00b7 {0} puntos disponibles");
+         if(c==0)return 0x98ABE16613C0100AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Extras de negocio \u00b7 {0} puntos disponibles");
-          if(c==0)return 0x98ABE16613C0100AUL;
+          c=string.CompareOrdinal(source,"Extras de negocio");
+          if(c==0)return 0x9CD21287811322AAUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Extras de negocio");
-           if(c==0)return 0x9CD21287811322AAUL;
+           c=string.CompareOrdinal(source,"Expositor original de Abren Negocios. Coloca la mercanc\u00eda en sus ranuras y ponla a la venta. Conserva el tiempo de frescura de los alimentos mientras permanezcan dentro.");
+           if(c==0)return 0xADE32F03CE46C0F2UL;
            return 0;
           }
           else
@@ -3244,12 +3253,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Fabricaci\u00f3n del negocio");
-          if(c==0)return 0x96D5F17E2062C036UL;
+          c=string.CompareOrdinal(source,"Fabricaci\u00f3n de juguetes");
+          if(c==0)return 0xFCA1732CD651706CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Fabricaci\u00f3n de juguetes");
-           if(c==0)return 0xFCA1732CD651706CUL;
+           c=string.CompareOrdinal(source,"Fabricaci\u00f3n");
+           if(c==0)return 0xED22C83FD26ACF53UL;
            return 0;
           }
           else
@@ -3260,16 +3269,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Facciones completas");
-         if(c==0)return 0x084EE2651C72DB11UL;
+         c=string.CompareOrdinal(source,"Fabricar para el negocio");
+         if(c==0)return 0x68738ABCEC6B7CC3UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Fabricar para el negocio");
-          if(c==0)return 0x68738ABCEC6B7CC3UL;
+          c=string.CompareOrdinal(source,"Fabricante de robots");
+          if(c==0)return 0x42ADDF2F648C40DBUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Fabricante de robots");
-           if(c==0)return 0x42ADDF2F648C40DBUL;
+           c=string.CompareOrdinal(source,"Fabricante de juguetes");
+           if(c==0)return 0x9A4AA19045FA6D83UL;
            return 0;
           }
           else
@@ -3279,28 +3288,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Factura de restaurante enviada al hogar");
-          if(c==0)return 0xC1FCDC5566647F66UL;
+          c=string.CompareOrdinal(source,"Facciones completas");
+          if(c==0)return 0x084EE2651C72DB11UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Filet Mignon");
-        if(c==0)return 0xD7BB09AC0B418E2AUL;
+        c=string.CompareOrdinal(source,"Fijar precio del cambio de imagen...");
+        if(c==0)return 0x2F9395EE48CF93B7UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Fidelidad: {0} \u00b7 Compras: {1}");
-         if(c==0)return 0x3A4A368C355F00EBUL;
+         c=string.CompareOrdinal(source,"Fidelidad del cliente");
+         if(c==0)return 0xC362C83EF0407868UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Fidelidad del cliente");
-          if(c==0)return 0xC362C83EF0407868UL;
+          c=string.CompareOrdinal(source,"Family Comfort Soup");
+          if(c==0)return 0xBF8FB125849A9E8BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Family Comfort Soup");
-           if(c==0)return 0xBF8FB125849A9E8BUL;
+           c=string.CompareOrdinal(source,"Falta el podio de recepci\u00f3n \u2014 Abren Negocios.");
+           if(c==0)return 0xBE87F085C8649C41UL;
            return 0;
           }
           else
@@ -3310,23 +3319,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Fijar precio del cambio de imagen...");
-          if(c==0)return 0x2F9395EE48CF93B7UL;
+          c=string.CompareOrdinal(source,"Fidelidad: {0} \u00b7 Compras: {1}");
+          if(c==0)return 0x3A4A368C355F00EBUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Fish - Catfish");
-         if(c==0)return 0x7BD24804FB58B0EDUL;
+         c=string.CompareOrdinal(source,"Fish - Bass");
+         if(c==0)return 0xE99E8BD0D07ECE1BUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Fish - Bass");
-          if(c==0)return 0xE99E8BD0D07ECE1BUL;
+          c=string.CompareOrdinal(source,"Finalizar entrada de pago");
+          if(c==0)return 0xE3D05146E83E52F1UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Finalizar entrada de pago");
-           if(c==0)return 0xE3D05146E83E52F1UL;
+           c=string.CompareOrdinal(source,"Filet Mignon");
+           if(c==0)return 0xD7BB09AC0B418E2AUL;
            return 0;
           }
           else
@@ -3336,8 +3345,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Fish - Golden Trout");
-          if(c==0)return 0x97EE916481BF6C9AUL;
+          c=string.CompareOrdinal(source,"Fish - Catfish");
+          if(c==0)return 0x7BD24804FB58B0EDUL;
           return 0;
          }
         }
@@ -3348,36 +3357,36 @@ namespace Elanvr.OpenForBusiness
    }
    else
    {
-    c=string.CompareOrdinal(source,"Inter\u00e9s de compra");
-    if(c==0)return 0xFB8B7B3304611710UL;
+    c=string.CompareOrdinal(source,"Insignias de talento");
+    if(c==0)return 0xCDB05CAC32BF3AA1UL;
     if(c<0)
     {
-     c=string.CompareOrdinal(source,"Habilidades");
-     if(c==0)return 0xDFA56596533926C4UL;
+     c=string.CompareOrdinal(source,"G\u00e9minis");
+     if(c==0)return 0xA6792F24F0A06A1AUL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Gafas");
-      if(c==0)return 0x28B5669C47046640UL;
+      c=string.CompareOrdinal(source,"Fuera del solar");
+      if(c==0)return 0x8DDF43BA2F4C0985UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Food Stand Pineapple Surprise");
-       if(c==0)return 0x6EDDA2D5AD20D26DUL;
+       c=string.CompareOrdinal(source,"Food Stand Mahi-Mahi");
+       if(c==0)return 0xFF47E25D1ED13941UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Food Stand Chicken Pot Pie");
-        if(c==0)return 0x6A36B47DF7FDD15FUL;
+        c=string.CompareOrdinal(source,"Food Stand Charbroiled Catfish");
+        if(c==0)return 0x706FCB94CCD380F4UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Fondos insuficientes.");
-         if(c==0)return 0x2412BBF977D1F6DFUL;
+         c=string.CompareOrdinal(source,"Florista");
+         if(c==0)return 0xE78BB19F0CDE6553UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Florista");
-          if(c==0)return 0xE78BB19F0CDE6553UL;
+          c=string.CompareOrdinal(source,"Flores");
+          if(c==0)return 0x746428213A043362UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Flores");
-           if(c==0)return 0x746428213A043362UL;
+           c=string.CompareOrdinal(source,"Fish - Rainbow Trout");
+           if(c==0)return 0xBACE6949ED366A76UL;
            return 0;
           }
           else
@@ -3387,12 +3396,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Food Stand Charbroiled Catfish");
-          if(c==0)return 0x706FCB94CCD380F4UL;
+          c=string.CompareOrdinal(source,"Food Shrine \u00b7 congelador comercial");
+          if(c==0)return 0xFC07C979D31A83F3UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Food Shrine \u00b7 congelador comercial");
-           if(c==0)return 0xFC07C979D31A83F3UL;
+           c=string.CompareOrdinal(source,"Fondos insuficientes.");
+           if(c==0)return 0x2412BBF977D1F6DFUL;
            return 0;
           }
           else
@@ -3403,16 +3412,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Food Stand Gyro");
-         if(c==0)return 0xDB49020DA50AFDF1UL;
+         c=string.CompareOrdinal(source,"Food Stand Flapjacks");
+         if(c==0)return 0x5C38178900ADFBDAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Food Stand Flapjacks");
-          if(c==0)return 0x5C38178900ADFBDAUL;
+          c=string.CompareOrdinal(source,"Food Stand Chirashi");
+          if(c==0)return 0x170B7A25BA6B75F4UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Food Stand Chirashi");
-           if(c==0)return 0x170B7A25BA6B75F4UL;
+           c=string.CompareOrdinal(source,"Food Stand Chicken Pot Pie");
+           if(c==0)return 0x6A36B47DF7FDD15FUL;
            return 0;
           }
           else
@@ -3422,28 +3431,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Food Stand Mahi-Mahi");
-          if(c==0)return 0xFF47E25D1ED13941UL;
+          c=string.CompareOrdinal(source,"Food Stand Gyro");
+          if(c==0)return 0xDB49020DA50AFDF1UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Formal");
-        if(c==0)return 0x1DDCF51FBA634525UL;
+        c=string.CompareOrdinal(source,"Forma del pelaje");
+        if(c==0)return 0x9777BEF98D6B39E8UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Food Stand Tropical Ribs");
-         if(c==0)return 0x127511A38D8F7784UL;
+         c=string.CompareOrdinal(source,"Food Stand Rice Bowl");
+         if(c==0)return 0xF6925B2551840207UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Food Stand Rice Bowl");
-          if(c==0)return 0xF6925B2551840207UL;
+          c=string.CompareOrdinal(source,"Food Stand Ramen");
+          if(c==0)return 0x9E8419AE10890978UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Food Stand Ramen");
-           if(c==0)return 0x9E8419AE10890978UL;
+           c=string.CompareOrdinal(source,"Food Stand Pineapple Surprise");
+           if(c==0)return 0x6EDDA2D5AD20D26DUL;
            return 0;
           }
           else
@@ -3453,12 +3462,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Forma del pelaje");
-          if(c==0)return 0x9777BEF98D6B39E8UL;
+          c=string.CompareOrdinal(source,"Food Temple \u00b7 congelador comercial");
+          if(c==0)return 0x5CE8BEC65D1C7385UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Food Temple \u00b7 congelador comercial");
-           if(c==0)return 0x5CE8BEC65D1C7385UL;
+           c=string.CompareOrdinal(source,"Food Stand Tropical Ribs");
+           if(c==0)return 0x127511A38D8F7784UL;
            return 0;
           }
           else
@@ -3469,16 +3478,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Fuera de turno");
-         if(c==0)return 0xE6209620989932B0UL;
+         c=string.CompareOrdinal(source,"Fried Chicken");
+         if(c==0)return 0x3D1FD2C2F89C281AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Fried Chicken");
-          if(c==0)return 0x3D1FD2C2F89C281AUL;
+          c=string.CompareOrdinal(source,"Forzar Convertir en Gerente");
+          if(c==0)return 0x08EA01E493D9CC69UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Forzar Convertir en Gerente");
-           if(c==0)return 0x08EA01E493D9CC69UL;
+           c=string.CompareOrdinal(source,"Formal");
+           if(c==0)return 0x1DDCF51FBA634525UL;
            return 0;
           }
           else
@@ -3488,8 +3497,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Fuera del solar");
-          if(c==0)return 0x8DDF43BA2F4C0985UL;
+          c=string.CompareOrdinal(source,"Fuera de turno");
+          if(c==0)return 0xE6209620989932B0UL;
           return 0;
          }
         }
@@ -3497,24 +3506,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Gesti\u00f3n autom\u00e1tica");
-       if(c==0)return 0x545461613FB3C243UL;
+       c=string.CompareOrdinal(source,"Gestionar mercanc\u00eda");
+       if(c==0)return 0x07B61D815C28EE0FUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"GazeEase Stow \u2019N\u2019 Show");
-        if(c==0)return 0xBB69B1BEAB310621UL;
+        c=string.CompareOrdinal(source,"Gato");
+        if(c==0)return 0x7A5FE984F3060483UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Gastar broma a...");
-         if(c==0)return 0x6D8CB2677E8B9048UL;
+         c=string.CompareOrdinal(source,"Gan\u00f3 el premio \u00abLo mejor de lo mejor\u00bb");
+         if(c==0)return 0x7DBE5EB9CDF102B8UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Gan\u00f3 el premio \u00abLo mejor de lo mejor\u00bb");
-          if(c==0)return 0x7DBE5EB9CDF102B8UL;
+          c=string.CompareOrdinal(source,"Ganancia: {0}");
+          if(c==0)return 0x9B4D61469AC8230FUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ganancia: {0}");
-           if(c==0)return 0x9B4D61469AC8230FUL;
+           c=string.CompareOrdinal(source,"Gafas");
+           if(c==0)return 0x28B5669C47046640UL;
            return 0;
           }
           else
@@ -3524,12 +3533,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Gato");
-          if(c==0)return 0x7A5FE984F3060483UL;
+          c=string.CompareOrdinal(source,"Gatito");
+          if(c==0)return 0xE1C87E008CCFB701UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Gatito");
-           if(c==0)return 0xE1C87E008CCFB701UL;
+           c=string.CompareOrdinal(source,"Gastar broma a...");
+           if(c==0)return 0x6D8CB2677E8B9048UL;
            return 0;
           }
           else
@@ -3540,16 +3549,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Gerente");
-         if(c==0)return 0x42ED463ED377060FUL;
+         c=string.CompareOrdinal(source,"Genio");
+         if(c==0)return 0xC0E2FCDB524BAAFEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Genio");
-          if(c==0)return 0xC0E2FCDB524BAAFEUL;
+          c=string.CompareOrdinal(source,"Gelatin");
+          if(c==0)return 0xC76C349B8ADB3D7CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Gelatin");
-           if(c==0)return 0xC76C349B8ADB3D7CUL;
+           c=string.CompareOrdinal(source,"GazeEase Stow \u2019N\u2019 Show");
+           if(c==0)return 0xBB69B1BEAB310621UL;
            return 0;
           }
           else
@@ -3559,28 +3568,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Gestionar mercanc\u00eda");
-          if(c==0)return 0x07B61D815C28EE0FUL;
+          c=string.CompareOrdinal(source,"Gerente");
+          if(c==0)return 0x42ED463ED377060FUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Guardado en tu armario");
-        if(c==0)return 0x44FCF9137CCE4CF7UL;
+        c=string.CompareOrdinal(source,"Grilled Cheese");
+        if(c==0)return 0xC99FD506BF6D974AUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Girar plataforma");
-         if(c==0)return 0x8A253A504A2B668FUL;
+         c=string.CompareOrdinal(source,"Gesti\u00f3n de gerentes \u00b7 {0}");
+         if(c==0)return 0xDE46A74CC122C888UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Gesti\u00f3n de gerentes \u00b7 {0}");
-          if(c==0)return 0xDE46A74CC122C888UL;
+          c=string.CompareOrdinal(source,"Gesti\u00f3n de gerentes");
+          if(c==0)return 0xCFBB8247444EE845UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Gesti\u00f3n de gerentes");
-           if(c==0)return 0xCFBB8247444EE845UL;
+           c=string.CompareOrdinal(source,"Gesti\u00f3n autom\u00e1tica");
+           if(c==0)return 0x545461613FB3C243UL;
            return 0;
           }
           else
@@ -3590,12 +3599,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Grilled Cheese");
-          if(c==0)return 0xC99FD506BF6D974AUL;
+          c=string.CompareOrdinal(source,"Gran red de contactos");
+          if(c==0)return 0x51D912893B6476A3UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Gran red de contactos");
-           if(c==0)return 0x51D912893B6476A3UL;
+           c=string.CompareOrdinal(source,"Girar plataforma");
+           if(c==0)return 0x8A253A504A2B668FUL;
            return 0;
           }
           else
@@ -3606,16 +3615,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Guitarra");
-         if(c==0)return 0x09966859BE12DBF5UL;
+         c=string.CompareOrdinal(source,"Guardarlas");
+         if(c==0)return 0x35D627CAB2835D22UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Guardarlas");
-          if(c==0)return 0x35D627CAB2835D22UL;
+          c=string.CompareOrdinal(source,"Guardar este conjunto en la biblioteca del negocio");
+          if(c==0)return 0x792018F9CC0C5272UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Guardar este conjunto en la biblioteca del negocio");
-           if(c==0)return 0x792018F9CC0C5272UL;
+           c=string.CompareOrdinal(source,"Guardado en tu armario");
+           if(c==0)return 0x44FCF9137CCE4CF7UL;
            return 0;
           }
           else
@@ -3625,8 +3634,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"G\u00e9minis");
-          if(c==0)return 0xA6792F24F0A06A1AUL;
+          c=string.CompareOrdinal(source,"Guitarra");
+          if(c==0)return 0x09966859BE12DBF5UL;
           return 0;
          }
         }
@@ -3635,28 +3644,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Hocico y mand\u00edbula");
-      if(c==0)return 0x551F7889A1D0F659UL;
+      c=string.CompareOrdinal(source,"Hocico");
+      if(c==0)return 0xF2574946E683AB49UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Hay referencias del mod en {0} mundos de viaje distintos. Vis\u00edtalos y elige \u00abPreparar este mundo\u00bb en el men\u00fa de desinstalaci\u00f3n. Despu\u00e9s vuelve y elige \u00abPreparar la partida\u00bb. \u00abRevisar estado\u00bb muestra los identificadores.");
-       if(c==0)return 0xCC2CE77C90B2B8B7UL;
+       c=string.CompareOrdinal(source,"Hay demasiadas casillas de toldo en esta planta.");
+       if(c==0)return 0xC5B8792374CD7136UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Has ampliado tu red con {0} contactos de {1}.");
-        if(c==0)return 0x40C6D18E41AA451CUL;
+        c=string.CompareOrdinal(source,"Hamburger");
+        if(c==0)return 0xC35D6CF61EBE65DEUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Hacer \u00f1iqui \u00f1iqui");
-         if(c==0)return 0xB7EABD39CF0B8151UL;
+         c=string.CompareOrdinal(source,"Hablar...");
+         if(c==0)return 0xD480FF7B53F05DCBUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Hablar...");
-          if(c==0)return 0xD480FF7B53F05DCBUL;
+          c=string.CompareOrdinal(source,"Hablar con...");
+          if(c==0)return 0x78DEEB58117A929DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Hablar con...");
-           if(c==0)return 0x78DEEB58117A929DUL;
+           c=string.CompareOrdinal(source,"Habilidades");
+           if(c==0)return 0xDFA56596533926C4UL;
            return 0;
           }
           else
@@ -3666,12 +3675,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Hamburger");
-          if(c==0)return 0xC35D6CF61EBE65DEUL;
+          c=string.CompareOrdinal(source,"Hacerme el trabajo de clase");
+          if(c==0)return 0x6EAA2D1A6394CABBUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Hacerme el trabajo de clase");
-           if(c==0)return 0x6EAA2D1A6394CABBUL;
+           c=string.CompareOrdinal(source,"Hacer \u00f1iqui \u00f1iqui");
+           if(c==0)return 0xB7EABD39CF0B8151UL;
            return 0;
           }
           else
@@ -3682,16 +3691,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Has registrado {0}. Los servicios se reconocen por la mercanc\u00eda, el podio y las estaciones del solar. Asigna los puestos y abre al p\u00fablico.");
-         if(c==0)return 0xF1C8C9F393B732FEUL;
+         c=string.CompareOrdinal(source,"Has descubierto que algunos Sims desean en secreto poseer algo nuevo. \u00bfUn sill\u00f3n de cuero? \u00bfUn coche por control remoto? Tu Sim conoce la forma de interpretar las se\u00f1ales que delatan a los clientes, y utilizar \"Evaluar... Deseo\" para averiguar qu\u00e9 es lo que desean exactamente.");
+         if(c==0)return 0x9182E3E7E6B2A808UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Has descubierto que algunos Sims desean en secreto poseer algo nuevo. \u00bfUn sill\u00f3n de cuero? \u00bfUn coche por control remoto? Tu Sim conoce la forma de interpretar las se\u00f1ales que delatan a los clientes, y utilizar \"Evaluar... Deseo\" para averiguar qu\u00e9 es lo que desean exactamente.");
-          if(c==0)return 0x9182E3E7E6B2A808UL;
+          c=string.CompareOrdinal(source,"Has comprendido que los bienes y servicios no se venden sin una sonrisa. \u00bfMal humor? \u00a1No pasa nada! Has aprendido a pintarle una sonrisa en la cara a todo el mundo usando la interacci\u00f3n \"Hablar...Animar\".");
+          if(c==0)return 0xD2097AC137E263F1UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Has comprendido que los bienes y servicios no se venden sin una sonrisa. \u00bfMal humor? \u00a1No pasa nada! Has aprendido a pintarle una sonrisa en la cara a todo el mundo usando la interacci\u00f3n \"Hablar...Animar\".");
-           if(c==0)return 0xD2097AC137E263F1UL;
+           c=string.CompareOrdinal(source,"Has ampliado tu red con {0} contactos de {1}.");
+           if(c==0)return 0x40C6D18E41AA451CUL;
            return 0;
           }
           else
@@ -3701,28 +3710,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Hay demasiadas casillas de toldo en esta planta.");
-          if(c==0)return 0xC5B8792374CD7136UL;
+          c=string.CompareOrdinal(source,"Has registrado {0}. Los servicios se reconocen por la mercanc\u00eda, el podio y las estaciones del solar. Asigna los puestos y abre al p\u00fablico.");
+          if(c==0)return 0xF1C8C9F393B732FEUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Herramienta animada del estilista.");
-        if(c==0)return 0x63CF880ADC6F7E1AUL;
+        c=string.CompareOrdinal(source,"Hembra");
+        if(c==0)return 0x147D4C7A85BE2718UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Haz clic para seleccionar y editar la capa de pelaje");
-         if(c==0)return 0xEE707F69E4A0B8C3UL;
+         c=string.CompareOrdinal(source,"Haz clic para elegir esta raza");
+         if(c==0)return 0x1F933AA476FEB726UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Haz clic para elegir esta raza");
-          if(c==0)return 0x1F933AA476FEB726UL;
+          c=string.CompareOrdinal(source,"Hay una interacci\u00f3n del mod que todav\u00eda no ha terminado. No se borraron sus registros; repite el comando cuando el Sim termine de salir de la animaci\u00f3n.");
+          if(c==0)return 0xE57154E4EA12C6BAUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Hay una interacci\u00f3n del mod que todav\u00eda no ha terminado. No se borraron sus registros; repite el comando cuando el Sim termine de salir de la animaci\u00f3n.");
-           if(c==0)return 0xE57154E4EA12C6BAUL;
+           c=string.CompareOrdinal(source,"Hay referencias del mod en {0} mundos de viaje distintos. Vis\u00edtalos y elige \u00abPreparar este mundo\u00bb en el men\u00fa de desinstalaci\u00f3n. Despu\u00e9s vuelve y elige \u00abPreparar la partida\u00bb. \u00abRevisar estado\u00bb muestra los identificadores.");
+           if(c==0)return 0xCC2CE77C90B2B8B7UL;
            return 0;
           }
           else
@@ -3732,12 +3741,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Hembra");
-          if(c==0)return 0x147D4C7A85BE2718UL;
+          c=string.CompareOrdinal(source,"He fabricado m\u00e1s juguetes que Pap\u00e1 Noel... \u00a1Ahora esto es un juego para m\u00ed!");
+          if(c==0)return 0xDFFA43C3847F209DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"He fabricado m\u00e1s juguetes que Pap\u00e1 Noel... \u00a1Ahora esto es un juego para m\u00ed!");
-           if(c==0)return 0xDFFA43C3847F209DUL;
+           c=string.CompareOrdinal(source,"Haz clic para seleccionar y editar la capa de pelaje");
+           if(c==0)return 0xEE707F69E4A0B8C3UL;
            return 0;
           }
           else
@@ -3748,16 +3757,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Historial de caja");
-         if(c==0)return 0x0B65587A91493F28UL;
+         c=string.CompareOrdinal(source,"Herramientas de construcci\u00f3n del negocio");
+         if(c==0)return 0xAC63AE5383D8BFFAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Herramientas de construcci\u00f3n del negocio");
-          if(c==0)return 0xAC63AE5383D8BFFAUL;
+          c=string.CompareOrdinal(source,"Herramienta de maquillaje del estilista.");
+          if(c==0)return 0x65616B83F21F2B6AUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Herramienta de maquillaje del estilista.");
-           if(c==0)return 0x65616B83F21F2B6AUL;
+           c=string.CompareOrdinal(source,"Herramienta animada del estilista.");
+           if(c==0)return 0x63CF880ADC6F7E1AUL;
            return 0;
           }
           else
@@ -3767,8 +3776,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Hocico");
-          if(c==0)return 0xF2574946E683AB49UL;
+          c=string.CompareOrdinal(source,"Historial de caja");
+          if(c==0)return 0x0B65587A91493F28UL;
           return 0;
          }
         }
@@ -3776,24 +3785,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Influencia ilimitada");
-       if(c==0)return 0x9F8618D5C6727694UL;
+       c=string.CompareOrdinal(source,"Influencia");
+       if(c==0)return 0x1F263A3250740BF0UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Humor");
-        if(c==0)return 0x3805D856528AA934UL;
+        c=string.CompareOrdinal(source,"Hotdog");
+        if(c==0)return 0xA7F311FE801C3F3DUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Hora de cierre");
-         if(c==0)return 0xEA598C7A7768F819UL;
+         c=string.CompareOrdinal(source,"Hora de apertura");
+         if(c==0)return 0xB5DF06C0E04E5AAEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Hora de apertura");
-          if(c==0)return 0xB5DF06C0E04E5AAEUL;
+          c=string.CompareOrdinal(source,"Hora de 0 a 23");
+          if(c==0)return 0x3C1C78CBCD557EC1UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Hora de 0 a 23");
-           if(c==0)return 0x3C1C78CBCD557EC1UL;
+           c=string.CompareOrdinal(source,"Hocico y mand\u00edbula");
+           if(c==0)return 0x551F7889A1D0F659UL;
            return 0;
           }
           else
@@ -3803,12 +3812,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Hotdog");
-          if(c==0)return 0xA7F311FE801C3F3DUL;
+          c=string.CompareOrdinal(source,"Horario");
+          if(c==0)return 0x1D7616141B689645UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Horario");
-           if(c==0)return 0x1D7616141B689645UL;
+           c=string.CompareOrdinal(source,"Hora de cierre");
+           if(c==0)return 0xEA598C7A7768F819UL;
            return 0;
           }
           else
@@ -3819,16 +3828,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Independiente");
-         if(c==0)return 0x1D545285717053D7UL;
+         c=string.CompareOrdinal(source,"Identifica al cliente con mayor probabilidad de comprar.");
+         if(c==0)return 0xE2BFC885A58407C7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Identifica al cliente con mayor probabilidad de comprar.");
-          if(c==0)return 0xE2BFC885A58407C7UL;
+          c=string.CompareOrdinal(source,"H\u00edper");
+          if(c==0)return 0x2940B3B647ECDCB6UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"H\u00edper");
-           if(c==0)return 0x2940B3B647ECDCB6UL;
+           c=string.CompareOrdinal(source,"Humor");
+           if(c==0)return 0x3805D856528AA934UL;
            return 0;
           }
           else
@@ -3838,28 +3847,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Influencia");
-          if(c==0)return 0x1F263A3250740BF0UL;
+          c=string.CompareOrdinal(source,"Independiente");
+          if(c==0)return 0x1D545285717053D7UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Informe del gerente");
-        if(c==0)return 0xDF5C2DC8AB19C7DEUL;
+        c=string.CompareOrdinal(source,"Informaci\u00f3n del negocio");
+        if(c==0)return 0x435B497E8458FE3BUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Informaci\u00f3n del empleado");
-         if(c==0)return 0x04D488F1DCE36F2BUL;
+         c=string.CompareOrdinal(source,"Influenciar para...");
+         if(c==0)return 0x4A4A2802B7ADE24CUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Influenciar para...");
-          if(c==0)return 0x4A4A2802B7ADE24CUL;
+          c=string.CompareOrdinal(source,"Influencia sencilla");
+          if(c==0)return 0xA2687CD1BF0C108CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Influencia sencilla");
-           if(c==0)return 0xA2687CD1BF0C108CUL;
+           c=string.CompareOrdinal(source,"Influencia ilimitada");
+           if(c==0)return 0x9F8618D5C6727694UL;
            return 0;
           }
           else
@@ -3869,23 +3878,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Informaci\u00f3n del negocio");
-          if(c==0)return 0x435B497E8458FE3BUL;
+          c=string.CompareOrdinal(source,"Informaci\u00f3n del empleado");
+          if(c==0)return 0x04D488F1DCE36F2BUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Insignias");
-         if(c==0)return 0x44BFF3E8757A5D49UL;
+         c=string.CompareOrdinal(source,"Insignia de {0}: {1}.");
+         if(c==0)return 0xB87919B5A1351EBCUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Insignia de {0}: {1}.");
-          if(c==0)return 0xB87919B5A1351EBCUL;
+          c=string.CompareOrdinal(source,"Ingredientes: {0}");
+          if(c==0)return 0xF7A9CBF39618A010UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ingredientes: {0}");
-           if(c==0)return 0xF7A9CBF39618A010UL;
+           c=string.CompareOrdinal(source,"Informe del gerente");
+           if(c==0)return 0xDF5C2DC8AB19C7DEUL;
            return 0;
           }
           else
@@ -3895,8 +3904,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Insignias de talento");
-          if(c==0)return 0xCDB05CAC32BF3AA1UL;
+          c=string.CompareOrdinal(source,"Insignias");
+          if(c==0)return 0x44BFF3E8757A5D49UL;
           return 0;
          }
         }
@@ -3906,31 +3915,46 @@ namespace Elanvr.OpenForBusiness
     }
     else
     {
-     c=string.CompareOrdinal(source,"Los toldos originales no admiten paredes diagonales.");
-     if(c==0)return 0x13DE9143A02C1716UL;
+     c=string.CompareOrdinal(source,"Los nuevos clientes empiezan con +6 de relaci\u00f3n.");
+     if(c==0)return 0x1C03587A88ADD044UL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Labios");
-      if(c==0)return 0xAA378CB85117B3E8UL;
+      c=string.CompareOrdinal(source,"La selecci\u00f3n supera las existencias o el presupuesto disponible.");
+      if(c==0)return 0x576F71855BD4FE5CUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Jugar...");
-       if(c==0)return 0x9040E996A901E7EEUL;
+       c=string.CompareOrdinal(source,"Jugar con...");
+       if(c==0)return 0xF2DC087AED8900C1UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Invitar a la comida");
-        if(c==0)return 0x0C5E258AEEC31674UL;
+        c=string.CompareOrdinal(source,"Invitar a comer");
+        if(c==0)return 0x3C13522417E601C9UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Introducir nombre");
-         if(c==0)return 0x0E3EF3A002BDC6B2UL;
+         c=string.CompareOrdinal(source,"Introduce un n\u00famero entero positivo que no supere {0}.");
+         if(c==0)return 0xF0D08FDD7DAEA166UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Introduce un n\u00famero entero positivo que no supere {0}.");
-          if(c==0)return 0xF0D08FDD7DAEA166UL;
+          c=string.CompareOrdinal(source,"Introduce el nombre de tu mascota");
+          if(c==0)return 0x0E3EF3A002BDC6B2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Introduce el nombre de tu mascota");
+           c=string.CompareOrdinal(source,"Inter\u00e9s de compra");
+           if(c==0)return 0xFB8B7B3304611710UL;
+           return 0;
+          }
+          else
+          {
+           return 0;
+          }
+         }
+         else
+         {
+          c=string.CompareOrdinal(source,"Invertir tanto esfuerzo en este negocio lo ha elevado a la m\u00e1xima categor\u00eda. Es hora de que mis ganancias se disparen...");
+          if(c==0)return 0x7A3CBD08F7DBB734UL;
+          if(c<0)
+          {
+           c=string.CompareOrdinal(source,"Introducir nombre");
            if(c==0)return 0x0E3EF3A002BDC6B2UL;
            return 0;
           }
@@ -3939,34 +3963,19 @@ namespace Elanvr.OpenForBusiness
            return 0;
           }
          }
-         else
-         {
-          c=string.CompareOrdinal(source,"Invitar a comer");
-          if(c==0)return 0x3C13522417E601C9UL;
-          if(c<0)
-          {
-           c=string.CompareOrdinal(source,"Invertir tanto esfuerzo en este negocio lo ha elevado a la m\u00e1xima categor\u00eda. Es hora de que mis ganancias se disparen...");
-           if(c==0)return 0x7A3CBD08F7DBB734UL;
-           return 0;
-          }
-          else
-          {
-           return 0;
-          }
-         }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Irse sin pagar");
-         if(c==0)return 0x6EA6D06B2E3B8EA8UL;
+         c=string.CompareOrdinal(source,"Irritar...");
+         if(c==0)return 0xB7742BF1285DEBB0UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Irritar...");
-          if(c==0)return 0xB7742BF1285DEBB0UL;
+          c=string.CompareOrdinal(source,"Ir a por un beb\u00e9");
+          if(c==0)return 0x56EB8CCAB8A01850UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ir a por un beb\u00e9");
-           if(c==0)return 0x56EB8CCAB8A01850UL;
+           c=string.CompareOrdinal(source,"Invitar a la comida");
+           if(c==0)return 0x0C5E258AEEC31674UL;
            return 0;
           }
           else
@@ -3976,28 +3985,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Jugar con...");
-          if(c==0)return 0xF2DC087AED8900C1UL;
+          c=string.CompareOrdinal(source,"Irse sin pagar");
+          if(c==0)return 0x6EA6D06B2E3B8EA8UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"La gente comienza a saber qui\u00e9n eres... \u00a1y les gusta lo que oyen! Ahora disfrutar\u00e1s de una ventaja inicial en todas tus nuevas relaciones.");
-        if(c==0)return 0xFAB6E5BF6364B178UL;
+        c=string.CompareOrdinal(source,"La caja exclusiva para tus negocios. Col\u00c3\u00b3cala sobre una encimera, asigna un cajero o ati\u00c3\u00a9ndela con el propietario. Cobra la mercanc\u00c3\u00ada real de Abren Negocios; no vende productos predeterminados. Disponible para viviendas y locales comunitarios.");
+        if(c==0)return 0x3888ADECF45D780DUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Just More Corner Shelves");
-         if(c==0)return 0x02776E3229961E3CUL;
+         c=string.CompareOrdinal(source,"Just Corner Shelves");
+         if(c==0)return 0x06C855669EBC1B35UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Just Corner Shelves");
-          if(c==0)return 0x06C855669EBC1B35UL;
+          c=string.CompareOrdinal(source,"Juguetes");
+          if(c==0)return 0x3EAC0E3EF1281ACBUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Juguetes");
-           if(c==0)return 0x3EAC0E3EF1281ACBUL;
+           c=string.CompareOrdinal(source,"Jugar...");
+           if(c==0)return 0x9040E996A901E7EEUL;
            return 0;
           }
           else
@@ -4007,12 +4016,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"La caja exclusiva para tus negocios. Col\u00c3\u00b3cala sobre una encimera, asigna un cajero o ati\u00c3\u00a9ndela con el propietario. Cobra la mercanc\u00c3\u00ada real de Abren Negocios; no vende productos predeterminados. Disponible para viviendas y locales comunitarios.");
-          if(c==0)return 0x3888ADECF45D780DUL;
+          c=string.CompareOrdinal(source,"La bater\u00eda del Servo. Se va descargando con el tiempo; cuando est\u00e1 muy baja, el Servo va a recargarse. Si se agota del todo, se apaga y alguien tiene que volver a encenderlo.");
+          if(c==0)return 0x640302C740E524E5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"La bater\u00eda del Servo. Se va descargando con el tiempo; cuando est\u00e1 muy baja, el Servo va a recargarse. Si se agota del todo, se apaga y alguien tiene que volver a encenderlo.");
-           if(c==0)return 0x640302C740E524E5UL;
+           c=string.CompareOrdinal(source,"Just More Corner Shelves");
+           if(c==0)return 0x02776E3229961E3CUL;
            return 0;
           }
           else
@@ -4023,16 +4032,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"La selecci\u00f3n sale del solar.");
-         if(c==0)return 0xE51E58F267F3321BUL;
+         c=string.CompareOrdinal(source,"La retirada no ha terminado: {0} No quites el paquete todav\u00eda. \u00abRevisar estado\u00bb muestra las referencias pendientes.");
+         if(c==0)return 0x7BDCD6B122E0FBFAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"La retirada no ha terminado: {0} No quites el paquete todav\u00eda. \u00abRevisar estado\u00bb muestra las referencias pendientes.");
-          if(c==0)return 0x7BDCD6B122E0FBFAUL;
+          c=string.CompareOrdinal(source,"La red de contactos mejora m\u00e1s las relaciones y presenta m\u00e1s contactos.");
+          if(c==0)return 0x197CCD56CF66DF2AUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"La red de contactos mejora m\u00e1s las relaciones y presenta m\u00e1s contactos.");
-           if(c==0)return 0x197CCD56CF66DF2AUL;
+           c=string.CompareOrdinal(source,"La gente comienza a saber qui\u00e9n eres... \u00a1y les gusta lo que oyen! Ahora disfrutar\u00e1s de una ventaja inicial en todas tus nuevas relaciones.");
+           if(c==0)return 0xFAB6E5BF6364B178UL;
            return 0;
           }
           else
@@ -4042,8 +4051,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"La selecci\u00f3n supera las existencias o el presupuesto disponible.");
-          if(c==0)return 0x576F71855BD4FE5CUL;
+          c=string.CompareOrdinal(source,"La selecci\u00f3n sale del solar.");
+          if(c==0)return 0xE51E58F267F3321BUL;
           return 0;
          }
         }
@@ -4051,24 +4060,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Lista de acceso gratuito...");
-       if(c==0)return 0x2575B5A9A296157BUL;
+       c=string.CompareOrdinal(source,"Limpieza");
+       if(c==0)return 0x6309CBA3675BEC34UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Libra");
-        if(c==0)return 0xBBC97E5DA1A818AFUL;
+        c=string.CompareOrdinal(source,"Letrero \"Abierto/Cerrado\" de Guerra y Comercio{0}");
+        if(c==0)return 0x56D7205373E31151UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Leo");
-         if(c==0)return 0x6193EE71DAF47BB5UL;
+         c=string.CompareOrdinal(source,"Layer Cake");
+         if(c==0)return 0xC44D32B2F991E346UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Layer Cake");
-          if(c==0)return 0xC44D32B2F991E346UL;
+          c=string.CompareOrdinal(source,"Las ventajas personales no se duplican");
+          if(c==0)return 0x9DFF7B006ECECD6BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Las ventajas personales no se duplican");
-           if(c==0)return 0x9DFF7B006ECECD6BUL;
+           c=string.CompareOrdinal(source,"Labios");
+           if(c==0)return 0xAA378CB85117B3E8UL;
            return 0;
           }
           else
@@ -4078,12 +4087,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Letrero \"Abierto/Cerrado\" de Guerra y Comercio{0}");
-          if(c==0)return 0x56D7205373E31151UL;
+          c=string.CompareOrdinal(source,"Letrero \"Abierto/Cerrado\" de Guerra y Comercio");
+          if(c==0)return 0xF7E3BF91F7E54CD9UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Letrero \"Abierto/Cerrado\" de Guerra y Comercio");
-           if(c==0)return 0xF7E3BF91F7E54CD9UL;
+           c=string.CompareOrdinal(source,"Leo");
+           if(c==0)return 0x6193EE71DAF47BB5UL;
            return 0;
           }
           else
@@ -4094,16 +4103,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Limpiar la mesa");
-         if(c==0)return 0x154C94C7BB44A94BUL;
+         c=string.CompareOrdinal(source,"Limpiar");
+         if(c==0)return 0xA9F48837B8A50D16UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Limpiar");
-          if(c==0)return 0xA9F48837B8A50D16UL;
+          c=string.CompareOrdinal(source,"Lime Seared Prawns");
+          if(c==0)return 0xB0D0C48320629704UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Lime Seared Prawns");
-           if(c==0)return 0xB0D0C48320629704UL;
+           c=string.CompareOrdinal(source,"Libra");
+           if(c==0)return 0xBBC97E5DA1A818AFUL;
            return 0;
           }
           else
@@ -4113,28 +4122,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Limpieza");
-          if(c==0)return 0x6309CBA3675BEC34UL;
+          c=string.CompareOrdinal(source,"Limpiar la mesa");
+          if(c==0)return 0x154C94C7BB44A94BUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Lobster Thermador");
-        if(c==0)return 0x36F15A9E3207B333UL;
+        c=string.CompareOrdinal(source,"Lo siento, pero en casa no nos queda sitio para otra mascota.");
+        if(c==0)return 0xCDD8CB372A227C59UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Lo agradable que es el lugar donde est\u00e1 el Servo. Sube con una buena decoraci\u00f3n y baja con la suciedad.");
-         if(c==0)return 0x937148B19F583296UL;
+         c=string.CompareOrdinal(source,"Llevas {0} prendas \u00b7 \u00a7{1}. \u00bfQuieres elegir otra prenda?");
+         if(c==0)return 0x370692436C7D735AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Llevas {0} prendas \u00b7 \u00a7{1}. \u00bfQuieres elegir otra prenda?");
-          if(c==0)return 0x370692436C7D735AUL;
+          c=string.CompareOrdinal(source,"Llevar ropa informal");
+          if(c==0)return 0x8946F67BE34AA2F2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Llevar ropa informal");
-           if(c==0)return 0x8946F67BE34AA2F2UL;
+           c=string.CompareOrdinal(source,"Lista de acceso gratuito...");
+           if(c==0)return 0x2575B5A9A296157BUL;
            return 0;
           }
           else
@@ -4144,23 +4153,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Lo siento, pero en casa no nos queda sitio para otra mascota.");
-          if(c==0)return 0xCDD8CB372A227C59UL;
+          c=string.CompareOrdinal(source,"Lo agradable que es el lugar donde est\u00e1 el Servo. Sube con una buena decoraci\u00f3n y baja con la suciedad.");
+          if(c==0)return 0x937148B19F583296UL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Los nuevos clientes empiezan con +3 de relaci\u00f3n.");
-         if(c==0)return 0xB26D5E3CE3037EB6UL;
+         c=string.CompareOrdinal(source,"Los Sims 3\u2122 Abren Negocios");
+         if(c==0)return 0x57C8A5257AFB8A27UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Los Sims 3\u2122 Abren Negocios");
-          if(c==0)return 0x57C8A5257AFB8A27UL;
+          c=string.CompareOrdinal(source,"Logr\u00f3 llevar un negocio a la m\u00e1xima categor\u00eda");
+          if(c==0)return 0xEA021BF21AA3F9A6UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Logr\u00f3 llevar un negocio a la m\u00e1xima categor\u00eda");
-           if(c==0)return 0xEA021BF21AA3F9A6UL;
+           c=string.CompareOrdinal(source,"Lobster Thermador");
+           if(c==0)return 0x36F15A9E3207B333UL;
            return 0;
           }
           else
@@ -4170,8 +4179,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Los nuevos clientes empiezan con +6 de relaci\u00f3n.");
-          if(c==0)return 0x1C03587A88ADD044UL;
+          c=string.CompareOrdinal(source,"Los nuevos clientes empiezan con +3 de relaci\u00f3n.");
+          if(c==0)return 0xB26D5E3CE3037EB6UL;
           return 0;
          }
         }
@@ -4180,28 +4189,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Mercado mediocre");
-      if(c==0)return 0x8954242D6BC41FD7UL;
+      c=string.CompareOrdinal(source,"Mercader del mont\u00f3n");
+      if(c==0)return 0x4734DCE78C7FDBCBUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Maquillaje");
-       if(c==0)return 0x04B8B1557D389314UL;
+       c=string.CompareOrdinal(source,"Manipular");
+       if(c==0)return 0x4A40800CDA61B91AUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Mal");
-        if(c==0)return 0x802484A4CA3011C1UL;
+        c=string.CompareOrdinal(source,"Macho");
+        if(c==0)return 0x5C93CCCF91F67154UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"L\u00f3gica");
-         if(c==0)return 0x9B85C03B2D080694UL;
+         c=string.CompareOrdinal(source,"L\u00e1stima, no tienes suficiente dinero para comprar esta mascota.");
+         if(c==0)return 0xFEFBD5ACA44933C1UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"L\u00e1stima, no tienes suficiente dinero para comprar esta mascota.");
-          if(c==0)return 0xFEFBD5ACA44933C1UL;
+          c=string.CompareOrdinal(source,"Lunch Meat");
+          if(c==0)return 0xFAF1A5047D667241UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Lunch Meat");
-           if(c==0)return 0xFAF1A5047D667241UL;
+           c=string.CompareOrdinal(source,"Los toldos originales no admiten paredes diagonales.");
+           if(c==0)return 0x13DE9143A02C1716UL;
            return 0;
           }
           else
@@ -4211,12 +4220,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Macho");
-          if(c==0)return 0x5C93CCCF91F67154UL;
+          c=string.CompareOrdinal(source,"Mac & Cheese");
+          if(c==0)return 0x4CFED61E04BE4355UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Mac & Cheese");
-           if(c==0)return 0x4CFED61E04BE4355UL;
+           c=string.CompareOrdinal(source,"L\u00f3gica");
+           if(c==0)return 0x9B85C03B2D080694UL;
            return 0;
           }
           else
@@ -4227,16 +4236,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Manipulaci\u00f3n descarada");
-         if(c==0)return 0x81F4EECFDA5A8BDDUL;
+         c=string.CompareOrdinal(source,"Manipulaci\u00f3n");
+         if(c==0)return 0xDA23EE4D5CED88D8UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Manipulaci\u00f3n");
-          if(c==0)return 0xDA23EE4D5CED88D8UL;
+          c=string.CompareOrdinal(source,"Mal pagado");
+          if(c==0)return 0x894F6F531F9B36CBUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Mal pagado");
-           if(c==0)return 0x894F6F531F9B36CBUL;
+           c=string.CompareOrdinal(source,"Mal");
+           if(c==0)return 0x802484A4CA3011C1UL;
            return 0;
           }
           else
@@ -4246,28 +4255,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Manipular");
-          if(c==0)return 0x4A40800CDA61B91AUL;
+          c=string.CompareOrdinal(source,"Manipulaci\u00f3n descarada");
+          if(c==0)return 0x81F4EECFDA5A8BDDUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Mejora la eficacia del \u00e1nimo laboral y desbloquea instruir empleados.");
-        if(c==0)return 0x5A85E1AB361C023BUL;
+        c=string.CompareOrdinal(source,"Mejora la eficacia de las ventas sociales.");
+        if(c==0)return 0x1BA50B099C6D22F3UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Mascota completa");
-         if(c==0)return 0x7AC8A64E8AD64D7BUL;
+         c=string.CompareOrdinal(source,"Masajista");
+         if(c==0)return 0x83C2DF789D3F0C12UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Masajista");
-          if(c==0)return 0x83C2DF789D3F0C12UL;
+          c=string.CompareOrdinal(source,"Maquillaje de fantas\u00eda");
+          if(c==0)return 0x6F930C2B7559DD47UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Maquillaje de fantas\u00eda");
-           if(c==0)return 0x6F930C2B7559DD47UL;
+           c=string.CompareOrdinal(source,"Maquillaje");
+           if(c==0)return 0x04B8B1557D389314UL;
            return 0;
           }
           else
@@ -4277,12 +4286,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Mejora la eficacia de las ventas sociales.");
-          if(c==0)return 0x1BA50B099C6D22F3UL;
+          c=string.CompareOrdinal(source,"Materiales de cocina: {0}");
+          if(c==0)return 0xFD182FC521DB96BDUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Materiales de cocina: {0}");
-           if(c==0)return 0xFD182FC521DB96BDUL;
+           c=string.CompareOrdinal(source,"Mascota completa");
+           if(c==0)return 0x7AC8A64E8AD64D7BUL;
            return 0;
           }
           else
@@ -4293,16 +4302,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Men\u00fa del restaurante");
-         if(c==0)return 0xE08504DD4BC7D0F9UL;
+         c=string.CompareOrdinal(source,"Men\u00fa actual");
+         if(c==0)return 0xEC5AA7CC05A04647UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Men\u00fa actual");
-          if(c==0)return 0xEC5AA7CC05A04647UL;
+          c=string.CompareOrdinal(source,"Memoria num\u00e9rica");
+          if(c==0)return 0xDFE2B6A27681208BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Memoria num\u00e9rica");
-           if(c==0)return 0xDFE2B6A27681208BUL;
+           c=string.CompareOrdinal(source,"Mejora la eficacia del \u00e1nimo laboral y desbloquea instruir empleados.");
+           if(c==0)return 0x5A85E1AB361C023BUL;
            return 0;
           }
           else
@@ -4312,8 +4321,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Mercader del mont\u00f3n");
-          if(c==0)return 0x4734DCE78C7FDBCBUL;
+          c=string.CompareOrdinal(source,"Men\u00fa del restaurante");
+          if(c==0)return 0xE08504DD4BC7D0F9UL;
           return 0;
          }
         }
@@ -4321,24 +4330,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Mostrar objeto");
-       if(c==0)return 0x9A2D82CF429C1941UL;
+       c=string.CompareOrdinal(source,"Mostrar este producto");
+       if(c==0)return 0x3488230C214825BEUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Modificar la forma del pelaje");
-        if(c==0)return 0x1CD219CC79866BEFUL;
+        c=string.CompareOrdinal(source,"Mirar ropa{0}");
+        if(c==0)return 0xA9BE09E6D2B95E09UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Mientras que la mayor\u00eda de la gente necesita un cargamento de amigos para ser realmente influyente, \u00a1a ti te basta con ser como eres! Con este extra, tu capacidad para influir recibir\u00e1 un empujoncito.");
-         if(c==0)return 0x238D396F192087E0UL;
+         c=string.CompareOrdinal(source,"Mi pedido");
+         if(c==0)return 0x46F72E17D3CC618CUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Mi pedido");
-          if(c==0)return 0x46F72E17D3CC618CUL;
+          c=string.CompareOrdinal(source,"Mi negocio");
+          if(c==0)return 0x51AE84A80E2B0250UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Mi negocio");
-           if(c==0)return 0x51AE84A80E2B0250UL;
+           c=string.CompareOrdinal(source,"Mercado mediocre");
+           if(c==0)return 0x8954242D6BC41FD7UL;
            return 0;
           }
           else
@@ -4348,12 +4357,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Mirar ropa{0}");
-          if(c==0)return 0xA9BE09E6D2B95E09UL;
+          c=string.CompareOrdinal(source,"Mirar el escaparate");
+          if(c==0)return 0xF7D7CBA5E335DCCCUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Mirar el escaparate");
-           if(c==0)return 0xF7D7CBA5E335DCCCUL;
+           c=string.CompareOrdinal(source,"Mientras que la mayor\u00eda de la gente necesita un cargamento de amigos para ser realmente influyente, \u00a1a ti te basta con ser como eres! Con este extra, tu capacidad para influir recibir\u00e1 un empujoncito.");
+           if(c==0)return 0x238D396F192087E0UL;
            return 0;
           }
           else
@@ -4364,16 +4373,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Mostrar aprecio...");
-         if(c==0)return 0xB2EB73A4AA5A090AUL;
+         c=string.CompareOrdinal(source,"Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.");
+         if(c==0)return 0x81B2C2E5D0487310UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Mostrador original de Abren Negocios. Admite la caja registradora y forma esquinas con los mostradores de su familia.");
-          if(c==0)return 0x81B2C2E5D0487310UL;
+          c=string.CompareOrdinal(source,"Modo mayorista");
+          if(c==0)return 0x0148471FCAEB38FFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Modo mayorista");
-           if(c==0)return 0x0148471FCAEB38FFUL;
+           c=string.CompareOrdinal(source,"Modificar la forma del pelaje");
+           if(c==0)return 0x1CD219CC79866BEFUL;
            return 0;
           }
           else
@@ -4383,28 +4392,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Mostrar este producto");
-          if(c==0)return 0x3488230C214825BEUL;
+          c=string.CompareOrdinal(source,"Mostrar aprecio...");
+          if(c==0)return 0xB2EB73A4AA5A090AUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Mover capa arriba");
-        if(c==0)return 0xCAD542578B41A613UL;
+        c=string.CompareOrdinal(source,"Mover capa abajo");
+        if(c==0)return 0x41DA9A0550E81138UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Mover al negocio; no se crea una copia");
-         if(c==0)return 0xFC7C6FFC9A3C1AC1UL;
+         c=string.CompareOrdinal(source,"Motivaci\u00f3n");
+         if(c==0)return 0x6C7796ACBA7DBC88UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Motivaci\u00f3n");
-          if(c==0)return 0x6C7796ACBA7DBC88UL;
+          c=string.CompareOrdinal(source,"Mostrar un producto al cliente");
+          if(c==0)return 0x02501F570E934D90UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Mostrar un producto al cliente");
-           if(c==0)return 0x02501F570E934D90UL;
+           c=string.CompareOrdinal(source,"Mostrar objeto");
+           if(c==0)return 0x9A2D82CF429C1941UL;
            return 0;
           }
           else
@@ -4414,23 +4423,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Mover capa abajo");
-          if(c==0)return 0x41DA9A0550E81138UL;
+          c=string.CompareOrdinal(source,"Mover al negocio; no se crea una copia");
+          if(c==0)return 0xFC7C6FFC9A3C1AC1UL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Muy barato");
-         if(c==0)return 0xCFC451DB724DD216UL;
+         c=string.CompareOrdinal(source,"Muestra hambre, energ\u00eda y necesidades sociales del cliente.");
+         if(c==0)return 0x1A3D3BE694EB85B9UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Muestra hambre, energ\u00eda y necesidades sociales del cliente.");
-          if(c==0)return 0x1A3D3BE694EB85B9UL;
+          c=string.CompareOrdinal(source,"Muestra el inter\u00e9s de compra y el producto examinado.");
+          if(c==0)return 0xBDFA23CB04F06B32UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Muestra el inter\u00e9s de compra y el producto examinado.");
-           if(c==0)return 0xBDFA23CB04F06B32UL;
+           c=string.CompareOrdinal(source,"Mover capa arriba");
+           if(c==0)return 0xCAD542578B41A613UL;
            return 0;
           }
           else
@@ -4440,8 +4449,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Muy bien");
-          if(c==0)return 0x255144B35894E730UL;
+          c=string.CompareOrdinal(source,"Muy barato");
+          if(c==0)return 0xCFC451DB724DD216UL;
           return 0;
          }
         }
@@ -4454,40 +4463,40 @@ namespace Elanvr.OpenForBusiness
   private static ulong Key2(string source)
   {
    int c;
-   c=string.CompareOrdinal(source,"Precio de nuevos productos");
-   if(c==0)return 0x7C2BD5B192F57DD1UL;
+   c=string.CompareOrdinal(source,"Precio actual: \u00a7{0}");
+   if(c==0)return 0x58EA97DBA7100089UL;
    if(c<0)
    {
-    c=string.CompareOrdinal(source,"Pantalla Electr\u00f3n-Ticket");
-    if(c==0)return 0x6F72ACAF607544AFUL;
+    c=string.CompareOrdinal(source,"Pancakes");
+    if(c==0)return 0x294AC037C8CB0F65UL;
     if(c<0)
     {
-     c=string.CompareOrdinal(source,"No se pudo retirar un objeto del inventario: {0}");
-     if(c==0)return 0x8374E2902677F4F0UL;
+     c=string.CompareOrdinal(source,"No se pudo recuperar una bolsa abandonada.");
+     if(c==0)return 0xEA27B25F0977A278UL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"No");
-      if(c==0)return 0x75F3096A9A6B7D79UL;
+      c=string.CompareOrdinal(source,"Nivel: {0}");
+      if(c==0)return 0x93AFBE89F4C10AEBUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Necesitas {0} estrellas de fidelidad para alcanzar el pr\u00f3ximo nivel.");
-       if(c==0)return 0x1485E8AEAA53F32FUL;
+       c=string.CompareOrdinal(source,"Necesitas un perchero con prendas y un probador libre en el mismo solar.");
+       if(c==0)return 0xD0C7E7014CEC5786UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"M\u00f3dulo original de Abren Negocios. Combina tramos, remates, esquinas, paneles y postes en Comprar/Construir; gira las piezas para adaptar el toldo a la fachada.");
-        if(c==0)return 0x9ADACDCCC3ACDF24UL;
+        c=string.CompareOrdinal(source,"M\u00e1scara de pesta\u00f1as");
+        if(c==0)return 0x1B039720F044F4D8UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Muy mal pagado");
-         if(c==0)return 0x48B79A48E89A08E9UL;
+         c=string.CompareOrdinal(source,"Muy mal");
+         if(c==0)return 0xFFED2BA5C8F534F7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Muy mal");
-          if(c==0)return 0xFFED2BA5C8F534F7UL;
+          c=string.CompareOrdinal(source,"Muy caro");
+          if(c==0)return 0x2699603866E860E2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Muy caro");
-           if(c==0)return 0x2699603866E860E2UL;
+           c=string.CompareOrdinal(source,"Muy bien");
+           if(c==0)return 0x255144B35894E730UL;
            return 0;
           }
           else
@@ -4497,12 +4506,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"M\u00e1scara de pesta\u00f1as");
-          if(c==0)return 0x1B039720F044F4D8UL;
+          c=string.CompareOrdinal(source,"M\u00e1quina original de Abren Negocios. Cobra una tarifa por hora a los visitantes que acepten la entrada. Permite activar y desactivar el cobro, ajustar precios y autorizar acceso gratuito.");
+          if(c==0)return 0x77951038FBD7BDB0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"M\u00e1quina original de Abren Negocios. Cobra una tarifa por hora a los visitantes que acepten la entrada. Permite activar y desactivar el cobro, ajustar precios y autorizar acceso gratuito.");
-           if(c==0)return 0x77951038FBD7BDB0UL;
+           c=string.CompareOrdinal(source,"Muy mal pagado");
+           if(c==0)return 0x48B79A48E89A08E9UL;
            return 0;
           }
           else
@@ -4513,16 +4522,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Necesitas Los Sims 3 \u00a1Vaya fauna! para usar este objeto.");
-         if(c==0)return 0xF1D9A29CAD9A2496UL;
+         c=string.CompareOrdinal(source,"Necesita un tel\u00e9fono disponible para consultar al gerente.");
+         if(c==0)return 0xE81E581A3681D192UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Necesita un tel\u00e9fono disponible para consultar al gerente.");
-          if(c==0)return 0xE81E581A3681D192UL;
+          c=string.CompareOrdinal(source,"Necesita cinco niveles de insignia en total. Oro cuenta como tres y plata como dos.");
+          if(c==0)return 0x0AA24CD85327AC30UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Necesita cinco niveles de insignia en total. Oro cuenta como tres y plata como dos.");
-           if(c==0)return 0x0AA24CD85327AC30UL;
+           c=string.CompareOrdinal(source,"M\u00f3dulo original de Abren Negocios. Combina tramos, remates, esquinas, paneles y postes en Comprar/Construir; gira las piezas para adaptar el toldo a la fachada.");
+           if(c==0)return 0x9ADACDCCC3ACDF24UL;
            return 0;
           }
           else
@@ -4532,28 +4541,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Necesitas un perchero con prendas y un probador libre en el mismo solar.");
-          if(c==0)return 0xD0C7E7014CEC5786UL;
+          c=string.CompareOrdinal(source,"Necesitas Los Sims 3 \u00a1Vaya fauna! para usar este objeto.");
+          if(c==0)return 0xF1D9A29CAD9A2496UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Negocio{0}");
-        if(c==0)return 0xB9F7186814AE8FBBUL;
+        c=string.CompareOrdinal(source,"Negocio en preparaci\u00f3n");
+        if(c==0)return 0x37C3C93C9D63234BUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Negocio comunitario mixto");
-         if(c==0)return 0x9F71A398D49107D5UL;
+         c=string.CompareOrdinal(source,"Negociador serio");
+         if(c==0)return 0x327622E2943AC36FUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Negociador serio");
-          if(c==0)return 0x327622E2943AC36FUL;
+          c=string.CompareOrdinal(source,"Nectarine Tartlette");
+          if(c==0)return 0x20E9F3B3847605E8UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Nectarine Tartlette");
-           if(c==0)return 0x20E9F3B3847605E8UL;
+           c=string.CompareOrdinal(source,"Necesitas {0} estrellas de fidelidad para alcanzar el pr\u00f3ximo nivel.");
+           if(c==0)return 0x1485E8AEAA53F32FUL;
            return 0;
           }
           else
@@ -4563,12 +4572,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Negocio en preparaci\u00f3n");
-          if(c==0)return 0x37C3C93C9D63234BUL;
+          c=string.CompareOrdinal(source,"Negocio de {0}");
+          if(c==0)return 0xC9075CBBA5EEE030UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Negocio de {0}");
-           if(c==0)return 0xC9075CBBA5EEE030UL;
+           c=string.CompareOrdinal(source,"Negocio comunitario mixto");
+           if(c==0)return 0x9F71A398D49107D5UL;
            return 0;
           }
           else
@@ -4579,16 +4588,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Nivel: 0");
-         if(c==0)return 0xDFC7ECBA444B3A8BUL;
+         c=string.CompareOrdinal(source,"Nivel del negocio: {0}");
+         if(c==0)return 0x4913F8DE049F715BUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Nivel del negocio: {0}");
-          if(c==0)return 0x4913F8DE049F715BUL;
+          c=string.CompareOrdinal(source,"Ninguna");
+          if(c==0)return 0xCAE2094B5EBE7CB9UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ninguna");
-           if(c==0)return 0xCAE2094B5EBE7CB9UL;
+           c=string.CompareOrdinal(source,"Negocio{0}");
+           if(c==0)return 0xB9F7186814AE8FBBUL;
            return 0;
           }
           else
@@ -4598,8 +4607,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Nivel: {0}");
-          if(c==0)return 0x93AFBE89F4C10AEBUL;
+          c=string.CompareOrdinal(source,"Nivel: 0");
+          if(c==0)return 0xDFC7ECBA444B3A8BUL;
           return 0;
          }
         }
@@ -4607,24 +4616,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"No hay un sill\u00f3n de peluquer\u00eda disponible.");
-       if(c==0)return 0xCD8376B6DD8DD72EUL;
+       c=string.CompareOrdinal(source,"No hay un estilista disponible para atenderte.");
+       if(c==0)return 0x1F2FEA48E55A8ACCUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"No hay fondos suficientes para comprar este local.");
-        if(c==0)return 0x07C60F74585AA589UL;
+        c=string.CompareOrdinal(source,"No hay compradores potenciales presentes.");
+        if(c==0)return 0xF29CF5B1F01E9C07UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"No hay candidatos disponibles");
-         if(c==0)return 0x37DCED3B9794AD97UL;
+         c=string.CompareOrdinal(source,"No hay cambios en esa selecci\u00f3n.");
+         if(c==0)return 0x7A02877D5A026BFDUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No hay cambios en esa selecci\u00f3n.");
-          if(c==0)return 0x7A02877D5A026BFDUL;
+          c=string.CompareOrdinal(source,"No hay cambios de toldos para deshacer.");
+          if(c==0)return 0x303DA625F7D24E98UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No hay cambios de toldos para deshacer.");
-           if(c==0)return 0x303DA625F7D24E98UL;
+           c=string.CompareOrdinal(source,"No");
+           if(c==0)return 0x75F3096A9A6B7D79UL;
            return 0;
           }
           else
@@ -4634,12 +4643,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No hay compradores potenciales presentes.");
-          if(c==0)return 0xF29CF5B1F01E9C07UL;
+          c=string.CompareOrdinal(source,"No hay candidatos disponibles.");
+          if(c==0)return 0x2BAB79E36F6B052DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No hay candidatos disponibles.");
-           if(c==0)return 0x2BAB79E36F6B052DUL;
+           c=string.CompareOrdinal(source,"No hay candidatos disponibles");
+           if(c==0)return 0x37DCED3B9794AD97UL;
            return 0;
           }
           else
@@ -4650,16 +4659,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"No hay sitio para otra mascota en casa.");
-         if(c==0)return 0xCDD8CB372A227C59UL;
+         c=string.CompareOrdinal(source,"No hay mesas disponibles para este grupo.");
+         if(c==0)return 0x256882CCCFA400A3UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No hay mesas disponibles para este grupo.");
-          if(c==0)return 0x256882CCCFA400A3UL;
+          c=string.CompareOrdinal(source,"No hay fondos suficientes para estas prendas.");
+          if(c==0)return 0xD2D45BEDE80FBC51UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No hay fondos suficientes para estas prendas.");
-           if(c==0)return 0xD2D45BEDE80FBC51UL;
+           c=string.CompareOrdinal(source,"No hay fondos suficientes para comprar este local.");
+           if(c==0)return 0x07C60F74585AA589UL;
            return 0;
           }
           else
@@ -4669,28 +4678,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No hay un estilista disponible para atenderte.");
-          if(c==0)return 0x1F2FEA48E55A8ACCUL;
+          c=string.CompareOrdinal(source,"No hay sitio para otra mascota en casa.");
+          if(c==0)return 0xCDD8CB372A227C59UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"No se pudo atender al cliente. Comprueba que ambos Sims puedan acercarse y que el cliente siga considerando la oferta.");
-        if(c==0)return 0xB20E2222F7D911A0UL;
+        c=string.CompareOrdinal(source,"No se pudo abrir el registro OFBDEBUG: {0}");
+        if(c==0)return 0x87B88CAC5EC5395BUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"No se cre\u00f3 un archivo.");
-         if(c==0)return 0xE33C8473F2960514UL;
+         c=string.CompareOrdinal(source,"No quedan existencias para a\u00f1adir m\u00e1s prendas.");
+         if(c==0)return 0x6A8EF703CAE64AEEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No quedan existencias para a\u00f1adir m\u00e1s prendas.");
-          if(c==0)return 0x6A8EF703CAE64AEEUL;
+          c=string.CompareOrdinal(source,"No hay una tarea disponible para esta orden.");
+          if(c==0)return 0x155A828D6D6C7F1DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No hay una tarea disponible para esta orden.");
-           if(c==0)return 0x155A828D6D6C7F1DUL;
+           c=string.CompareOrdinal(source,"No hay un sill\u00f3n de peluquer\u00eda disponible.");
+           if(c==0)return 0xCD8376B6DD8DD72EUL;
            return 0;
           }
           else
@@ -4700,12 +4709,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No se pudo abrir el registro OFBDEBUG: {0}");
-          if(c==0)return 0x87B88CAC5EC5395BUL;
+          c=string.CompareOrdinal(source,"No se pudo abrir Construir/Comprar para el negocio.");
+          if(c==0)return 0xB8A0C40E4237B028UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No se pudo abrir Construir/Comprar para el negocio.");
-           if(c==0)return 0xB8A0C40E4237B028UL;
+           c=string.CompareOrdinal(source,"No se cre\u00f3 un archivo.");
+           if(c==0)return 0xE33C8473F2960514UL;
            return 0;
           }
           else
@@ -4716,16 +4725,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"No se pudo devolver una mercanc\u00eda pendiente a su puesto o inventario del propietario.");
-         if(c==0)return 0x8EE8506D0B283B85UL;
+         c=string.CompareOrdinal(source,"No se pudo completar el toldo. Diagn\u00f3stico guardado.");
+         if(c==0)return 0x242E0051B245ED6AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No se pudo completar el toldo. Diagn\u00f3stico guardado.");
-          if(c==0)return 0x242E0051B245ED6AUL;
+          c=string.CompareOrdinal(source,"No se pudo completar el toldo.");
+          if(c==0)return 0x149FF008AA604EECUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No se pudo completar el toldo.");
-           if(c==0)return 0x149FF008AA604EECUL;
+           c=string.CompareOrdinal(source,"No se pudo atender al cliente. Comprueba que ambos Sims puedan acercarse y que el cliente siga considerando la oferta.");
+           if(c==0)return 0xB20E2222F7D911A0UL;
            return 0;
           }
           else
@@ -4735,8 +4744,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No se pudo recuperar una bolsa abandonada.");
-          if(c==0)return 0xEA27B25F0977A278UL;
+          c=string.CompareOrdinal(source,"No se pudo devolver una mercanc\u00eda pendiente a su puesto o inventario del propietario.");
+          if(c==0)return 0x8EE8506D0B283B85UL;
           return 0;
          }
         }
@@ -4745,28 +4754,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Ofrecer cambio de imagen gratuito a...");
-      if(c==0)return 0x17BDF12A491E4D57UL;
+      c=string.CompareOrdinal(source,"Ofrecer cambio de imagen");
+      if(c==0)return 0x0826D866A566959BUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"No tienes suficiente dinero para comprar esta mascota.");
-       if(c==0)return 0xFEFBD5ACA44933C1UL;
+       c=string.CompareOrdinal(source,"No tienes suficiente dinero para a\u00f1adir este art\u00edculo a la compra.");
+       if(c==0)return 0x5140A4B0F02CA0C6UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"No se puede poner este objeto a la venta: debe estar libre y no contener otros objetos.");
-        if(c==0)return 0xC7E3EC993216A244UL;
+        c=string.CompareOrdinal(source,"No se puede iniciar otra visita mientras haya una atenci\u00f3n pendiente.");
+        if(c==0)return 0x880B68E408C4FE02UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"No se puede a\u00f1adir la petici\u00f3n de cambio de imagen a la cola.");
-         if(c==0)return 0x7189AFEBF18FEE29UL;
+         c=string.CompareOrdinal(source,"No se pudo verificar la cadena de posturas del Sim.");
+         if(c==0)return 0x20D5E2F6809C6754UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No se pudo verificar la cadena de posturas del Sim.");
-          if(c==0)return 0x20D5E2F6809C6754UL;
+          c=string.CompareOrdinal(source,"No se pudo situar el cursor dentro del solar. Diagn\u00f3stico guardado.");
+          if(c==0)return 0xF29A6B3F2E2E2590UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No se pudo situar el cursor dentro del solar. Diagn\u00f3stico guardado.");
-           if(c==0)return 0xF29A6B3F2E2E2590UL;
+           c=string.CompareOrdinal(source,"No se pudo retirar un objeto del inventario: {0}");
+           if(c==0)return 0x8374E2902677F4F0UL;
            return 0;
           }
           else
@@ -4776,12 +4785,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No se puede iniciar otra visita mientras haya una atenci\u00f3n pendiente.");
-          if(c==0)return 0x880B68E408C4FE02UL;
+          c=string.CompareOrdinal(source,"No se puede entrar en Construir/Comprar en este momento.{0}");
+          if(c==0)return 0x72C0FD6100CB3C75UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No se puede entrar en Construir/Comprar en este momento.{0}");
-           if(c==0)return 0x72C0FD6100CB3C75UL;
+           c=string.CompareOrdinal(source,"No se puede a\u00f1adir la petici\u00f3n de cambio de imagen a la cola.");
+           if(c==0)return 0x7189AFEBF18FEE29UL;
            return 0;
           }
           else
@@ -4792,16 +4801,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"No tienes fondos suficientes para este cambio de imagen.");
-         if(c==0)return 0x7741FBB72F0B1EBBUL;
+         c=string.CompareOrdinal(source,"No tienes fondos suficientes para a\u00f1adir esta prenda.");
+         if(c==0)return 0x7B4263D19906A6E0UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"No tienes fondos suficientes para a\u00f1adir esta prenda.");
-          if(c==0)return 0x7B4263D19906A6E0UL;
+          c=string.CompareOrdinal(source,"No se puede vender este objeto mientras est\u00e9 ocupado o contenga otros objetos.");
+          if(c==0)return 0x54E3FE2D9F657BE0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"No se puede vender este objeto mientras est\u00e9 ocupado o contenga otros objetos.");
-           if(c==0)return 0x54E3FE2D9F657BE0UL;
+           c=string.CompareOrdinal(source,"No se puede poner este objeto a la venta: debe estar libre y no contener otros objetos.");
+           if(c==0)return 0xC7E3EC993216A244UL;
            return 0;
           }
           else
@@ -4811,28 +4820,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"No tienes suficiente dinero para a\u00f1adir este art\u00edculo a la compra.");
-          if(c==0)return 0x5140A4B0F02CA0C6UL;
+          c=string.CompareOrdinal(source,"No tienes fondos suficientes para este cambio de imagen.");
+          if(c==0)return 0x7741FBB72F0B1EBBUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"OFBDEBUG desactivado. Registro conservado:\n{0}");
-        if(c==0)return 0xB6DBE4533CB36EFCUL;
+        c=string.CompareOrdinal(source,"OFBDEBUG activo. Registro persistente:\n{0}");
+        if(c==0)return 0xD086017AC035CA4CUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Normal");
-         if(c==0)return 0xA1F4AD6E69B837CDUL;
+         c=string.CompareOrdinal(source,"Nombre del negocio");
+         if(c==0)return 0xEE679B844CEB5A1CUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Nombre del negocio");
-          if(c==0)return 0xEE679B844CEB5A1CUL;
+          c=string.CompareOrdinal(source,"Nombre");
+          if(c==0)return 0xCD6EC3B2CB34362FUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Nombre");
-           if(c==0)return 0xCD6EC3B2CB34362FUL;
+           c=string.CompareOrdinal(source,"No tienes suficiente dinero para comprar esta mascota.");
+           if(c==0)return 0xFEFBD5ACA44933C1UL;
            return 0;
           }
           else
@@ -4842,12 +4851,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"OFBDEBUG activo. Registro persistente:\n{0}");
-          if(c==0)return 0xD086017AC035CA4CUL;
+          c=string.CompareOrdinal(source,"Nuevo negocio");
+          if(c==0)return 0xC926D0DFA47A2AB7UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Nuevo negocio");
-           if(c==0)return 0xC926D0DFA47A2AB7UL;
+           c=string.CompareOrdinal(source,"Normal");
+           if(c==0)return 0xA1F4AD6E69B837CDUL;
            return 0;
           }
           else
@@ -4858,16 +4867,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Ofrecer aumento");
-         if(c==0)return 0x2FD1135CF9D19709UL;
+         c=string.CompareOrdinal(source,"Objeto fabricado real");
+         if(c==0)return 0x1E6FD1BB91E3459FUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Objeto fabricado real");
-          if(c==0)return 0x1E6FD1BB91E3459FUL;
+          c=string.CompareOrdinal(source,"OFBDEBUG: forzar gerente: {0}");
+          if(c==0)return 0xF84843DD47260F46UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"OFBDEBUG: forzar gerente: {0}");
-           if(c==0)return 0xF84843DD47260F46UL;
+           c=string.CompareOrdinal(source,"OFBDEBUG desactivado. Registro conservado:\n{0}");
+           if(c==0)return 0xB6DBE4533CB36EFCUL;
            return 0;
           }
           else
@@ -4877,8 +4886,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Ofrecer cambio de imagen");
-          if(c==0)return 0x0826D866A566959BUL;
+          c=string.CompareOrdinal(source,"Ofrecer aumento");
+          if(c==0)return 0x2FD1135CF9D19709UL;
           return 0;
          }
         }
@@ -4886,24 +4895,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Paga entrada");
-       if(c==0)return 0xA8308968B2D7A7B1UL;
+       c=string.CompareOrdinal(source,"Oro");
+       if(c==0)return 0x44FE8EA40FB12445UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Omelette");
-        if(c==0)return 0xAAC08904CFEC8373UL;
+        c=string.CompareOrdinal(source,"Old Boys Club \u00b7 mostrador comercial \u00b7 esquina");
+        if(c==0)return 0x66B0D865D92D26C6UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Ojos");
-         if(c==0)return 0xE6EF3ECF640CE551UL;
+         c=string.CompareOrdinal(source,"Ofrecer descuento");
+         if(c==0)return 0x582C2B2045EB1BCDUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ofrecer descuento");
-          if(c==0)return 0x582C2B2045EB1BCDUL;
+          c=string.CompareOrdinal(source,"Ofrecer cambios de imagen gratis");
+          if(c==0)return 0x642D6CC688B643DEUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ofrecer cambios de imagen gratis");
-           if(c==0)return 0x642D6CC688B643DEUL;
+           c=string.CompareOrdinal(source,"Ofrecer cambio de imagen gratuito a...");
+           if(c==0)return 0x17BDF12A491E4D57UL;
            return 0;
           }
           else
@@ -4913,12 +4922,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Old Boys Club \u00b7 mostrador comercial \u00b7 esquina");
-          if(c==0)return 0x66B0D865D92D26C6UL;
+          c=string.CompareOrdinal(source,"Old Boys Club \u00b7 mostrador comercial");
+          if(c==0)return 0xF60837B42274F9E5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Old Boys Club \u00b7 mostrador comercial");
-           if(c==0)return 0xF60837B42274F9E5UL;
+           c=string.CompareOrdinal(source,"Ojos");
+           if(c==0)return 0xE6EF3ECF640CE551UL;
            return 0;
           }
           else
@@ -4929,16 +4938,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Orejas");
-         if(c==0)return 0xF5EDE29FA70665F9UL;
+         c=string.CompareOrdinal(source,"Ordenar");
+         if(c==0)return 0xBEAD52A9CD89463AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ordenar");
-          if(c==0)return 0xBEAD52A9CD89463AUL;
+          c=string.CompareOrdinal(source,"Opacidad");
+          if(c==0)return 0x836C34B799E0F593UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Opacidad");
-           if(c==0)return 0x836C34B799E0F593UL;
+           c=string.CompareOrdinal(source,"Omelette");
+           if(c==0)return 0xAAC08904CFEC8373UL;
            return 0;
           }
           else
@@ -4948,28 +4957,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Oro");
-          if(c==0)return 0x44FE8EA40FB12445UL;
+          c=string.CompareOrdinal(source,"Orejas");
+          if(c==0)return 0xF5EDE29FA70665F9UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Pagar factura {0} \u00a7");
-        if(c==0)return 0xCC84A91E7A2BA117UL;
+        c=string.CompareOrdinal(source,"Pagar cuenta del restaurante");
+        if(c==0)return 0x945DF520EB304C3EUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Pagar cuenta");
-         if(c==0)return 0xF0A41333E2F8976CUL;
+         c=string.CompareOrdinal(source,"Pagar compra");
+         if(c==0)return 0xA0849B3B041D1BC7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pagar compra");
-          if(c==0)return 0xA0849B3B041D1BC7UL;
+          c=string.CompareOrdinal(source,"Paga primero tu compra en la caja para poder hacer esto.");
+          if(c==0)return 0x3BA31B22840D7364UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Paga primero tu compra en la caja para poder hacer esto.");
-           if(c==0)return 0x3BA31B22840D7364UL;
+           c=string.CompareOrdinal(source,"Paga entrada");
+           if(c==0)return 0xA8308968B2D7A7B1UL;
            return 0;
           }
           else
@@ -4979,23 +4988,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pagar cuenta del restaurante");
-          if(c==0)return 0x945DF520EB304C3EUL;
+          c=string.CompareOrdinal(source,"Pagar cuenta");
+          if(c==0)return 0xF0A41333E2F8976CUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Pago por hora simulada dentro del local");
-         if(c==0)return 0xE239BBF39CBBC85BUL;
+         c=string.CompareOrdinal(source,"Pago justo");
+         if(c==0)return 0x93C1C9EBBF494DAEUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pago justo");
-          if(c==0)return 0x93C1C9EBBF494DAEUL;
+          c=string.CompareOrdinal(source,"Pagar por los art\u00edculos");
+          if(c==0)return 0x09CA1CC711C31CFFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pagar por los art\u00edculos");
-           if(c==0)return 0x09CA1CC711C31CFFUL;
+           c=string.CompareOrdinal(source,"Pagar factura {0} \u00a7");
+           if(c==0)return 0xCC84A91E7A2BA117UL;
            return 0;
           }
           else
@@ -5005,8 +5014,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pancakes");
-          if(c==0)return 0x294AC037C8CB0F65UL;
+          c=string.CompareOrdinal(source,"Pago por hora simulada dentro del local");
+          if(c==0)return 0xE239BBF39CBBC85BUL;
           return 0;
          }
         }
@@ -5016,32 +5025,32 @@ namespace Elanvr.OpenForBusiness
     }
     else
     {
-     c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe diez unidades de ropa para comprar, regalar o probar. Mant\u00e9n libre el acceso a sus dos lados; al agotarse queda el perchero vac\u00edo y puede reponerse.");
-     if(c==0)return 0x5721325B2F7CAB2DUL;
+     c=string.CompareOrdinal(source,"Perchero de vestidos \u2014 Abren Negocios");
+     if(c==0)return 0xA204A914B0F3817FUL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Pedir para todos");
-      if(c==0)return 0x72FBC606D9648427UL;
+      c=string.CompareOrdinal(source,"Pedir para m\u00ed");
+      if(c==0)return 0x33DBE30C2F87E42BUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Paso 4: Personalidad");
-       if(c==0)return 0x759083C02E5A4151UL;
+       c=string.CompareOrdinal(source,"Paso 3: Arquetipo y modificadores");
+       if(c==0)return 0x31617792E8B0D200UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Parte superior");
-        if(c==0)return 0x713200ED66BE4A66UL;
+        c=string.CompareOrdinal(source,"Parte inferior; pulsa otra vez para ver calzado");
+        if(c==0)return 0x81E7D823945E656BUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Parte inferior");
-         if(c==0)return 0xBE8FED20DEE8F176UL;
+         c=string.CompareOrdinal(source,"Para probar un conjunto, elige ropa de cuerpo entero o combina una parte superior y una inferior.");
+         if(c==0)return 0x51043B5D3F848CEAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Para probar un conjunto, elige ropa de cuerpo entero o combina una parte superior y una inferior.");
-          if(c==0)return 0x51043B5D3F848CEAUL;
+          c=string.CompareOrdinal(source,"Pantalla original de la m\u00e1quina.");
+          if(c==0)return 0x4CA292C67996E5EFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pantalla original de la m\u00e1quina.");
-           if(c==0)return 0x4CA292C67996E5EFUL;
+           c=string.CompareOrdinal(source,"Pantalla Electr\u00f3n-Ticket");
+           if(c==0)return 0x6F72ACAF607544AFUL;
            return 0;
           }
           else
@@ -5051,12 +5060,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Parte inferior; pulsa otra vez para ver calzado");
-          if(c==0)return 0x81E7D823945E656BUL;
+          c=string.CompareOrdinal(source,"Parte inferior; pulsa de nuevo para ver el calzado de TS3");
+          if(c==0)return 0x8DD9F019531D087BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Parte inferior; pulsa de nuevo para ver el calzado de TS3");
-           if(c==0)return 0x8DD9F019531D087BUL;
+           c=string.CompareOrdinal(source,"Parte inferior");
+           if(c==0)return 0xBE8FED20DEE8F176UL;
            return 0;
           }
           else
@@ -5067,16 +5076,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Paso 2: Colores y marcas del pelaje");
-         if(c==0)return 0x6C5B0C1E9719C6B9UL;
+         c=string.CompareOrdinal(source,"Paso 1: Elegir una raza");
+         if(c==0)return 0x844ACBE6ADA9474BUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Paso 1: Elegir una raza");
-          if(c==0)return 0x844ACBE6ADA9474BUL;
+          c=string.CompareOrdinal(source,"Pasar tanto tiempo complaciendo a los clientes te ha proporcionado una memoria incre\u00edble. Ahora puedes llamar por tel\u00e9fono a cualquier ciudadano, \u00a1tanto si lo conoces como si no!");
+          if(c==0)return 0x47B70F3353A0F7BFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pasar tanto tiempo complaciendo a los clientes te ha proporcionado una memoria incre\u00edble. Ahora puedes llamar por tel\u00e9fono a cualquier ciudadano, \u00a1tanto si lo conoces como si no!");
-           if(c==0)return 0x47B70F3353A0F7BFUL;
+           c=string.CompareOrdinal(source,"Parte superior");
+           if(c==0)return 0x713200ED66BE4A66UL;
            return 0;
           }
           else
@@ -5086,28 +5095,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Paso 3: Arquetipo y modificadores");
-          if(c==0)return 0x31617792E8B0D200UL;
+          c=string.CompareOrdinal(source,"Paso 2: Colores y marcas del pelaje");
+          if(c==0)return 0x6C5B0C1E9719C6B9UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Pedir cambio de imagen gratuito a...");
-        if(c==0)return 0x8C606DFBFB7E56D0UL;
+        c=string.CompareOrdinal(source,"Pedir cambio de imagen gratuito");
+        if(c==0)return 0x418B28213831E45CUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Pedir caf\u00e9");
-         if(c==0)return 0x795790DF09E579F7UL;
+         c=string.CompareOrdinal(source,"Pedir");
+         if(c==0)return 0xA94B35F887320064UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pedir");
-          if(c==0)return 0xA94B35F887320064UL;
+          c=string.CompareOrdinal(source,"Pedestal Squat");
+          if(c==0)return 0x6875A5FA4D389912UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pedestal Squat");
-           if(c==0)return 0x6875A5FA4D389912UL;
+           c=string.CompareOrdinal(source,"Paso 4: Personalidad");
+           if(c==0)return 0x759083C02E5A4151UL;
            return 0;
           }
           else
@@ -5117,12 +5126,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pedir cambio de imagen gratuito");
-          if(c==0)return 0x418B28213831E45CUL;
+          c=string.CompareOrdinal(source,"Pedir cambio de imagen");
+          if(c==0)return 0xC3F7C69E70790D9EUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pedir cambio de imagen");
-           if(c==0)return 0xC3F7C69E70790D9EUL;
+           c=string.CompareOrdinal(source,"Pedir caf\u00e9");
+           if(c==0)return 0x795790DF09E579F7UL;
            return 0;
           }
           else
@@ -5133,16 +5142,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Pedir m\u00e1s");
-         if(c==0)return 0xC6EA30458F3F459AUL;
+         c=string.CompareOrdinal(source,"Pedir mesa para el grupo");
+         if(c==0)return 0xFF4A10EEE3CBB68BUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pedir mesa para el grupo");
-          if(c==0)return 0xFF4A10EEE3CBB68BUL;
+          c=string.CompareOrdinal(source,"Pedir mesa");
+          if(c==0)return 0xB3B613A468AA29A8UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pedir mesa");
-           if(c==0)return 0xB3B613A468AA29A8UL;
+           c=string.CompareOrdinal(source,"Pedir cambio de imagen gratuito a...");
+           if(c==0)return 0x8C606DFBFB7E56D0UL;
            return 0;
           }
           else
@@ -5152,8 +5161,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pedir para m\u00ed");
-          if(c==0)return 0x33DBE30C2F87E42BUL;
+          c=string.CompareOrdinal(source,"Pedir m\u00e1s");
+          if(c==0)return 0xC6EA30458F3F459AUL;
           return 0;
          }
         }
@@ -5161,24 +5170,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Pelear con...");
-       if(c==0)return 0x58DFB6A0089AE4CDUL;
+       c=string.CompareOrdinal(source,"Pelaje suelto");
+       if(c==0)return 0x646C94771774EF62UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Pelaje gre\u00f1udo");
-        if(c==0)return 0x5E0B32B21587C778UL;
+        c=string.CompareOrdinal(source,"Pelaje base");
+        if(c==0)return 0x9642C677AF32C92DUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Peinado y color");
-         if(c==0)return 0x779013C8159BAA9BUL;
+         c=string.CompareOrdinal(source,"Pedir sitio en la barra");
+         if(c==0)return 0x2CBAD08A1B11525DUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pedir sitio en la barra");
-          if(c==0)return 0x2CBAD08A1B11525DUL;
+          c=string.CompareOrdinal(source,"Pedir para {0}");
+          if(c==0)return 0x528AEB757C524726UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pedir para {0}");
-           if(c==0)return 0x528AEB757C524726UL;
+           c=string.CompareOrdinal(source,"Pedir para todos");
+           if(c==0)return 0x72FBC606D9648427UL;
            return 0;
           }
           else
@@ -5188,12 +5197,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pelaje base");
-          if(c==0)return 0x9642C677AF32C92DUL;
+          c=string.CompareOrdinal(source,"Peinados y sombreros");
+          if(c==0)return 0x759F4C3B02E3553CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Peinados y sombreros");
-           if(c==0)return 0x759F4C3B02E3553CUL;
+           c=string.CompareOrdinal(source,"Peinado y color");
+           if(c==0)return 0x779013C8159BAA9BUL;
            return 0;
           }
           else
@@ -5204,16 +5213,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Pelaje suave");
-         if(c==0)return 0xA3E3964D956B9756UL;
+         c=string.CompareOrdinal(source,"Pelaje rizado");
+         if(c==0)return 0x3A8D75FAD1847D6FUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Pelaje rizado");
-          if(c==0)return 0x3A8D75FAD1847D6FUL;
+          c=string.CompareOrdinal(source,"Pelaje mullido");
+          if(c==0)return 0xEDD408D98DB2550DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pelaje mullido");
-           if(c==0)return 0xEDD408D98DB2550DUL;
+           c=string.CompareOrdinal(source,"Pelaje gre\u00f1udo");
+           if(c==0)return 0x5E0B32B21587C778UL;
            return 0;
           }
           else
@@ -5223,28 +5232,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pelaje suelto");
-          if(c==0)return 0x646C94771774EF62UL;
+          c=string.CompareOrdinal(source,"Pelaje suave");
+          if(c==0)return 0xA3E3964D956B9756UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Perchero de ropa pr\u00e9mium \u2014 Abren Negocios");
-        if(c==0)return 0xD04A90A701D5B645UL;
+        c=string.CompareOrdinal(source,"Perchero de ropa de lujo \u2014 Abren Negocios");
+        if(c==0)return 0x038490D88351F1BBUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Percepci\u00f3n");
-         if(c==0)return 0x381D3892699299B0UL;
+         c=string.CompareOrdinal(source,"Peluquer\u00eda comunitaria");
+         if(c==0)return 0xBE08261369A31921UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Peluquer\u00eda comunitaria");
-          if(c==0)return 0xBE08261369A31921UL;
+          c=string.CompareOrdinal(source,"Peluquer\u00eda");
+          if(c==0)return 0x18ACFD7B09E41567UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Peluquer\u00eda");
-           if(c==0)return 0x18ACFD7B09E41567UL;
+           c=string.CompareOrdinal(source,"Pelear con...");
+           if(c==0)return 0x58DFB6A0089AE4CDUL;
            return 0;
           }
           else
@@ -5254,23 +5263,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Perchero de ropa de lujo \u2014 Abren Negocios");
-          if(c==0)return 0x038490D88351F1BBUL;
+          c=string.CompareOrdinal(source,"Percepci\u00f3n");
+          if(c==0)return 0x381D3892699299B0UL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Perchero de vestidos pr\u00e9mium \u2014 Abren Negocios");
-         if(c==0)return 0xC222E2BC5BCF2C51UL;
+         c=string.CompareOrdinal(source,"Perchero de vestidos de lujo \u2014 Abren Negocios");
+         if(c==0)return 0xCB657F4BB2FA4E7AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Perchero de vestidos de lujo \u2014 Abren Negocios");
-          if(c==0)return 0xCB657F4BB2FA4E7AUL;
+          c=string.CompareOrdinal(source,"Perchero de ropa \u2014 Abren Negocios");
+          if(c==0)return 0xAC43CFB1F56551CDUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Perchero de ropa \u2014 Abren Negocios");
-           if(c==0)return 0xAC43CFB1F56551CDUL;
+           c=string.CompareOrdinal(source,"Perchero de ropa pr\u00e9mium \u2014 Abren Negocios");
+           if(c==0)return 0xD04A90A701D5B645UL;
            return 0;
           }
           else
@@ -5280,8 +5289,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Perchero de vestidos \u2014 Abren Negocios");
-          if(c==0)return 0xA204A914B0F3817FUL;
+          c=string.CompareOrdinal(source,"Perchero de vestidos pr\u00e9mium \u2014 Abren Negocios");
+          if(c==0)return 0xC222E2BC5BCF2C51UL;
           return 0;
          }
         }
@@ -5290,28 +5299,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Planificar uniforme de trabajo");
-      if(c==0)return 0x661D4CB194FAF4F5UL;
+      c=string.CompareOrdinal(source,"Planificar men\u00fa");
+      if(c==0)return 0x69CF9709F5D75515UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Personalidad");
-       if(c==0)return 0x1505B6ABABE2AF0FUL;
+       c=string.CompareOrdinal(source,"Perro peque\u00f1o");
+       if(c==0)return 0x7F54404F81F246D7UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Permite consultar presupuesto y fidelidad del comprador.");
-        if(c==0)return 0x942A07B048944D32UL;
+        c=string.CompareOrdinal(source,"Permite conocer contactos del cliente conversando.");
+        if(c==0)return 0x8D468DB4555D6C59UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Perezoso");
-         if(c==0)return 0x9554627B69BE3906UL;
+         c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe quince unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.");
+         if(c==0)return 0x9A0077AC50D7FCE2UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe quince unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.");
-          if(c==0)return 0x9A0077AC50D7FCE2UL;
+          c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe diez unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.");
+          if(c==0)return 0xD473EBF851FDEA73UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe diez unidades de ropa y permite probar, comprar o regalar prendas. El mobiliario permanece en la tienda al agotarse y puede reponerse.");
-           if(c==0)return 0xD473EBF851FDEA73UL;
+           c=string.CompareOrdinal(source,"Perchero original de Los Sims 2. Exhibe diez unidades de ropa para comprar, regalar o probar. Mant\u00e9n libre el acceso a sus dos lados; al agotarse queda el perchero vac\u00edo y puede reponerse.");
+           if(c==0)return 0x5721325B2F7CAB2DUL;
            return 0;
           }
           else
@@ -5321,12 +5330,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Permite conocer contactos del cliente conversando.");
-          if(c==0)return 0x8D468DB4555D6C59UL;
+          c=string.CompareOrdinal(source,"Permite animar a un empleado.");
+          if(c==0)return 0xD70393FB57AF4481UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Permite animar a un empleado.");
-           if(c==0)return 0xD70393FB57AF4481UL;
+           c=string.CompareOrdinal(source,"Perezoso");
+           if(c==0)return 0x9554627B69BE3906UL;
            return 0;
           }
           else
@@ -5337,16 +5346,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Perro grande");
-         if(c==0)return 0x85E1178017F0BD2DUL;
+         c=string.CompareOrdinal(source,"Perro");
+         if(c==0)return 0x4A9A855DAE68BD2CUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Perro");
-          if(c==0)return 0x4A9A855DAE68BD2CUL;
+          c=string.CompareOrdinal(source,"Permite un discurso motivador para el equipo.");
+          if(c==0)return 0xDA9F28B1CF8E141DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Permite un discurso motivador para el equipo.");
-           if(c==0)return 0xDA9F28B1CF8E141DUL;
+           c=string.CompareOrdinal(source,"Permite consultar presupuesto y fidelidad del comprador.");
+           if(c==0)return 0x942A07B048944D32UL;
            return 0;
           }
           else
@@ -5356,28 +5365,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Perro peque\u00f1o");
-          if(c==0)return 0x7F54404F81F246D7UL;
+          c=string.CompareOrdinal(source,"Perro grande");
+          if(c==0)return 0x85E1178017F0BD2DUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Pintura");
-        if(c==0)return 0x5347192E4F5F1961UL;
+        c=string.CompareOrdinal(source,"Pijama");
+        if(c==0)return 0x1C1A262946BFC854UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Personalizar precio");
-         if(c==0)return 0x5F285A4EBD18DC76UL;
+         c=string.CompareOrdinal(source,"Personalizar ojos de tu mascota");
+         if(c==0)return 0x1A03B33434F078AFUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Personalizar ojos de tu mascota");
-          if(c==0)return 0x1A03B33434F078AFUL;
+          c=string.CompareOrdinal(source,"Personalidad convincente");
+          if(c==0)return 0x6DA64CE3E225AFFCUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Personalidad convincente");
-           if(c==0)return 0x6DA64CE3E225AFFCUL;
+           c=string.CompareOrdinal(source,"Personalidad");
+           if(c==0)return 0x1505B6ABABE2AF0FUL;
            return 0;
           }
           else
@@ -5387,12 +5396,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pijama");
-          if(c==0)return 0x1C1A262946BFC854UL;
+          c=string.CompareOrdinal(source,"Pie");
+          if(c==0)return 0xD2E70ACAB933CEF7UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pie");
-           if(c==0)return 0xD2E70ACAB933CEF7UL;
+           c=string.CompareOrdinal(source,"Personalizar precio");
+           if(c==0)return 0x5F285A4EBD18DC76UL;
            return 0;
           }
           else
@@ -5403,16 +5412,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Planificar carta");
-         if(c==0)return 0x08944D871509DFDAUL;
+         c=string.CompareOrdinal(source,"Planificar atuendo...");
+         if(c==0)return 0xDF8C7BD9D605CDE7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Planificar atuendo...");
-          if(c==0)return 0xDF8C7BD9D605CDE7UL;
+          c=string.CompareOrdinal(source,"Piscis");
+          if(c==0)return 0x334B639CA8DB99EEUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Piscis");
-           if(c==0)return 0x334B639CA8DB99EEUL;
+           c=string.CompareOrdinal(source,"Pintura");
+           if(c==0)return 0x5347192E4F5F1961UL;
            return 0;
           }
           else
@@ -5422,8 +5431,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Planificar men\u00fa");
-          if(c==0)return 0x69CF9709F5D75515UL;
+          c=string.CompareOrdinal(source,"Planificar carta");
+          if(c==0)return 0x08944D871509DFDAUL;
           return 0;
          }
         }
@@ -5431,24 +5440,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Poner contenido a la venta");
-       if(c==0)return 0x6C7A4D68FC8E837AUL;
+       c=string.CompareOrdinal(source,"Poner coche a la venta");
+       if(c==0)return 0xC28B9270CB80D930UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Podio giratorio de concesionario");
-        if(c==0)return 0xF6B339DD0536D38BUL;
+        c=string.CompareOrdinal(source,"Podio de recepci\u00f3n \u2014 Abren Negocios");
+        if(c==0)return 0x545B4044953B488BUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Platos disponibles");
-         if(c==0)return 0x19B06AC4E2A7EB0CUL;
+         c=string.CompareOrdinal(source,"Plataforma original de Abren Negocios. Coloca un autom\u00f3vil en su ranura, ponlo a la venta y fija su precio. El coche gira junto a la plataforma; la venta y reposici\u00f3n usan el sistema comercial del solar.");
+         if(c==0)return 0x10FFF72799A4F441UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Plataforma original de Abren Negocios. Coloca un autom\u00f3vil en su ranura, ponlo a la venta y fija su precio. El coche gira junto a la plataforma; la venta y reposici\u00f3n usan el sistema comercial del solar.");
-          if(c==0)return 0x10FFF72799A4F441UL;
+          c=string.CompareOrdinal(source,"Plata");
+          if(c==0)return 0x6E52F229DD4FA413UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Plata");
-           if(c==0)return 0x6E52F229DD4FA413UL;
+           c=string.CompareOrdinal(source,"Planificar uniforme de trabajo");
+           if(c==0)return 0x661D4CB194FAF4F5UL;
            return 0;
           }
           else
@@ -5458,12 +5467,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Podio de recepci\u00f3n \u2014 Abren Negocios");
-          if(c==0)return 0x545B4044953B488BUL;
+          c=string.CompareOrdinal(source,"Podio de recepci\u00f3n original de Los Sims 2 Abren Negocios. Permite registrar un restaurante, organizar las mesas y administrar la carta. Asigna un recepcionista y deja libre el acceso al podio.");
+          if(c==0)return 0xCB2369ABACE1E50AUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Podio de recepci\u00f3n original de Los Sims 2 Abren Negocios. Permite registrar un restaurante, organizar las mesas y administrar la carta. Asigna un recepcionista y deja libre el acceso al podio.");
-           if(c==0)return 0xCB2369ABACE1E50AUL;
+           c=string.CompareOrdinal(source,"Platos disponibles");
+           if(c==0)return 0x19B06AC4E2A7EB0CUL;
            return 0;
           }
           else
@@ -5474,16 +5483,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Poner a punto");
-         if(c==0)return 0xDE78B7747D1DAB3CUL;
+         c=string.CompareOrdinal(source,"Poner a la venta");
+         if(c==0)return 0x5A30523E0209855DUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Poner a la venta");
-          if(c==0)return 0x5A30523E0209855DUL;
+          c=string.CompareOrdinal(source,"Pole-Air \u00b7 congelador comercial");
+          if(c==0)return 0xDCFBDAAA07D5B55BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pole-Air \u00b7 congelador comercial");
-           if(c==0)return 0xDCFBDAAA07D5B55BUL;
+           c=string.CompareOrdinal(source,"Podio giratorio de concesionario");
+           if(c==0)return 0xF6B339DD0536D38BUL;
            return 0;
           }
           else
@@ -5493,28 +5502,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Poner coche a la venta");
-          if(c==0)return 0xC28B9270CB80D930UL;
+          c=string.CompareOrdinal(source,"Poner a punto");
+          if(c==0)return 0xDE78B7747D1DAB3CUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Por cambio de imagen; el restaurante usa su propia carta");
-        if(c==0)return 0xF3DC0F538AFD900CUL;
+        c=string.CompareOrdinal(source,"Pones el objeto del que no hay existencias aqu\u00ed, pones el objeto del que no hay existencias all\u00e1, y as\u00ed hasta reponerlo todo...");
+        if(c==0)return 0x4D17B935E97D7477UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Poner objetos a la venta a:");
-         if(c==0)return 0x93C5424E917596DBUL;
+         c=string.CompareOrdinal(source,"Poner objetos a la venta");
+         if(c==0)return 0x52755EC1DB5C6E59UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Poner objetos a la venta");
-          if(c==0)return 0x52755EC1DB5C6E59UL;
+          c=string.CompareOrdinal(source,"Poner mercanc\u00eda a la venta");
+          if(c==0)return 0x21D914CD6C0BB98EUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Poner mercanc\u00eda a la venta");
-           if(c==0)return 0x21D914CD6C0BB98EUL;
+           c=string.CompareOrdinal(source,"Poner contenido a la venta");
+           if(c==0)return 0x6C7A4D68FC8E837AUL;
            return 0;
           }
           else
@@ -5524,23 +5533,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Pones el objeto del que no hay existencias aqu\u00ed, pones el objeto del que no hay existencias all\u00e1, y as\u00ed hasta reponerlo todo...");
-          if(c==0)return 0x4D17B935E97D7477UL;
+          c=string.CompareOrdinal(source,"Poner objetos a la venta a:");
+          if(c==0)return 0x93C5424E917596DBUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Precio actual:");
-         if(c==0)return 0xA438719B112C414BUL;
+         c=string.CompareOrdinal(source,"Precio");
+         if(c==0)return 0xED95930ADD9B5723UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Precio");
-          if(c==0)return 0xED95930ADD9B5723UL;
+          c=string.CompareOrdinal(source,"Pork Chop");
+          if(c==0)return 0x28C1FBEE85B09CFFUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Pork Chop");
-           if(c==0)return 0x28C1FBEE85B09CFFUL;
+           c=string.CompareOrdinal(source,"Por cambio de imagen; el restaurante usa su propia carta");
+           if(c==0)return 0xF3DC0F538AFD900CUL;
            return 0;
           }
           else
@@ -5550,8 +5559,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Precio actual: \u00a7{0}");
-          if(c==0)return 0x58EA97DBA7100089UL;
+          c=string.CompareOrdinal(source,"Precio actual:");
+          if(c==0)return 0xA438719B112C414BUL;
           return 0;
          }
         }
@@ -5570,28 +5579,28 @@ namespace Elanvr.OpenForBusiness
      if(c==0)return 0x5F48B9D9540D9C44UL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Prendas de ropa");
-      if(c==0)return 0x14C8147421044229UL;
+      c=string.CompareOrdinal(source,"Prenda adquirida");
+      if(c==0)return 0x9017970DC008E422UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Precios de mercanc\u00eda");
-       if(c==0)return 0x56386D848FA57957UL;
+       c=string.CompareOrdinal(source,"Precios de la carta");
+       if(c==0)return 0x83D2B6CD4BEC1C68UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Precio por servicio");
-        if(c==0)return 0x608ACFC7682C1B9DUL;
+        c=string.CompareOrdinal(source,"Precio por cambio de imagen");
+        if(c==0)return 0x7F45363980EE9BE0UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Precio personalizado");
-         if(c==0)return 0x592D632103F4F225UL;
+         c=string.CompareOrdinal(source,"Precio fijo en simoleones");
+         if(c==0)return 0x13727C7A99EA3FADUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Precio fijo en simoleones");
-          if(c==0)return 0x13727C7A99EA3FADUL;
+          c=string.CompareOrdinal(source,"Precio del servicio");
+          if(c==0)return 0x7602209BB1D2C7E2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Precio del servicio");
-           if(c==0)return 0x7602209BB1D2C7E2UL;
+           c=string.CompareOrdinal(source,"Precio de nuevos productos");
+           if(c==0)return 0x7C2BD5B192F57DD1UL;
            return 0;
           }
           else
@@ -5601,12 +5610,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Precio por cambio de imagen");
-          if(c==0)return 0x7F45363980EE9BE0UL;
+          c=string.CompareOrdinal(source,"Precio personalizado:");
+          if(c==0)return 0x3086E9CAC5BD8C96UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Precio personalizado:");
-           if(c==0)return 0x3086E9CAC5BD8C96UL;
+           c=string.CompareOrdinal(source,"Precio personalizado");
+           if(c==0)return 0x592D632103F4F225UL;
            return 0;
           }
           else
@@ -5617,16 +5626,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Precios");
-         if(c==0)return 0x5E0F9F133E9D19C4UL;
+         c=string.CompareOrdinal(source,"Precio: \u00a7{0}");
+         if(c==0)return 0xF2D1243A3908AB89UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Precio: \u00a7{0}");
-          if(c==0)return 0xF2D1243A3908AB89UL;
+          c=string.CompareOrdinal(source,"Precio por sill\u00f3n de peluquer\u00eda");
+          if(c==0)return 0x1CEA39D90197D03CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Precio por sill\u00f3n de peluquer\u00eda");
-           if(c==0)return 0x1CEA39D90197D03CUL;
+           c=string.CompareOrdinal(source,"Precio por servicio");
+           if(c==0)return 0x608ACFC7682C1B9DUL;
            return 0;
           }
           else
@@ -5636,28 +5645,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Precios de la carta");
-          if(c==0)return 0x83D2B6CD4BEC1C68UL;
+          c=string.CompareOrdinal(source,"Precios");
+          if(c==0)return 0x5E0F9F133E9D19C4UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Premio de la Asociaci\u00f3n de Propietarios");
-        if(c==0)return 0x0B6F51D057697E45UL;
+        c=string.CompareOrdinal(source,"Premio Lo mejor de lo mejor");
+        if(c==0)return 0x967DDBE6904EF36FUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Premio \"Primer simole\u00f3n\"");
-         if(c==0)return 0x8786814B955ACC48UL;
+         c=string.CompareOrdinal(source,"Preguntar...");
+         if(c==0)return 0xAC529CBA5FFEB9F3UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Preguntar...");
-          if(c==0)return 0xAC529CBA5FFEB9F3UL;
+          c=string.CompareOrdinal(source,"Predeterminado");
+          if(c==0)return 0xEA4E9D0B556BF201UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Predeterminado");
-           if(c==0)return 0xEA4E9D0B556BF201UL;
+           c=string.CompareOrdinal(source,"Precios de mercanc\u00eda");
+           if(c==0)return 0x56386D848FA57957UL;
            return 0;
           }
           else
@@ -5667,12 +5676,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Premio Lo mejor de lo mejor");
-          if(c==0)return 0x967DDBE6904EF36FUL;
+          c=string.CompareOrdinal(source,"Premio LeTourneau");
+          if(c==0)return 0x205F74F5E722DE19UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Premio LeTourneau");
-           if(c==0)return 0x205F74F5E722DE19UL;
+           c=string.CompareOrdinal(source,"Premio \"Primer simole\u00f3n\"");
+           if(c==0)return 0x8786814B955ACC48UL;
            return 0;
           }
           else
@@ -5683,16 +5692,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Premio \u00c2\u00abLo mejor de lo mejor\u00c2\u00bb");
-         if(c==0)return 0xF5362832F030BC69UL;
+         c=string.CompareOrdinal(source,"Premio \u00abLo mejor de lo mejor\u00bb");
+         if(c==0)return 0x0370CA6472555C9AUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Premio \u00abLo mejor de lo mejor\u00bb");
-          if(c==0)return 0x0370CA6472555C9AUL;
+          c=string.CompareOrdinal(source,"Premio de la C\u00e1mara de Comercio");
+          if(c==0)return 0x8E8283EA08CAE16BUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Premio de la C\u00e1mara de Comercio");
-           if(c==0)return 0x8E8283EA08CAE16BUL;
+           c=string.CompareOrdinal(source,"Premio de la Asociaci\u00f3n de Propietarios");
+           if(c==0)return 0x0B6F51D057697E45UL;
            return 0;
           }
           else
@@ -5702,8 +5711,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Prenda adquirida");
-          if(c==0)return 0x9017970DC008E422UL;
+          c=string.CompareOrdinal(source,"Premio \u00c2\u00abLo mejor de lo mejor\u00c2\u00bb");
+          if(c==0)return 0xF5362832F030BC69UL;
           return 0;
          }
         }
@@ -5711,24 +5720,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Prescindir de empleado");
-       if(c==0)return 0x0EBD19FD6D15A0F5UL;
+       c=string.CompareOrdinal(source,"Preparar {0} para desinstalar Abren Negocios\n\nSe cerrar\u00e1n sus negocios, se devolver\u00e1n las compras sin pagar y se retirar\u00e1n {1} objetos del mod. Se conservar\u00e1n los atuendos guardados y los objetos nativos.\n\nAl terminar tendr\u00e1s que guardar en una ranura nueva, salir y quitar el paquete. Esta operaci\u00f3n no borra archivos ni otras partidas.");
+       if(c==0)return 0xE4D17174F7C60712UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Preparar la partida");
-        if(c==0)return 0x6AAA2983FB65BD1BUL;
+        c=string.CompareOrdinal(source,"Preparar la bandeja de la mesa");
+        if(c==0)return 0x1349AE92844B3149UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Preparar desinstalaci\u00f3n de Open For Business");
-         if(c==0)return 0xB3C7281106173A36UL;
+         c=string.CompareOrdinal(source,"Preparar desinstalaci\u00f3n");
+         if(c==0)return 0x27B824F2E5D16141UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Preparar desinstalaci\u00f3n");
-          if(c==0)return 0x27B824F2E5D16141UL;
+          c=string.CompareOrdinal(source,"Prendas elegidas");
+          if(c==0)return 0xBAFB1BF41D9E5855UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Prendas elegidas");
-           if(c==0)return 0xBAFB1BF41D9E5855UL;
+           c=string.CompareOrdinal(source,"Prendas de ropa");
+           if(c==0)return 0x14C8147421044229UL;
            return 0;
           }
           else
@@ -5738,12 +5747,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Preparar la bandeja de la mesa");
-          if(c==0)return 0x1349AE92844B3149UL;
+          c=string.CompareOrdinal(source,"Preparar este mundo");
+          if(c==0)return 0x968AE37683C16A9DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Preparar este mundo");
-           if(c==0)return 0x968AE37683C16A9DUL;
+           c=string.CompareOrdinal(source,"Preparar desinstalaci\u00f3n de Open For Business");
+           if(c==0)return 0xB3C7281106173A36UL;
            return 0;
           }
           else
@@ -5754,16 +5763,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Preparar retirada");
-         if(c==0)return 0xCAAAE0E0B8D5442FUL;
+         c=string.CompareOrdinal(source,"Preparar pedido del restaurante");
+         if(c==0)return 0xE76B3D3AE9B80EB3UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Preparar pedido del restaurante");
-          if(c==0)return 0xE76B3D3AE9B80EB3UL;
+          c=string.CompareOrdinal(source,"Preparar la retirada completa del mod");
+          if(c==0)return 0xDD71864CF3B0FB01UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Preparar la retirada completa del mod");
-           if(c==0)return 0xDD71864CF3B0FB01UL;
+           c=string.CompareOrdinal(source,"Preparar la partida");
+           if(c==0)return 0x6AAA2983FB65BD1BUL;
            return 0;
           }
           else
@@ -5773,8 +5782,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Preparar {0} para desinstalar Abren Negocios\n\nSe cerrar\u00e1n sus negocios, se devolver\u00e1n las compras sin pagar y se retirar\u00e1n {1} objetos del mod. Se conservar\u00e1n los atuendos guardados y los objetos nativos.\n\nAl terminar tendr\u00e1s que guardar en una ranura nueva, salir y quitar el paquete. Esta operaci\u00f3n no borra archivos ni otras partidas.");
-          if(c==0)return 0xE4D17174F7C60712UL;
+          c=string.CompareOrdinal(source,"Preparar retirada");
+          if(c==0)return 0xCAAAE0E0B8D5442FUL;
           return 0;
          }
         }
@@ -5785,16 +5794,16 @@ namespace Elanvr.OpenForBusiness
         if(c==0)return 0xAA8DB8D753CEEB95UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Primero debe atender sus necesidades urgentes; despu\u00e9s volver\u00e1 a su tarea.");
-         if(c==0)return 0x9516077625D7807CUL;
+         c=string.CompareOrdinal(source,"Primero contrata un empleado desde el tel\u00e9fono o la computadora.");
+         if(c==0)return 0x9F2F8F7F66FA4192UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Primero contrata un empleado desde el tel\u00e9fono o la computadora.");
-          if(c==0)return 0x9F2F8F7F66FA4192UL;
+          c=string.CompareOrdinal(source,"Presentarse en la recepci\u00f3n");
+          if(c==0)return 0x44B26B65D8F0D41DUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Presentarse en la recepci\u00f3n");
-           if(c==0)return 0x44B26B65D8F0D41DUL;
+           c=string.CompareOrdinal(source,"Prescindir de empleado");
+           if(c==0)return 0x0EBD19FD6D15A0F5UL;
            return 0;
           }
           else
@@ -5806,7 +5815,16 @@ namespace Elanvr.OpenForBusiness
          {
           c=string.CompareOrdinal(source,"Probador colonial original de Los Sims 2 con cortinas animadas. Permite probar y cambiarse la ropa de la tienda. Mant\u00e9n libre su entrada para que un cliente pueda usarlo.");
           if(c==0)return 0xFE8C39FE37FEAA06UL;
-          return 0;
+          if(c<0)
+          {
+           c=string.CompareOrdinal(source,"Primero debe atender sus necesidades urgentes; despu\u00e9s volver\u00e1 a su tarea.");
+           if(c==0)return 0x9516077625D7807CUL;
+           return 0;
+          }
+          else
+          {
+           return 0;
+          }
          }
         }
         else
@@ -6659,8 +6677,8 @@ namespace Elanvr.OpenForBusiness
   private static ulong Key3(string source)
   {
    int c;
-   c=string.CompareOrdinal(source,"Trabajar de camarero");
-   if(c==0)return 0x076818D1F026B643UL;
+   c=string.CompareOrdinal(source,"Trabajar de recepcionista");
+   if(c==0)return 0x44208AEDE858255BUL;
    if(c<0)
    {
     c=string.CompareOrdinal(source,"Toldo comercial \u00b7 RoundBrassBlue \u00b7 Pole");
@@ -7221,8 +7239,8 @@ namespace Elanvr.OpenForBusiness
     }
     else
     {
-     c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 QCap");
-     if(c==0)return 0xF8F652B5D5E0D5FCUL;
+     c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 QExt");
+     if(c==0)return 0x391FBBA2219F3C3DUL;
      if(c<0)
      {
       c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantBlue \u00b7 QCap");
@@ -7436,8 +7454,8 @@ namespace Elanvr.OpenForBusiness
        }
        else
        {
-        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRed \u00b7 Tile");
-        if(c==0)return 0x5C49AE273E871979UL;
+        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HCap");
+        if(c==0)return 0x68E7351B9C894147UL;
         if(c<0)
         {
          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRed \u00b7 QCap");
@@ -7459,23 +7477,32 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRed \u00b7 QExt");
-          if(c==0)return 0x161C1A94B4D89E8BUL;
-          return 0;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRed \u00b7 Tile");
+          if(c==0)return 0x5C49AE273E871979UL;
+          if(c<0)
+          {
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRed \u00b7 QExt");
+           if(c==0)return 0x161C1A94B4D89E8BUL;
+           return 0;
+          }
+          else
+          {
+           return 0;
+          }
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HExt");
-         if(c==0)return 0x27780CC9DDA280A0UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 Pole");
+         if(c==0)return 0xBD812F0B34796D62UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HCorner");
-          if(c==0)return 0x14A7E7533366F60BUL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HExt");
+          if(c==0)return 0x27780CC9DDA280A0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HCap");
-           if(c==0)return 0x68E7351B9C894147UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 HCorner");
+           if(c==0)return 0x14A7E7533366F60BUL;
            return 0;
           }
           else
@@ -7485,8 +7512,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 Pole");
-          if(c==0)return 0xBD812F0B34796D62UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 QCap");
+          if(c==0)return 0xF8F652B5D5E0D5FCUL;
           return 0;
          }
         }
@@ -7495,28 +7522,28 @@ namespace Elanvr.OpenForBusiness
      }
      else
      {
-      c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 QExt");
-      if(c==0)return 0xEE0355FDB6812AC9UL;
+      c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 Tile");
+      if(c==0)return 0x83A73BECCF40340FUL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HCorner");
-       if(c==0)return 0xF2F89104F014A683UL;
+       c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HExt");
+       if(c==0)return 0xF5A0ED1A67136525UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 Pole");
-        if(c==0)return 0xC653A4D3E32016E8UL;
+        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 QCap");
+        if(c==0)return 0x6E11AAEF8F06ADA9UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HCap");
-         if(c==0)return 0x8C26894307491453UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HCorner");
+         if(c==0)return 0xCD3BE0FFEF933349UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 Tile");
-          if(c==0)return 0x34B6E5C5BE81E5A5UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HCap");
+          if(c==0)return 0x8C26894307491453UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 QExt");
-           if(c==0)return 0x391FBBA2219F3C3DUL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 SlantRedStripes \u00b7 Tile");
+           if(c==0)return 0x34B6E5C5BE81E5A5UL;
            return 0;
           }
           else
@@ -7526,12 +7553,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HExt");
-          if(c==0)return 0x5A1C59585EA720D3UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 Pole");
+          if(c==0)return 0xC653A4D3E32016E8UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HCorner");
-           if(c==0)return 0xCD3BE0FFEF933349UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 HExt");
+           if(c==0)return 0x5A1C59585EA720D3UL;
            return 0;
           }
           else
@@ -7542,16 +7569,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 Tile");
-         if(c==0)return 0x3AADB8CFEC971C27UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HCap");
+         if(c==0)return 0x87743FA1EE0C676FUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 QExt");
-          if(c==0)return 0x2B2F7CFB5BE0C37EUL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 Tile");
+          if(c==0)return 0x3AADB8CFEC971C27UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 QCap");
-           if(c==0)return 0x6E11AAEF8F06ADA9UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookMidas \u00b7 QExt");
+           if(c==0)return 0x2B2F7CFB5BE0C37EUL;
            return 0;
           }
           else
@@ -7561,28 +7588,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HCap");
-          if(c==0)return 0x87743FA1EE0C676FUL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HCorner");
+          if(c==0)return 0xF2F89104F014A683UL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HCap");
-        if(c==0)return 0x945FD28D2688F1E5UL;
+        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HCorner");
+        if(c==0)return 0x7CA8496F2E48CE79UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 QCap");
-         if(c==0)return 0x2BA34115A3CE6468UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 QExt");
+         if(c==0)return 0x36734FFE2DC70CF7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 Pole");
-          if(c==0)return 0xF021493D4B8762E0UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 QCap");
+          if(c==0)return 0x2BA34115A3CE6468UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 HExt");
-           if(c==0)return 0xF5A0ED1A67136525UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 Pole");
+           if(c==0)return 0xF021493D4B8762E0UL;
            return 0;
           }
           else
@@ -7592,12 +7619,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 Tile");
-          if(c==0)return 0x56717C6D80ED296EUL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HCap");
+          if(c==0)return 0x945FD28D2688F1E5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 QExt");
-           if(c==0)return 0x36734FFE2DC70CF7UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookPurple \u00b7 Tile");
+           if(c==0)return 0x56717C6D80ED296EUL;
            return 0;
           }
           else
@@ -7608,16 +7635,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 Pole");
-         if(c==0)return 0xDB24CA554D3AF1D0UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 QCap");
+         if(c==0)return 0xDC9F0DC5D62CE106UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HExt");
-          if(c==0)return 0x2BB0447043524EC9UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 Pole");
+          if(c==0)return 0xDB24CA554D3AF1D0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HCorner");
-           if(c==0)return 0x7CA8496F2E48CE79UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 HExt");
+           if(c==0)return 0x2BB0447043524EC9UL;
            return 0;
           }
           else
@@ -7627,8 +7654,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 QCap");
-          if(c==0)return 0xDC9F0DC5D62CE106UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 QExt");
+          if(c==0)return 0xEE0355FDB6812AC9UL;
           return 0;
          }
         }
@@ -7636,24 +7663,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Toldo liso \"Bueno, bonito y sombreado\"");
-       if(c==0)return 0xEE5BFB6F4639D9CEUL;
+       c=string.CompareOrdinal(source,"Toldo liso \"Bueno, bonito y sombreado\", segunda versi\u00f3n");
+       if(c==0)return 0x23149018093342E6UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 QCap");
-        if(c==0)return 0xAFEC501FB29A36F0UL;
+        c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 QExt");
+        if(c==0)return 0x4491233E776CC460UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HCorner");
-         if(c==0)return 0xA62E39A7E9D1E929UL;
+         c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HExt");
+         if(c==0)return 0x0B0083D12B51A5FAUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HCap");
-          if(c==0)return 0xEBEC0ECACF6B81C4UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HCorner");
+          if(c==0)return 0xA62E39A7E9D1E929UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookRose \u00b7 Tile");
-           if(c==0)return 0x83A73BECCF40340FUL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HCap");
+           if(c==0)return 0xEBEC0ECACF6B81C4UL;
            return 0;
           }
           else
@@ -7663,12 +7690,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 Pole");
-          if(c==0)return 0x9AE932BB238C8D32UL;
+          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 QCap");
+          if(c==0)return 0xAFEC501FB29A36F0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 HExt");
-           if(c==0)return 0x0B0083D12B51A5FAUL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 Pole");
+           if(c==0)return 0x9AE932BB238C8D32UL;
            return 0;
           }
           else
@@ -7679,16 +7706,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Toldo construido");
-         if(c==0)return 0x2D13A55FCF227119UL;
+         c=string.CompareOrdinal(source,"Toldo deshecho.");
+         if(c==0)return 0x2E25D3FD3EF53217UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 Tile");
-          if(c==0)return 0x665A3B0D716EC2C0UL;
+          c=string.CompareOrdinal(source,"Toldo construido");
+          if(c==0)return 0x2D13A55FCF227119UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 QExt");
-           if(c==0)return 0x4491233E776CC460UL;
+           c=string.CompareOrdinal(source,"Toldo comercial \u00b7 StoryBookWhite \u00b7 Tile");
+           if(c==0)return 0x665A3B0D716EC2C0UL;
            return 0;
           }
           else
@@ -7698,28 +7725,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo deshecho.");
-          if(c==0)return 0x2E25D3FD3EF53217UL;
+          c=string.CompareOrdinal(source,"Toldo liso \"Bueno, bonito y sombreado\"");
+          if(c==0)return 0xEE5BFB6F4639D9CEUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Toldos \u00b7 Abren Negocios");
-        if(c==0)return 0x901FF98B30E67EADUL;
+        c=string.CompareOrdinal(source,"Toldos \u00b7 selecciona un estilo y arrastra");
+        if(c==0)return 0xED3811F87ACA9ED4UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Toldo rayado \"Bueno, bonito y sombreado\", segunda versi\u00f3n");
-         if(c==0)return 0x970490B5C714F531UL;
+         c=string.CompareOrdinal(source,"Toldo rehecho.");
+         if(c==0)return 0x6B455ABC977DAC09UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Toldo rayado \"Bueno, bonito y sombreado\"");
-          if(c==0)return 0xD660C35420BDC833UL;
+          c=string.CompareOrdinal(source,"Toldo rayado \"Bueno, bonito y sombreado\", segunda versi\u00f3n");
+          if(c==0)return 0x970490B5C714F531UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldo liso \"Bueno, bonito y sombreado\", segunda versi\u00f3n");
-           if(c==0)return 0x23149018093342E6UL;
+           c=string.CompareOrdinal(source,"Toldo rayado \"Bueno, bonito y sombreado\"");
+           if(c==0)return 0xD660C35420BDC833UL;
            return 0;
           }
           else
@@ -7729,23 +7756,23 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Toldo rehecho.");
-          if(c==0)return 0x6B455ABC977DAC09UL;
+          c=string.CompareOrdinal(source,"Toldos \u00b7 Abren Negocios");
+          if(c==0)return 0x901FF98B30E67EADUL;
           return 0;
          }
         }
         else
         {
-         c=string.CompareOrdinal(source,"Tomarse un descanso");
-         if(c==0)return 0x604E0FF8AFE25390UL;
+         c=string.CompareOrdinal(source,"Trabajar como barista");
+         if(c==0)return 0xD798A727871EB6BDUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Tomar pedidos");
-          if(c==0)return 0xEAC3864245CCE361UL;
+          c=string.CompareOrdinal(source,"Tomarse un descanso");
+          if(c==0)return 0x604E0FF8AFE25390UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Toldos \u00b7 selecciona un estilo y arrastra");
-           if(c==0)return 0xED3811F87ACA9ED4UL;
+           c=string.CompareOrdinal(source,"Tomar pedidos");
+           if(c==0)return 0xEAC3864245CCE361UL;
            return 0;
           }
           else
@@ -7755,8 +7782,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Trabajar como barista");
-          if(c==0)return 0xD798A727871EB6BDUL;
+          c=string.CompareOrdinal(source,"Trabajar de camarero");
+          if(c==0)return 0x076818D1F026B643UL;
           return 0;
          }
         }
@@ -7771,32 +7798,32 @@ namespace Elanvr.OpenForBusiness
     if(c==0)return 0xCCFEAB4D40D7145BUL;
     if(c<0)
     {
-     c=string.CompareOrdinal(source,"Ventas: {0} \u00b7 Sueldos pagados: \u00a7{1}");
-     if(c==0)return 0x2B632FD3C3F4564DUL;
+     c=string.CompareOrdinal(source,"Ver");
+     if(c==0)return 0x6A819CB775D33DEDUL;
      if(c<0)
      {
-      c=string.CompareOrdinal(source,"Valor del negocio: \u00a7{0}");
-      if(c==0)return 0x5BD25E92B4B080AEUL;
+      c=string.CompareOrdinal(source,"Valor \u00a7{0}");
+      if(c==0)return 0xB29B1123A8AB5AA6UL;
       if(c<0)
       {
-       c=string.CompareOrdinal(source,"Tu negocio no tiene empleados.\nContrata desde Negocio\u2026 en el tel\u00e9fono o la computadora.");
-       if(c==0)return 0x3B19800CA7FB089FUL;
+       c=string.CompareOrdinal(source,"Tu pelo y tu rostro son el lienzo con el que yo juego...");
+       if(c==0)return 0xDAC3FD8C61959BAEUL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Trapicheante de poca monta");
-        if(c==0)return 0x3A4E7E80DFCABD54UL;
+        c=string.CompareOrdinal(source,"Tu negocio ha alcanzado el nivel m\u00e1ximo.");
+        if(c==0)return 0xB422585521232638UL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Trabajar en la cocina");
-         if(c==0)return 0x177236CC294B91CCUL;
+         c=string.CompareOrdinal(source,"Transferir propiedad del solar");
+         if(c==0)return 0x7A66D6D64ADF5DC8UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Trabajar en el jard\u00edn");
-          if(c==0)return 0x08D54EEF5FC7F489UL;
+          c=string.CompareOrdinal(source,"Trabajar en la cocina");
+          if(c==0)return 0x177236CC294B91CCUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Trabajar de recepcionista");
-           if(c==0)return 0x44208AEDE858255BUL;
+           c=string.CompareOrdinal(source,"Trabajar en el jard\u00edn");
+           if(c==0)return 0x08D54EEF5FC7F489UL;
            return 0;
           }
           else
@@ -7806,12 +7833,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Transmitir...");
-          if(c==0)return 0x255AA4207461C922UL;
+          c=string.CompareOrdinal(source,"Trapicheante de poca monta");
+          if(c==0)return 0x3A4E7E80DFCABD54UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Transferir propiedad del solar");
-           if(c==0)return 0x7A66D6D64ADF5DC8UL;
+           c=string.CompareOrdinal(source,"Transmitir...");
+           if(c==0)return 0x255AA4207461C922UL;
            return 0;
           }
           else
@@ -7822,16 +7849,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Tu negocio ha recibido una rese\u00f1a positiva.");
-         if(c==0)return 0xAC0CF4807B5A9CB2UL;
+         c=string.CompareOrdinal(source,"Tu negocio no tiene clientes.");
+         if(c==0)return 0x9CE2CCD7513469B5UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Tu negocio ha recibido una rese\u00f1a negativa.");
-          if(c==0)return 0x39217E7EB86B3148UL;
+          c=string.CompareOrdinal(source,"Tu negocio ha recibido una rese\u00f1a positiva.");
+          if(c==0)return 0xAC0CF4807B5A9CB2UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Tu negocio ha alcanzado el nivel m\u00e1ximo.");
-           if(c==0)return 0xB422585521232638UL;
+           c=string.CompareOrdinal(source,"Tu negocio ha recibido una rese\u00f1a negativa.");
+           if(c==0)return 0x39217E7EB86B3148UL;
            return 0;
           }
           else
@@ -7841,28 +7868,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Tu negocio no tiene clientes.");
-          if(c==0)return 0x9CE2CCD7513469B5UL;
+          c=string.CompareOrdinal(source,"Tu negocio no tiene empleados.\nContrata desde Negocio\u2026 en el tel\u00e9fono o la computadora.");
+          if(c==0)return 0x3B19800CA7FB089FUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Uniformes guardados del negocio");
-        if(c==0)return 0x57DB73216481A3E0UL;
+        c=string.CompareOrdinal(source,"Unirse a hacer \u00f1iqui \u00f1iqui");
+        if(c==0)return 0xF29AB00BB5B025EEUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Turkey");
-         if(c==0)return 0xDF4DC0887351DAC5UL;
+         c=string.CompareOrdinal(source,"Un objeto del mod contiene mercanc\u00edas nativas que no se han podido conservar.");
+         if(c==0)return 0xB8D28A209FD422B4UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Tu unidad dom\u00e9stica no tiene solares comunitarios disponibles para abrir un negocio.");
-          if(c==0)return 0x827C329DE7677AD6UL;
+          c=string.CompareOrdinal(source,"Turkey");
+          if(c==0)return 0xDF4DC0887351DAC5UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Tu pelo y tu rostro son el lienzo con el que yo juego...");
-           if(c==0)return 0xDAC3FD8C61959BAEUL;
+           c=string.CompareOrdinal(source,"Tu unidad dom\u00e9stica no tiene solares comunitarios disponibles para abrir un negocio.");
+           if(c==0)return 0x827C329DE7677AD6UL;
            return 0;
           }
           else
@@ -7872,12 +7899,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Unidad dom\u00e9stica");
-          if(c==0)return 0xB557C571CC847115UL;
+          c=string.CompareOrdinal(source,"Uniformes guardados del negocio");
+          if(c==0)return 0x57DB73216481A3E0UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Un objeto del mod contiene mercanc\u00edas nativas que no se han podido conservar.");
-           if(c==0)return 0xB8D28A209FD422B4UL;
+           c=string.CompareOrdinal(source,"Unidad dom\u00e9stica");
+           if(c==0)return 0xB557C571CC847115UL;
            return 0;
           }
           else
@@ -7888,16 +7915,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Usa ofbdebug on u ofbdebug off.");
-         if(c==0)return 0x586C4AAA035D4E8CUL;
+         c=string.CompareOrdinal(source,"Utilizar cup\u00f3n");
+         if(c==0)return 0xCCB7254D216E07C6UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Unirse para ir a por un beb\u00e9");
-          if(c==0)return 0xF5B722B448DDBA9CUL;
+          c=string.CompareOrdinal(source,"Usa ofbdebug on u ofbdebug off.");
+          if(c==0)return 0x586C4AAA035D4E8CUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Unirse a hacer \u00f1iqui \u00f1iqui");
-           if(c==0)return 0xF29AB00BB5B025EEUL;
+           c=string.CompareOrdinal(source,"Unirse para ir a por un beb\u00e9");
+           if(c==0)return 0xF5B722B448DDBA9CUL;
            return 0;
           }
           else
@@ -7907,8 +7934,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Utilizar cup\u00f3n");
-          if(c==0)return 0xCCB7254D216E07C6UL;
+          c=string.CompareOrdinal(source,"Valor del negocio: \u00a7{0}");
+          if(c==0)return 0x5BD25E92B4B080AEUL;
           return 0;
          }
         }
@@ -7916,24 +7943,24 @@ namespace Elanvr.OpenForBusiness
       }
       else
       {
-       c=string.CompareOrdinal(source,"Vending Machine - Chips");
-       if(c==0)return 0x9BDE6FAE570E7F0BUL;
+       c=string.CompareOrdinal(source,"Vending Machine - Cookies");
+       if(c==0)return 0x1D32F53F1F6A77C8UL;
        if(c<0)
        {
-        c=string.CompareOrdinal(source,"Vender a precio de coste");
-        if(c==0)return 0xB719DB425BAFA500UL;
+        c=string.CompareOrdinal(source,"Vender art\u00edculos");
+        if(c==0)return 0xEBEB7F53DBA95EACUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"VeggiStuf");
-         if(c==0)return 0xAF113266DAC89F2AUL;
+         c=string.CompareOrdinal(source,"Vello corporal");
+         if(c==0)return 0x3244E8C8D464959EUL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Valor: {0}");
-          if(c==0)return 0x1EAE5EE031DCBA01UL;
+          c=string.CompareOrdinal(source,"VeggiStuf");
+          if(c==0)return 0xAF113266DAC89F2AUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Valor \u00a7{0}");
-           if(c==0)return 0xB29B1123A8AB5AA6UL;
+           c=string.CompareOrdinal(source,"Valor: {0}");
+           if(c==0)return 0x1EAE5EE031DCBA01UL;
            return 0;
           }
           else
@@ -7943,12 +7970,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Vendedor de limonada");
-          if(c==0)return 0x2B759EAC64A45FDBUL;
+          c=string.CompareOrdinal(source,"Vender a precio de coste");
+          if(c==0)return 0xB719DB425BAFA500UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Vello corporal");
-           if(c==0)return 0x3244E8C8D464959EUL;
+           c=string.CompareOrdinal(source,"Vendedor de limonada");
+           if(c==0)return 0x2B759EAC64A45FDBUL;
            return 0;
           }
           else
@@ -7959,16 +7986,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Vending Machine - Blue Drink");
-         if(c==0)return 0xACC224E073B5BEA7UL;
+         c=string.CompareOrdinal(source,"Vending Machine - Candy");
+         if(c==0)return 0x0771103CDD5DFEE7UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Vender cambio de imagen a...");
-          if(c==0)return 0x21B3BC3B2FAFAC63UL;
+          c=string.CompareOrdinal(source,"Vending Machine - Blue Drink");
+          if(c==0)return 0xACC224E073B5BEA7UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Vender art\u00edculos");
-           if(c==0)return 0xEBEB7F53DBA95EACUL;
+           c=string.CompareOrdinal(source,"Vender cambio de imagen a...");
+           if(c==0)return 0x21B3BC3B2FAFAC63UL;
            return 0;
           }
           else
@@ -7978,28 +8005,28 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Vending Machine - Candy");
-          if(c==0)return 0x0771103CDD5DFEE7UL;
+          c=string.CompareOrdinal(source,"Vending Machine - Chips");
+          if(c==0)return 0x9BDE6FAE570E7F0BUL;
           return 0;
          }
         }
        }
        else
        {
-        c=string.CompareOrdinal(source,"Venta agresiva");
-        if(c==0)return 0xD12C277DDA1154FBUL;
+        c=string.CompareOrdinal(source,"Venta b\u00e1sica");
+        if(c==0)return 0xAF968FD4EF50499EUL;
         if(c<0)
         {
-         c=string.CompareOrdinal(source,"Vending Machine - Nuts");
-         if(c==0)return 0x448BE17C68BCA7C9UL;
+         c=string.CompareOrdinal(source,"Vending Machine - Pink Drink");
+         if(c==0)return 0xFF70A86017119186UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Vending Machine - Green Drink");
-          if(c==0)return 0x98534B9BC642D4EBUL;
+          c=string.CompareOrdinal(source,"Vending Machine - Nuts");
+          if(c==0)return 0x448BE17C68BCA7C9UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Vending Machine - Cookies");
-           if(c==0)return 0x1D32F53F1F6A77C8UL;
+           c=string.CompareOrdinal(source,"Vending Machine - Green Drink");
+           if(c==0)return 0x98534B9BC642D4EBUL;
            return 0;
           }
           else
@@ -8009,12 +8036,12 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Vending Machine - Yellow Drink");
-          if(c==0)return 0x307440A6B19589A7UL;
+          c=string.CompareOrdinal(source,"Venta agresiva");
+          if(c==0)return 0xD12C277DDA1154FBUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Vending Machine - Pink Drink");
-           if(c==0)return 0xFF70A86017119186UL;
+           c=string.CompareOrdinal(source,"Vending Machine - Yellow Drink");
+           if(c==0)return 0x307440A6B19589A7UL;
            return 0;
           }
           else
@@ -8025,16 +8052,16 @@ namespace Elanvr.OpenForBusiness
         }
         else
         {
-         c=string.CompareOrdinal(source,"Ventas");
-         if(c==0)return 0x9B296FB24FB0E7BEUL;
+         c=string.CompareOrdinal(source,"Ventas...");
+         if(c==0)return 0x085AD60102CE5772UL;
          if(c<0)
          {
-          c=string.CompareOrdinal(source,"Ventaja del negocio");
-          if(c==0)return 0x8E6E848826134688UL;
+          c=string.CompareOrdinal(source,"Ventas");
+          if(c==0)return 0x9B296FB24FB0E7BEUL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Venta b\u00e1sica");
-           if(c==0)return 0xAF968FD4EF50499EUL;
+           c=string.CompareOrdinal(source,"Ventaja del negocio");
+           if(c==0)return 0x8E6E848826134688UL;
            return 0;
           }
           else
@@ -8044,8 +8071,8 @@ namespace Elanvr.OpenForBusiness
          }
          else
          {
-          c=string.CompareOrdinal(source,"Ventas...");
-          if(c==0)return 0x085AD60102CE5772UL;
+          c=string.CompareOrdinal(source,"Ventas: {0} \u00b7 Sueldos pagados: \u00a7{1}");
+          if(c==0)return 0x2B632FD3C3F4564DUL;
           return 0;
          }
         }
@@ -8074,8 +8101,8 @@ namespace Elanvr.OpenForBusiness
           if(c==0)return 0x9B59C2C453FF9189UL;
           if(c<0)
           {
-           c=string.CompareOrdinal(source,"Ver");
-           if(c==0)return 0x6A819CB775D33DEDUL;
+           c=string.CompareOrdinal(source,"Ver contenido");
+           if(c==0)return 0xAEACA11983942D36UL;
            return 0;
           }
           else

@@ -26,18 +26,26 @@ namespace Elanvr.OpenForBusiness
    Button(1).TooltipText=OFBLocalization.Text("Aceptar");Button(2).TooltipText=OFBLocalization.Text("Cancelar");Button(3).TooltipText=OFBLocalization.Text("Personalizar precio");Button(0xb).TooltipText=OFBLocalization.Text("Aumentar precio");Button(0xc).TooltipText=OFBLocalization.Text("Disminuir precio");
    Window image=Child(4)as Window;ImageDrawable drawable=image==null?null:image.Drawable as ImageDrawable;if(drawable!=null){GameObject preview=machine;
 #if GAME
-preview=SmallPetRetail.Preview(machine);
+preview=stock.Stored?stock.Display:SmallPetRetail.Preview(machine);
 #endif
 Thumbnail=UIUtils.GetUIImageFromThumbnailKey(preview.GetThumbnailKey());drawable.Image=Thumbnail;image.IgnoreMouse=true;image.Invalidate();}
    Draw(true);
   }
   public static TicketPriceChoice ForStock(StockData stock,BusinessData business,bool petsOnly)
   {int[] rates=null;if(!petsOnly){rates=new int[7];int discount=BusinessRules.WholesaleDiscount[Market.WholesaleLevel(business)];for(int band=0;band<7;band++)rates[band]=BusinessRules.Price(stock.Value,BusinessPresentation.BandPercent(band,discount));}return new TicketPriceChoice(stock.Value,stock.Price,stock.CustomPrice>0?8:0,rates);}
+  // The machine is the article itself, or the stand whose inventory holds it.
+  private static bool Bound(GameObject machine,StockData stock)
+  {
+#if GAME
+   if(stock!=null&&stock.Stored)return stock.Parent==machine;
+#endif
+   return Registry.StockFor(machine)==stock;
+  }
   private WindowBase Child(uint id){return mModalDialogWindow.GetChildByID(Base+id,true);}
   private Button Button(uint id){return Child(id)as Button;}private TextEdit Edit{get{return Child(0xa)as TextEdit;}}
   private void Set(uint id,string value){Text text=Child(id)as Text;if(text!=null){text.Caption=value;text.IgnoreMouse=true;}}
   private void Hook(uint id,Sims3.Gameplay.Function action){Button(id).Click+=delegate(WindowBase w,UIButtonClickEventArgs e){e.Handled=true;action();};}
-  private bool Current{get{return Bootstrap.Ready&&Generation==Bootstrap.Generation&&BusinessUI.Valid(Actor,Business)&&Machine!=null&&!Machine.HasBeenDestroyed&&Machine.InWorld&&Actor.LotCurrent==Machine.LotCurrent&&Registry.At(Machine.LotCurrent)==Business&&Registry.StockFor(Machine)==Stock&&!Stock.Removed&&(!PetsOnly||Stock.Pets);}}
+  private bool Current{get{return Bootstrap.Ready&&Generation==Bootstrap.Generation&&BusinessUI.Valid(Actor,Business)&&Machine!=null&&!Machine.HasBeenDestroyed&&Machine.InWorld&&Actor.LotCurrent==Machine.LotCurrent&&Registry.At(Machine.LotCurrent)==Business&&Bound(Machine,Stock)&&!Stock.Removed&&(!PetsOnly||Stock.Pets);}}
   private void Draw(bool edit)
   {
    if(Drawing)return;Drawing=true;
@@ -54,11 +62,13 @@ Thumbnail=UIUtils.GetUIImageFromThumbnailKey(preview.GetThumbnailKey());drawable
   public override void OnTriggerOk(){Accept();}public override void OnTriggerCancel(){Accepted=false;EndDialog(CancelID);}
   public override void Dispose(){try{if(mModalDialogWindow!=null){Window image=Child(4)as Window;if(image!=null&&image.Drawable is ImageDrawable)((ImageDrawable)image.Drawable).Image=null;}if(Thumbnail!=null){Thumbnail.Dispose();Thumbnail=null;}}finally{base.Dispose();}}
   public static bool Show(Sim actor,BusinessData business,PetShopDisplay machine,bool allType)
-  {return ShowCore(actor,business,machine,allType,true);}
-  public static bool ShowStock(Sim actor,BusinessData business,GameObject machine){return ShowCore(actor,business,machine,false,false);}
-  private static bool ShowCore(Sim actor,BusinessData business,GameObject machine,bool allType,bool petsOnly)
+  {return ShowCore(actor,business,machine,Registry.StockFor(machine),allType,true);}
+  public static bool ShowStock(Sim actor,BusinessData business,GameObject machine){return ShowCore(actor,business,machine,Registry.StockFor(machine),false,false);}
+#if GAME
+  public static bool ShowStored(Sim actor,BusinessData business,GameObject stand,StockData stock){return ShowCore(actor,business,stand,stock,false,false);}
+#endif
+  private static bool ShowCore(Sim actor,BusinessData business,GameObject machine,StockData stock,bool allType,bool petsOnly)
   {
-   StockData stock=Registry.StockFor(machine);
    if(Busy||!ModalDialog.EnableModalDialogs||!Bootstrap.Ready||!BusinessUI.Valid(actor,business)||machine==null||machine.HasBeenDestroyed||!machine.InWorld||actor.LotCurrent!=machine.LotCurrent||Registry.At(machine.LotCurrent)!=business||stock==null||stock.Removed||petsOnly&&!stock.Pets)return false;
    SaleTool.Stop();Busy=true;
    try{using(PetPriceDialog dialog=new PetPriceDialog(actor,business,machine,stock,allType,petsOnly)){dialog.StartModal();if(!dialog.Accepted||!dialog.Current||!dialog.Choice.Valid)return false;

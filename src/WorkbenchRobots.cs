@@ -14,6 +14,7 @@ namespace Elanvr.OpenForBusiness
    public WorkbenchRobotDock Dock;public WorkbenchRobotBody Body;public StateMachineClient Driver;
 #if GAME
    public Sims3.Gameplay.Actors.Sim StunTarget;public object StunOwner;
+   public readonly SceneEffects Effects=new SceneEffects();
 #endif
    public bool Pending=true,Ready,Cancelled,RevealAtStart;public string Phase;public int Generation=Bootstrap.Generation;public ObjectGuid Task=Simulator.CurrentTask;
   }
@@ -90,7 +91,11 @@ lease.Pending=false;if(!retained||lease.Cancelled){Lease current;if(Poses.TryGet
 #endif
     lease.Driver=StateMachineClient.Acquire(body,graph);
     if(lease.Driver==null||!Live(lease)||body.HasBeenDestroyed)return false;
-    lease.Driver.UseActorBridgeOrigins=false;lease.Driver.SetActor("robot",body);lease.Driver.AddPersistentSynchronousScriptEventHandler(49001,delegate(StateMachineClient driver,IEvent e){if(lease.RevealAtStart&&Live(lease)&&lease.Body!=null&&!lease.Body.HasBeenDestroyed){lease.RevealAtStart=false;lease.Body.SetHiddenFlags(HiddenFlags.Nothing);}});lease.Driver.EnterState("robot","Enter");
+    lease.Driver.UseActorBridgeOrigins=false;lease.Driver.SetActor("robot",body);lease.Driver.AddPersistentSynchronousScriptEventHandler(49001,delegate(StateMachineClient driver,IEvent e){if(lease.RevealAtStart&&Live(lease)&&lease.Body!=null&&!lease.Body.HasBeenDestroyed){lease.RevealAtStart=false;lease.Body.SetHiddenFlags(HiddenFlags.Nothing);}});
+#if GAME
+    lease.Effects.Bind(lease.Driver,"robot",delegate(string actor){return Live(lease)?lease.Body:null;});
+#endif
+    lease.Driver.EnterState("robot","Enter");
     lease.Phase=body.Parent==dock?"Start":"On";lease.Driver.RequestState(true,"robot",lease.Phase,DriverRequestFlags.kRequestEmulateEdith,2);
     if(!Live(lease)||body.HasBeenDestroyed||body.Home!=dock)return false;
     lease.Ready=true;body.SetHiddenFlags(HiddenFlags.Nothing);
@@ -129,6 +134,9 @@ return false;}
 #endif
     }
     lease.Phase=phase;Bootstrap.Trace("ROBOT_PHASE; dock="+dock.ObjectId+"; phase="+phase+"; reframe="+reframe);lease.Driver.RequestState(wait,"robot",phase,DriverRequestFlags.kRequestEmulateEdith,10);if(!Live(lease)||lease.Body.HasBeenDestroyed)return false;lease.Driver.FlushEventQueue();
+#if GAME
+    ShowBroken(lease);
+#endif
     if(wait&&lease.RevealAtStart){lease.RevealAtStart=false;lease.Body.SetHiddenFlags(HiddenFlags.Nothing);Bootstrap.Trace("ROBOT_POSE_EVENT_MISSING; dock="+dock.ObjectId+"; phase="+phase);}return Live(lease);
    }catch(ResetException){CancelOwned(lease);throw;}catch(Exception ex){CancelOwned(lease);Bootstrap.Error("Craft.RobotPhase",ex);return false;}
    finally{
@@ -140,13 +148,31 @@ return false;}
     if(lease.Cancelled)Dispose(lease);
    }
   }
+#if GAME
+  // 7F7A90F3/7F4A54F6/7F60F6CF/7FF275F8 «CT - Broken FX»: a robot that works broken smokes and sparks.
+  private static void ShowBroken(Lease lease)
+  {
+   WorkbenchRobotDock dock=lease.Dock;bool on=dock.Broken&&dock.Powered;SceneEffects fx=lease.Effects;
+   if(dock.RecipeId==14){fx.Keep("electronic_breakleft",lease.Body,"slot_robotroverhydro_lmalfunction_fx",on);fx.Keep("electronic_breakright",lease.Body,"slot_robotroverhydro_rmalfunction_fx",on);}
+   else if(dock.RecipeId==15){fx.Keep("electronic_breakrev",lease.Body,"slot_robotroverclean_fmalfunction_fx",on);fx.Keep("electronic_break",lease.Body,"slot_robotroverclean_rmalfunction_fx",on);}
+   else if(dock.RecipeId==16){fx.Keep("electronic_breakright",lease.Body,"slot_robothoversentry_rmalfunction_fx",on);fx.Keep("electronic_breakleft",lease.Body,"slot_robothoversentry_lmalfunction_fx",on);}
+   else if(dock.RecipeId==17)fx.Keep("electronic_break",lease.Body,"slot_robothovermunchie_malfunction_fx",on);
+  }
+  // 7F60F6CF:100E «Defend Lot»: red siren while the sentry deals with an intruder.
+  internal static void Siren(WorkbenchRobotDock dock,bool on)
+  {Lease lease;if(dock!=null&&Poses.TryGetValue(dock,out lease)&&Live(lease)&&lease.Body!=null&&!lease.Body.HasBeenDestroyed)lease.Effects.Keep("fxrobotredsiren",lease.Body,"slot_robothoversentry_sirenlight_fx",on);}
+#endif
   private static void CancelOwned(Lease lease){Lease current;if(Poses.TryGetValue(lease.Dock,out current)&&current==lease)Poses.Remove(lease.Dock);lease.Cancelled=true;}
   public static void Release(WorkbenchRobotBody body)
   {foreach(Lease lease in new List<Lease>(Poses.Values))if(lease.Body==body||lease.Dock.Robot==body){WorkbenchRobotWorker.Release(lease.Dock);ReleaseDock(lease.Dock);}}
   private static void ReleaseDock(WorkbenchRobotDock dock)
   {if(dock.Robot!=null&&!dock.Robot.HasBeenDestroyed){WorkbenchRobotRouting routing=dock.Robot.RoutingComponent as WorkbenchRobotRouting;if(routing!=null)routing.Cancel();}Lease lease;if(!Poses.TryGetValue(dock,out lease))return;Poses.Remove(dock);lease.Cancelled=true;if(!lease.Pending)Dispose(lease);}
   private static void Dispose(Lease lease)
-  {StateMachineClient driver=lease.Driver;lease.Driver=null;try{if(driver!=null){try{driver.Reset();}finally{driver.Dispose();}}}
+  {
+#if GAME
+   lease.Effects.Dispose();
+#endif
+   StateMachineClient driver=lease.Driver;lease.Driver=null;try{if(driver!=null){try{driver.Reset();}finally{driver.Dispose();}}}
    finally{
 #if GAME
     Lease successor;if(!Poses.TryGetValue(lease.Dock,out successor)||successor==lease){WorkbenchSentryHover.Restore(lease.Body);WorkbenchMunchieHover.Restore(lease.Body);if(lease.Dock.FoodTripAway&&lease.Body!=null&&!lease.Body.HasBeenDestroyed)lease.Body.SetHiddenFlags(HiddenFlags.Everything);}

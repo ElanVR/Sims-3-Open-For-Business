@@ -70,7 +70,7 @@ namespace Elanvr.OpenForBusiness{
  public class CustomerBrain{public bool NeedsHelp,WantsToLeave;public double HelpStarted,Interest=-1;public void NewProduct(int price,int value){Interest=-1;}}
  public class BusinessData{public bool Open;public int Loyalty;public CustomerData CustomerData=new CustomerData();public CustomerData Customer(ulong id){return CustomerData;}}
  public class CustomerData{public List<CustomerProduct> OwnedProducts=new List<CustomerProduct>();}public class CustomerProduct{public ulong Key;}
- public class StockData{public bool Pets;public bool Available,Clothing;public GameObject Display;public ulong CatalogKey;public int Value;}
+ public class StockData{public GameObject Shown{get{return Display;}}public bool Pets;public bool Available,Clothing;public GameObject Display;public ulong CatalogKey;public int Value;}
  public class BusinessSession{public bool Reserved;public bool IsReserved(StockData s,VisitData v){return Reserved;}public static bool HasPendingInteraction(Sim s){return s.InteractionQueue.Actions.Count>0;}}
  public static class Bootstrap{public static bool Ready;public static int Generation;public static double Now;public static void Trace(string text){}}
  public static class Market{public static VisitData ActiveVisit;public static VisitData Visit(Sim s,BusinessData b){return ActiveVisit;}public static BusinessSession Current;public static BusinessRegister RegisterObject;public static BusinessRegister Register(BusinessData b){return RegisterObject;}public static BusinessSession Session(BusinessData b,bool create){return Current;}}

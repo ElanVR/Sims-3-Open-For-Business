@@ -16,7 +16,7 @@ def generate(base,name):
  if name=='BrowseFlowTests':code+='public static class FixtureMotion{public static bool Pick(object action,VisitData visit,Sims3.Gameplay.Abstracts.GameObject target){return true;}}'
  if name=='BusinessLotScopeTests':code+='public class DisplayFoodHold{}'
  if name in ['RetailFlowTests','CommercialVehicleTests','BusinessLotScopeTests','MerchandiseEligibilityTests','MixedBusinessTests']:extra+='namespace Sims3.Gameplay.Objects.FoodObjects{public class Ingredient:Sims3.Gameplay.Abstracts.GameObject{}}'
- if name=='CommercialVehicleTests':code+='public static class ShopFixtures{public static bool Fixture(Sims3.Gameplay.Abstracts.GameObject obj){return false;}}'
+ if name=='CommercialVehicleTests':code+='public static class ShopFixtures{public static bool Fixture(Sims3.Gameplay.Abstracts.GameObject obj){return false;}}public class ShopDisplay:Sims3.Gameplay.Abstracts.GameObject{}'
  if name=='MerchandiseEligibilityTests':code+='public static class CommercialBusiness{public static bool Fixture(Sims3.Gameplay.Abstracts.GameObject o){return false;}}public class Ingredient:Sims3.Gameplay.Abstracts.GameObject{}'
  if name=='MerchandiseEligibilityTests':extra+='namespace Sims3.Gameplay.Objects.ElanvrBusiness{public class CommercialAwning:Sims3.Gameplay.Abstracts.GameObject{}}namespace Sims3.Gameplay.Objects.CookingObjects{public class PreparedFood:Sims3.Gameplay.Abstracts.GameObject{}}'
  if not code and not extra:return None

@@ -90,7 +90,7 @@ namespace Elanvr.OpenForBusiness
             if(visit==null||visit.Completed||visit.Business==null||!visit.Business.Open||visit.Phase!=VisitPhase.Browsing)return false;
             if(visit==mTicketVisit)return TicketBrowsing.OwnsSales(visit,this);
             if(visit!=mRetailVisit||visit.Receipt!=mRetailReceipt||visit.Stock!=mRetailOffer||!RetailConsideration.OwnsSales(visit,this))return false;
-            return mRetailOffer==null?CustomerBehaviour.Brain(visit).NeedsHelp:mRetailOffer.Available&&mRetailOffer.Display!=null&&!mRetailOffer.Display.HasBeenDestroyed&&mRetailOffer.Display.LotCurrent==Target.LotCurrent;
+            return mRetailOffer==null?CustomerBehaviour.Brain(visit).NeedsHelp:mRetailOffer.Available&&mRetailOffer.Shown!=null&&!mRetailOffer.Shown.HasBeenDestroyed&&mRetailOffer.Shown.LotCurrent==Target.LotCurrent;
         }
         private bool PrepareCustomer()
         {

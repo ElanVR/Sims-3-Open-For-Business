@@ -278,8 +278,8 @@ namespace Elanvr.OpenForBusiness
             if(stock==null||stock.Removed||!(stock.SoldOut||ClothingRetail.NeedsRestock(stock)))return false;
             double retry;if(RetryAt.TryGetValue(stock,out retry)){if(Bootstrap.Now<retry)return false;RetryAt.Remove(stock);}
 #if GAME
-            if(ShopFixtures.Wholesale(stock))return true;
-            if(stock.Manufactured)return worker==null?FoodRestock.AnySupply(stock)||CraftedRestock.AnySupply(stock):FoodRestock.Find(stock,worker)!=null||CraftedRestock.Find(stock,worker)!=null;
+            if(ShopFixtures.Wholesale(stock))return true;if(stock.Stored){bool lacking;return ShopStorage.Restockable(stock,worker,out lacking);}
+            if(stock.Manufactured)return worker==null?FoodRestock.AnySupply(stock)||CraftedRestock.AnySupply(stock)||HarvestRestock.AnySupply(stock):FoodRestock.Find(stock,worker)!=null||CraftedRestock.Find(stock,worker)!=null||HarvestRestock.Find(stock,worker)!=null;
 #else
             if(stock.Manufactured)return false;
 #endif
@@ -295,10 +295,14 @@ namespace Elanvr.OpenForBusiness
         public bool RequestRestock(StockData s,Sim worker)
         {if(worker==null)worker=Worker(StaffJob.Restock,false);if(worker==null||HasOurInteraction(worker)||s==null||Claimed(s))return false;
 #if GAME
-            if(s.Manufactured&&FoodRestock.Applies(s)&&FoodRestock.Find(s,worker)==null)return false;
+            if(s.Manufactured&&FoodRestock.Applies(s)&&FoodRestock.Find(s,worker)==null&&HarvestRestock.Find(s,worker)==null)return false;
             if(CraftedRestock.Applies(s)&&CraftedRestock.Find(s,worker)==null)return false;
 #endif
-            if(s.Pets){PetShopDisplay display=s.Display as PetShopDisplay;if(display==null||display.Stocked)return false;worker.InteractionQueue.Add(new RestockItem.Definition(s).CreateInstance(display,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}if(s.Clothing){if(!ClothingRetail.NeedsRestock(s))return false;worker.InteractionQueue.Add(ClothingRestock.Singleton.CreateInstance(s.Display,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}if(s.Sign==null||s.Sign.HasBeenDestroyed)return false;worker.InteractionQueue.Add(new RestockItem.Definition(s).CreateInstance(s.Sign,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}
+            if(s.Pets){PetShopDisplay display=s.Display as PetShopDisplay;if(display==null||display.Stocked)return false;worker.InteractionQueue.Add(new RestockItem.Definition(s).CreateInstance(display,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}if(s.Clothing){if(!ClothingRetail.NeedsRestock(s))return false;worker.InteractionQueue.Add(ClothingRestock.Singleton.CreateInstance(s.Display,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}
+#if GAME
+            if(s.Stored){bool lacking;return ShopStorage.Restockable(s,worker,out lacking)&&worker.InteractionQueue.Add(new RestockItem.Definition(s).CreateInstance(s.Parent,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));}
+#endif
+            if(s.Sign==null||s.Sign.HasBeenDestroyed)return false;worker.InteractionQueue.Add(new RestockItem.Definition(s).CreateInstance(s.Sign,worker,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));return true;}
         private void ChargeAdmission(VisitData v,double elapsed)
         {
             if(!Business.AdmissionEnabled||!v.AdmissionAccepted||v.Sim==null||v.Sim.LotCurrent!=Lot||Registry.Owns(v.Sim,Business))return;

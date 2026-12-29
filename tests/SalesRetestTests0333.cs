@@ -42,7 +42,7 @@ namespace Elanvr.OpenForBusiness{
  public class Receipt{}public enum VisitPhase{Browsing,WaitingForCheckout,Leaving}public enum BadgeKind{Sales}public enum PerkTrack{Perception,Motivation,Connections}
  public class StaffData{}public class TalentData{public int[] Perks={5,5,5};public int Badge(BadgeKind k){return 3;}}
  public class BusinessData{public bool Open=true;public StaffData Employee(ulong id){return null;}}
- public class StockData{public bool Available=true;public Sims3.Gameplay.Abstracts.GameObject Display;public string Name="stock";}
+ public class StockData{public Sims3.Gameplay.Abstracts.GameObject Shown{get{return Display;}}public bool Available=true;public Sims3.Gameplay.Abstracts.GameObject Display;public string Name="stock";}
  public class CustomerBrain{public bool NeedsHelp;public int BargainPrice,Interest=47;}
  public class VisitData{public BusinessData Business=new BusinessData();public Receipt Receipt=new Receipt();public StockData Stock;public Sim Sim;public bool Completed;public VisitPhase Phase;public CustomerBrain Shopping=new CustomerBrain();public ulong SimId;}
  public static class Registry{public static BusinessData Current;public static BusinessData At(object lot){return Current;}public static bool Owns(Sim s,BusinessData b){return true;}public static TalentData Talents(ulong id){return new TalentData();}}

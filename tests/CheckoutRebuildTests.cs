@@ -94,7 +94,7 @@ namespace Elanvr.OpenForBusiness
  public enum VisitPhase{WaitingForCheckout,Served}public enum BadgeKind{Cashier}public class Talent{public int Level;public int Badge(BadgeKind b){return Level;}}
  public static class Registry{public static Talent Talents(ulong id){return new Talent{Level=Sims3.Gameplay.Actors.Sim.ById[id].SimDescription.Badge};}}
  public class BasketItem{}public class VisitData{public Sim Sim;public ulong SimId,RegisterId,CashierSimId;public Receipt Receipt=new Receipt();public bool Completed{get{return Receipt.Completed;}}public List<BasketItem>BasketItems=new List<BasketItem>();public CheckoutCycle CheckoutCycle;public bool Pending,Held,BagHeld=true;public InteractionInstance NativeAction;public int CheckoutFailures;public VisitPhase Phase;public double NextAction;public CustomerBrain Brain=new CustomerBrain();}
- public class CustomerBrain{public bool Abandoning;public double QueueNext,RetryRegisterAfter;public int RouteFailures;public ulong FailedRegister,QueueRegister;}
+ public class CustomerBrain{public bool Abandoning;public double QueueNext,RetryRegisterAfter;public int RouteFailures;public ulong FailedRegister,QueueRegister,ChosenRegister;}
  public static class CustomerBehaviour{public static CustomerBrain Brain(VisitData v){return v.Brain;}}
  public static class CustomerBasket{public static void DeferCarryRecovery(VisitData v){}}
  public static class RegisterRouting{public static bool RouteCustomer(Sim b,Sim c,BusinessRegister r){return Engine.Route;}}

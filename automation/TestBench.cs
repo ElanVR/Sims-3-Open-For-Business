@@ -137,13 +137,15 @@ namespace Elanvr.OFBTestBench
   {
    private readonly DateTime Deadline=DateTime.UtcNow.AddMinutes(RealMinutes());
    // 12 min base; the restaurant service needs 50; each business scenario up to 18 more.
-   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="venues")m+=22;if(n=="changes0410")m+=30;if(n=="gallery0410")m+=16;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_tiles")m+=10;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
+   private static double RealMinutes(){double m=Scenarios.IndexOf("restaurant")>=0?50:12;foreach(string s in Scenarios.Split(',')){string n=s.Trim();if(n=="shop"||n=="clothing"||n=="salon"||n=="owned"||n=="produce"||n=="produce_cold"||n=="ticket"||n=="pets"||n=="pets_native")m+=18;if(n=="workbench")m+=30;if(n=="venues")m+=22;if(n=="changes0410")m+=30;if(n=="gallery0410")m+=16;if(n=="food_basket"||n=="salon_pump"||n=="effects"||n=="effectscenes")m+=12;if(n=="produce")m+=25;if(n=="booth_romance")m+=30;if(n=="business_travel")m+=20;if(n=="business_devices")m+=15;if(n=="schedule")m+=15;if(n=="cas_parity")m+=12;if(n=="cas_tiles")m+=10;if(n=="cas_mouse")m+=10;if(n=="pet_cas")m+=8;if(n=="salon_native"||n=="clothing_buy_native"||n=="clothing_try_native"||n=="clothing_style_native"||n=="uniform_native")m+=10;if(n=="manager")m+=14;if(n=="massage_business")m+=20;if(n=="post_swap")m+=50;if(n=="ui_tour")m+=20;if(n=="hire_native"||n=="town_bar")m+=10;if(n=="staff_cap")m+=12;if(n=="town_community")m+=16;if(n=="massage")m+=30;if(n=="lemonade")m+=20;if(n=="employees")m+=24;if(n=="hired_salon")m+=20;if(n=="hired_restaurant")m+=10;if(n=="catalog")m+=14;if(n=="soak")m+=50;if(n=="community_soak")m+=40;if(n=="soak_load")m+=32;if(n=="estate")m+=26;if(n=="formal_job")m+=20;if(n=="servo_occult")m+=16;}return m;}private DateTime Next;private bool Planned;
    public override void Simulate()
    {
     if(sDone||!TestWorld){Simulator.DestroyObject(ObjectId);return;}
     string current=Plan.Count==0?"none":Plan[0].Name;
     if(DateTime.UtcNow>Deadline){Finish("TIMEOUT","real-time deadline; phase="+current);Simulator.DestroyObject(ObjectId);return;}
     if(DateTime.UtcNow<Next)return;Next=DateTime.UtcNow.AddMilliseconds(250);
+    // The grocery window is a game state of its own: only its answer runs meanwhile.
+    if(Bootstrap.Ready&&!GameStates.IsLiveState&&UIManager.GetModalWindow()is ShoppingController){try{DismissModal();}catch(ResetException){throw;}catch(Exception ex){Log("HOUSEKEEPING_ERROR; "+ex.Message);}return;}
     if(!Bootstrap.Ready||(!GameStates.IsLiveState&&!sAnyState))return;
     if(DateTime.UtcNow>=sNextSweep){sNextSweep=DateTime.UtcNow.AddSeconds(1);try{DismissModal();if(F!=null&&F.Stove!=null&&!F.KitchenRetired&&!sRestaurant)F.ClearView();}catch(ResetException){throw;}catch(Exception ex){Log("HOUSEKEEPING_ERROR; "+ex.Message);}}
     try{
@@ -183,7 +185,7 @@ namespace Elanvr.OFBTestBench
   }
   // A scenario answers the next ObjectPickerDialog like a player (0.38.27 staff picker): after 4 s on screen
   // (frames for the video review) the row whose item matches is selected and Select is pressed.
-  internal static Predicate<object> sPick,sNextPick;internal static string sPickName,sNextPickName;internal static bool sAcceptText,sAcceptOk;internal static List<object> sPickerItems=new List<object>();
+  internal static Predicate<object> sPick,sNextPick;internal static string sPickName,sNextPickName;internal static int sPriceBand=-1;internal static bool sAcceptText,sAcceptOk;internal static List<object> sPickerItems=new List<object>();
   private static object Member(object o,string name)
   {
    for(Type t=o==null?null:o.GetType();t!=null;t=t.BaseType){FieldInfo f=t.GetField(name,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly);if(f!=null)return f.GetValue(o);PropertyInfo p=t.GetProperty(name,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.DeclaredOnly);if(p!=null&&p.GetIndexParameters().Length==0)return p.GetValue(o,null);}
@@ -218,15 +220,35 @@ namespace Elanvr.OFBTestBench
     dialog.Choose(pick);if(hit!=null&&sNextPick!=null){sPick=sNextPick;sPickName=sNextPickName;sNextPick=null;}return true;
    }catch(ResetException){throw;}catch(Exception ex){Log("PICKER_FAIL; native; "+ex.GetType().Name+": "+ex.Message);return false;}
   }
+  // 0.40.19: the grocery window. sShop says how many units of each row to put in the cart; five seconds later (video) Buy is pressed.
+  internal static Converter<object,int> sShop;private static DateTime sShopAt=DateTime.MinValue;private static bool sShopFull;internal static string sShopLog="";
+  private static object Hidden(object o,string name,params object[] args)
+  {for(Type t=o.GetType();t!=null;t=t.BaseType)foreach(MethodInfo m in t.GetMethods(BindingFlags.Instance|BindingFlags.NonPublic|BindingFlags.Public|BindingFlags.DeclaredOnly))if(m.Name==name&&m.GetParameters().Length==args.Length)return m.Invoke(o,args);throw new MissingMethodException(name);}
+  private static void AnswerShop(ShoppingController shop)
+  {
+   DateTime now=DateTime.UtcNow;if(sShopAt==DateTime.MinValue){sShopAt=now.AddSeconds(5);sShopFull=false;return;}if(now<sShopAt)return;
+   try{
+    if(!sShopFull&&sShop!=null)
+    {
+     sShopFull=true;sShopAt=now.AddSeconds(6);object table=Member(shop,"mStoreTable");int n=(int)Member(table,"NumberRows"),units=0;MethodInfo get=table.GetType().GetMethod("GetRow",new Type[]{typeof(int)});sShopLog="rows="+n+": ";
+     for(int i=0;i<n;i++){IShopItem item=Member(Member(get.Invoke(table,new object[]{i}),"RowController"),"ShopItem")as IShopItem;if(item==null)continue;int want=sShop(item);ILimitedQuantityShopUIItem lim=item as ILimitedQuantityShopUIItem;sShopLog+=item.DisplayName+" "+item.ActualPrice+(lim==null?"":" x"+lim.Quantity)+(item.Thumbnail==ThumbnailKey.kInvalidThumbnailKey?" NOPIC":"")+(want>0?" WANT"+want:"")+", ";if(want>0){Hidden(shop,"AddItem",item,want);units+=want;}}
+     sShop=null;Button buy=Member(shop,"mPurchaseListButton")as Button;Log("SHOP_WINDOW; units="+units+"; canBuy="+(buy!=null&&buy.Enabled)+"; total="+((WindowBase)Member(shop,"mTotalText")).Caption+"; "+sShopLog);return;
+    }
+    Button ok=Member(shop,"mPurchaseListButton")as Button;bool press=sShopFull&&ok!=null&&ok.Enabled;sShopAt=now.AddSeconds(5);sShopFull=false;Log("SHOP_WINDOW_END; buy="+press);
+    Hidden(shop,press?"OnAcceptListClick":"OnClose",null,new UIButtonClickEventArgs());
+   }catch(ResetException){throw;}catch(Exception ex){sShop=null;sShopAt=now.AddSeconds(5);Log("SHOP_WINDOW_FAIL; "+(ex.InnerException??ex));}
+  }
   private static void DismissModal()
   {
-   if(DateTime.UtcNow<sKeepModal)return;WindowBase w=UIManager.GetModalWindow();if(w==null||!w.Visible){sSeenModal=null;return;}
+   if(DateTime.UtcNow<sKeepModal)return;WindowBase w=UIManager.GetModalWindow();if(w==null||!w.Visible){sSeenModal=null;sShopAt=DateTime.MinValue;return;}
+   if(w is ShoppingController){AnswerShop((ShoppingController)w);return;}
    // Ending a modal in the same instant it appears (bench 20261210_044011: 0.09 s) leaves its Show() waiting and the game
    // paused for good; only dismiss a modal that has been up for a moment, as a player would.
    if(w!=sSeenModal){sSeenModal=w;sSeenModalAt=DateTime.UtcNow;return;}if((DateTime.UtcNow-sSeenModalAt).TotalSeconds<(sPick!=null?4:1.5))return;sSeenModal=null;
    // Answer like a player pressing Cancel/Esc: the owning ModalDialog ends itself, resumes the simulator and returns from Show().
    // Hiding the window and calling UIManager.EndModal skipped that and left PauseSimulator dialogs paused for good (bench 20261210_045752).
    ModalDialog owner=ModalOwner(w);if(owner is ObjectPickerDialog&&AnswerPicker(owner))return;if(owner is StaffPickerDialog&&AnswerStaff(owner))return;
+   if(sPriceBand>=0&&owner is PetPriceDialog){try{TicketPriceChoice choice=(TicketPriceChoice)Member(owner,"Choice");if(choice.Band!=sPriceBand){choice.Select(sPriceBand);Hidden(owner,"Draw",true);Log("PRICE_WINDOW; band="+sPriceBand+"; rate="+choice.Rate);sSeenModal=w;sSeenModalAt=DateTime.UtcNow.AddSeconds(4);return;}sPriceBand=-1;owner.OnTriggerOk();Log("PRICE_ACCEPTED");return;}catch(ResetException){throw;}catch(Exception ex){sPriceBand=-1;Log("PRICE_FAIL; "+ex);}}
    if(sAcceptOk&&(owner is TwoButtonDialog||owner is WageDialog)){try{string kind=owner.GetType().Name;if(owner is WageDialog)typeof(WageDialog).GetMethod("Accept",BindingFlags.Instance|BindingFlags.NonPublic|BindingFlags.Public).Invoke(owner,null);else owner.OnTriggerOk();Log("DIALOG_ACCEPTED; dialog="+kind);return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_ACCEPT_FAIL; "+ex.GetType().Name);}}
    if(sAcceptText&&owner is StringInputDialog){try{owner.OnTriggerOk();Log("DIALOG_ACCEPTED; dialog=StringInputDialog");return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_ACCEPT_FAIL; "+ex.GetType().Name);}}
    if(owner!=null){try{owner.OnTriggerCancel();Log("DIALOG_CANCELLED; dialog="+owner.GetType().Name);return;}catch(ResetException){throw;}catch(Exception ex){Log("DIALOG_CANCEL_FAIL; "+ex.GetType().Name);}}
@@ -256,8 +278,8 @@ namespace Elanvr.OFBTestBench
     else if(name=="pickup_carry")F.PickupCarry(r);
     else if(name=="podium")F.Podium(r);else if(name=="seated")F.SeatedDiner(r);
     else if(name=="restaurant")F.Restaurant(r);
-    else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="venues")F.VenuesScenario(r);else if(name=="changes0410")F.Changes0410Scenario(r);else if(name=="gallery0410")F.Gallery0410(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_tiles")F.CasTilesScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
-    else if(name=="awning_icons")F.AwningIconsScenario(r);else if(name=="signs")F.SignsScenario(r);else if(name=="produce")F.ProduceScenario(r);else if(name=="produce_look")F.ProduceLookScenario(r);
+    else if(name=="public_produce")F.PublicProduceScenario(r);else if(name=="storage_save")F.StorageSaveScenario(r);else if(name=="storage_load")F.StorageLoadScenario(r);else if(name=="register_choice")F.RegisterChoiceScenario(r);else if(name=="shop")F.ShopScenario(r);else if(name=="clothing")F.ClothingScenario(r);else if(name=="booth_romance")F.BoothRomanceScenario(r);else if(name=="business_travel")F.BusinessTravelScenario(r);else if(name=="estate")F.EstateScenario(r);else if(name=="ofb_gaps")F.OfbGapsScenario(r);else if(name=="servo_occult")F.ServoOccultScenario(r);else if(name=="formal_job")F.FormalJobScenario(r);else if(name=="business_devices")F.BusinessDevicesScenario(r);else if(name=="venues")F.VenuesScenario(r);else if(name=="changes0410")F.Changes0410Scenario(r);else if(name=="gallery0410")F.Gallery0410(r);else if(name=="food_basket")F.FoodBasketScenario(r);else if(name=="salon_pump")F.SalonPumpScenario(r);else if(name=="effects")F.EffectsScenario(r);else if(name=="effectscenes")F.EffectScenesScenario(r);else if(name=="salon_native")F.SalonNativeScenario(r);else if(name=="clothing_buy_native")F.ClothingBuyNativeScenario(r);else if(name=="clothing_try_native")F.ClothingPickNativeScenario(r,true);else if(name=="clothing_style_native")F.ClothingPickNativeScenario(r,false);else if(name=="uniform_native")F.UniformNativeScenario(r);else if(name=="cas_parity")F.CasParityScenario(r);else if(name=="cas_tiles")F.CasTilesScenario(r);else if(name=="cas_mouse")F.CasMouseScenario(r);else if(name=="pet_cas")F.PetCasScenario(r);else if(name=="salon")F.SalonScenario(r);else if(name=="owned")F.OwnedScenario(r);else if(name=="ticket")F.TicketScenario(r);else if(name=="pets"||name=="pets_native")F.PetsScenario(r);else if(name=="workbench")F.WorkbenchScenario(r);else if(name=="massage")F.MassageScenario(r);else if(name=="lemonade")F.LemonadeScenario(r);else if(name=="employees")F.EmployeesScenario(r);else if(name=="hired_salon")F.HiredSalonScenario(r);else if(name=="hired_restaurant")F.HiredRestaurant(r);else if(name=="catalog")F.CatalogScenario(r);else if(name=="schedule")F.ScheduleScenario(r);else if(name=="manager")F.ManagerScenario(r);else if(name=="massage_business")F.SpaScenario(r);else if(name=="post_swap")F.PostSwapScenario(r);else if(name=="ui_tour")F.UiTourScenario(r);else if(name=="ui_native")F.UiNativeScenario(r);else if(name=="hire_native")F.HireNativeScenario(r);else if(name=="town_bar")F.TownBarScenario(r);else if(name=="staff_cap")F.StaffCapScenario(r);else if(name=="town_community")F.TownCommunityScenario(r);else if(name=="soak")F.SoakScenario(r,false);else if(name=="soak_load")F.SoakScenario(r,true);
+    else if(name=="awning_icons")F.AwningIconsScenario(r);else if(name=="signs")F.SignsScenario(r);else if(name=="produce"||name=="produce_cold"){Fixture.ProduceCold=name=="produce_cold";F.ProduceScenario(r);}else if(name=="produce_look")F.ProduceLookScenario(r);
     else if(name=="community_soak")F.CommunitySoakScenario(r);
     else r.Detail="unknown scenario";
     Do("end "+name,delegate{Log("SCENARIO_END; "+name+"; ok="+r.Ok+"; detail="+r.Detail);if(r.Ok)sPassed++;else sFailed++;Fixture.StandUp(Sim.ActiveActor);});
@@ -947,7 +969,7 @@ namespace Elanvr.OFBTestBench
    // Home business owned by the active household (TS2 OFB core): the owner puts the
    // shelf contents up for sale, opens with the sign and works the register.
    public void OwnedScenario(ScenarioResult r){Business(r,"owned");}
-   public void ProduceScenario(ScenarioResult r){Business(r,"produce");}
+   public static bool ProduceCold;public void ProduceScenario(ScenarioResult r){Business(r,"produce");}
    public void TicketScenario(ScenarioResult r){Business(r,"ticket");}
    public void PetsScenario(ScenarioResult r){Business(r,"pets");}
    // Owned businesses run by HIRED staff (TS2): retail (cashier, sales, restock), salon
@@ -1686,6 +1708,269 @@ namespace Elanvr.OFBTestBench
     }
    }
    // ------------------------------------------------------------ 0.38.3 massage business (Massage Business Mod)
+   // ------------------------------------------------------------ 0.40.12: the salon chair at rest, then the whole service seen from the foot pump.
+   public void SalonPumpScenario(ScenarioResult r)
+   {
+    SalonChair chair=null;bool still=false;
+    Do("pump_make",delegate{
+     chair=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0x995D9FDEBD1690B5UL,0x319E4F1D,0))as SalonChair;if(chair==null){Log("PUMP_MAKE_FAIL");r.Ok=false;r.Detail+="make chair=False; ";return;}Owned.Add(chair);
+     chair.SetForward(Stove.ForwardVector);bool placed=GlobalFunctions.PlaceAtGoodLocation(chair,new World.FindGoodLocationParams(Stove.Position+Stove.ForwardVector*5f),false);chair.AddToWorld();Log("PUMP_CHAIR; placed="+placed+"; position="+chair.Position+"; forward="+chair.ForwardVector);
+     foreach(Sim s in new Sim[]{Chef,Waiter,Kid})if(s!=null)s.SetPosition(Stove.Position-Stove.ForwardVector*4f);Look(chair.Position,-chair.ForwardVector*.87f-Right(chair)*.5f,.4f,2.8f);Log("CAMERA_SHOT; key=chair_rest");});
+    Wait("pump_rest",4);
+    foreach(string who in new string[]{"adult","child"})foreach(string each in new string[]{"Good","Bad"}){string role=who,end=each;
+     Step(r,"pump_"+role+"_"+end,120,delegate(out Sim a,out GameObject t){a=role=="adult"?Waiter:Kid;t=Stove;},delegate(Sim a){
+      Vector3 fw=chair.ForwardVector;Aside(a);Chef.InteractionQueue.CancelAllInteractions();for(int n=0;n<40&&Chef.CurrentInteraction!=null;n++)Hold(a,.5f);Chef.ClearExitReasons();if(!still){still=true;Chef.Autonomy.IncrementAutonomyDisabled();}a.SetPosition(chair.GetSlotPosition(Slot.RoutingSlot_0));a.SetForward(-fw);Chef.SetPosition(chair.GetSlotPosition(Slot.RoutingSlot_1));Chef.SetForward(fw);Hold(a,.6f);
+      Look(chair.Position-fw*.2f,-fw*(end=="Good"?.5f:.1f)-Right(chair)*(end=="Good"?.87f:1f),.45f,4.4f);bool ok=true;
+      using(SalonAnimation scene=new SalonAnimation(a,Chef,chair)){scene.Initialize(a.CurrentInteraction as InteractionInstance);foreach(string phase in new string[]{"Start1","Start2","Loop",end}){Mark(a,"pump "+role+" "+end+" "+phase);if(!scene.Phase(phase)){ok=false;break;}}Mark(a,"pump_end ok="+ok);if(ok)scene.Stop();}
+      Hold(a,.6f);return ok;});}
+    Do("pump_away",delegate{if(still)Chef.Autonomy.DecrementAutonomyDisabled();if(chair!=null&&!chair.HasBeenDestroyed){Owned.Remove(chair);chair.Destroy();}});
+   }
+   // ------------------------------------------------------------ 0.40.13: converted particle effects on the objects that carry their original points.
+   public void EffectsScenario(ScenarioResult r)
+   {
+    Do("fx_stage",delegate{r.Ok=true;foreach(Sim s in new Sim[]{Chef,Kid})if(s!=null)s.SetPosition(Stove.Position-Stove.ForwardVector*4f);Waiter.SetPosition(Stove.Position-Stove.ForwardVector*5f);});
+    // Every object that carries an original effect point, with the effects that leave from it.
+    string[] objects={"OFB_WorkbenchHydroBody:slot_robotroverhydro_shooter_fx:hydrowater,hydrowater1,hydrowatermalfunction;slot_robotroverhydro_lmalfunction_fx:electronic_breakleft;slot_robotroverhydro_rmalfunction_fx:electronic_breakright",
+     "OFB_WorkbenchCleanBody:slot_robotroverclean_clean_fx:robosuction,roboclean,robosniff,robospew;slot_robotroverclean_fmalfunction_fx:electronic_breakrev;slot_robotroverclean_rmalfunction_fx:electronic_break",
+     "OFB_WorkbenchSentryBody:slot_robothoversentry_sirenlight_fx:fxrobotredsiren;slot_robothoversentry_lmalfunction_fx:electronic_breakleft;slot_robothoversentry_rmalfunction_fx:electronic_breakright",
+     "OFB_WorkbenchMunchieBody:slot_robothovermunchie_malfunction_fx:electronic_break","OFB_CraftFireTruck:slot_toyfiretruck_lights_fx:firetrucksirenall",
+     "OFB_CraftToyRobot:slot_robottoy_body_fx:toyrobotheart;slot_robottoy_head_fx:toyrobotbulb,toyroboteyes,toyrobotevilfx","OFB_CraftSnapdragon:slot_plant_smell_fx:pollenmeta,pollenmetabad",
+     "OFB_CraftSprinkler:slot_waterwiggler_head_fx:wigglerhead;slot_waterwiggler_splash_fx:wigglerheadsplash","OFB_WorkbenchKiteFlyerEvil:slot_kiteflyer_lightning_fx:lightningfx,lightningkite,kite2ash",
+     "OFB_CraftBrick::brickdone,wooddone,plasticdone,flowersdone,metaldone"};
+    foreach(string row in objects){string[] part=row.Split(new char[]{':'},2);string factory=part[0];GameObject thing=null;
+     Do("fxo_make "+factory,delegate{thing=GlobalFunctions.CreateObjectOutOfWorld(factory,ProductVersion.BaseGame)as GameObject;if(thing==null){Log("FXO_MAKE_FAIL; "+factory);r.Ok=false;r.Detail+=factory+"=False; ";return;}Owned.Add(thing);
+      Vector3 at=Stove.Position+Stove.ForwardVector*5f;thing.SetPosition(at);thing.SetForward(Stove.ForwardVector);thing.AddToWorld();thing.SetPosition(at);thing.SetHiddenFlags(HiddenFlags.Nothing);bool large=factory.EndsWith("Body")||factory.EndsWith("Snapdragon");Look(at,Stove.ForwardVector*.8f+Right(Stove)*.6f,large?.1f:-.25f,large?2.6f:factory.EndsWith("Evil")||factory.EndsWith("Brick")?2.4f:1.5f);});
+     Wait("fxo_settle",1.5f);
+     foreach(string group in part[1].Split(';')){string point=group.Split(':')[0];foreach(string each in group.Split(':')[1].Split(',')){string name="c_ep3_"+each;SceneEffects set=null;
+      Do("fx_"+name,delegate{if(thing==null)return;set=new SceneEffects();bool ok=point==""?set.Place(name,thing.Position,thing.ForwardVector):set.Attach(name,thing,SceneEffects.Point(point));Log("FX_SHOW; "+name+"; ok="+ok);r.Ok&=ok;if(!ok)r.Detail+=name+"=False; ";});
+      Wait("fx_show_"+name,name.StartsWith("pollen")?12:2.6);Do("fx_end_"+name,delegate{if(set!=null)set.Dispose();});Wait("fx_fade_"+name,1.1);}}
+     Do("fxo_away "+factory,delegate{if(thing!=null){Owned.Remove(thing);if(!thing.HasBeenDestroyed)thing.Destroy();}});}
+   }
+   // 0.40.13: the scenes that start effects from their clips, with the real drivers of the mod.
+   private bool Phases(Sim a,string graph,string roles,SceneEffects.Role role,Dictionary<string,GameObject> actors,params string[] states)
+   {
+    StateMachineClient d=null;SceneEffects fx=new SceneEffects();
+    try{d=StateMachineClient.Acquire(a,graph);if(d==null)return false;d.UseActorBridgeOrigins=false;foreach(KeyValuePair<string,GameObject> pair in actors)d.SetActor(pair.Key,pair.Value);fx.Bind(d,roles,role);d.EnterState("x","Enter");if(actors.ContainsKey("y"))d.EnterState("y","Enter");
+     foreach(string state in states){Log("FX_SHOW; "+graph+"/"+state+"; ok=True");d.RequestState(true,"x",state);d.FlushEventQueue();}return true;
+    }finally{fx.Dispose();if(d!=null){d.Reset();d.Dispose();}}
+   }
+   public void EffectScenesScenario(ScenarioResult r)
+   {
+    foreach(string who in new string[]{"Adult","Child"})foreach(string end in new string[]{"Accept","Reject"}){string label="ElanvrOFB0340Manipulate"+end+who;bool child=who=="Child";
+     Step(r,"sell_"+who+end,60,delegate(out Sim a,out GameObject t){a=Chef;t=Stove;},delegate(Sim a){
+      Sim y=child?Kid:Waiter;Pair(a,y);Hold(a,.4f);Look((a.Position+y.Position)*.5f,Stove.ForwardVector*.6f+Right(Stove),child?.95f:1.15f,3f);
+      Dictionary<string,GameObject> actors=new Dictionary<string,GameObject>();actors.Add("x",a);actors.Add("y",y);
+      return Phases(a,label,"x,y",delegate(string n){return n=="x"?a:y;},actors,"Start");});}
+    Step(r,"servo_on",60,delegate(out Sim a,out GameObject t){a=Waiter;t=Stove;},delegate(Sim a){
+     Pair(a,Chef);Hold(a,.4f);Look(a.Position,a.ForwardVector*.5f+Right(a),.95f,3.4f);Dictionary<string,GameObject> actors=new Dictionary<string,GameObject>();actors.Add("x",a);
+     return Phases(a,"ElanvrOFB0350Servo","x",delegate(string n){return a;},actors,"Start","PowerOn");});
+    Step(r,"twirl",120,delegate(out Sim a,out GameObject t){a=Kid;t=Stove;},delegate(Sim a){
+     GameObject twirl=GlobalFunctions.CreateObjectOutOfWorld("OFB_CraftTwirl",ProductVersion.BaseGame)as GameObject;if(twirl==null)return false;Owned.Add(twirl);
+     Vector3 at=Stove.Position+Stove.ForwardVector*5f;twirl.SetPosition(at);twirl.AddToWorld();twirl.SetPosition(at);a.SetPosition(twirl.GetSlotPosition(Slot.RoutingSlot_0));a.SetForward(twirl.GetForwardOfSlot(Slot.RoutingSlot_0));Look(at,Stove.ForwardVector*.6f+Right(Stove),.6f,3.2f);
+     Dictionary<string,GameObject> actors=new Dictionary<string,GameObject>();actors.Add("x",a);actors.Add("product",twirl);
+     bool ok=Phases(a,"ElanvrOFB0350Twirl_c0","x",delegate(string n){return a;},actors,"Start","Mount","Slow","Stop","Fail","VomitStart","VomitLoop","VomitStop");Owned.Remove(twirl);twirl.Destroy();return ok;});
+    foreach(string each in new string[]{"CraftSprinkler","CraftFireTruck","CraftToyRobot","CraftToyRobotBad","CraftKiteEvil"}){string name=each;bool child=name=="CraftSprinkler"||name=="CraftFireTruck";
+     Step(r,"toy_"+name,120,delegate(out Sim a,out GameObject t){a=child?Kid:Chef;t=Stove;},delegate(Sim a){
+      WorkbenchArtifact toy=GlobalFunctions.CreateObjectOutOfWorld("OFB_"+name.Replace("RobotBad","Robot"),ProductVersion.BaseGame)as WorkbenchArtifact;if(toy==null)return false;Owned.Add(toy);toy.Defective=name.EndsWith("Evil")||name.EndsWith("Bad");
+      Vector3 at=Stove.Position+Stove.ForwardVector*5f;toy.SetPosition(at);toy.AddToWorld();toy.SetPosition(at);Aside(a);Look(at,Stove.ForwardVector*.6f+Right(Stove),name=="CraftKiteEvil"?6f:.4f,name=="CraftKiteEvil"?16f:2.6f);toy.User=a;bool ok=false;
+      using(WorkbenchOriginalToyScene scene=new WorkbenchOriginalToyScene(a,toy,a.CurrentInteraction)){
+       if(scene.Route()&&scene.Start(false)){ok=true;foreach(string state in (name=="CraftKiteEvil"?"Start,Play1,Strike":name=="CraftToyRobotBad"?"Start,Bad":"Start,Play1,Play2,Stop").Split(',')){Log("FX_SHOW; "+name+"/"+state+"; ok=True");if(!scene.Phase(state)){ok=false;Log("FX_TOY_FAIL; "+name+"; "+state);break;}}scene.Finish();}else Log("FX_TOY_FAIL; "+name+"; start");}
+      toy.User=null;Owned.Remove(toy);toy.Destroy();return ok;});}
+    foreach(string each in new string[]{"CraftHydroBot","CraftCleanBot","CraftSentryBot","CraftMunchieBot"}){string name=each;
+     Step(r,"robot_"+name,150,delegate(out Sim a,out GameObject t){a=Chef;t=Stove;},delegate(Sim a){
+      WorkbenchRobotDock dock=GlobalFunctions.CreateObjectOutOfWorld("OFB_"+name,ProductVersion.BaseGame)as WorkbenchRobotDock;if(dock==null)return false;Owned.Add(dock);Aside(a);a.SetPosition(Stove.Position-Stove.ForwardVector*4f);
+      Vector3 at=Stove.Position+Stove.ForwardVector*5f;dock.SetPosition(at);dock.SetForward(Stove.ForwardVector);dock.AddToWorld();dock.SetPosition(at);Look(at+Stove.ForwardVector*.5f,Stove.ForwardVector*.6f+Right(Stove),.45f,2.8f);bool ok=WorkbenchRobots.EnsureBody(dock);Hold(a,2f);dock.RobotBusy=true;
+      ok&=WorkbenchRobots.Reframe(dock,"PowerOn",Slot.ContainmentSlot_0,false)&&WorkbenchRobots.Reframe(dock,"Undock",Slot.RoutingSlot_0,false)&&WorkbenchRobots.Reframe(dock,"On",Slot.RoutingSlot_0,true);dock.Powered=true;
+      bool rover=dock.RecipeId<=15;Log("FX_SHOW; "+name+"/Work; ok="+ok);if(rover)ok&=WorkbenchRobots.Phase(dock,"Work",true);else if(dock.RecipeId==16){WorkbenchRobots.Siren(dock,true);ok&=WorkbenchRobots.Phase(dock,"LoopIdle",false);Hold(a,4f);WorkbenchRobots.Siren(dock,false);}
+      dock.Defective=true;Log("FX_SHOW; "+name+"/Broken; ok="+ok);ok&=WorkbenchRobots.Phase(dock,rover?"WorkBad":"LoopWalkBad",rover);Hold(a,5f);dock.Defective=false;dock.Powered=false;dock.RobotBusy=false;Owned.Remove(dock);dock.Destroy();return ok;});}
+   }
+   // ------------------------------------------------------------ 0.40.11: the food basket at the freezers and produce stands, with an empty hand and with the shopping bag.
+   public void FoodBasketScenario(ScenarioResult r)
+   {
+    ulong[] objds={0x2B7456FF2CF04CDFUL,0x592B3C14A105E40DUL,0xD5776B613C30B617UL,0x13993FB9F77B9468UL,0xEF019F9ABC8ECB7CUL};string[] names={"FoodShrine","FoodTemple","GazeEase","VeggiStuf","PoleAir"};
+    for(int i=0;i<objds.Length;i++){ulong objd=objds[i];string name=names[i];Sims3.Gameplay.Objects.ElanvrBusiness.ShopDisplay shelf=null;GameObject good=null;
+     Do("basket_make "+name,delegate{
+      shelf=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(objd,0x319E4F1D,0))as Sims3.Gameplay.Objects.ElanvrBusiness.ShopDisplay;good=GlobalFunctions.CreateObjectOutOfWorld("TeddyBear")as GameObject;
+      if(shelf==null||good==null){Log("BASKET_MAKE_FAIL; "+name);r.Ok=false;r.Detail+="make "+name+"=False; ";return;}Owned.Add(shelf);Owned.Add(good);
+      shelf.SetForward(Stove.ForwardVector);bool placed=GlobalFunctions.PlaceAtGoodLocation(shelf,new World.FindGoodLocationParams(Stove.Position+Stove.ForwardVector*5f),false);shelf.AddToWorld();good.AddToWorld();
+      foreach(Slot s in shelf.GetContainmentSlots())if(good.ParentToSlot(shelf,s))break;Log("BASKET_DISPLAY; "+name+"; placed="+placed+"; kind="+FixtureMotion.Kind(shelf)+"; parented="+(good.Parent==shelf));});
+     Wait("basket_settle",2);
+     foreach(string who in new string[]{"adult","child"})foreach(int each in new int[]{0,1,2}){string role=who;bool bagged=each==1,bin=each==2;if(each>0&&name!="FoodShrine"&&name!="VeggiStuf")continue;
+      Step(r,"basket_"+name+"_"+role+(bagged?"_bag":bin?"_bin":""),75,delegate(out Sim a,out GameObject t){a=role=="adult"?Waiter:Kid;t=Stove;},delegate(Sim a){
+       Aside(a);a.SetPosition(shelf.GetSlotPosition(Slot.RoutingSlot_0)+shelf.ForwardVector*.6f);Look(shelf.GetSlotPosition(Slot.RoutingSlot_0),shelf.ForwardVector*.5f+Right(shelf),role=="adult"?.95f:.75f,3.6f);
+       bool ok0=true;VisitData visit=new VisitData{SimId=a.SimDescription.SimDescriptionId};
+       if(bagged){visit.BasketItems.Add(new BasketItem{Price=100,Stock=new StockData{Parent=shelf,Name="bench"}});CustomerBasket.EnsureCarry(visit);Hold(a,1f);ok0=((CustomerBag)visit.ShoppingBag).BagGrade==CustomerBasket.Basket;Log("BASKET_BAG; basket="+ok0+"; held="+(visit.ShoppingBag!=null&&a.GetObjectInRightHand()==visit.ShoppingBag));}
+       Mark(a,"pick_begin "+name+" "+role);bool ok=FixtureMotion.Pick(a.CurrentInteraction,visit,bin?shelf:good);object left=a.GetObjectInRightHand();Mark(a,"pick_end "+name+" "+role+" ok="+ok+" hand="+(left==null?"empty":left.GetType().Name));
+       ok&=left==null&&good.Parent==shelf&&shelf.AnimationUser==0;
+       if(bagged){CustomerBasket.EnsureCarry(visit);Hold(a,1f);bool back=visit.ShoppingBag!=null&&a.GetObjectInRightHand()==visit.ShoppingBag;Mark(a,"bag_back="+back);ok&=back&&ok0;CustomerBasket.RemoveCarry(visit);}
+       Hold(a,.6f);return ok;});}
+     Do("basket_away "+name,delegate{foreach(GameObject o in new GameObject[]{good,shelf})if(o!=null){Owned.Remove(o);if(!o.HasBeenDestroyed)o.Destroy();}});
+    }
+   }
+   // ------------------------------------------------------------ 0.40.14: produce stands of an unowned community lot fill themselves; the active Sim buys twice and keeps the basket until paying.
+   public void PublicProduceScenario(ScenarioResult r)
+   {PublicProduce s=new PublicProduce(this,r);Add("public_produce_build",delegate{return s.Build();});Add("public_produce_run",delegate{return s.Tick();});}
+   public sealed class PublicProduce
+   {
+    private readonly Fixture F;private readonly ScenarioResult R;private Sim Leader;private Lot Lot;private Vector3 C,Fw,Rt;private readonly List<ShopDisplay> Bins=new List<ShopDisplay>(),Cold=new List<ShopDisplay>();private ShopDisplay Mine,MineBin;private GameObject Hand,HandBin;
+    private bool Failed,Placed;private string State="fill";private DateTime Deadline;private int Full;private bool Served;private string Seen="";private BusinessData Biz;private DateTime NextLog;
+    public PublicProduce(Fixture f,ScenarioResult r){F=f;R=r;R.Ok=true;}
+    private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+=why+"; ";Log("PUBPROD_FAIL; "+why);return true;}
+    private GameObject Place(ulong key,Vector3 at,Vector3 fw,string what)
+    {GameObject o=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(key,0x319E4F1D,0))as GameObject;if(o==null)return null;F.Owned.Add(o);o.SetForward(fw);bool ok=GlobalFunctions.PlaceAtGoodLocation(o,new World.FindGoodLocationParams(at),false);o.SetForward(fw);o.AddToWorld();Log("PUBPROD_OBJECT; what="+what+"; placed="+ok+"; onLot="+(o.LotCurrent==Lot));return ok?o:null;}
+    private int Units(ShopDisplay b){int n=0;foreach(StockData s in ShopFixtures.Bulk(b))if(s.Available)n++;return n;}
+    private string Kinds(ShopDisplay b){List<string> k=new List<string>();foreach(StockData s in ShopFixtures.Bulk(b))if(s.Available&&!k.Contains(s.Name))k.Add(s.Name);return string.Join(",",k.ToArray());}
+    private int Offers(ShopDisplay b){return ShopStorage.Products(b).Count;}
+    public bool Build()
+    {
+     if(Placed)return true;Leader=Sim.ActiveActor;Vector3 origin=Leader.Position;float bs=float.MaxValue;
+     foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsCommunityLot||!ClothingCommunity.Unowned(l)||Registry.At(l)!=null)continue;Vector3 c,f,t;float hf,hr;Service.Frame(l,out c,out f,out t,out hf,out hr);float score=(c-origin).Length()+(hf>=8f&&hr>=8f?0:10000);if(score<bs){bs=score;Lot=l;}}
+     if(Lot==null)return Fail("no unowned community lot");float HF,HR;Service.Frame(Lot,out C,out Fw,out Rt,out HF,out HR);Cardinal(ref Fw,ref Rt);
+     Vector3 pos,fw;World.FindGoodLocationParams p=new World.FindGoodLocationParams(C+Fw*3f);if(!GlobalFunctions.FindGoodLocation(Leader,p,out pos,out fw))pos=C+Fw*3f;Leader.SetPosition(pos);
+     GameObject counter=Place(0x12844A795B5E3D92,C+Fw*4f+Rt*3.5f,Fw,"counter");GameObject reg=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0xCA216BABA0CF1E4D,0x319E4F1D,0))as GameObject;if(counter==null||reg==null)return Fail("counter or register");
+     F.Owned.Add(reg);reg.AddToWorld();List<Slot> order=new List<Slot>();order.Add(((Sims3.Gameplay.Objects.Counters.Counter)counter).MapSlot(Sims3.Gameplay.Objects.Counters.Cabinetry.kContainmentSlotCenterBase));order.AddRange(counter.GetContainmentSlots());
+     foreach(Slot s in order)if(s!=Slot.None&&counter.GetContainedObject(s)==null&&reg.ParentToSlot(counter,s))break;if(reg.Parent!=counter)return Fail("register not on the counter");
+     ulong[] keys={0xD5776B613C30B617UL,0xD5776B613C30B617UL,0x13993FB9F77B9468UL,0x13993FB9F77B9468UL};for(int i=0;i<4;i++){ShopDisplay b=Place(keys[i],C+Rt*((i%2)*2.6f-1.3f)+Fw*(i<2?-1.6f:1f),Fw,"bin"+i)as ShopDisplay;if(b!=null)Bins.Add(b);}
+     if(Bins.Count<3)return Fail("bins="+Bins.Count);
+     ulong[] cold={0x2B7456FF2CF04CDFUL,0x592B3C14A105E40DUL,0xEF019F9ABC8ECB7CUL,0x2B7456FF2CF04CDFUL};for(int i=0;i<4;i++){ShopDisplay b=Place(cold[i],C-Fw*5f+Rt*(i*2.2f-3.6f),Fw,"cold"+i)as ShopDisplay;if(b==null)return Fail("cold"+i);if(i==3)Mine=b;else Cold.Add(b);}
+     MineBin=Place(0x13993FB9F77B9468UL,C-Fw*2.2f+Rt*4.5f,Fw,"mineBin")as ShopDisplay;
+     foreach(ShopDisplay own in new ShopDisplay[]{Mine,MineBin}){if(own==null)return Fail("own display");IngredientData lettuce=null;foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key=="Lettuce")lettuce=d;Ingredient mine=Ingredient.Create(lettuce);foreach(Slot s in own.GetContainmentSlots())if(own.GetContainedObject(s)==null&&mine.ParentToSlot(own,s))break;mine.AddToWorld();if(own==Mine)Hand=mine;else HandBin=mine;Log("PUBPROD_HAND; on="+(mine.Parent==own));}
+     Placed=true;Deadline=DateTime.UtcNow.AddSeconds(90);return false;
+    }
+    private void Look(Vector3 at,Vector3 side,float height,float distance){CameraController.SetPositionAndTarget(at+side*distance+new Vector3(0,height+distance*.55f,0),at+new Vector3(0,height,0));}
+    // "Comprar" from the menu, then two units of the first product and one of the second in the window.
+    private int Asked;private void Buy(ShopDisplay bin){Leader.InteractionQueue.CancelAllInteractions();int row=0;Asked=3;sShop=delegate(object item){row++;return row==1?2:row==2?1:0;};string menu="";foreach(InteractionObjectPair p in bin.Interactions)menu+=p.InteractionDefinition.GetType().DeclaringType.Name+",";
+     if(!F.ClickRow(Leader,bin,typeof(StorageControl.Definition),"comprar",delegate(InteractionDefinition d){return ((StorageControl.Definition)d).Action==StorageControl.Command.Buy;}))Fail("Comprar not offered");
+     bool see=F.ClickRow(Leader,bin,typeof(StorageControl.Definition),"ver_contenido_ajeno",delegate(InteractionDefinition d){return ((StorageControl.Definition)d).Action==StorageControl.Command.Open;});if(see)Fail("Ver contenido offered to a customer");Log("PUBPROD_BUY; bin="+bin.ObjectId+"; menu="+menu);}
+    private string Inside(ShopDisplay d){string t="";List<GameObject> all=ShopStorage.Items(d);all.AddRange(d.GetContainedObjectList<GameObject>(d.GetContainmentSlots()));foreach(GameObject o in all){StockData k=Registry.StockFor(o);t+=(k==null?o.GetLocalizedName():k.Name+(k.TownStock?"*":"")+(k.SoldOut?"(sold)":" "+k.Price))+",";}return t;}
+    private int Count(ShopDisplay d){int n=ShopStorage.Items(d).Count;foreach(Slot s in d.GetContainmentSlots())if(d.GetContainedObject(s)!=null)n++;return n;}
+    private bool Alone(string when){bool ok=Count(Mine)==1&&Mine.GetContainedObjectList<GameObject>(Mine.GetContainmentSlots())[0]==Hand&&Count(MineBin)==1&&ShopFixtures.Bulk(MineBin).Count==0;Log("PUBPROD_ALONE; "+when+"; ok="+ok+"; fridge="+Inside(Mine)+"; bin="+Inside(MineBin));if(!ok)Fail("hand-placed not alone "+when);return ok;}
+    private int FullCold(){int n=0;foreach(ShopDisplay d in Cold)if(Units(d)>=(d==Cold[2]?6:8)&&d.Pile!=null&&Offers(d)>=(d==Cold[2]?3:4))n++;return n;}
+    private CustomerBag Held(){return Leader.GetObjectInRightHand()as CustomerBag;}
+    public bool Tick()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;if(now>Deadline)return Fail("timeout in "+State+" cold="+FullCold()+" action="+(Leader.CurrentInteraction==null?"none":Leader.CurrentInteraction.GetType().Name));
+     Biz=Registry.At(Lot);VisitData visit=Biz==null?null:Market.Visit(Leader,Biz);
+     if(now>NextLog){NextLog=now.AddSeconds(3);string u="";foreach(ShopDisplay b in Bins)u+=Units(b)+",";CustomerBag h=Held();Log("PUBPROD_STATE; "+State+"; units="+u+"; held="+(h==null?"none":h.BagGrade.ToString())+"; basket="+(visit==null?-1:visit.BasketCount)+"; phase="+(visit==null?"none":visit.Phase.ToString())+"; action="+(Leader.CurrentInteraction==null?"none":Leader.CurrentInteraction.GetType().Name));}
+     switch(State){
+      case "fill":{int full=0;foreach(ShopDisplay b in Bins)if(Units(b)>=15&&b.Pile!=null)full++;if(full<Bins.Count||FullCold()<Cold.Count)return false;foreach(ShopDisplay d in Cold)Log("PUBPROD_COLD; look="+d.ProduceLook+"; offers="+Offers(d)+"; "+Inside(d));if(!Alone("filled"))return true;
+       List<string> looks=new List<string>();foreach(ShopDisplay b in Bins){Log("PUBPROD_BIN; units="+Units(b)+"; look="+b.ProduceLook+"; kinds="+Kinds(b)+"; offers="+Offers(b));if(!looks.Contains(b.ProduceLook))looks.Add(b.ProduceLook);if(Offers(b)<2)R.Ok=false;}
+       R.Detail+="looks="+looks.Count+"; ";if(looks.Count<3)R.Ok=false;Full=Units(Bins[0]);Leader.Household.ModifyFamilyFunds(2000);Look(C,Fw*.8f+Rt*.4f,.6f,6f);State="photo";Deadline=now.AddSeconds(30);return false;}
+      case "photo":if(now<Deadline.AddSeconds(-22))return false;Look(Bins[0].GetSlotPosition(Slot.RoutingSlot_0),Fw+Rt*.7f,.8f,3.2f);Buy(Bins[0]);State="first";Deadline=now.AddSeconds(100);return false;
+      case "first":if(visit==null||visit.BasketCount<1||Held()==null)return false;if(visit.BasketCount!=Asked)return Fail("basket "+visit.BasketCount+" of "+Asked);R.Detail+="units="+Asked+"; ";Log("PUBPROD_HELD; grade="+Held().BagGrade);if(Held().BagGrade!=CustomerBasket.Basket)return Fail("held grade "+Held().BagGrade);R.Detail+="first=basket; ";State="walk";Deadline=now.AddSeconds(240);return false;
+      case "walk":{if(visit!=null&&visit.Phase==VisitPhase.Served)Served=true;CustomerBag h=Held();if(h!=null){Look(Leader.Position,Leader.ForwardVector+new Vector3(-Leader.ForwardVector.z,0,Leader.ForwardVector.x)*.8f,.8f,2.6f);if(h.BagGrade!=CustomerBasket.Basket)return Fail("changed to grade "+h.BagGrade);}
+       if(visit!=null&&visit.BasketCount>0)return false;if(h!=null)return false;Log("PUBPROD_PAID; revenue="+Biz.Revenue+"; inventory="+Leader.Inventory.FindAll<Sims3.Gameplay.Objects.FoodObjects.Ingredient>(false).Count);if(!Served||Leader.Inventory.FindAll<Sims3.Gameplay.Objects.FoodObjects.Ingredient>(false).Count<Asked)return Fail("basket gone without paying");R.Detail+="paid; ";State="refill";Deadline=now.AddSeconds(60);return false;}
+      case "refill":Look(Bins[0].Position,Fw+Rt*.5f,.6f,3.5f);if(Units(Bins[0])<Full)return false;R.Detail+="refilled="+Units(Bins[0])+"; ";Look(Cold[1].Position,Fw,1f,5f);State="coldphoto";Deadline=now.AddSeconds(36);return false;
+      case "coldphoto":{int left=(int)(Deadline-now).TotalSeconds;Look(left>28?Cold[1].Position:left>23?Cold[0].Position:left>18?Cold[1].Position:left>13?Cold[2].Position-Rt*.5f:Mine.Position,Fw+Rt*(left>28?0f:.25f),left<=18&&left>13?.5f:1.1f,left>28?5f:2.7f);if(left>10)return false;
+       Served=false;Buy(Cold[0]);Look(Cold[0].Position,Fw+Rt*.6f,1f,3.2f);State="coldwalk";Deadline=now.AddSeconds(260);return false;}
+      case "coldwalk":{if(visit!=null&&visit.Phase==VisitPhase.Served)Served=true;CustomerBag h=Held();if(h!=null&&h.BagGrade!=CustomerBasket.Basket)return Fail("cold grade "+h.BagGrade);if(!Served||visit!=null&&visit.BasketCount>0)return false;Log("PUBPROD_COLDPAID; "+Inside(Cold[0]));Look(Cold[0].Position,Fw,1.1f,3f);State="coldrefill";Deadline=now.AddSeconds(90);return false;}
+      case "coldrefill":if(Units(Cold[0])<8)return false;R.Detail+="coldrefilled; ";if(!Alone("end"))return true;Log("PUBPROD_COLD; "+Inside(Cold[0]));
+       // What Buy/Build mode does when it opens on this lot, and what the next live pass does afterwards.
+       ShopFixtures.Furnishing(Lot);foreach(ShopDisplay d in Cold)if(Count(d)>0)return Fail("still "+Count(d)+" in the fridge while furnishing");foreach(ShopDisplay d in Bins)if(ShopFixtures.Bulk(d).Count>0||Count(d)>0||d.Pile!=null)return Fail("bin not free while furnishing");if(!Alone("furnishing"))return true;
+       ShopFixtures.Furnishing(null);State="again";Deadline=now.AddSeconds(90);return false;
+      case "again":{int full=0;foreach(ShopDisplay b in Bins)if(Units(b)>=15)full++;if(full<Bins.Count||FullCold()<Cold.Count)return false;if(!Alone("again"))return true;Biz=Registry.At(Lot);Market.Unregister(Biz);foreach(ShopDisplay d in Cold)if(Count(d)>0)return Fail("town food left after the lot changes hands");if(Count(Mine)!=1||Count(MineBin)!=1)return Fail("hand-placed lost on unregister");R.Detail+="furnish+handover; ";return true;}
+     }return true;
+    }
+   }
+   // ------------------------------------------------------------ 0.40.19: contents, sale records and window rules after saving and loading (two runs: storage_save --keep-fixture, then storage_load on that save).
+   public void StorageSaveScenario(ScenarioResult r)
+   {
+    r.Ok=true;Lot town=null;DateTime limit=DateTime.MinValue;List<ShopDisplay> bins=new List<ShopDisplay>();
+    Do("storage_place",delegate{
+     foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l!=null&&!l.IsWorldLot&&l.IsCommunityLot&&ClothingCommunity.Unowned(l)&&Registry.At(l)==null){town=l;break;}}
+     Lot home=Sim.ActiveActor.LotHome;foreach(Lot lot in new Lot[]{home,town}){if(lot==null){r.Ok=false;r.Detail+="no lot; ";continue;}Vector3 c,f,t;float hf,hr;Service.Frame(lot,out c,out f,out t,out hf,out hr);
+      for(int i=0;i<2;i++){ShopDisplay b=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(i==0?0xD5776B613C30B617UL:0x2B7456FF2CF04CDFUL,0x319E4F1D,0))as ShopDisplay;b.SetForward(f);GlobalFunctions.PlaceAtGoodLocation(b,new World.FindGoodLocationParams(c+t*(i*3f)+f*8f),false);b.AddToWorld();bins.Add(b);
+       if(lot==home)foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key=="Apple"||d.Key=="Cheese")for(int n=0;n<3;n++)ShopStorage.Of(b).TryToAdd(Ingredient.Create(d));ShopFixtures.Refresh(b);}}});
+    Add("storage_fill",delegate{if(limit==DateTime.MinValue)limit=DateTime.UtcNow.AddSeconds(90);int ready=0;foreach(ShopDisplay b in bins)if(b.Pile!=null&&ShopStorage.Items(b).Count>0)ready++;if(ready<4&&DateTime.UtcNow<limit)return false;Log("STORAGE_SAVE_STATE; "+StorageState());if(ready<4){r.Ok=false;r.Detail+="ready="+ready+"; ";}limit=DateTime.MinValue;return true;});
+    Do("storage_save",delegate{Sims3.Gameplay.UI.OptionsModel om=Responder.Instance.OptionsModel as Sims3.Gameplay.UI.OptionsModel;if(om!=null)om.SaveName=SaveName.Substring(0,SaveName.Length-6);bool ok=Responder.Instance.OptionsModel.SaveGame(true,true,false);Log("SAVE_REQUEST; ok="+ok);if(!ok){r.Ok=false;r.Detail+="save refused; ";}});
+    Add("storage_save_wait",delegate{if(limit==DateTime.MinValue)limit=DateTime.UtcNow.AddMinutes(4);if(Responder.Instance.OptionsModel.SaveGameInProgress&&DateTime.UtcNow<limit)return false;r.Detail+=StorageState();Log("SAVE_DONE");return true;});
+   }
+   private static string StorageState()
+   {
+    List<string> all=new List<string>();foreach(ShopDisplay b in Sims3.Gameplay.Queries.GetObjects<ShopDisplay>()){if(!ShopFixtures.Produce(b)||!b.InWorld)continue;int sale=0,records=0;foreach(StockData s in ShopStorage.Stock(b)){records++;if(s.Available)sale++;}
+     Sims3.UI.Hud.IInventory window=b.InventoryComp.InventoryUIModel as Sims3.UI.Hud.IInventory;all.Add((b.LotCurrent.IsCommunityLot?"town":"home")+(ShopFixtures.Cold(b)?"Cold":"")+": inside="+ShopStorage.Items(b).Count+" sale="+sale+"/"+records+" look="+b.ProduceLook+" pile="+(b.Pile!=null)+" model="+window.GetType().Name+" stacks="+window.InventoryItems.Count+" space="+ShopStorage.Room(b));}
+    all.Sort();return string.Join(" | ",all.ToArray());
+   }
+   public void StorageLoadScenario(ScenarioResult r)
+   {
+    r.Ok=true;Wait("storage_settle",12);Do("storage_check",delegate{string s=StorageState();Log("STORAGE_LOAD_STATE; "+s);r.Detail+=s;int bins=0;
+     foreach(ShopDisplay b in Sims3.Gameplay.Queries.GetObjects<ShopDisplay>()){if(!ShopFixtures.Produce(b)||!b.InWorld)continue;bins++;int inside=ShopStorage.Items(b).Count;GameObject bear=GlobalFunctions.CreateObjectOutOfWorld("TeddyBear")as GameObject;Sims3.UI.Hud.IInventory w=(Sims3.UI.Hud.IInventory)b.InventoryComp.InventoryUIModel;bool toy=w.CanAddObjectToInventory(bear.ObjectId);bear.Destroy();
+      Ingredient extra=null;foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key=="Apple")extra=Ingredient.Create(d);bool adds=ShopStorage.Of(b).TryToAdd(extra);int seen=0;foreach(object st in (System.Collections.IEnumerable)w.InventoryItems)seen++;bool takes=ShopStorage.Of(b).TryToRemove(extra);extra.Destroy();
+      bool ok=inside>0&&b.Pile!=null&&!toy&&adds&&takes&&seen>0&&ShopStorage.Items(b).Count==inside;Log("STORAGE_LOAD_BIN; ok="+ok+"; inside="+inside+"; toy="+toy+"; adds="+adds+"; takes="+takes+"; stacks="+seen);if(!ok)r.Ok=false;}
+     if(bins!=4)r.Ok=false;r.Detail+="; bins="+bins;});
+   }
+   // ------------------------------------------------------------ 0.40.17: which register a customer walks to (nearest of the free ones, the clicked one, and out of a line nobody attends).
+   public void RegisterChoiceScenario(ScenarioResult r)
+   {RegisterChoice s=new RegisterChoice(this,r);Add("register_choice_build",delegate{return s.Build();});Add("register_choice_run",delegate{return s.Tick();});}
+   public sealed class RegisterChoice
+   {
+    private readonly Fixture F;private readonly ScenarioResult R;private Sim Leader;private Lot Lot;private Vector3 C,Fw,Rt;private readonly List<ShopDisplay> Bins=new List<ShopDisplay>();private readonly List<BusinessRegister> Tills=new List<BusinessRegister>();
+    private bool Failed,Placed;private string State="staff";private int Round;private DateTime Deadline,NextLog,At;private ulong Want,PaidAt;private bool Moved,Crowded;private readonly List<Sim> Crowd=new List<Sim>();private readonly ulong[] Paid=new ulong[3];
+    public RegisterChoice(Fixture f,ScenarioResult r){F=f;R=r;R.Ok=true;}
+    private bool Fail(string why){Failed=true;R.Ok=false;R.Detail+=why+"; ";Log("REGCHOICE_FAIL; "+why);return true;}
+    private GameObject Place(ulong key,Vector3 at,string what)
+    {GameObject o=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(key,0x319E4F1D,0))as GameObject;if(o==null)return null;F.Owned.Add(o);o.SetForward(Fw);bool ok=GlobalFunctions.PlaceAtGoodLocation(o,new World.FindGoodLocationParams(at),false);o.SetForward(Fw);o.AddToWorld();Log("REGCHOICE_OBJECT; what="+what+"; placed="+ok+"; onLot="+(o.LotCurrent==Lot)+"; position="+o.Position);return ok?o:null;}
+    private bool Till(Vector3 at,string what)
+    {
+     GameObject counter=Place(0x12844A795B5E3D92,at,what);BusinessRegister reg=GlobalFunctions.CreateObjectOutOfWorld(new ResourceKey(0xCA216BABA0CF1E4D,0x319E4F1D,0))as BusinessRegister;if(counter==null||reg==null)return false;
+     F.Owned.Add(reg);reg.AddToWorld();List<Slot> order=new List<Slot>();order.Add(((Sims3.Gameplay.Objects.Counters.Counter)counter).MapSlot(Sims3.Gameplay.Objects.Counters.Cabinetry.kContainmentSlotCenterBase));order.AddRange(counter.GetContainmentSlots());
+     foreach(Slot s in order)if(s!=Slot.None&&counter.GetContainedObject(s)==null&&reg.ParentToSlot(counter,s))break;Tills.Add(reg);return reg.Parent==counter;
+    }
+    public bool Build()
+    {
+     if(Placed)return true;Leader=Sim.ActiveActor;Vector3 origin=Leader.Position;float bs=float.MaxValue;
+     foreach(object o in LotManager.AllLots){Lot l=o as Lot;if(l==null||l.IsWorldLot||!l.IsCommunityLot||!ClothingCommunity.Unowned(l)||Registry.At(l)!=null)continue;Vector3 c,f,t;float hf,hr;Service.Frame(l,out c,out f,out t,out hf,out hr);float score=(c-origin).Length()+(hf>=8f&&hr>=8f?0:10000);if(score<bs){bs=score;Lot=l;}}
+     if(Lot==null)return Fail("no unowned community lot");float HF,HR;Service.Frame(Lot,out C,out Fw,out Rt,out HF,out HR);Cardinal(ref Fw,ref Rt);Leader.SetPosition(C+Fw*3f);
+     if(!Till(C-Rt*6f,"till0")||!Till(C+Rt*6f,"till1"))return Fail("registers");for(int i=0;i<2;i++){ShopDisplay b=Place(0xD5776B613C30B617UL,C+Rt*(i==0?-6f:6f)-Fw*4f,"bin"+i)as ShopDisplay;if(b==null)return Fail("bin");Bins.Add(b);}
+     Leader.Household.ModifyFamilyFunds(2000);Placed=true;Deadline=DateTime.UtcNow.AddSeconds(200);return false;
+    }
+    private void Look(Vector3 at){CameraController.SetPositionAndTarget(at+Fw*9f+new Vector3(0,8f,0),at);}
+    private StockData Goods(int i){foreach(StockData s in ShopFixtures.Bulk(Bins[i]))if(s.Available)return s;return null;}
+    private bool Ready(int i){BusinessRegister t=Tills[i];if(!t.HasCashier)return false;SimDescription d=SimDescription.Find(t.CashierSimId);WorkRegister w=d==null||d.CreatedSim==null?null:d.CreatedSim.CurrentInteraction as WorkRegister;return w!=null&&w.Ready;}
+    public bool Tick()
+    {
+     if(Failed)return true;DateTime now=DateTime.UtcNow;BusinessData biz=Registry.At(Lot);VisitData visit=biz==null?null:Market.Visit(Leader,biz);
+     string info="round="+Round+"; ready="+Ready(0)+","+Ready(1)+"; queue="+(visit==null?0:CustomerBehaviour.Brain(visit).QueueRegister)+"; paying="+(visit==null?0:visit.RegisterId)+"; basket="+(visit==null?-1:visit.BasketCount)+"; phase="+(visit==null?"none":visit.Phase.ToString())+"; action="+(Leader.CurrentInteraction==null?"none":Leader.CurrentInteraction.GetType().Name);
+     if(now>NextLog){NextLog=now.AddSeconds(3);Log("REGCHOICE_STATE; "+State+"; "+info);}if(now>Deadline)return Fail("timeout in "+State+" "+info);
+     switch(State){
+      case "staff":Look(C);if(!Ready(0)||!Ready(1)||Goods(0)==null||Goods(1)==null)return false;State="buy";return false;
+      case "buy":{
+       if(!Ready(0)||!Ready(1))return false;PaidAt=0;Moved=false;StockData pick=Goods(Round%2);if(pick==null)return Fail("nothing to buy");Look(C);
+       if(Round<2){
+        // The real thing: buy at the stand next to one register; the Sim goes to pay by itself.
+        Want=Tills[Round].ObjectId.Value;Leader.InteractionQueue.CancelAllInteractions();if(!Leader.InteractionQueue.Add(new Browse.Definition(pick,true).CreateInstance(Bins[Round],Leader,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true)))return Fail("Comprar refused");
+       }else{
+        if(visit==null)visit=Market.Session(biz,true).AdmitPlayer(Leader);if(visit==null||visit.Phase!=VisitPhase.Browsing)return false;CustomerBrain brain=CustomerBehaviour.Brain(visit);visit.Activity=CustomerActivity.Shopping;visit.Stock=pick;visit.Completed=false;if(!Market.TakeForBasket(visit,pick))return Fail("basket");
+        if(Round==2){Want=Tills[0].ObjectId.Value;if(!F.ClickRow(Leader,Tills[0],typeof(PayAtRegister.Definition),"pagar_lejos",null))return Fail("Pagar not offered");}
+        else{
+         if(!Till(C+Fw*5f,"till2"))return Fail("third register");if(Tills[2].HasCashier)return Fail("third register already attended");
+         // What a customer looks like who joined this line while nobody attended any register.
+         Want=0;visit.Phase=VisitPhase.WaitingForCheckout;visit.QueueStarted=Bootstrap.Now;visit.NextAction=Bootstrap.Now;brain.QueuePatience=50;brain.QueueStage=0;brain.QueueNext=Bootstrap.Now+2;brain.QueueRegister=Tills[2].ObjectId.Value;
+         Leader.InteractionQueue.Add(new WaitForCheckout.Definition(visit).CreateInstance(Tills[2],Leader,new InteractionPriority(InteractionPriorityLevel.UserDirected),false,true));
+        }
+       }
+       float d0=(Tills[0].Position-Leader.Position).Length(),d1=(Tills[1].Position-Leader.Position).Length();Log("REGCHOICE_BEGIN; round="+Round+"; want="+Want+"; till0="+Tills[0].ObjectId.Value+"; till1="+Tills[1].ObjectId.Value+"; distances="+d0+","+d1);State="pay";Deadline=now.AddSeconds(200);return false;}
+      case "pay":{
+       if(visit!=null){ulong q=CustomerBehaviour.Brain(visit).QueueRegister;if(visit.RegisterId!=0)PaidAt=visit.RegisterId;if(Round==3&&!Moved&&q!=Tills[2].ObjectId.Value&&q!=0){Moved=true;Want=q;Log("REGCHOICE_MOVED; to="+q+"; attended="+(q==Tills[0].ObjectId.Value||q==Tills[1].ObjectId.Value));}}
+       if(visit!=null&&visit.BasketCount>0&&visit.Phase!=VisitPhase.Served)return false;if(PaidAt==0)return false;
+       Log("REGCHOICE_PAID; round="+Round+"; at="+PaidAt+"; want="+Want);if(PaidAt!=Want||Round==3&&!Moved)return Fail("round "+Round+" paid at "+PaidAt+" moved="+Moved);
+       R.Detail+=new string[]{"near0","near1","clicked","moved"}[Round]+"=ok; ";if(++Round>3)return true;State="rest";Deadline=now.AddSeconds(90);return false;}
+      case "rest":if(visit!=null&&visit.Phase!=VisitPhase.Browsing||Leader.CurrentInteraction is Checkout)return false;State=Round==3&&!Crowded?"gather":"buy";Deadline=now.AddSeconds(150);return false;
+      // Three customers at the stand next to register 0: nobody ahead and one ahead stay there, two ahead go across.
+      case "gather":{Crowded=true;Crowd.Clear();Crowd.Add(Leader);Crowd.Add(F.Waiter);Crowd.Add(F.Kid);int n=0;
+       foreach(Sim s in Crowd){if(s==null)return Fail("no third customer");s.InteractionQueue.CancelAllInteractions();Vector3 at=Bins[0].Position+Fw*1.6f+Rt*(n++-1),free,face;if(GlobalFunctions.FindGoodLocation(s,new World.FindGoodLocationParams(at),out free,out face))at=free;s.SetPosition(at);Log("REGCHOICE_CROWD; sim="+s.SimDescription.SimDescriptionId+"; selectable="+s.IsSelectable+"; position="+s.Position);}
+       State="crowdbuy";Deadline=now.AddSeconds(60);At=now.AddSeconds(4);return false;}
+      case "crowdbuy":{if(now<At||!Ready(0)||!Ready(1))return false;BusinessSession session=Market.Session(biz,true);Look(C);
+       for(int i=0;i<3;i++){Sim s=Crowd[i];VisitData v=Market.Visit(s,biz);if(v==null)v=s.IsSelectable?session.AdmitPlayer(s):session.Admit(s);StockData pick=Goods(0);if(v==null||pick==null)return Fail("crowd visit "+i);
+        CustomerBehaviour.Brain(v);v.Phase=VisitPhase.Browsing;v.Activity=CustomerActivity.Shopping;v.Stock=pick;v.Completed=false;if(!Market.TakeForBasket(v,pick))return Fail("crowd basket "+i);session.BeginCheckout(v);
+        ulong q=CustomerBehaviour.Brain(v).QueueRegister,want=Tills[i<2?0:1].ObjectId.Value;Log("REGCHOICE_CROWDCHOICE; ahead="+i+"; queue="+q+"; want="+want+"; ok="+(q==want));if(q!=want)return Fail("crowd "+i+" chose "+q);}
+       State="crowdpay";Deadline=now.AddSeconds(240);return false;}
+      case "crowdpay":{int done=0;string t="";
+       for(int i=0;i<3;i++){VisitData v=Market.Visit(Crowd[i],biz);if(v!=null&&v.RegisterId!=0)Paid[i]=v.RegisterId;if(Paid[i]!=0&&(v==null||v.BasketCount==0||v.Phase==VisitPhase.Served))done++;t+=Paid[i]+",";}
+       if(done<3)return false;Log("REGCHOICE_CROWDPAID; "+t);for(int i=0;i<3;i++)if(Paid[i]!=Tills[i<2?0:1].ObjectId.Value)return Fail("crowd "+i+" paid at "+Paid[i]);R.Detail+="crowd=ok; ";State="rest";Deadline=now.AddSeconds(90);return false;}
+     }return true;
+    }
+   }
    // ------------------------------------------------------------ 0.40.10: every converted scene once, on the bench Sims.
    private void Pair(Sim a,Sim b)
    {Vector3 c=Stove.Position+Stove.ForwardVector*4.5f;b.SetPosition(c+Right(Stove)*.5f);a.SetPosition(c-Right(Stove)*.5f);a.SetForward(Right(Stove));b.SetForward(-Right(Stove));foreach(Sim s in new Sim[]{Chef,Waiter,Kid})if(s!=null&&s!=a&&s!=b)s.SetPosition(Stove.Position-Stove.ForwardVector*4f+Right(Stove)*(s==Kid?1.2f:0f));}
@@ -5434,16 +5719,54 @@ namespace Elanvr.OFBTestBench
     }
     private static bool Fill(InteractionDefinition d){DisplayControl.Definition c=(DisplayControl.Definition)d;return !c.Mark&&!c.Restock;}
     private static bool Restock(InteractionDefinition d){return ((DisplayControl.Definition)d).Restock;}
+    private static bool MarkRow(InteractionDefinition d){return ((DisplayControl.Definition)d).Mark;}
+    private static bool OpenRow(InteractionDefinition d){return ((StorageControl.Definition)d).Action==StorageControl.Command.Open;}
+    private static bool BuyRow(InteractionDefinition d){return ((StorageControl.Definition)d).Action==StorageControl.Command.Buy;}
+    private int FilledUnits,PriceWas;
+    // The price every unit of the main product has; 0 when they differ.
+    private int PriceNow(){int price=-1;foreach(List<StockData> g in ShopStorage.Products((ShopDisplay)BulkBin))if(g[0].Name==MainName())price=price<0?g[0].Price:0;return price;}
+    private string MainName(){foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key==(Fixture.ProduceCold?"Steak":"Carrot"))return d.Name;return null;}
+    // Sold in Buy mode with goods inside: they go to the family inventory.
+    private List<GameObject> SoldGoods;private bool BuyWas;
+    private void StorageRescue(DateTime now)
+    {
+     // Both ways an object can go: the script's own Destroy, and the engine deleting it (only Dispose runs).
+     SoldGoods=ShopStorage.Items(ManualBin);SoldGoods.AddRange(ShopStorage.Items(BulkBin));BuyWas=LotManager.sIsBuildBuyModeOn;LotManager.sIsBuildBuyModeOn=true;ManualBin.Destroy();Simulator.DestroyObject(BulkBin.ObjectId);ProducePhase="rescue";ProduceAt=now.AddSeconds(4);
+    }
+    private void StorageRescued(DateTime now)
+    {
+     LotManager.sIsBuildBuyModeOn=BuyWas;Inventory family=Household.ActiveHousehold.SharedFamilyInventory.Inventory;int kept=0,records=0;foreach(GameObject o in SoldGoods)if(!o.HasBeenDestroyed&&family.Contains(o))kept++;
+     ShopFixtures.Tick();foreach(StockData s in Registry.StockAt(Business))if(s.Stored&&!s.Removed&&(s.Parent==ManualBin||s.Parent==BulkBin))records++;
+     Log("STORAGE_RESCUE; goods="+SoldGoods.Count+"; family="+kept+"; records="+records);if(SoldGoods.Count<25||kept!=SoldGoods.Count||records>0)ProduceFail("goods of the sold display");foreach(GameObject o in SoldGoods)if(!o.HasBeenDestroyed)o.Destroy();
+     ProducePhase="hold";ProduceAt=now.AddSeconds(4);
+    }
+    // The window's own rules, an article moved in and out by hand, and units kept the way 0.40.18 kept them.
+    private void StorageRules(ShopDisplay bin)
+    {
+     Inventory inside=ShopStorage.Of(bin);Sims3.UI.Hud.IInventory window=bin.InventoryComp.InventoryUIModel as Sims3.UI.Hud.IInventory;int before=ShopStorage.Items(bin).Count;
+     IngredientData apple=null;foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key=="Apple")apple=d;
+     GameObject bear=GlobalFunctions.CreateObjectOutOfWorld("TeddyBear")as GameObject;Ingredient fruit=Ingredient.Create(apple);Leader.Inventory.TryToAdd(bear);Leader.Inventory.TryToAdd(fruit);
+     bool toy=window.CanAddObjectToInventory(bear.ObjectId),food=window.CanAddObjectToInventory(fruit.ObjectId),moved=inside.TryToMove(fruit);ShopFixtures.Refresh(bin);int with=ShopStorage.Items(bin).Count;bool sale=Registry.StockFor(fruit)!=null;
+     bool back=Leader.Inventory.TryToMove(fruit);ShopFixtures.Refresh(bin);Log("STORAGE_RULES; toy="+toy+"; food="+food+"; moved="+moved+"; with="+with+"; onSale="+sale+"; back="+back+"; after="+ShopStorage.Items(bin).Count);
+     if(toy||!food||!moved||with!=before+1||sale||!back||ShopStorage.Items(bin).Count!=before)ProduceFail("storage rules");
+     bear.Destroy();fruit.Destroy();
+    }
+    private void StorageLegacy(ShopDisplay bin)
+    {
+     int inside=ShopStorage.Items(bin).Count,sold=0;foreach(StockData s in ShopStorage.Stock(bin))if(s.SoldOut)sold++;IngredientData kind=null;foreach(IngredientData d in IngredientData.IngredientDataList)if(d.Key=="Apple")kind=d;List<StockData> old=new List<StockData>();
+     foreach(Slot slot in bin.GetContainmentSlots()){if(old.Count==3)break;Ingredient food=Ingredient.Create(kind);if(!ShopFixtures.Fits(bin,food,slot)||!food.ParentToSlot(bin,slot)){food.Destroy();continue;}food.AddToWorld();StockData s=Market.Mark(Business,food);if(s==null){ProduceFail("legacy mark");return;}s.BulkProduce=true;s.Parent=bin;s.ParentSlot=slot;food.SetHiddenFlags(HiddenFlags.Model);old.Add(s);}
+     if(old.Count<3){ProduceFail("legacy units "+old.Count);return;}
+     StockData gone=old[2];GameObject o=gone.Display;o.UnParent();o.RemoveFromWorld();gone.Display=null;gone.SoldOut=true;Market.MakeSign(gone);o.Destroy();bool sign=gone.Sign!=null;ShopFixtures.Refresh(bin);
+     HiddenFlags plain=ShopStorage.Items(bin)[0].GetHiddenFlags(),moved=old[0].Display==null?HiddenFlags.Model:old[0].Display.GetHiddenFlags();bool ok=sign&&gone.Sign==null&&gone.Stored&&gone.SoldOut&&old[0].Stored&&old[0].Available&&old[1].Available&&moved==plain&&ShopStorage.Items(bin).Count==inside+2&&bin.GetContainedObjectList<GameObject>(bin.GetContainmentSlots()).Count==0;
+     Log("STORAGE_LEGACY; ok="+ok+"; flags="+moved+"/"+plain+"; states="+gone.Stored+gone.SoldOut+(gone.Sign==null)+old[0].Stored+old[0].Available+old[1].Available+"; sign="+sign+"; inside="+inside+">"+ShopStorage.Items(bin).Count+"; shelf="+bin.GetContainedObjectList<GameObject>(bin.GetContainmentSlots()).Count);if(!ok)ProduceFail("legacy units not moved");
+    }
     private void ProduceFail(string why){ProduceWhy+=why+" | ";Log("PRODUCE_FAIL; "+why);}
     private string ProduceState(string tag)
     {
-     ShopDisplay bulk=BulkBin as ShopDisplay,manual=ManualBin as ShopDisplay;int units=0,available=0,hidden=0,signs=0,hiddenSigns=0;
-     foreach(StockData s in ShopFixtures.Bulk(bulk)){units++;if(s.Available){available++;if((s.Display.GetHiddenFlags()&HiddenFlags.Model)!=0)hidden++;}if(s.Sign!=null&&!s.Sign.HasBeenDestroyed){signs++;if((s.Sign.GetHiddenFlags()&HiddenFlags.Model)!=0)hiddenSigns++;}}
-     bool buy=false;if(bulk!=null&&bulk.Interactions!=null)foreach(InteractionObjectPair p in bulk.Interactions){Browse.Definition b=p.InteractionDefinition as Browse.Definition;if(b!=null&&b.Stock!=null&&b.Stock.Available)buy=true;}
-     int contained=manual==null?0:manual.GetContainedObjectList<GameObject>(manual.GetContainmentSlots()).Count;
-     string text="tag="+tag+"; bulkUnits="+units+"; bulkAvailable="+available+"; hiddenUnits="+hidden+"; signs="+signs+"; hiddenSigns="+hiddenSigns+"; look="+(bulk==null?"":bulk.ProduceLook)+"; binBuy="+buy
-      +"; bulkAbastecer="+Offered(bulk,typeof(DisplayControl.Definition),Fill)+"; bulkReponer="+Offered(bulk,typeof(DisplayControl.Definition),Restock)+"; bulkSlots="+(bulk==null?0:bulk.GetContainmentSlots().Length)
-      +"; manualContained="+contained+"; manualSlots="+(manual==null?0:manual.GetContainmentSlots().Length)+"; manualAbastecer="+Offered(manual,typeof(DisplayControl.Definition),Fill);
+     ShopDisplay bulk=BulkBin as ShopDisplay,manual=ManualBin as ShopDisplay;int units=0,available=0;foreach(StockData s in ShopFixtures.Bulk(bulk)){units++;if(s.Available)available++;}
+     string text="tag="+tag+"; bulkUnits="+units+"; bulkAvailable="+available+"; inside="+ShopStorage.Items(bulk).Count+"; pile="+(bulk!=null&&bulk.Pile!=null)+"; look="+(bulk==null?"":bulk.ProduceLook)
+      +"; bulkAbastecer="+Offered(bulk,typeof(DisplayControl.Definition),Fill)+"; bulkReponer="+Offered(bulk,typeof(DisplayControl.Definition),Restock)+"; bulkPoner="+Offered(bulk,typeof(DisplayControl.Definition),MarkRow)
+      +"; manualInside="+ShopStorage.Items(manual).Count+"; manualShelf="+(manual==null?0:manual.GetContainedObjectList<GameObject>(manual.GetContainmentSlots()).Count)+"; manualPile="+(manual!=null&&manual.Pile!=null);
      Log("PRODUCE_STATE; "+text);return text;
     }
     private void ProduceManual()
@@ -5452,7 +5775,7 @@ namespace Elanvr.OFBTestBench
      foreach(IngredientData d in IngredientData.IngredientDataList)if(!d.IsAbstract&&d.CanBuyFromStore&&GameUtils.IsInstalled(d.RequiredCodeVersion)&&(ItemTypes.IsOfType(d.Key,"Fruit")||ItemTypes.IsOfType(d.Key,"Vegetable")))kinds.Add(d);
      int k=0;foreach(Slot slot in manual.GetContainmentSlots()){
       for(int tries=0;tries<kinds.Count&&tries<12;tries++){IngredientData d=kinds[(k++)%kinds.Count];Ingredient food=Ingredient.Create(d);if(food==null)continue;bool ok=false;
-       try{ok=ShopFixtures.Fits(manual,food,slot)&&!(ShopFixtures.Bulk(manual).Count>0)&&food.ParentToSlot(manual,slot);if(ok){food.AddToWorld();F.Owned.Add(food);Goods.Add(food);ManualPlaced++;}}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_MANUAL_SLOT_FAIL; "+ex.Message);}
+       try{ok=ShopFixtures.Fits(manual,food,slot)&&food.ParentToSlot(manual,slot);if(ok){food.AddToWorld();F.Owned.Add(food);Goods.Add(food);ManualPlaced++;}}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_MANUAL_SLOT_FAIL; "+ex.Message);}
        if(ok)break;food.Destroy();}
      }
      Log("PRODUCE_MANUAL; placed="+ManualPlaced+"; slots="+manual.GetContainmentSlots().Length);if(ManualPlaced<=6)ProduceFail("manual bin took only "+ManualPlaced+" items");
@@ -5505,19 +5828,17 @@ namespace Elanvr.OFBTestBench
      }
      if(ProducePhase=="empty"){
       // Every remaining unit leaves the bin the way TakeForBasket takes it (unparent, out of world, sold-out sign).
-      int taken=0;foreach(StockData s in ShopFixtures.Bulk(bulk)){if(!s.Available)continue;GameObject o=s.Display;Slot at=Slot.None;foreach(Slot slot in bulk.GetContainmentSlots())if(bulk.GetContainedObject(slot)==o)at=slot;s.Parent=bulk;s.ParentSlot=at;o.UnParent();o.RemoveFromWorld();s.Display=null;s.SoldOut=true;Market.MakeSign(s);o.Destroy();taken++;}
+      int taken=0;foreach(StockData s in ShopFixtures.Bulk(bulk))if(TakeUnit(s))taken++;foreach(GameObject loose in ShopStorage.Items(bulk)){ShopStorage.Of(bulk).TryToRemove(loose);loose.Destroy();}
       ShopFixtures.Refresh(bulk);Log("PRODUCE_EMPTIED; taken="+taken);ProducePhase="empty_check";ProduceAt=now.AddSeconds(3);return false;
      }
      if(ProducePhase=="empty_check"){
-      string state=ProduceState("empty");int left=ShopFixtures.Bulk(bulk).Count;bool abastecer=Offered(bulk,typeof(DisplayControl.Definition),Fill);
-      Ingredient probe=null;bool place=false;foreach(IngredientData d in IngredientData.IngredientDataList)if(!d.IsAbstract&&d.CanBuyFromStore&&ItemTypes.IsOfType(d.Key,"Fruit")){probe=Ingredient.Create(d);break;}
-      if(probe!=null){foreach(Slot slot in bulk.GetContainmentSlots())if(bulk.GetContainedObject(slot)==null&&ShopFixtures.Fits(bulk,probe,slot)&&!(ShopFixtures.Bulk(bulk).Count>0)){place=true;break;}probe.Destroy();}
-      Log("PRODUCE_RELEASED; bulkLeft="+left+"; abastecer="+abastecer+"; manualPlacement="+place);
-      if(left!=0)ProduceFail("empty bulk bin kept "+left+" units");if(!abastecer)ProduceFail("Abastecer not offered on the emptied bin");if(!place)ProduceFail("manual placement still closed on the emptied bin");
+      ProduceState("empty");int left=ShopStorage.Items(bulk).Count;bool abastecer=Offered(bulk,typeof(DisplayControl.Definition),Fill);Log("PRODUCE_RELEASED; bulkLeft="+left+"; abastecer="+abastecer+"; pile="+(bulk.Pile!=null));
+      if(left!=0)ProduceFail("empty bulk bin kept "+left+" units");if(!abastecer)ProduceFail("Abastecer not offered on the emptied bin");if(bulk.Pile!=null)ProduceFail("the emptied bin still looks full");
       F.AimAt(bulk,"produce_empty");ShotUntil=now.AddSeconds(10);ProducePhase="staff_setup";ProduceAt=now.AddSeconds(8);return false;
      }
      // 0.39.4: a restock employee, on his own, restocks two bulk units, a hand-placed ingredient and an ingredient on a
      // refrigerated display (before 0.39.4 staff never restocked ingredients, and nobody could on a refrigerated display).
+     if(ProducePhase=="rescue"){StorageRescued(now);return false;}
      if(ProducePhase=="staff_setup")return StaffSetup(now,bulk);
      if(ProducePhase=="staff_wait")return StaffWait(now,bulk);
      return true;
@@ -5525,26 +5846,49 @@ namespace Elanvr.OFBTestBench
     private ulong StaffId;private GameObject Chill;private readonly List<StockData> StaffSold=new List<StockData>();private int StaffBulkSold;private DateTime NextStaffTick;
     private bool StaffRestocked=false;
     // Takes a unit the way TakeForBasket does (unparent, out of world, sold-out sign) and drops the object.
-    private static bool TakeUnit(StockData s){if(s==null||!s.Available)return false;GameObject o=s.Display;GameObject parent=o.Parent as GameObject;Slot at=Slot.None;if(parent!=null)foreach(Slot slot in parent.GetContainmentSlots())if(parent.GetContainedObject(slot)==o)at=slot;s.Parent=parent;s.ParentSlot=at;s.Position=o.Position;s.Forward=o.ForwardVector;o.UnParent();o.RemoveFromWorld();s.Display=null;s.SoldOut=true;Market.MakeSign(s);o.Destroy();return s.Sign!=null;}
+    private static bool TakeUnit(StockData s){if(s==null||!s.Available)return false;GameObject o=s.Display;if(s.Stored){if(!ShopStorage.Take(s))return false;s.Display=null;s.SoldOut=true;o.Destroy();return true;}GameObject parent=o.Parent as GameObject;Slot at=Slot.None;if(parent!=null)foreach(Slot slot in parent.GetContainmentSlots())if(parent.GetContainedObject(slot)==o)at=slot;s.Parent=parent;s.ParentSlot=at;s.Position=o.Position;s.Forward=o.ForwardVector;o.UnParent();o.RemoveFromWorld();s.Display=null;s.SoldOut=true;Market.MakeSign(s);o.Destroy();return s.Sign!=null;}
+    // 0.40.19: a sold seed cannot be bought wholesale; it is replaced by one from the family inventory.
+    private readonly List<GameObject> SeedSupply=new List<GameObject>();private int SeedCount;
+    private void SeedSetup(ShopDisplay bulk,ShopDisplay chill)
+    {
+     IngredientData kind=null;foreach(IngredientData d in IngredientData.GetSeeds())if(d!=null&&!d.IsAbstract&&!d.IsMushrooms&&GameUtils.IsInstalled(d.RequiredCodeVersion)){kind=d;break;}
+     if(kind==null){ProduceFail("seed: none");return;}
+     Ingredient shelf=Ingredient.Create(kind,Sims3.Gameplay.Objects.Quality.Neutral,true,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed),inside=Ingredient.Create(kind,Sims3.Gameplay.Objects.Quality.Neutral,true,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed);StockData a=null,b=null;string at="none";
+     foreach(ShopDisplay place in new[]{ManualBin as ShopDisplay,chill}){if(place==null||a!=null)continue;foreach(Slot slot in place.GetContainmentSlots())if(place.GetContainedObject(slot)==null&&ShopFixtures.Fits(place,shelf,slot)&&shelf.ParentToSlot(place,slot)){shelf.AddToWorld();a=Market.Mark(Business,shelf);at=place.GetType().Name;break;}}
+     if(ShopStorage.Of(bulk).TryToAdd(inside)){ShopStorage.MarkAll(bulk,Business);b=Registry.StockFor(inside);}
+     bool ta=TakeUnit(a),tb=TakeUnit(b);if(ta)StaffSold.Add(a);if(tb)StaffSold.Add(b);
+     bool before=ta&&BusinessSession.CanRestock(a,null)||tb&&BusinessSession.CanRestock(b,null);
+     for(int i=0;i<2;i++){Ingredient more=Ingredient.Create(kind,Sims3.Gameplay.Objects.Quality.Neutral,true,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed);if(Leader.Household.SharedFamilyInventory.Inventory.TryToAdd(more))SeedSupply.Add(more);}SeedCount=SeedSupply.Count;
+     bool after=ta&&BusinessSession.CanRestock(a,null)&&tb&&BusinessSession.CanRestock(b,null);
+     Log("PRODUCE_SEED; name="+(a==null?"-":a.Name)+"; at="+at+"; shelf="+ta+"; stored="+tb+"; without="+before+"; with="+after+"; supply="+SeedSupply.Count);
+     if(!ta||!tb||before||!after||SeedCount!=2)ProduceFail("seed setup");
+     // A harvested unit (perfect) of each sold ingredient goes back before anything is bought.
+     List<string> named=new List<string>();foreach(StockData s in StaffSold)if(s!=a&&s!=b)named.Add(s.Name);foreach(StockData s in ShopFixtures.Bulk(bulk))if(s.SoldOut&&s!=b){named.Add(s.Name);break;}
+     foreach(string name in named){IngredientData d=ShopFixtures.IngredientNamed(name);Ingredient more=d==null?null:Ingredient.Create(d,Sims3.Gameplay.Objects.Quality.Perfect,false,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed);if(more!=null&&Leader.Household.SharedFamilyInventory.Inventory.TryToAdd(more))SeedSupply.Add(more);}
+     Log("PRODUCE_HARVEST; supply="+(SeedSupply.Count-SeedCount)+"/"+named.Count+"; expenses="+Business.StockExpenses);if(SeedSupply.Count-SeedCount!=named.Count)ProduceFail("harvest setup");
+     // Plenty of it, so the shelves still find some after the stands took theirs.
+     foreach(string name in named)for(int i=0;i<20;i++){Ingredient more=Ingredient.Create(ShopFixtures.IngredientNamed(name),Sims3.Gameplay.Objects.Quality.Perfect,false,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed);if(more!=null)Leader.Household.SharedFamilyInventory.Inventory.TryToAdd(more);}
+    }
     private bool StaffSetup(DateTime now,ShopDisplay bulk)
     {
      ProducePhase="hold";IngredientData veg=null;foreach(IngredientData d in IngredientData.IngredientDataList)if(!d.IsAbstract&&d.CanBuyFromStore&&GameUtils.IsInstalled(d.RequiredCodeVersion)&&ItemTypes.IsOfType(d.Key,"Vegetable")){veg=d;break;}
      if(veg==null||Business==null){ProduceFail("staff: no vegetable");return false;}
-     int filled=ShopFixtures.Fill(bulk,Business,veg);if(filled<3){ProduceFail("staff: refill gave "+filled);return false;}
+     Dictionary<IngredientData,int> order=new Dictionary<IngredientData,int>();order[veg]=6;int filled=ShopStorage.Buy(bulk,Business,order);ShopStorage.MarkAll(bulk,Business);if(filled<3){ProduceFail("staff: refill gave "+filled);return false;}
      Chill=Put(Create(new ResourceKey(0xE6B9B62C776E6C61,0x319E4F1D,0),"produce_chill"),At(0,2.4f),Fw,"produce_chill");ShopDisplay chill=Chill as ShopDisplay;StockData chilled=null;
      if(chill==null||!(chill is RefrigeratedDisplay)){ProduceFail("staff: refrigerated display "+(Chill==null?"missing":Chill.GetType().Name));return false;}
-     foreach(Slot slot in chill.GetContainmentSlots()){Ingredient food=Ingredient.Create(veg);if(food==null)break;bool ok=false;try{ok=ShopFixtures.Fits(chill,food,slot)&&food.ParentToSlot(chill,slot);if(ok){food.AddToWorld();F.Owned.Add(food);chilled=Market.Mark(Business,food);}}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_STAFF_CHILL_FAIL; "+ex.Message);}if(ok)break;food.Destroy();}
+     foreach(Slot slot in chill.GetContainmentSlots()){Ingredient food=Ingredient.Create(veg,Sims3.Gameplay.Objects.Quality.Perfect,false,Sims3.Gameplay.Objects.Gardening.PlayerDisclosure.Exposed);if(food==null)break;bool ok=false;try{ok=ShopFixtures.Fits(chill,food,slot)&&food.ParentToSlot(chill,slot);if(ok){food.AddToWorld();F.Owned.Add(food);chilled=Market.Mark(Business,food);}}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_STAFF_CHILL_FAIL; "+ex.Message);}if(ok)break;food.Destroy();}
      if(chilled==null){ProduceFail("staff: no ingredient on the refrigerated display");return false;}
-     StockData manual=null;foreach(StockData s in Registry.StockAt(Business))if(s.Available&&!s.BulkProduce&&s.Parent==ManualBin&&ShopFixtures.IsIngredient(s)){manual=s;break;}
+     StockData manual=null;foreach(StockData s in Registry.StockAt(Business))if(s.Available&&s.Parent==ManualBin){manual=s;break;}
      if(manual==null){foreach(StockData s in Registry.StockAt(Business))if(s.Available&&!s.BulkProduce&&s.Display!=null&&s.Display.Parent==ManualBin&&ShopFixtures.IsIngredient(s)){manual=s;break;}}
      int bulkTaken=0;foreach(StockData s in ShopFixtures.Bulk(bulk))if(bulkTaken<2&&TakeUnit(s))bulkTaken++;StaffBulkSold=bulkTaken;
      if(manual!=null&&TakeUnit(manual))StaffSold.Add(manual);else ProduceFail("staff: no hand-placed ingredient to sell");
      if(TakeUnit(chilled))StaffSold.Add(chilled);else ProduceFail("staff: chilled unit not taken");
+     SeedSetup(bulk,chill);
      ShopFixtures.Refresh(bulk);
      string wholesale="";foreach(StockData s in StaffSold)wholesale+=s.Name+"="+ShopFixtures.Wholesale(s)+"/food="+FoodRestock.Applies(s)+" ";foreach(StockData s in ShopFixtures.Bulk(bulk))if(s.SoldOut){wholesale+="bulk:"+s.Name+"="+ShopFixtures.Wholesale(s)+" ";break;}
      Log("PRODUCE_STAFF_SOLD; bulk="+bulkTaken+"; others="+StaffSold.Count+"; wholesale="+wholesale);
      // The bench town may have no free residential lot for new staff: hire one of this run's customers (one who left first).
-     foreach(bool gone in new[]{true,false})if(StaffId==0)foreach(SimDescription d in Customers){if(d==null||d.CreatedSim==null||d.CreatedSim.HasBeenDestroyed||(d.CreatedSim.LotCurrent!=Lot)!=gone)continue;bool ok=false;try{ok=Market.Hire(Business,d);}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_STAFF_HIRE_ERROR; "+ex.Message);}Log("PRODUCE_STAFF_HIRE; sim="+d.FullName+"; ok="+ok);if(ok){StaffId=d.SimDescriptionId;break;}}
+     foreach(bool gone in new[]{true,false})if(StaffId==0)foreach(SimDescription d in Customers){if(d==null||d.CreatedSim==null||d.CreatedSim.HasBeenDestroyed||(d.CreatedSim.LotCurrent!=Lot)!=gone)continue;bool ok=false;try{Sims3.Gameplay.Socializing.Relationship rel=Sims3.Gameplay.Socializing.Relationship.Get(Leader,d.CreatedSim,true);if(rel!=null)rel.LTR.SetLiking(60f);ok=Market.Hire(Business,d);}catch(ResetException){throw;}catch(Exception ex){Log("PRODUCE_STAFF_HIRE_ERROR; "+ex.Message);}Log("PRODUCE_STAFF_HIRE; sim="+d.FullName+"; ok="+ok);if(ok){StaffId=d.SimDescriptionId;break;}}
      StaffData hired=StaffId==0?null:Business.Employee(StaffId);if(hired==null){ProduceFail("staff: nobody could be hired");return false;}
      hired.Job=StaffJob.Restock;hired.Unassigned=false;hired.HourlyWage=Math.Max(hired.HourlyWage,Market.FairWage(SimDescription.Find(StaffId))*2+1);
      if(!Business.Open)Market.SetOpen(Business,true);int called=Market.CallStaff(Business);
@@ -5558,8 +5902,10 @@ namespace Elanvr.OFBTestBench
      if(now>=NextStaffTick){NextStaffTick=now.AddSeconds(10);Log("PRODUCE_STAFF_TICK; bulkLeft="+bulkLeft+"; othersLeft="+left+"; staff="+staff);}
      if((bulkLeft>0||left>0)&&now<ProduceDeadline){ProduceAt=now.AddSeconds(2);return false;}
      StaffRestocked=bulkLeft==0&&left==0;Log("PRODUCE_STAFF_RESTOCK; ok="+StaffRestocked+"; bulkLeft="+bulkLeft+"/"+StaffBulkSold+"; othersLeft="+left+"/"+StaffSold.Count+"; staff="+staff);
+     int seeds=0;foreach(GameObject o in SeedSupply)if(o!=null&&!o.HasBeenDestroyed&&Registry.StockFor(o)!=null)seeds++;Log("PRODUCE_SEED_DONE; used="+seeds+"/"+SeedSupply.Count+"; expenses="+Business.StockExpenses);if(seeds<SeedCount)ProduceFail("seeds restocked "+seeds);
+     foreach(StockData s in StaffSold){Ingredient o=s.Display as Ingredient;if(o==null)continue;bool seed=Sims3.Gameplay.Objects.Gardening.PlantHelper.IsSeed(o);Log("PRODUCE_HARVEST_USED; name="+s.Name+"; stored="+s.Stored+"; seed="+seed+"; quality="+o.GetQuality()+"; value="+s.Value+"/"+o.Value+"; bought="+s.BoughtWholesale);if(!seed&&o.GetQuality()!=Sims3.Gameplay.Objects.Quality.Perfect||s.Value!=Math.Max(1,o.Value)||s.BoughtWholesale)ProduceFail("harvest not used for "+s.Name);}
      if(!StaffRestocked)ProduceFail("staff did not restock (bulk "+bulkLeft+", others "+left+")");
-     ProduceState("staff_restocked");F.AimAt(Chill??(GameObject)bulk,"produce_staff_done");ShotUntil=now.AddSeconds(10);ProducePhase="hold";ProduceAt=now.AddSeconds(8);return false;
+     ProduceState("staff_restocked");F.AimAt(Chill??(GameObject)bulk,"produce_staff_done");ShotUntil=now.AddSeconds(10);StorageRescue(now);return false;
     }
 
     private bool IsSalon{get{return Mode=="salon"||Mode=="hired_salon";}}
@@ -5619,7 +5965,7 @@ namespace Elanvr.OFBTestBench
        Register=reg.Parent==Counter?reg as BusinessRegister:null;}
      }
      // Two shelves of ordinary base-game goods in their display slots.
-     if(Mode=="produce"){BulkBin=Put(Create(new ResourceKey(ShopFixtures.VeggiStuf,0x319E4F1D,0),"produce_bulk"),At(-side,0.5f),Fw,"produce_bulk");ManualBin=Put(Create(new ResourceKey(ShopFixtures.GazeEase,0x319E4F1D,0),"produce_manual"),At(side,0.5f),Fw,"produce_manual");
+     if(Mode=="produce"){BulkBin=Put(Create(new ResourceKey(Fixture.ProduceCold?ShopFixtures.PoleAir:ShopFixtures.VeggiStuf,0x319E4F1D,0),"produce_bulk"),At(-side,0.5f),Fw,"produce_bulk");ManualBin=Put(Create(new ResourceKey(ShopFixtures.GazeEase,0x319E4F1D,0),"produce_manual"),At(side,0.5f),Fw,"produce_manual");
       if(BulkBin==null||ManualBin==null)return Fail("produce bins bulk="+(BulkBin!=null)+"; manual="+(ManualBin!=null));Shelves.Add(BulkBin);Shelves.Add(ManualBin);ProduceManual();}
      else if(Mode=="shop"||IsOwned&&!IsSalon)foreach(float u in new float[]{-side,side}){GameObject sh=Put(Create(new ResourceKey(0xB364C9DA9ED65730,0x319E4F1D,0),"shelf"),At(u,0.5f),Fw,"shelf");if(sh!=null)Shelves.Add(sh);}
      string[] goods={"SculptureVaseDaffodil","TeddyBear","SculptureVaseOrchid","ToyBlocks","SculptureVaseSunflower","RubberDucky","SculptureTableCowPlant","ToyCar","BookGeneral"};int next=0;
@@ -5747,17 +6093,24 @@ namespace Elanvr.OFBTestBench
       if(!Business.Open||!Business.TicketAdmissionEnabled||!Business.AdmissionEnabled){if(now>StaffDeadline)return Fail("venue never ready; open="+Business.Open+"; ticket="+Business.TicketAdmissionEnabled+"; admission="+Business.AdmissionEnabled);OwnerAt=now.AddSeconds(2);return false;}
       Owner="working";Log("SHOP_TICKET_READY; hourly="+Business.AdmissionHourly+"; base="+Business.AdmissionBaseRate);Start=now;Deadline=Start.AddMinutes(12);PlayerAt=Start;return true;
      }
-     if(Mode=="produce"&&Owner=="mark"&&!Filled){ProduceState("before_fill");sPickName="produce_carrots";sPick=delegate(object item){IngredientData d=item as IngredientData;return d!=null&&ItemTypes.IsOfType(d.Key,"Vegetable")&&ShopFixtures.Look(d)=="carrots";};
-      if(!Click(Leader,BulkBin,typeof(DisplayControl.Definition),"abastecer_ingredientes",Fill)){sPick=null;return Fail("Abastecer not offered on the empty produce bin");}Owner="fill_wait";OwnerAt=now.AddSeconds(3);StaffDeadline=now.AddMinutes(2);return false;}
-     if(Owner=="fill_wait"){if(ShopFixtures.Bulk(BulkBin as ShopDisplay).Count==0){if(now>StaffDeadline)return Fail("Abastecer filled nothing");OwnerAt=now.AddSeconds(2);return false;}
-      string st=ProduceState("after_fill");F.AimAt(BulkBin,"produce_bulk_full");ShotUntil=now.AddSeconds(10);Filled=true;Owner="mark";OwnerAt=now.AddSeconds(8);
-      ShopDisplay b0=(ShopDisplay)BulkBin;int units=ShopFixtures.Bulk(b0).Count,hidden=0;foreach(StockData s in ShopFixtures.Bulk(b0))if(s.Available&&(s.Display.GetHiddenFlags()&HiddenFlags.Model)!=0)hidden++;
-      if(units<15)ProduceFail("bulk fill placed only "+units+" units");if(hidden!=units)ProduceFail("bulk units visible "+(units-hidden));if(st.Contains("manualAbastecer=True"))ProduceFail("Abastecer offered on the manually filled bin");if(st.Contains("bulkAbastecer=True"))ProduceFail("Abastecer still offered on the full bin");if(!st.Contains("binBuy=True"))ProduceFail("the full bin offers no Comprar");return false;}
+     if(Mode=="produce"&&Owner=="mark"&&!Filled){ProduceState("before_fill");if(((ShopDisplay)BulkBin).Pile!=null)ProduceFail("empty bin looks full");
+      sShop=delegate(object item){StorageSupply row=(StorageSupply)item;return row.Data.Key==(Fixture.ProduceCold?"Steak":"Carrot")?12:row.Data.Key==(Fixture.ProduceCold?"Cheese":"Apple")?3:row.Data.Key=="Lettuce"?2:0;};
+      if(!Click(Leader,BulkBin,typeof(DisplayControl.Definition),"abastecer_ingredientes",Fill)){sShop=null;return Fail("Abastecer not offered on the empty produce bin");}Owner="fill_wait";OwnerAt=now.AddSeconds(3);StaffDeadline=now.AddMinutes(2);return false;}
+     if(Owner=="fill_wait"){ShopDisplay b0=(ShopDisplay)BulkBin;if(ShopStorage.Items(b0).Count==0){if(now>StaffDeadline)return Fail("Abastecer filled nothing");OwnerAt=now.AddSeconds(2);return false;}
+      ShopFixtures.Refresh(b0);ShopFixtures.Refresh((ShopDisplay)ManualBin);string st=ProduceState("after_fill");F.AimAt(BulkBin,"produce_bulk_full");ShotUntil=now.AddSeconds(26);FilledUnits=ShopStorage.Items(b0).Count;
+      if(FilledUnits!=17)ProduceFail("bought "+FilledUnits+" of 17");if(b0.Pile==null)ProduceFail("the filled bin looks empty");if(ShopFixtures.Bulk(b0).Count!=0)ProduceFail("on sale before Poner contenido a la venta");if(ShopStorage.Items((ShopDisplay)ManualBin).Count!=ManualPlaced||!st.Contains("manualShelf=0"))ProduceFail("shelf goods not moved inside");
+      if(Offered(b0,typeof(StorageControl.Definition),BuyRow))ProduceFail("Comprar offered to the owner");StorageRules(b0);Owner="view";OwnerAt=now.AddSeconds(6);return false;}
+     if(Owner=="view"){if(!Click(Leader,BulkBin,typeof(StorageControl.Definition),"ver_contenido",OpenRow))return Fail("Ver contenido not offered");Owner="view_wait";OwnerAt=now.AddSeconds(12);return false;}
+     if(Owner=="view_wait"){bool shown=ShopStorage.IsOpen((ShopDisplay)BulkBin);Log("STORAGE_VIEW; open="+shown);if(!shown)ProduceFail("Ver contenido opened nothing");Sims3.Gameplay.UI.HudModel hud=Sims3.UI.Responder.Instance.HudModel as Sims3.Gameplay.UI.HudModel;if(hud!=null)hud.CloseSecondaryInventory();Filled=true;Owner="mark";OwnerAt=now.AddSeconds(4);return false;}
      if(Owner=="mark"){foreach(GameObject sh in Shelves)Click(Leader,sh,typeof(DisplayControl.Definition),"poner_a_la_venta",delegate(InteractionDefinition d){return ((DisplayControl.Definition)d).Mark;});
       Owner="mark_wait";OwnerAt=now.AddSeconds(3);StaffDeadline=now.AddMinutes(4);return false;}
      int stock=0;foreach(StockData s in Registry.StockAt(Business))if(s.Available)stock++;
-     if(Owner=="mark_wait"){Log("SHOP_OWNED_STOCK; marked="+stock+"; goods="+Goods.Count);if(stock==0)return Fail("Poner contenido a la venta marked nothing");
+     if(Owner=="mark_wait"){if(Mode=="produce"){int bulkSale=0;foreach(StockData s in ShopFixtures.Bulk((ShopDisplay)BulkBin))if(s.Available)bulkSale++;Log("STORAGE_ON_SALE; units="+bulkSale+"/"+FilledUnits);if(bulkSale!=FilledUnits)ProduceFail("on sale "+bulkSale+" of "+FilledUnits);StorageLegacy((ShopDisplay)ManualBin);
+       PriceWas=PriceNow();sPickName="precio";sPick=delegate(object item){List<StockData> g=item as List<StockData>;return g!=null&&g.Count==12;};sPriceBand=6;if(!Click(Leader,BulkBin,typeof(StorageControl.Definition),"cambiar_precio",delegate(InteractionDefinition d){return ((StorageControl.Definition)d).Action==StorageControl.Command.Price;}))ProduceFail("Cambiar precio not offered");Owner="price_wait";OwnerAt=now.AddSeconds(20);return false;}
+Log("SHOP_OWNED_STOCK; marked="+stock+"; goods="+Goods.Count);if(stock==0)return Fail("Poner contenido a la venta marked nothing");
       if(!Click(Leader,Sign,typeof(BusinessSign.Definition),"abrir_negocio",delegate(InteractionDefinition d){return ((BusinessSign.Definition)d).Command==0;})){if(now<StaffDeadline){OwnerAt=now.AddSeconds(3);return false;}return Fail("Abrir negocio not offered");}Owner="open_wait";OwnerAt=now.AddSeconds(2);return false;}
+     if(Owner=="price_wait"){int price=PriceNow();Log("STORAGE_PRICE; before="+PriceWas+"; after="+price);if(price<=PriceWas)ProduceFail("price not changed");sPick=null;sPriceBand=-1;Owner="sign_wait";}
+     if(Owner=="sign_wait"){if(!Click(Leader,Sign,typeof(BusinessSign.Definition),"abrir_negocio",delegate(InteractionDefinition d){return ((BusinessSign.Definition)d).Command==0;})){if(now<StaffDeadline){OwnerAt=now.AddSeconds(3);return false;}return Fail("Abrir negocio not offered");}Owner="open_wait";OwnerAt=now.AddSeconds(2);return false;}
      if(Owner=="open_wait"){if(!Business.Open){if(now>StaffDeadline)return Fail("the sign never opened the business");OwnerAt=now.AddSeconds(2);return false;}
       Log("SHOP_OWNED_OPEN; at="+Bootstrap.Now);if(!Click(Leader,Register,typeof(WorkRegister.Definition),"ser_personal_de_caja",delegate(InteractionDefinition d){return !((WorkRegister.Definition)d).TheseCustomers;}))return Fail("Ser personal de caja not offered");Owner="register_wait";OwnerAt=now.AddSeconds(2);return false;}
      BusinessSession session=Market.Session(Business,true);

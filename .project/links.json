@@ -10118,6 +10118,10 @@
    "src/ShopFixtures.cs"
   ],
   [
+   "modules/retail/logic/displays/ShopStorage.cs",
+   "src/ShopStorage.cs"
+  ],
+  [
    "modules/retail/objects/car_display/catalog/bindings/CarDisplay.objk",
    "resources/generated/retail/commercial_objects/CarDisplay.objk"
   ],
@@ -14640,6 +14644,10 @@
   [
    "modules/shared/perks/PerkSelection.cs",
    "src/PerkSelection.cs"
+  ],
+  [
+   "modules/shared/scenes/SceneEffects.cs",
+   "src/SceneEffects.cs"
   ],
   [
    "modules/shared/socials/BusinessAnimationHandoff.cs",

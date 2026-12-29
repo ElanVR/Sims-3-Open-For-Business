@@ -36,13 +36,25 @@ namespace Elanvr.OpenForBusiness
         public bool SaleVehicleOwnerSaved;public Lot SaleVehicleOwner,SaleVehicleHome;
         public bool BoughtWholesale;public int WholesalePurchaseCost;
         public bool BulkProduce; // 0.39.3: unit of a bulk-stocked produce bin (hidden, bin shows the TS2 full model)
+#if GAME
+        public bool Stored; // 0.40.19: unit inside the inventory of a produce stand or freezer (Parent); it has no sign of its own
+#endif
+        public bool TownStock; // 0.40.15: food the town itself put in an empty fridge of an unowned lot
         public bool TemplatePreviewActive;
         public Vector3 TemplatePreviewPosition,TemplatePreviewForward;
         public List<uint> TemplatePreviewFootprints=new List<uint>();
         public StockData() { }
+#if GAME
+        public GameObject ClickTarget { get { return Stored?Parent:SoldOut?Sign:Display; } }
+        // What stands in the shop: the article itself, or the display whose inventory holds it.
+        public GameObject Shown { get { return Stored?Parent:Display; } }
+        public bool Available { get { return !Removed && !SoldOut && Display!=null && !Display.HasBeenDestroyed && (Stored?ShopStorage.Holds(Parent,Display):Display.InWorld); } }
+#else
         public GameObject ClickTarget { get { return SoldOut?Sign:Display; } }
-        public int Price { get { return CustomPrice>0?CustomPrice:BusinessRules.Price(Value,PricePercent); } }
+        public GameObject Shown { get { return Display; } }
         public bool Available { get { return !Removed && !SoldOut && Display!=null && !Display.HasBeenDestroyed && Display.InWorld; } }
+#endif
+        public int Price { get { return CustomPrice>0?CustomPrice:BusinessRules.Price(Value,PricePercent); } }
     }
     [Persistable]
     public sealed class SaveData

@@ -57,6 +57,6 @@ namespace Elanvr.OpenForBusiness
    return business.Open&&visit.Phase==VisitPhase.Browsing||visit.Phase==VisitPhase.WaitingForCheckout&&(business.Open||business.StaffOnDuty);
   }
   public static readonly InteractionDefinition Singleton=new Definition();
-  protected override bool Run(){try{if(!Available(Actor,Target))return false;VisitData visit=Market.Visit(Actor,Registry.At(Target.LotCurrent));BusinessSession session=Market.Session(visit.Business,true);session.BeginCheckout(visit);if(!visit.Pending)Bootstrap.Notify(Actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Estás en la cola de cobro. Espera a que haya un cajero disponible."),false);return true;}catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("PayAtRegister",ex);return false;}}
+  protected override bool Run(){try{if(!Available(Actor,Target))return false;VisitData visit=Market.Visit(Actor,Registry.At(Target.LotCurrent));BusinessSession session=Market.Session(visit.Business,true);CustomerBehaviour.ChooseRegister(visit,Target as BusinessRegister);session.BeginCheckout(visit);if(!visit.Pending)Bootstrap.Notify(Actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Estás en la cola de cobro. Espera a que haya un cajero disponible."),false);return true;}catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("PayAtRegister",ex);return false;}}
  }
 }

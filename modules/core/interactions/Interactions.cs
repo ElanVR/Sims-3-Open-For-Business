@@ -119,10 +119,16 @@ namespace Elanvr.OpenForBusiness
         public sealed class Definition:InteractionDefinition<Sim,GameObject,Browse>
         {
             public StockData Stock;
+            // 0.40.14: a produce bin with several products on sale lists them by name and price under "Comprar...".
+            public bool Named;
+#if GAME
+            public List<StockData> Order; // 0.40.19: every unit chosen in the purchase window of a produce stand or freezer
+#endif
             public Definition(){ }
             public Definition(StockData stock){Stock=stock;}
-            public override string[] GetPath(bool female){return new string[0];}
-            protected override string GetInteractionName(Sim a,GameObject o,InteractionObjectPair p){StockData s=Stock??Registry.StockFor(o);return s==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Examinar mercancía"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar");}
+            public Definition(StockData stock,bool named){Stock=stock;Named=named;}
+            public override string[] GetPath(bool female){return Named?new string[]{global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar")+"..."}:new string[0];}
+            protected override string GetInteractionName(Sim a,GameObject o,InteractionObjectPair p){if(Named&&Stock!=null)return Stock.Name+" (§"+Stock.Price+")";StockData s=Stock??Registry.StockFor(o);return s==null?global::Elanvr.OpenForBusiness.OFBLocalization.Text("Examinar mercancía"):global::Elanvr.OpenForBusiness.OFBLocalization.Text("Comprar");}
             protected override bool Test(Sim a,GameObject o,bool autonomous,ref GreyedOutTooltipCallback tooltip)
             {StockData s=Stock??Registry.StockFor(o);BusinessData b=Registry.ForStock(s);return Bootstrap.Ready&&s!=null&&!s.Clothing&&!s.Pets&&!ClothingRetail.IsFixture(o)&&s.Available&&b!=null&&b.Open&&!Registry.Owns(a,b)&&!(!autonomous&&a.IsSelectable&&MixedBusiness.Busy(a,b,true,ref tooltip));}
         }
@@ -131,7 +137,11 @@ namespace Elanvr.OpenForBusiness
         {
             VisitData visit=null;bool decided=false;int generation=Bootstrap.Generation;
             try {
-                Definition def=InteractionDefinition as Definition;StockData stock=def==null?null:def.Stock??Registry.StockFor(Target);BusinessData b=Registry.ForStock(stock);
+                Definition def=InteractionDefinition as Definition;StockData stock=def==null?null:def.Stock??Registry.StockFor(Target);
+#if GAME
+                if(def!=null&&def.Order!=null)stock=def.Order.Find(delegate(StockData unit){return unit.Available;});
+#endif
+                BusinessData b=Registry.ForStock(stock);
                 if(!Bootstrap.Ready||stock==null||stock.Clothing||stock.Pets||ClothingRetail.IsFixture(Target)||!stock.Available||b==null||!b.Open||Registry.Owns(Actor,b))return false;
                 BusinessSession session=Market.Session(b,true);visit=Actor.IsSelectable?session.AdmitPlayer(Actor):session.Admit(Actor);
                 if(visit==null||!TicketAdmission.Gate(Actor,b)||!MixedBusiness.CanShop(Actor,b)||session.IsReserved(stock,visit)||visit.Phase!=VisitPhase.Browsing)return false;
@@ -148,13 +158,20 @@ namespace Elanvr.OpenForBusiness
                     if(!Bootstrap.Ready||generation!=Bootstrap.Generation||!b.Open||!stock.Available||visit.Stock!=stock||visit.Phase!=VisitPhase.Browsing||session.Find(visit.SimId)!=visit)return false;
                     if(!Market.TakeForBasket(visit,stock))return false;
                     CustomerBehaviour.Decision(visit,stock,true);decided=true;
+#if GAME
+                    if(def.Order!=null){int taken=1;foreach(StockData unit in def.Order)if(unit!=stock&&unit.Available&&CustomerBehaviour.Afford(visit,unit)&&Market.TakeForBasket(visit,unit))taken++;Bootstrap.Trace("STORAGE_BOUGHT; customer="+visit.SimId+"; asked="+def.Order.Count+"; units="+taken);if(taken<def.Order.Count)Bootstrap.Notify(Actor,global::Elanvr.OpenForBusiness.OFBLocalization.Text("Agotado"),true);}
+#endif
                     try{CustomerBasket.EnsureCarry(visit);}
                     finally{if(Bootstrap.Ready&&generation==Bootstrap.Generation&&session.Find(visit.SimId)==visit&&!visit.Completed&&visit.BasketCount>0)session.BeginCheckout(visit);}
                     return true;
                 }
                 // The original finite browse phases preserve the basket posture.
                 if(!Bootstrap.Ready||generation!=Bootstrap.Generation||visit.Stock!=stock||!stock.Available)return false;
-                StandardEntry();BeginCommodityUpdates();bool finished=false;
+                bool alone=true;
+#if GAME
+                alone=!stock.Stored; // several customers look at the same stand at once
+#endif
+                StandardEntry(alone);BeginCommodityUpdates();bool finished=false;
                 try {
                     string browseHeight=BusinessSoloScene.Height(Actor,Target);int browsePhase=0;
                     if(!BusinessSoloScene.Play(this,Actor,"Browse"+browseHeight+"start"))return false;
@@ -167,7 +184,7 @@ namespace Elanvr.OpenForBusiness
                     }
                     finished=Bootstrap.Ready&&generation==Bootstrap.Generation&&b.Open&&stock.Available&&visit.Stock==stock&&visit.Phase==VisitPhase.Browsing&&!brain.NeedsHelp;
                     if(finished&&!BusinessSoloScene.Play(this,Actor,"Browse"+browseHeight+"stop"))finished=false;
-                }finally{EndCommodityUpdates(finished);StandardExit();}
+                }finally{EndCommodityUpdates(finished);StandardExit(alone);}
                 if(!finished)return false;
                 int price=CustomerBehaviour.OfferedPrice(visit,stock);
                 bool buy=brain.Interest>=99;
@@ -182,7 +199,7 @@ namespace Elanvr.OpenForBusiness
                 if(!Actor.IsSelectable&&CustomerBehaviour.WantsToLeave(visit)&&visit.BasketCount>0)session.BeginCheckout(visit);
                 return true;
             }catch(ResetException){throw;}catch(Exception ex){Bootstrap.Error("Browse",ex);return false;}
-            finally{RetailConsideration.End(visit,this);if(visit!=null&&generation==Bootstrap.Generation){if(!decided&&visit.Stock!=null&&!visit.Stock.Available){visit.Stock=null;CustomerBehaviour.Brain(visit).Interest=-1;}} }
+            finally{RetailConsideration.End(visit,this);if(visit!=null&&generation==Bootstrap.Generation){if(!decided&&visit.Stock!=null&&!visit.Stock.Available){visit.Stock=null;CustomerBehaviour.Brain(visit).Interest=-1;}if(!decided&&visit.BasketCount>0&&visit.ShoppingBag==null)CustomerBasket.DeferCarryRecovery(visit);} }
         }
     }
 
@@ -270,7 +287,7 @@ namespace Elanvr.OpenForBusiness
             protected override string GetInteractionName(Sim a,GameObject t,InteractionObjectPair p){return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Reponer");}
             protected override bool Test(Sim a,GameObject t,bool autonomous,ref GreyedOutTooltipCallback tooltip){using(BusinessTravel.Assume(a,t,autonomous))return TestHere(a,t,autonomous,ref tooltip);}private bool TestHere(Sim a,GameObject t,bool autonomous,ref GreyedOutTooltipCallback tooltip){BusinessData b=Registry.ForStock(Stock);if(!(Bootstrap.Ready&&Stock!=null&&Stock.SoldOut&&!Stock.Removed&&(Registry.Owns(a,b)||(b!=null&&b.Employee(a.SimDescription.SimDescriptionId)!=null))))return false;
 #if GAME
-                if(ShopFixtures.ShortOfFunds(Stock)){tooltip=delegate{return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fondos insuficientes.");};return false;}
+                if(ShopFixtures.ShortOfFunds(Stock)&&HarvestRestock.Find(Stock,a)==null){tooltip=delegate{return global::Elanvr.OpenForBusiness.OFBLocalization.Text("Fondos insuficientes.");};return false;}
 #endif
                 return true;}
         }
@@ -279,9 +296,10 @@ namespace Elanvr.OpenForBusiness
             try{
                 Definition def=InteractionDefinition as Definition;int generation=Bootstrap.Generation;
                 if(!Bootstrap.Ready||def==null||def.Stock==null||!def.Stock.SoldOut||!CommercialBusiness.RouteRestock(Actor,Target)||generation!=Bootstrap.Generation)return false;
-                GameObject replacement=null;
+                GameObject replacement=null;bool harvest=false;
 #if GAME
-                if(!def.Stock.BulkProduce&&FoodRestock.Applies(def.Stock)){replacement=FoodRestock.Resolve(def.Stock,Actor,Actor.IsSelectable&&!Autonomous);if(replacement==null){Bootstrap.Trace("FOOD_RESTOCK_UNAVAILABLE; product="+def.Stock.Name);return false;}}
+                if(!def.Stock.BulkProduce){replacement=HarvestRestock.Find(def.Stock,Actor);harvest=replacement!=null;}
+                if(replacement==null&&!def.Stock.BulkProduce&&FoodRestock.Applies(def.Stock)){replacement=FoodRestock.Resolve(def.Stock,Actor,Actor.IsSelectable&&!Autonomous);if(replacement==null){Bootstrap.Trace("FOOD_RESTOCK_UNAVAILABLE; product="+def.Stock.Name);return false;}}
                 if(!def.Stock.BulkProduce&&CraftedRestock.Applies(def.Stock)){replacement=CraftedRestock.Find(def.Stock,Actor);if(replacement==null){Bootstrap.Trace("CRAFT_RESTOCK_UNAVAILABLE; recipe="+def.Stock.CraftRecipeId);return false;}}
 #endif
                 StandardEntry();BeginCommodityUpdates();bool done=false;
@@ -294,8 +312,12 @@ namespace Elanvr.OpenForBusiness
                         if(!complete)Bootstrap.Trace("Restock animation incomplete: received="+motion.EventSummary+"; stock retained.");
                         motion.Stop();if(!complete)return false;
                     }
-                    // Bulk produce bins buy the ingredient again wholesale (ShopFixtures.RestockBulk).
-                    done=Bootstrap.Ready&&generation==Bootstrap.Generation&&(def.Stock.BulkProduce?ShopFixtures.RestockBulk(def.Stock.Parent as ShopDisplay,Actor)>0:replacement==null&&ShopFixtures.IsIngredient(def.Stock)?ShopFixtures.RestockIngredient(def.Stock,Actor):Market.Restock(def.Stock,Actor,replacement));
+#if GAME
+                    // Somebody may have taken the harvested unit during the animation: another one, or the wholesaler.
+                    if(harvest&&!HarvestRestock.Matches(def.Stock,Actor,replacement))replacement=HarvestRestock.Find(def.Stock,Actor);
+#endif
+                    // Bulk produce bins buy the ingredient again wholesale (ShopStorage.Restock).
+                    done=Bootstrap.Ready&&generation==Bootstrap.Generation&&(def.Stock.BulkProduce?ShopStorage.Restock(def.Stock.Parent as ShopDisplay,Actor)>0:replacement==null&&ShopFixtures.IsIngredient(def.Stock)?ShopFixtures.RestockIngredient(def.Stock,Actor):Market.Restock(def.Stock,Actor,replacement));
                     if(!done){StockData s=def.Stock;BusinessSession.RetryAt[s]=Bootstrap.Now+60;GameObject held=s.Parent==null||s.Parent.HasBeenDestroyed?null:s.Parent.GetContainedObject(s.ParentSlot) as GameObject;Bootstrap.Trace("RESTOCK_FAILED; product="+s.Name+"; bulk="+s.BulkProduce+"; manufactured="+s.Manufactured+"; template="+(s.Template==null?"null":s.Template.HasBeenDestroyed?"destroyed":"ok")+"; soldOut="+s.SoldOut+"; removed="+s.Removed+"; parent="+(s.Parent==null?"none":s.Parent.GetType().Name)+"; slotHeld="+(held==null?"none":held.GetType().Name+(held==s.Sign?"(sign)":""))+"; sign="+(s.Sign==null?"none":s.Sign.InWorld+"/"+(s.Sign.Parent!=null)));}
                     return done;
                 }finally{EndCommodityUpdates(done);StandardExit();}

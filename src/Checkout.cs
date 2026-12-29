@@ -45,7 +45,7 @@ namespace Elanvr.OpenForBusiness
     Visit.CheckoutFailures++;Visit.NextAction=Bootstrap.Now+5;
     CustomerBrain brain=CustomerBehaviour.Brain(Visit);
     if(Result.RejectBasket||Visit.CheckoutFailures>=3){brain.Abandoning=true;brain.QueueNext=Bootstrap.Now;}
-    else if(Result.Failure==CheckoutFailure.RouteFailed){brain.RouteFailures++;brain.FailedRegister=Register.ObjectId.Value;brain.RetryRegisterAfter=Bootstrap.Now+10;brain.QueueRegister=0;}
+    else if(Result.Failure==CheckoutFailure.RouteFailed){brain.RouteFailures++;brain.FailedRegister=Register.ObjectId.Value;brain.RetryRegisterAfter=Bootstrap.Now+10;brain.QueueRegister=0;brain.ChosenRegister=0;}
     CustomerBasket.DeferCarryRecovery(Visit);
    }
    Bootstrap.Trace("Checkout cycle ended: customer="+Buyer.SimDescription.FullName+" ("+Visit.SimId+"); cashier="+Cashier.SimDescription.FullName+"; stage="+Stage+"; result="+Result+"; paid="+Visit.Completed+"; failures="+Visit.CheckoutFailures+"; "+Evidence);
